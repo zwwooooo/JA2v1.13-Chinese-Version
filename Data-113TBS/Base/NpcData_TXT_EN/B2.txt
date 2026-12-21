@@ -1,0 +1,13 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: B2.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 5   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1] | I was once a guide in the mine. Chitzena has a small mine, but the tourists liked to visit it anyway.
+[2] | I hope trouble does not follow you. Chitzena is far enough away to not be in the middle of Arulco's problems.
+[3] | 
+[4] | 
+[5] | 

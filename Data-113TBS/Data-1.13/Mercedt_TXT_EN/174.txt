@@ -1,117 +1,125 @@
-There they are!
-Are you ready?
-There are too many!
-One of these insects.
-Tell me this is a nightmare. What does it mean if you dream of big insects?
-These insects had a picnic here.
-I hear something.
-It stinks of these insects here.
-Too much silence.
-Can you feel the insects here too?
-There are too many!
-What is it?
-Something there...!
-No bullets..should I do the hand-to-hand?
-I am wounded.
-
-
-Merde, Barry. I am sorry..you were ok.
-What, where?
-My gun is out of order!
-Merde!
-Ummpf. I am stronger!
-Mon Dieu!
-This does not work.
-I need help.
-I will take a nap.
-Ohh, air...
-...see me and die...
-I killed the monster.
-I don't want any more of this Malice...
-
-French tart.
-Adieu Mike.
-Ohlala!
-You know, I am just too strong...
-I am ready.
-Ah non. I do not...accept this.
-I had no choice...
-Bye bye...
-There are assholes everywhere.
-Merde...
-So many fools?
-Air attack!
-Our equipment, 'terrible'.
-They have much to learn.
-Zut alors...
-I am better, non?
-The idea is 'terrible'...
-The idea was 'vraiment miserable', ehh...really bad.
-I would not even ride in a bus with Malice.
-
-
-
-Barry, that was 'formidable'!
-We'll speak later.
-Mike?
-I'm blind!
-This is impossible...
-Very friendly.
-Enemies in sector.
-'Attention!'We are not alone.
-What is that?
-Like Rambo, 'n'est-ce pas'?
-There...the boy...
-Don't worry, we will help you...hemmm...I cannot speak so well.
-They're all killed.
-Something missing.
-Adieu...
-A Bloodcat!
-I would say... victory!
-Where are they? Have they all gone?
-I need sleep...
-I'm back.
-I agree.
-It does not work.
-Merde, maybe it explodes?
-Down there...'Attention!'
-I'm drowning...
-OK, I am here...
-
-I say non, you have a bad reputation.
-I say non, you loose too many men.
-Merci, but no. Maybe another time.
-You 'ave waited too long - I say non.
-C'est Luc Fabre, please speak after peep.
-I will leave now - Bonne Chance...eh...Good Luck!
-Not with Malice in one team.
-
-Avec this Florence? I regret, non...
-My contract... we make an extension?
-D'accord. I agree.
-D'accord, I will join you.
-
-
-Avec Barry together - ok... but only avec Barry.
-Mon Dieu! How can you even ask? I say NON!.
-I said...
-And what about money?
-I am leaving.
-You...sacrifice your men too ...vite. Alors...I go.
-Avec Malice? I say non.
-
-I don't want to work with Flo, that's why I say non.
-
-
-D'accord. I'll do it because of Barry.
-I said...
-You ask me...and have no money?
-Hallo!
-I'm the weapon of mass destruction...
-Alors, what are we waiting for?
-For how long?
-Are you ready?
-Working with Malice sucks, he's a fool.
-
-My contract is soon....finished.
-I'm more expensive now because I'm better.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 174.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | There they are!
+[2]   | Are you ready?
+[3]   | There are too many!
+[4]   | One of these insects.
+[5]   | Tell me this is a nightmare. What does it mean if you dream of big insects?
+[6]   | These insects had a picnic here.
+[7]   | I hear something.
+[8]   | It stinks of these insects here.
+[9]   | Too much silence.
+[10]  | Can you feel the insects here too?
+[11]  | There are too many!
+[12]  | What is it?
+[13]  | Something there...!
+[14]  | No bullets..should I do the hand-to-hand?
+[15]  | I am wounded.
+[16]  | 
+[17]  | 
+[18]  | Merde, Barry. I am sorry..you were ok.
+[19]  | What, where?
+[20]  | My gun is out of order!
+[21]  | Merde!
+[22]  | Ummpf. I am stronger!
+[23]  | Mon Dieu!
+[24]  | This does not work.
+[25]  | I need help.
+[26]  | I will take a nap.
+[27]  | Ohh, air...
+[28]  | ...see me and die...
+[29]  | I killed the monster.
+[30]  | I don't want any more of this Malice...
+[31]  | 
+[32]  | French tart.
+[33]  | Adieu Mike.
+[34]  | Ohlala!
+[35]  | You know, I am just too strong...
+[36]  | I am ready.
+[37]  | Ah non. I do not...accept this.
+[38]  | I had no choice...
+[39]  | Bye bye...
+[40]  | There are assholes everywhere.
+[41]  | Merde...
+[42]  | So many fools?
+[43]  | Air attack!
+[44]  | Our equipment, 'terrible'.
+[45]  | They have much to learn.
+[46]  | Zut alors...
+[47]  | I am better, non?
+[48]  | The idea is 'terrible'...
+[49]  | The idea was 'vraiment miserable', ehh...really bad.
+[50]  | I would not even ride in a bus with Malice.
+[51]  | 
+[52]  | 
+[53]  | 
+[54]  | Barry, that was 'formidable'!
+[55]  | We'll speak later.
+[56]  | Mike?
+[57]  | I'm blind!
+[58]  | This is impossible...
+[59]  | Very friendly.
+[60]  | Enemies in sector.
+[61]  | 'Attention!'We are not alone.
+[62]  | What is that?
+[63]  | Like Rambo, 'n'est-ce pas'?
+[64]  | There...the boy...
+[65]  | Don't worry, we will help you...hemmm...I cannot speak so well.
+[66]  | They're all killed.
+[67]  | Something missing.
+[68]  | Adieu...
+[69]  | A Bloodcat!
+[70]  | I would say... victory!
+[71]  | Where are they? Have they all gone?
+[72]  | I need sleep...
+[73]  | I'm back.
+[74]  | I agree.
+[75]  | It does not work.
+[76]  | Merde, maybe it explodes?
+[77]  | Down there...'Attention!'
+[78]  | I'm drowning...
+[79]  | OK, I am here...
+[80]  | 
+[81]  | I say non, you have a bad reputation.
+[82]  | I say non, you loose too many men.
+[83]  | Merci, but no. Maybe another time.
+[84]  | You 'ave waited too long - I say non.
+[85]  | C'est Luc Fabre, please speak after peep.
+[86]  | I will leave now - Bonne Chance...eh...Good Luck!
+[87]  | Not with Malice in one team.
+[88]  | 
+[89]  | Avec this Florence? I regret, non...
+[90]  | My contract... we make an extension?
+[91]  | D'accord. I agree.
+[92]  | D'accord, I will join you.
+[93]  | 
+[94]  | 
+[95]  | Avec Barry together - ok... but only avec Barry.
+[96]  | Mon Dieu! How can you even ask? I say NON!.
+[97]  | I said...
+[98]  | And what about money?
+[99]  | I am leaving.
+[100] | You...sacrifice your men too ...vite. Alors...I go.
+[101] | Avec Malice? I say non.
+[102] | 
+[103] | I don't want to work with Flo, that's why I say non.
+[104] | 
+[105] | 
+[106] | D'accord. I'll do it because of Barry.
+[107] | I said...
+[108] | You ask me...and have no money?
+[109] | Hallo!
+[110] | I'm the weapon of mass destruction...
+[111] | Alors, what are we waiting for?
+[112] | For how long?
+[113] | Are you ready?
+[114] | Working with Malice sucks, he's a fool.
+[115] | 
+[116] | My contract is soon....finished.
+[117] | I'm more expensive now because I'm better.

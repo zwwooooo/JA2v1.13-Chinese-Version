@@ -1,54 +1,68 @@
-Need to deliver letter to Miguel
-Letter delivered, joined up with Rebels
-Rebels need food from Drassen
-Omerta has received food from Father Walker.
-Reward offered for Terrorists
-All terrorists have been caught
-Kingpin offered $20,000 for Chalice
-Gave Kingpin Chalice.
-Kingpin wants his money back.
-Kingpin taken care of.
-Keep eye out for runaway kid named Joey.
-Joey returned safely.
-Angel wants Maria rescued.
-Rescued Maria.
-Chitzena people want their Chalice back.
-Returned Chalice.
-Squad defeated and captured!
-Prisoners located!
-Squad captured!
-Interrogated by Deidranna.
-Hillbillies east of Cambria are a nuisance..
-Resolved the hillbilly problem.
-Deidranna's scientist AWOL!
-Found Deidranna's scientist.
-Need video camera for robot.
-Gave video camera to Madlab.
-Alma terrorized by bloodcats!
-Took care of bloodcats.
-Some hermit knows about these 'creatures'.
-Found hermit.
-Giant 'bug' creatures in the mines!
-Killed Queen bug creature!
-Chopper pilot around somewhere.
-Found the chopper pilot.
-Get Skyrider to chopper in Drassen.
-Skyrider now working for us.
-Need to free Dynamo from Tixa jail.
-Dynamo no longer prisoner.
-Escort lost tourists to Drassen airport.
-Tourists taken care of.
-Apparently, Doreen is cruel to kids.
-Doreen has been taken care of.
-Kyle dreams of owning a leather shop.
-Gave Kyle the deed to Angel's leather shop.
-Shank can arrange for fuel if escorted to Estoni.
-Jake will sell us fuel.
-Find missiles and destroy them.
-Missiles destroyed!
-Laptop internet connection broken.
-Internet connection working again.
-Get rid of bloodcats in Betty's storeroom.
-Bloodcats taken care of.
-Find antique musket thing for Raul.
-Sold musket to Raul.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: QUESTS25.EDT
+# 格式: 22 (Quests (BINARYDATA\QUESTS.EDT))
+# 行宽: 80   行数: 60   文本列: 1
+# 列: 1=Title
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Need to deliver letter to Miguel
+[2]  | Letter delivered, joined up with Rebels
+[3]  | Rebels need food from Drassen
+[4]  | Omerta has received food from Father Walker.
+[5]  | Reward offered for Terrorists
+[6]  | All terrorists have been caught
+[7]  | Kingpin offered $20,000 for Chalice
+[8]  | Gave Kingpin Chalice.
+[9]  | Kingpin wants his money back.
+[10] | Kingpin taken care of.
+[11] | Keep eye out for runaway kid named Joey.
+[12] | Joey returned safely.
+[13] | Angel wants Maria rescued.
+[14] | Rescued Maria.
+[15] | Chitzena people want their Chalice back.
+[16] | Returned Chalice.
+[17] | Squad defeated and captured!
+[18] | Prisoners located!
+[19] | Squad captured!
+[20] | Interrogated by Deidranna.
+[21] | Hillbillies east of Cambria are a nuisance..
+[22] | Resolved the hillbilly problem.
+[23] | Deidranna's scientist AWOL!
+[24] | Found Deidranna's scientist.
+[25] | Need video camera for robot.
+[26] | Gave video camera to Madlab.
+[27] | Alma terrorized by bloodcats!
+[28] | Took care of bloodcats.
+[29] | Some hermit knows about these 'creatures'.
+[30] | Found hermit.
+[31] | Giant 'bug' creatures in the mines!
+[32] | Killed Queen bug creature!
+[33] | Chopper pilot around somewhere.
+[34] | Found the chopper pilot.
+[35] | Get Skyrider to chopper in Drassen.
+[36] | Skyrider now working for us.
+[37] | Need to free Dynamo from Tixa jail.
+[38] | Dynamo no longer prisoner.
+[39] | Escort lost tourists to Drassen airport.
+[40] | Tourists taken care of.
+[41] | Apparently, Doreen is cruel to kids.
+[42] | Doreen has been taken care of.
+[43] | Kyle dreams of owning a leather shop.
+[44] | Gave Kyle the deed to Angel's leather shop.
+[45] | Shank can arrange for fuel if escorted to Estoni.
+[46] | Jake will sell us fuel.
+[47] | Find missiles and destroy them.
+[48] | Missiles destroyed!
+[49] | Laptop internet connection broken.
+[50] | Internet connection working again.
+[51] | Get rid of bloodcats in Betty's storeroom.
+[52] | Bloodcats taken care of.
+[53] | Find antique musket thing for Raul.
+[54] | Sold musket to Raul.
+[55] | 
+[56] | 
+[57] | 
+[58] | 
+[59] | 
+[60] | 

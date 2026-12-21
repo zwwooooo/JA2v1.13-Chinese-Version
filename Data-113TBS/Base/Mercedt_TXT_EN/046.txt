@@ -1,0 +1,87 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 046.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 79   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Have a sighting.
+[2]  | I've got... I have located the presence of a grunt, sir.
+[3]  | This is all too real, man.
+[4]  | Flashback!
+[5]  | Looks like it's from an evil swamp or something, sir.
+[6]  | Those swamp insects are real serious.
+[7]  | Who made that noise?
+[8]  | That's disgusting. Smells like swamp gas.
+[9]  | Buckle up! I gotta... I have concerns about the road ahead.
+[10] | My swamp creature sensors are primed, sir.
+[11] | Kinda wish this was all mushroom induced, man.
+[12] | There's something.
+[13] | Found something.
+[14] | Gonna need a resupply of ammo.
+[15] | Oh, this is considerably more painful straight.
+[16] | Poor Biff. He was so young, so misunderstood. He was the only guy who would give me a ninth chance at proving myself. I'm gonna miss his little redhead.
+[17] | 
+[18] | Ah, man... Somehow, I knew Flo wouldn't survive this cutthroat life. But she put a smile on Biffy's face, so I said nothing.
+[19] | I seemed to have had a brain relapse, sir. They told me that would happen.  What's up?
+[20] | Bullet's stuck!
+[21] | How's a guy supposed to stay sober?
+[22] | I deserved that.
+[23] | Could be a good night for poker...
+[24] | Even with sober vision, that shot's difficult, sir.
+[25] | Need to be bandaged! And I need a... just a little... ah, taste of Demerol.
+[26] | Put in a good shift, man... uh, sir. Need some winks.
+[27] | Two packs a day too many, sir. Need a breather.
+[28] | You were, now you ain't.
+[29] | You're tuna bait!
+[30] | Static's a loser. He was a bad influence on me, sir. Can't stand being around him anymore.
+[31] | That Ruthless Reuban is one real frightening dude! I don't think I want to go into battle with him, man.
+[32] | I don't want to be a squealer, but that Steroid is on drugs, sir. It ain't good for me to be around people on dope. At least that's what my counselor says.
+[33] | I can't watch Steroid do drugs anymore, man. It's just too hard. I gotta leave.
+[34] | And people ask me why I did drugs?
+[35] | 
+[36] | I'm all done.
+[37] | Not as long as I got... have a clear head on my shoulders, sir.
+[38] | I told everyone I'd do her.
+[39] | Nothing will ever haunt me again.
+[40] | I'd like to put that loser through a twelve-step program. First step has my heel smack in his forehead.
+[41] | Being straight is a real drag... Everything is, like, so predictable.
+[42] | I miss the old group. Guys like Reuban, Smoke, Skitz, Vinny and Tex. Man, I miss Tex.
+[43] | Incoming!
+[44] | I bet they were giving me the shit stuff for years. I just didn't realize it.
+[45] | I'd really like to get to know some of these guys better.
+[46] | 
+[47] | Credit a clear head, sir.
+[48] | Don't think we're thinking this out.
+[49] | Figured as much, man...uh, sir.
+[50] | Static's wearing me down. I gotta... I have to get out of here before I give in to his influence.
+[51] | Sorry man, but Unusually Ruthless Reuban is like a little too scary for me! Either you cut him loose, or I'm headed back to the lab, man!
+[52] | Biff's gonna be a fine merc someday.
+[53] | 
+[54] | You gotta watch out for the shy, quiet types. They always surprise ya.
+[55] | Gotta go! Speck wants to see me. Something about a bill that hasn't been paid.
+[56] | 
+[57] | This ain't cool! I can't open my eyes!
+[58] | I think I should just forget it, sir.
+[59] | She turned out to be all right, sir.
+[60] | There are grunts...uh, enemies present around here, sir.
+[61] | The area isn't clean yet, sir. I'd advise caution.
+[62] | I know I'm excited, sir.
+[63] | 
+[64] | It's that little shi...uh...missing child, sir.
+[65] | Let go, let God, sir. I'm clean, serene and mean, and if you need me again, just call. I needed a meeting anyway.
+[66] | The area's all clean, man... sir.
+[67] | Man, looks like some stuff's missing. Ya got insurance, huh, sir?
+[68] | Sometimes 'Live and Let Live' just doesn't cut it, sir.
+[69] | Easy does it, man!
+[70] | I just want to say that I'm grateful, sir, to everyone and to my Higher Power. It was tough, but we all did it one day at a time. Man... do I want to get shit-faced! Uh, just kiddin'...
+[71] | The grunts have moved on, sir.
+[72] | Sack time helps me to perform better, sir, and I need some. I'll be up making coffee before you know it.
+[73] | I just knocked back some coffee and I'm ready to go, sir... Think I might be addicted to that stuff.
+[74] | Me too, sir.
+[75] | Time to put this thing in the shop, sir.
+[76] | Whoa... It looks like a booby trap, sir.
+[77] | Man, uh, sir, I believe this area could be dangerous.
+[78] | I'm... going... under... water... sir... Need... ass...istance... like... now... man...
+[79] | Like, I'm all here now, man, uh sir.

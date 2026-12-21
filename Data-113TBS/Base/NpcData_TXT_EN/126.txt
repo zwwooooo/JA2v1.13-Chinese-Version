@@ -1,0 +1,45 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 126.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 37   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Hey, how ya doing? Name's Sam. Feel free to have a look around.
+[2]  | A familiar face...
+[3]  | Hardware. Tools. Really the soul of man, enh?
+[4]  | Been waitin' on a shipment of power screwdrivers with about a thousand different attachments. You can do anythin' with the damn things!
+[5]  | I'm supposed to be interested in this? Nah.
+[6]  | Lots of people ask about the accent. Moved here after the wife died. Opened the shop 'cause I love tools. Used to wholesale 'em before I retired.
+[7]  | I come from the Bronx. The South Bronx. You got more luck hollerin' at yer grandmother.
+[8]  | Na. I'm gettin' a little too old fer that.
+[9]  | Doctor... Doctor!
+[10] | Well, if there's anything else, just give a holler.
+[11] | I won't take your money fer nothing. You got something in mind, maybe?
+[12] | Take a look. Let me know what you want, enh?
+[13] | You ever get the feeling you could just spend all day in a hardware store? You go right ahead there, pal.
+[14] | It's all high-end, craftsman goods. My clientele in Balime would settle for nothing less.
+[15] | We got a regular swap meet in progress.
+[16] | Looking to sell some of that, ehn?
+[17] | Let me have a closer look. Hard to tell sometimes, you know?
+[18] | Let's get this straight, enh? I run a hardware store, and that's all I'm willing to consider.
+[19] | To be honest with you pal, ain't worth a cent to me. Sorry.
+[20] | It's bad, I won't lie to ya. Stuff's damaged, and I'm gonna have to fix it up before I can sell it.
+[21] | Buy American. Good resale on the stuff. Make you a nice offer.
+[22] | Gotta say, though, you ain't got quite enough on the table to make it fair and square for me.
+[23] | Now that's what I like. Another satisfied customer.
+[24] | You get the goods and some change, too.
+[25] | You need anything? Come see Sam.
+[26] | Ah well. Come back later, enh?
+[27] | You want this stuff, don't ya?
+[28] | 
+[29] | I don't believe it!
+[30] | It's safe, enh? 'Cause... I ain't movin' until it is.
+[31] | You won't find too many people left 'round here. People up and took off when they heard you was comin'. Town was pretty loyal to the Queen.  Most of 'em were personal friends.
+[32] | Just us store keepers left. Need to keep an eye on our goods, enh? We're kinda hoping, no matter what, things'll pick up again and business will return to normal.
+[33] | Thanks, ehn? Getting a little worried there for a minute.
+[34] | All right, all right. Enough of the browsing, enh? I'm calling it a day  here. Get your stuff so's I can close up.
+[35] | 
+[36] | 
+[37] | 

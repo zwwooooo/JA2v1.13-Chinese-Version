@@ -1,117 +1,125 @@
-Found a target!
-This is gonna be easy! The dimwit doesn't see me!
-I've got trouble here!
-Found a target!
-Found a target!
-Damn!
-Got to stay cautious.
-Damn!
-I never wear undergarments on the battlefield. It keeps me cautious!
-Got to stay cautious. Don't want to mess it up now!
-I'm having some troubles!
-There's something here.
-There's something here.
-My gun is out of ammo!
-I think I'm in serious trouble! I can't feel my feet...
-
-
-
-
-What a time for my gun to jam!
-Got lead flying in my direction!
-I have blood dripping down my leg.
-That was a close call...
-I should wait for a better opportunity.
-I have blood dripping down my leg.
-The conditions weren't ideal
-If I keep up this pace, I'm going to pass out.
-That's the way it's done!
-That's the way it's done!
-I can't stand that Weasel Augustin!
-
-
-That's the way it's done!
-Violence... It's just not for everyone.
-DAMN!
-Everything's done. I'm on the clock!
-It's going to hurt me to do it...
-That's the way it's done!
-That's the way it's done!
-
-Is it true that your team is selling cookies?
-You're a mercenary's dream. Low risk and a full day's pay!
-Are you waiting for reinforcements?
-This thing isn't even working!
-
-
-It's been a pleasure working for you. More of a pleasure than you'll ever know.
-Just what the hell are you looking for?
-Just what the hell are you looking for?
-It's goddamn Weasel!
-
-
-
-
-Time is working against us.
-I've got trouble here!
-
-This type of stuff ain't exactly my strong point.
-
-I wouldn't be shocked if there were mines around here.
-Maybe they got scared and left.
-
-Be sure to write!
-
-Well... You're hanging tough! Make 'em eat their words this time around.
-You can kiss those guys goodbye!
-
-That's the way it's done!
-I've got trouble here!
-Money's nice, but coming out on top is even better!
-Maybe they got scared and left.
-If I keep up this pace, I'm going to pass out.
-What a loudmouth... I'm glad I'm working for you!
-You're in the ballpark, but you're in the cheap seats!
-This thing isn't even working!
-It's a boobytrap... Not much of one... I should be able to disarm it.
-It's a boobytrap... Not much of one... I should be able to disarm it.
-Swallowing too much water... Can't keep my head up...
-This mission's behind us.
-
-Poor planning, bad luck, whatever... You'd better start making some headway if you want me to consider joining your team.
-It's too risky working for you. Call me if you learn not to take so many chances with our lives!
-Maybe...when I first started, I might have put up with the insanity of revolving mercenaries, but not anymore! I quit!
-And you can keep your money tucked safely in your pocket, because that's my final word!
-If you're ever in need of a competent explosives expert, you know where to find me.
-I'm not interested! With your personnel practices, you should get a revolving door installed in your office!
-What's with this fink, Weasel? I can't work with a guy I don't trust, one of us has to go!
-
-
-Time is working against us.
-As promised... You were outbid!
-You're the type of commander I might even enjoy working for!
-
-
-
-I can't be part of this losing effort any longer!
-For the umpteenth time...
-I don't accept credit cards, IOU's, checks, or camels... It's cash! And you don't have it.
-I just need time to work out some details.
-I can't be part of this losing effort any longer!
-What's with this fink, Weasel? I can't work with a guy I don't trust, one of us has to go!
-
-
-
-
-
-For the umpteenth time...
-I don't accept credit cards, IOU's, checks, or camels... It's cash! And you don't have it.
-If you're shopping for an explosive expert, feel free to check out the competition. I have no family history of psychiatric illness or sheet metal in my head.
-I don't take unnecessary risks. You'll have to run the operation with hardly any casualties if you want me to go.
-You might want to stay away from the low-end guys. They only end-up shooting each other.
-I don't accept credit cards, IOU's, checks, or camels...
-Show some decency and leave me alone!
-
-
-I'm scheduled to do a fireworks' show tonight in Libya.
-Now what are you going to do for an explosive specialist? Hire one of those basket cases?
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 241.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Found a target!
+[2]   | This is gonna be easy! The dimwit doesn't see me!
+[3]   | I've got trouble here!
+[4]   | Found a target!
+[5]   | Found a target!
+[6]   | Damn!
+[7]   | Got to stay cautious.
+[8]   | Damn!
+[9]   | I never wear undergarments on the battlefield. It keeps me cautious!
+[10]  | Got to stay cautious. Don't want to mess it up now!
+[11]  | I'm having some troubles!
+[12]  | There's something here.
+[13]  | There's something here.
+[14]  | My gun is out of ammo!
+[15]  | I think I'm in serious trouble! I can't feel my feet...
+[16]  | 
+[17]  | 
+[18]  | 
+[19]  | 
+[20]  | What a time for my gun to jam!
+[21]  | Got lead flying in my direction!
+[22]  | I have blood dripping down my leg.
+[23]  | That was a close call...
+[24]  | I should wait for a better opportunity.
+[25]  | I have blood dripping down my leg.
+[26]  | The conditions weren't ideal
+[27]  | If I keep up this pace, I'm going to pass out.
+[28]  | That's the way it's done!
+[29]  | That's the way it's done!
+[30]  | I can't stand that Weasel Augustin!
+[31]  | 
+[32]  | 
+[33]  | That's the way it's done!
+[34]  | Violence... It's just not for everyone.
+[35]  | DAMN!
+[36]  | Everything's done. I'm on the clock!
+[37]  | It's going to hurt me to do it...
+[38]  | That's the way it's done!
+[39]  | That's the way it's done!
+[40]  | 
+[41]  | Is it true that your team is selling cookies?
+[42]  | You're a mercenary's dream. Low risk and a full day's pay!
+[43]  | Are you waiting for reinforcements?
+[44]  | This thing isn't even working!
+[45]  | 
+[46]  | 
+[47]  | It's been a pleasure working for you. More of a pleasure than you'll ever know.
+[48]  | Just what the hell are you looking for?
+[49]  | Just what the hell are you looking for?
+[50]  | It's goddamn Weasel!
+[51]  | 
+[52]  | 
+[53]  | 
+[54]  | 
+[55]  | Time is working against us.
+[56]  | I've got trouble here!
+[57]  | 
+[58]  | This type of stuff ain't exactly my strong point.
+[59]  | 
+[60]  | I wouldn't be shocked if there were mines around here.
+[61]  | Maybe they got scared and left.
+[62]  | 
+[63]  | Be sure to write!
+[64]  | 
+[65]  | Well... You're hanging tough! Make 'em eat their words this time around.
+[66]  | You can kiss those guys goodbye!
+[67]  | 
+[68]  | That's the way it's done!
+[69]  | I've got trouble here!
+[70]  | Money's nice, but coming out on top is even better!
+[71]  | Maybe they got scared and left.
+[72]  | If I keep up this pace, I'm going to pass out.
+[73]  | What a loudmouth... I'm glad I'm working for you!
+[74]  | You're in the ballpark, but you're in the cheap seats!
+[75]  | This thing isn't even working!
+[76]  | It's a boobytrap... Not much of one... I should be able to disarm it.
+[77]  | It's a boobytrap... Not much of one... I should be able to disarm it.
+[78]  | Swallowing too much water... Can't keep my head up...
+[79]  | This mission's behind us.
+[80]  | 
+[81]  | Poor planning, bad luck, whatever... You'd better start making some headway if you want me to consider joining your team.
+[82]  | It's too risky working for you. Call me if you learn not to take so many chances with our lives!
+[83]  | Maybe...when I first started, I might have put up with the insanity of revolving mercenaries, but not anymore! I quit!
+[84]  | And you can keep your money tucked safely in your pocket, because that's my final word!
+[85]  | If you're ever in need of a competent explosives expert, you know where to find me.
+[86]  | I'm not interested! With your personnel practices, you should get a revolving door installed in your office!
+[87]  | What's with this fink, Weasel? I can't work with a guy I don't trust, one of us has to go!
+[88]  | 
+[89]  | 
+[90]  | Time is working against us.
+[91]  | As promised... You were outbid!
+[92]  | You're the type of commander I might even enjoy working for!
+[93]  | 
+[94]  | 
+[95]  | 
+[96]  | I can't be part of this losing effort any longer!
+[97]  | For the umpteenth time...
+[98]  | I don't accept credit cards, IOU's, checks, or camels... It's cash! And you don't have it.
+[99]  | I just need time to work out some details.
+[100] | I can't be part of this losing effort any longer!
+[101] | What's with this fink, Weasel? I can't work with a guy I don't trust, one of us has to go!
+[102] | 
+[103] | 
+[104] | 
+[105] | 
+[106] | 
+[107] | For the umpteenth time...
+[108] | I don't accept credit cards, IOU's, checks, or camels... It's cash! And you don't have it.
+[109] | If you're shopping for an explosive expert, feel free to check out the competition. I have no family history of psychiatric illness or sheet metal in my head.
+[110] | I don't take unnecessary risks. You'll have to run the operation with hardly any casualties if you want me to go.
+[111] | You might want to stay away from the low-end guys. They only end-up shooting each other.
+[112] | I don't accept credit cards, IOU's, checks, or camels...
+[113] | Show some decency and leave me alone!
+[114] | 
+[115] | 
+[116] | I'm scheduled to do a fireworks' show tonight in Libya.
+[117] | Now what are you going to do for an explosive specialist? Hire one of those basket cases?

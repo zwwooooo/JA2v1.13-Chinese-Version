@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <ATTACHMENTSLOTLIST>
 	<ATTACHMENTSLOT>
 		<uiSlotIndex>0</uiSlotIndex>
@@ -101,7 +101,7 @@
 	</ATTACHMENTSLOT>
 	<ATTACHMENTSLOT>
 		<uiSlotIndex>9</uiSlotIndex>
-		<szSlotName>弹仓附件</szSlotName>
+		<szSlotName>枪托附件</szSlotName>
 		<nasAttachmentClass>32</nasAttachmentClass>
 		<nasLayoutClass>1</nasLayoutClass>
 		<usDescPanelPosX>187</usDescPanelPosX>
@@ -682,4 +682,15 @@
 		<fBigSlot>1</fBigSlot>
 		<ubPocketMapping>12</ubPocketMapping>
 	</ATTACHMENTSLOT>
+	<ATTACHMENTSLOT>
+		<uiSlotIndex>62</uiSlotIndex>
+		<szSlotName>电池</szSlotName>
+		<nasAttachmentClass>16384</nasAttachmentClass>
+		<nasLayoutClass>1</nasLayoutClass>
+		<usDescPanelPosX>138</usDescPanelPosX>
+		<usDescPanelPosY>148</usDescPanelPosY>
+		<fMultiShot>0</fMultiShot>
+		<fBigSlot>0</fBigSlot>
+		<ubPocketMapping>0</ubPocketMapping>
+	</ATTACHMENTSLOT>	
 </ATTACHMENTSLOTLIST>

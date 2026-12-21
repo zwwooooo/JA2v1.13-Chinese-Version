@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV29.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | I am not regular army. You will know this shortly.
+[2]  | Now you face a worthy opponent.
+[3]  | You have not killed anyone like me yet.
+[4]  | You will taste my superior training.
+[5]  | The Arulco army are mostly boys. Us, Elite soldiers, are another story.
+[6]  | This time you fight against a man.
+[7]  | Forget the rest, now you must kill the best.
+[8]  | You have had your practice. Let us see if you learned anything.
+[9]  | Killing you will be easy.
+[10] | You are barely worth my time.
+[11] | Your fun has come to an end.
+[12] | You are a joke!
+[13] | Come. Come fight with real soldier.
+[14] | I am not one of the little boys you are used to killing.
+[15] | It will hurt me to waste a bullet on you.

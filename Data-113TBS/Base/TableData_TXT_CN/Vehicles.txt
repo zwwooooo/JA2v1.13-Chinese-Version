@@ -1,0 +1,769 @@
+# JA2v113XmlTools TXT v1
+# 文件: Vehicles.xml
+# 规则: 标识=uiIndex 条目=VEHICLES/VEHICLE 字段=Name,LongName,ShortName
+# ID	字段	译文
+0	Name	None
+0	LongName	
+0	ShortName	
+1	Name	None
+1	LongName	
+1	ShortName	
+2	Name	None
+2	LongName	
+2	ShortName	
+3	Name	None
+3	LongName	
+3	ShortName	
+4	Name	None
+4	LongName	
+4	ShortName	
+5	Name	None
+5	LongName	
+5	ShortName	
+6	Name	None
+6	LongName	
+6	ShortName	
+7	Name	None
+7	LongName	
+7	ShortName	
+8	Name	None
+8	LongName	
+8	ShortName	
+9	Name	None
+9	LongName	
+9	ShortName	
+10	Name	None
+10	LongName	
+10	ShortName	
+11	Name	None
+11	LongName	
+11	ShortName	
+12	Name	None
+12	LongName	
+12	ShortName	
+13	Name	None
+13	LongName	
+13	ShortName	
+14	Name	None
+14	LongName	
+14	ShortName	
+15	Name	None
+15	LongName	
+15	ShortName	
+16	Name	None
+16	LongName	
+16	ShortName	
+17	Name	None
+17	LongName	
+17	ShortName	
+18	Name	None
+18	LongName	
+18	ShortName	
+19	Name	None
+19	LongName	
+19	ShortName	
+20	Name	None
+20	LongName	
+20	ShortName	
+21	Name	None
+21	LongName	
+21	ShortName	
+22	Name	None
+22	LongName	
+22	ShortName	
+23	Name	None
+23	LongName	
+23	ShortName	
+24	Name	None
+24	LongName	
+24	ShortName	
+25	Name	None
+25	LongName	
+25	ShortName	
+26	Name	None
+26	LongName	
+26	ShortName	
+27	Name	None
+27	LongName	
+27	ShortName	
+28	Name	None
+28	LongName	
+28	ShortName	
+29	Name	None
+29	LongName	
+29	ShortName	
+30	Name	None
+30	LongName	
+30	ShortName	
+31	Name	None
+31	LongName	
+31	ShortName	
+32	Name	None
+32	LongName	
+32	ShortName	
+33	Name	None
+33	LongName	
+33	ShortName	
+34	Name	None
+34	LongName	
+34	ShortName	
+35	Name	None
+35	LongName	
+35	ShortName	
+36	Name	None
+36	LongName	
+36	ShortName	
+37	Name	None
+37	LongName	
+37	ShortName	
+38	Name	None
+38	LongName	
+38	ShortName	
+39	Name	None
+39	LongName	
+39	ShortName	
+40	Name	None
+40	LongName	
+40	ShortName	
+41	Name	None
+41	LongName	
+41	ShortName	
+42	Name	None
+42	LongName	
+42	ShortName	
+43	Name	None
+43	LongName	
+43	ShortName	
+44	Name	None
+44	LongName	
+44	ShortName	
+45	Name	None
+45	LongName	
+45	ShortName	
+46	Name	None
+46	LongName	
+46	ShortName	
+47	Name	None
+47	LongName	
+47	ShortName	
+48	Name	None
+48	LongName	
+48	ShortName	
+49	Name	None
+49	LongName	
+49	ShortName	
+50	Name	None
+50	LongName	
+50	ShortName	
+51	Name	None
+51	LongName	
+51	ShortName	
+52	Name	None
+52	LongName	
+52	ShortName	
+53	Name	None
+53	LongName	
+53	ShortName	
+54	Name	None
+54	LongName	
+54	ShortName	
+55	Name	None
+55	LongName	
+55	ShortName	
+56	Name	None
+56	LongName	
+56	ShortName	
+57	Name	None
+57	LongName	
+57	ShortName	
+58	Name	None
+58	LongName	
+58	ShortName	
+59	Name	None
+59	LongName	
+59	ShortName	
+60	Name	None
+60	LongName	
+60	ShortName	
+61	Name	None
+61	LongName	
+61	ShortName	
+62	Name	None
+62	LongName	
+62	ShortName	
+63	Name	None
+63	LongName	
+63	ShortName	
+64	Name	None
+64	LongName	
+64	ShortName	
+65	Name	None
+65	LongName	
+65	ShortName	
+66	Name	None
+66	LongName	
+66	ShortName	
+67	Name	None
+67	LongName	
+67	ShortName	
+68	Name	None
+68	LongName	
+68	ShortName	
+69	Name	None
+69	LongName	
+69	ShortName	
+70	Name	None
+70	LongName	
+70	ShortName	
+71	Name	None
+71	LongName	
+71	ShortName	
+72	Name	None
+72	LongName	
+72	ShortName	
+73	Name	None
+73	LongName	
+73	ShortName	
+74	Name	None
+74	LongName	
+74	ShortName	
+75	Name	None
+75	LongName	
+75	ShortName	
+76	Name	None
+76	LongName	
+76	ShortName	
+77	Name	None
+77	LongName	
+77	ShortName	
+78	Name	None
+78	LongName	
+78	ShortName	
+79	Name	None
+79	LongName	
+79	ShortName	
+80	Name	None
+80	LongName	
+80	ShortName	
+81	Name	None
+81	LongName	
+81	ShortName	
+82	Name	None
+82	LongName	
+82	ShortName	
+83	Name	None
+83	LongName	
+83	ShortName	
+84	Name	None
+84	LongName	
+84	ShortName	
+85	Name	None
+85	LongName	
+85	ShortName	
+86	Name	None
+86	LongName	
+86	ShortName	
+87	Name	None
+87	LongName	
+87	ShortName	
+88	Name	None
+88	LongName	
+88	ShortName	
+89	Name	None
+89	LongName	
+89	ShortName	
+90	Name	None
+90	LongName	
+90	ShortName	
+91	Name	None
+91	LongName	
+91	ShortName	
+92	Name	None
+92	LongName	
+92	ShortName	
+93	Name	None
+93	LongName	
+93	ShortName	
+94	Name	None
+94	LongName	
+94	ShortName	
+95	Name	None
+95	LongName	
+95	ShortName	
+96	Name	None
+96	LongName	
+96	ShortName	
+97	Name	None
+97	LongName	
+97	ShortName	
+98	Name	None
+98	LongName	
+98	ShortName	
+99	Name	None
+99	LongName	
+99	ShortName	
+100	Name	None
+100	LongName	
+100	ShortName	
+101	Name	None
+101	LongName	
+101	ShortName	
+102	Name	None
+102	LongName	
+102	ShortName	
+103	Name	None
+103	LongName	
+103	ShortName	
+104	Name	None
+104	LongName	
+104	ShortName	
+105	Name	None
+105	LongName	
+105	ShortName	
+106	Name	None
+106	LongName	
+106	ShortName	
+107	Name	None
+107	LongName	
+107	ShortName	
+108	Name	None
+108	LongName	
+108	ShortName	
+109	Name	None
+109	LongName	
+109	ShortName	
+110	Name	None
+110	LongName	
+110	ShortName	
+111	Name	None
+111	LongName	
+111	ShortName	
+112	Name	None
+112	LongName	
+112	ShortName	
+113	Name	None
+113	LongName	
+113	ShortName	
+114	Name	None
+114	LongName	
+114	ShortName	
+115	Name	None
+115	LongName	
+115	ShortName	
+116	Name	None
+116	LongName	
+116	ShortName	
+117	Name	None
+117	LongName	
+117	ShortName	
+118	Name	None
+118	LongName	
+118	ShortName	
+119	Name	None
+119	LongName	
+119	ShortName	
+120	Name	None
+120	LongName	
+120	ShortName	
+121	Name	None
+121	LongName	
+121	ShortName	
+122	Name	None
+122	LongName	
+122	ShortName	
+123	Name	None
+123	LongName	
+123	ShortName	
+124	Name	None
+124	LongName	
+124	ShortName	
+125	Name	None
+125	LongName	
+125	ShortName	
+126	Name	None
+126	LongName	
+126	ShortName	
+127	Name	None
+127	LongName	
+127	ShortName	
+128	Name	None
+128	LongName	
+128	ShortName	
+129	Name	None
+129	LongName	
+129	ShortName	
+130	Name	None
+130	LongName	
+130	ShortName	
+131	Name	None
+131	LongName	
+131	ShortName	
+132	Name	None
+132	LongName	
+132	ShortName	
+133	Name	None
+133	LongName	
+133	ShortName	
+134	Name	None
+134	LongName	
+134	ShortName	
+135	Name	None
+135	LongName	
+135	ShortName	
+136	Name	None
+136	LongName	
+136	ShortName	
+137	Name	None
+137	LongName	
+137	ShortName	
+138	Name	None
+138	LongName	
+138	ShortName	
+139	Name	None
+139	LongName	
+139	ShortName	
+140	Name	None
+140	LongName	
+140	ShortName	
+141	Name	None
+141	LongName	
+141	ShortName	
+142	Name	None
+142	LongName	
+142	ShortName	
+143	Name	None
+143	LongName	
+143	ShortName	
+144	Name	None
+144	LongName	
+144	ShortName	
+145	Name	None
+145	LongName	
+145	ShortName	
+146	Name	None
+146	LongName	
+146	ShortName	
+147	Name	None
+147	LongName	
+147	ShortName	
+148	Name	None
+148	LongName	
+148	ShortName	
+149	Name	None
+149	LongName	
+149	ShortName	
+150	Name	None
+150	LongName	
+150	ShortName	
+151	Name	None
+151	LongName	
+151	ShortName	
+152	Name	None
+152	LongName	
+152	ShortName	
+153	Name	None
+153	LongName	
+153	ShortName	
+154	Name	None
+154	LongName	
+154	ShortName	
+155	Name	None
+155	LongName	
+155	ShortName	
+156	Name	None
+156	LongName	
+156	ShortName	
+157	Name	None
+157	LongName	
+157	ShortName	
+158	Name	None
+158	LongName	
+158	ShortName	
+159	Name	None
+159	LongName	
+159	ShortName	
+160	Name	Hummer
+160	LongName	Hummer
+160	ShortName	Hummer
+161	Name	Eldorado
+161	LongName	Eldorado
+161	ShortName	Eldor.
+162	Name	Truck
+162	LongName	Ice cream truck
+162	ShortName	Truck
+163	Name	Heli
+163	LongName	Helicopter
+163	ShortName	Heli
+164	Name	Tank
+164	LongName	Tank
+164	ShortName	Tank
+165	Name	None
+165	LongName	
+165	ShortName	
+166	Name	None
+166	LongName	
+166	ShortName	
+167	Name	None
+167	LongName	
+167	ShortName	
+168	Name	None
+168	LongName	
+168	ShortName	
+169	Name	None
+169	LongName	
+169	ShortName	
+170	Name	None
+170	LongName	
+170	ShortName	
+171	Name	None
+171	LongName	
+171	ShortName	
+172	Name	None
+172	LongName	
+172	ShortName	
+173	Name	None
+173	LongName	
+173	ShortName	
+174	Name	None
+174	LongName	
+174	ShortName	
+175	Name	None
+175	LongName	
+175	ShortName	
+176	Name	None
+176	LongName	
+176	ShortName	
+177	Name	None
+177	LongName	
+177	ShortName	
+178	Name	None
+178	LongName	
+178	ShortName	
+179	Name	None
+179	LongName	
+179	ShortName	
+180	Name	None
+180	LongName	
+180	ShortName	
+181	Name	None
+181	LongName	
+181	ShortName	
+182	Name	None
+182	LongName	
+182	ShortName	
+183	Name	None
+183	LongName	
+183	ShortName	
+184	Name	None
+184	LongName	
+184	ShortName	
+185	Name	None
+185	LongName	
+185	ShortName	
+186	Name	None
+186	LongName	
+186	ShortName	
+187	Name	None
+187	LongName	
+187	ShortName	
+188	Name	None
+188	LongName	
+188	ShortName	
+189	Name	None
+189	LongName	
+189	ShortName	
+190	Name	None
+190	LongName	
+190	ShortName	
+191	Name	None
+191	LongName	
+191	ShortName	
+192	Name	None
+192	LongName	
+192	ShortName	
+193	Name	None
+193	LongName	
+193	ShortName	
+194	Name	None
+194	LongName	
+194	ShortName	
+195	Name	None
+195	LongName	
+195	ShortName	
+196	Name	None
+196	LongName	
+196	ShortName	
+197	Name	None
+197	LongName	
+197	ShortName	
+198	Name	None
+198	LongName	
+198	ShortName	
+199	Name	Jeep
+199	LongName	Jeep
+199	ShortName	Jeep
+200	Name	None
+200	LongName	
+200	ShortName	
+201	Name	None
+201	LongName	
+201	ShortName	
+202	Name	None
+202	LongName	
+202	ShortName	
+203	Name	None
+203	LongName	
+203	ShortName	
+204	Name	None
+204	LongName	
+204	ShortName	
+205	Name	None
+205	LongName	
+205	ShortName	
+206	Name	None
+206	LongName	
+206	ShortName	
+207	Name	None
+207	LongName	
+207	ShortName	
+208	Name	None
+208	LongName	
+208	ShortName	
+209	Name	None
+209	LongName	
+209	ShortName	
+210	Name	None
+210	LongName	
+210	ShortName	
+211	Name	None
+211	LongName	
+211	ShortName	
+212	Name	None
+212	LongName	
+212	ShortName	
+213	Name	None
+213	LongName	
+213	ShortName	
+214	Name	None
+214	LongName	
+214	ShortName	
+215	Name	None
+215	LongName	
+215	ShortName	
+216	Name	None
+216	LongName	
+216	ShortName	
+217	Name	None
+217	LongName	
+217	ShortName	
+218	Name	None
+218	LongName	
+218	ShortName	
+219	Name	None
+219	LongName	
+219	ShortName	
+220	Name	None
+220	LongName	
+220	ShortName	
+221	Name	None
+221	LongName	
+221	ShortName	
+222	Name	None
+222	LongName	
+222	ShortName	
+223	Name	None
+223	LongName	
+223	ShortName	
+224	Name	None
+224	LongName	
+224	ShortName	
+225	Name	None
+225	LongName	
+225	ShortName	
+226	Name	None
+226	LongName	
+226	ShortName	
+227	Name	None
+227	LongName	
+227	ShortName	
+228	Name	None
+228	LongName	
+228	ShortName	
+229	Name	None
+229	LongName	
+229	ShortName	
+230	Name	None
+230	LongName	
+230	ShortName	
+231	Name	None
+231	LongName	
+231	ShortName	
+232	Name	None
+232	LongName	
+232	ShortName	
+233	Name	None
+233	LongName	
+233	ShortName	
+234	Name	None
+234	LongName	
+234	ShortName	
+235	Name	None
+235	LongName	
+235	ShortName	
+236	Name	None
+236	LongName	
+236	ShortName	
+237	Name	None
+237	LongName	
+237	ShortName	
+238	Name	None
+238	LongName	
+238	ShortName	
+239	Name	None
+239	LongName	
+239	ShortName	
+240	Name	None
+240	LongName	
+240	ShortName	
+241	Name	None
+241	LongName	
+241	ShortName	
+242	Name	None
+242	LongName	
+242	ShortName	
+243	Name	None
+243	LongName	
+243	ShortName	
+244	Name	None
+244	LongName	
+244	ShortName	
+245	Name	None
+245	LongName	
+245	ShortName	
+246	Name	None
+246	LongName	
+246	ShortName	
+247	Name	None
+247	LongName	
+247	ShortName	
+248	Name	None
+248	LongName	
+248	ShortName	
+249	Name	None
+249	LongName	
+249	ShortName	
+250	Name	None
+250	LongName	
+250	ShortName	
+251	Name	None
+251	LongName	
+251	ShortName	
+252	Name	None
+252	LongName	
+252	ShortName	
+253	Name	None
+253	LongName	
+253	ShortName	
+254	Name	None
+254	LongName	
+254	ShortName	

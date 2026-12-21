@@ -1,0 +1,45 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 074.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 37   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Mm hm. So you're the ones blowing everything all to hell. Well, no one's blowing me, all to hell. I'm Alex Perkolopolis. Call me Perko.
+[2]  | What.
+[3]  | I like small things, but small talk isn't one of them.
+[4]  | Mm hm. I repair almost anything... except electronics. Shocked myself on a hillbilly's cowprod, and I wasn't operational for weeks. Frigged me up.
+[5]  | What do you want me to do with this hunk a crap?
+[6]  | I'd give just about anything for a Tom Jones CD. Queen's frigged with all my mail, so nothing's coming in. All I've got is the Harlem Boys Choir, Greatest Hits.
+[7]  | Whoa. Slow down. You'll get me all excited.
+[8]  | Frig that, I want to have a sandwich and relax. Besides, I'll get blood all over my friggin' slippers.
+[9]  | This hurts worse than a good spanking...
+[10] | I've got work to do.
+[11] | I don't know what you heard, but I don't take money for that anymore. You want something fixed, I'll fix it, but nothing else.
+[12] | Well, let's see what you need fixed. And don't be getting smart on me.
+[13] | You know what I miss most? Summer sausage. You don't see it in the stores anymore. Friggin' war.
+[14] | I haven't got all friggin' day.
+[15] | 
+[16] | This the crap you broke? Butterfingers...
+[17] | Mm hm. Let me look.
+[18] | I don't do electronics. Take it to Fredo in Grumm.
+[19] | What the... this ain't broke. Stop wasting my time.
+[20] | What a can of worms! I'll have to do it slow, and it's going to cost you more for me to do it that way.
+[21] | This is a no brainer.
+[22] | This isn't adding up!
+[23] | Mm hm.
+[24] | You gave me too much. I told you, I don't do that for change anymore.
+[25] | Pending any unforeseen complications, I'll have it done as soon as I can.
+[26] | Friggin' waste of my time!
+[27] | Get this crap outta here.
+[28] | What the... I can only do so much at a time, you know.
+[29] | When I get ya, I'll fix ya!
+[30] | Sorry. I hurt my wrist in a scouting accident, and it's taking me longer than I expected to get your stuff done. Come back later.
+[31] | What the frig! Get rid of this crap first!
+[32] | 
+[33] | I'm going home. Talk to me tomorrow if you still need something fixed.
+[34] | You know, while you were down there...
+[35] | Well, it's like this. After I quit my old job, I needed to make some cash. So, I started sharpening knives. Next thing you know, it's, "Hey, Perko? Can you fix this?" Then, I'm fixing everybody's goddamn problems!
+[36] | I don't give a crap as long as they pay me. But I draw the line at electronics. If you can plug it in, I'm not touchin' it. You'll have to take it elsewhere.
+[37] | This whole friggin' country's completely out to lunch. I don't care who you are or what you're doing here, but if you want my two cents, shoot the bitch. She's been nothing but bad for business.

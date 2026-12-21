@@ -1,0 +1,36 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 066.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 28   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Freedom. Sweet freedom. I'm Greg Duncan. A survivor of Deidranna's madness.
+[2]  | Good to see ya... I haven't forgotten ya. Doubt I ever will.
+[3]  | I might be able to help ya.
+[4]  | Satan himself wouldn't last the day in a cell at Tixa.
+[5]  | Thanks. But I don't need it.
+[6]  | Hard to believe I'm finally free.
+[7]  | You don't scare me. There's nothing left to scare.
+[8]  | No! I'm thinking I should check in with my wife.
+[9]  | I need to get med...a doctor.
+[10] | I ain't got time.
+[11] | I ain't got nothing to say to you until you pay me the money you owe me.
+[12] | I'm sure I can put that to use.
+[13] | Could be my last chance to watch the bitch die. Yeah... I got a score to settle.
+[14] | What do you say to fifty bucks a day? Something to send back to the wife and put food in my mouth along the way. I'm pretty good at jimmying doors. Could get ya into a lot of places.
+[15] | I was caged up for over a month. A month longer than most people imprisoned in Tixa. They usually don't make it past the first day!
+[16] | My crime? I was told to attend one of the Queen's speeches and to clap loudly. My kid got sick, and I forgot all about it. They came for me the same night.
+[17] | When I told the authorities what happened, they shot and killed my four year old son right in front of me, just so it wouldn't happen again.
+[18] | I know you're busy. Ya got a war to fight and all. I should be grateful just for the chance to breath air, but I'm hurtin' bad and I could use some medical attention...
+[19] | Thanks. Feeling better already.
+[20] | Only reason I'm probably still alive is that my brother, Matt, runs a mining operation in Alma. That was enough to make sure the guards brought me my food first. There was never enough to go around.
+[21] | Matt's someone who'll be awfully glad to see me. He and his crew have been on a work slowdown at the mine in protest of my detention. Kinda slowed production as much as they could without getting themselves executed.
+[22] | I'd feel better if you took care of the guards before we got into any long conversations.
+[23] | Are you sure there's no one around? Last thing I'd want to do is run into a guard.
+[24] | I'm up to it! I can't wait to get my hands around her neck.
+[25] | Oh, what the hell... I can't pass on the chance to avenge my son's death. Just feed me every once in a while, okay?
+[26] | Burn in hell! You heartless bastard.
+[27] | It's good to see you too, Matt. There was a time when I thought that would never happen.
+[28] | Yeah... I got a serious score to settle.

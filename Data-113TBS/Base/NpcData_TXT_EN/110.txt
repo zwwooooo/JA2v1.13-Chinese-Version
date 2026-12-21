@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 110.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Yo.
+[2]  | Still alive, ay?
+[3]  | I come down for a vacation. So's I get a war! Da luck I got, you know? Itza bad.
+[4]  | Told the old lady, I says, I'm going for a little trip, and she gets all hot under da collar! Now it's me who's hot. Itza no place for a family man, you know what I'm saying? The family. It's important.
+[5]  | No, forget about it.
+[6]  | You know, I figured there'd be more broads down here. What's a vacation without broads? I mean, who's doing my cookin' and cleanin', you know what I mean?
+[7]  | Just back off. You got a problem with that? Just forget about it. You sound like my old lady.
+[8]  | Hey, you couldn't afford me, you know what I'm saying? And, ah, I'm not into it anyway. Just forget about it.
+[9]  | Uh, yo, get me a doctor.
+[10] | I got better things to do.
+[11] | Hey, I owe you, you know what I'm saying? And I got connections. Wait, just forget about that.
+[12] | Yous don't know who yous messin' with!
+[13] | Betta not be any strings attached ta dis!
+[14] | What were you thinkin'! Now it's your turn to get whacked!
+[15] | Hey, yo. You settle dis little turf war before you be talking ta me.

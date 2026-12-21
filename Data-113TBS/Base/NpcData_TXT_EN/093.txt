@@ -1,0 +1,25 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 093.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 17   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Name's Spike. I'm in charge of customer service.
+[2]  | Ya, what?
+[3]  | Yer not from around here, are ya?
+[4]  | Did ya check out Madame Layla's yet? Nice girls...
+[5]  | Don't need it!
+[6]  | Ya want to know something, ya ask Mr. Van Haussen.
+[7]  | Ya looking to get your ass kicked?
+[8]  | I already got a job.
+[9]  | I can't move too good...
+[10] | Take a hike.
+[11] | A tip... It must be my smile.
+[12] | Maybe this will make ya understand.
+[13] | Yer goose is cooked!
+[14] | What ya doing here? Mr. Van Haussen told ya it's closing time!
+[15] | I'll get him, Boss.
+[16] | You took money from Kingpin. He's says ya got 48 hours to give it back to him. If ya don't, he wants me to kill ya. Be prepared to pay more than ya took, cause that's the way the boss works these things. Ya been warned.
+[17] | Guess you want to go in, hunh? Well, I guess you look okay.

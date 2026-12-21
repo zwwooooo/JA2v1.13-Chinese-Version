@@ -1,0 +1,50 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts_Got_Hit.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText,szTextCensored
+# ID	字段	译文
+0	szText	Aaaggh!
+1	szText	I see red...
+2	szText	Damn, I'm barely conscious.
+3	szText	Ugh!
+4	szText	This... hurts!
+5	szText	You will regret... uhh... this.
+6	szText	Crap!
+7	szText	What the...!
+8	szText	Ouch!
+9	szText	You fuck!
+9	szTextCensored	You bastard!
+10	szText	Oh, you little piece of shit!
+10	szTextCensored	Oh, you little piece of...
+11	szText	Fuck, you'll pay for that!
+11	szTextCensored	Damn, you'll pay for that!
+12	szText	You fucked with the wrong guy!
+12	szTextCensored	You messed with the wrong guy!
+13	szText	Now you have... pissed me off.
+14	szText	It was nothing!
+15	szText	I'm still here!
+16	szText	Didn't feel a thing!
+17	szText	Pain is just weakness leaving my body!
+18	szText	Pain is just an illusion!
+19	szText	Who do you think you are?
+20	szText	Oh, come on!
+21	szText	Why me?!
+22	szText	This hurts you more then it hurts me.
+23	szText	I'm allergic to pain!
+24	szText	You son of a bitch!
+25	szText	It's a goddamn commando squad!
+26	szText	Why is this shit always happening to me!?
+27	szText	Oh no, how could this happen?
+28	szText	I'm not angry! You will know when I'm angry!
+29	szText	Oh... I'd love to smack you right now!
+30	szText	I'm going to beat the crap out of you!
+31	szText	That's it, you're fucking dead!
+31	szTextCensored	That's it, you're freaking dead!
+32	szText	I'll punch you, I'll stab you, I'll strangle you! You know... that's what friends do!
+33	szText	God will find a way to get back at you, and it ain't gonna be pretty.
+34	szText	Little enemies... little wounds!
+35	szText	I really hate needless violence.
+36	szText	If you shoot me again, I'll wrap your gun around your neck!
+37	szText	Oh, poor thing... she broke her nails!
+38	szText	I'll take that gun from you, stick it up your ass and pull the trigger till it goes click!
+39	szText	This? This is nothing!
+40	szText	It's OK! My face cushioned the fall!

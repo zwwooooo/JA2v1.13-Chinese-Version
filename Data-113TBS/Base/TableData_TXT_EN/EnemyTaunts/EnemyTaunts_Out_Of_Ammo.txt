@@ -1,0 +1,10 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts_Out_Of_Ammo.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText,szTextCensored
+# ID	字段	译文
+0	szText	What the hell am I going to do now?
+1	szText	I'm all out!
+2	szText	I'm running dry over here!
+3	szText	Need more ammo!
+4	szText	I'm out of bullets!
+5	szText	Need supplies!

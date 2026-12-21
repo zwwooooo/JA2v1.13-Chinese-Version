@@ -1,3 +1,7 @@
-0:DELIVERYMETHODTABLE/DELIVERYMETHOD[0]/description:隔夜快递
-1:DELIVERYMETHODTABLE/DELIVERYMETHOD[1]/description:2个工作日
-2:DELIVERYMETHODTABLE/DELIVERYMETHOD[2]/description:标准服务
+# JA2v113XmlTools TXT v1
+# 文件: Map/DeliveryMethods.xml
+# 规则: 标识=uiIndex 条目=DELIVERYMETHODTABLE/DELIVERYMETHOD 字段=description
+# ID	字段	译文
+0	description	Overnight express
+1	description	2 Business Days
+2	description	Standard Service

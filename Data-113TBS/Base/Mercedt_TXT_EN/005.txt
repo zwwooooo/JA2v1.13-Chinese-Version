@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 005.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | More crims!
+[2]   | Crim's up there. I see 'em!
+[3]   | Hell's bells!
+[4]   | A ratbag over there!
+[5]   | Holy-dooly! I never seen one of them before.
+[6]   | Ewwwh. Some bloke was in a barney 'ere.
+[7]   | Hope my ears are playin' tricks on me.
+[8]   | (sniff) Something's been rolling around in, something.
+[9]   | There's something a bit crook here.
+[10]  | Not looking to get into a blue with any of the local bitsers.
+[11]  | I'm lookin' at gettin' pounded here!
+[12]  | Now wussat?
+[13]  | What's that then?
+[14]  | Sod it, me gun's empty.
+[15]  | I'm hit... Christ, I'm hit...
+[16]  | 
+[17]  | 
+[18]  | Thor, that's one hell of a bingle you got yourself in, ya dag. Rest in peace, sport.
+[19]  | Sorry, I'm, uh, I'm chuckin' a spaz here.
+[20]  | Oh, no worries, only my flamin' gun's jammed tighter than a fish's arse! Stupid useless load o' codswollip.
+[21]  | This is hard yakker!
+[22]  | Strewth, I'm zonked.
+[23]  | That coulda been a beaut...
+[24]  | No worries, sport, only I can't be sure of dingin' this one!
+[25]  | Uhh, gotta bung a bandage on this before I kark it in a pool of blood and piss.
+[26]  | I wouldn't mind crashin' right about now.
+[27]  | I'm seriously buggered here. Eh, lemme catch me breath.
+[28]  | Gotcha, ya nong!
+[29]  | How's that for a thrashing, ya mongrel?
+[30]  | Fidel doesn't have the brains to give himself a headache. Damned bushranger.
+[31]  | 
+[32]  | 
+[33]  | I sunk the unsinkable Mike! How do you like that, then? Heh - I'm rather proud of it, meself!
+[34]  | Strewth, I'm gonna lose me brekkie.
+[35]  | 
+[36]  | I'm done! Lookin' for something to do.
+[37]  | Don't play the raw prawn with me, sport. I'm not gonna do that.
+[38]  | Hoo-roo! She karked it! She fair dinkum karked it!
+[39]  | Hoo-roo, mama! Beautiful! Next stop, the waterin' 'ole.
+[40]  | That bloody boofhead makes me want to chunder.
+[41]  | This is really crook. I got half a mind to g'wan back to Oz.
+[42]  | Not a fair dinkum grape in the bunch, if you ask me.
+[43]  | Heads up, sports!
+[44]  | These supplies you chucked me aren't worth a brass razoo.
+[45]  | 
+[46]  | Americans. What a bunch of sooks.
+[47]  | Bonza! Persistence pays off.
+[48]  | Umm...just my say-so, but that'd be a bit of a bollix.
+[49]  | Had a feeling that was gonna go wrong.
+[50]  | Well, you picked up Fidel Dahan, then? He's a first-class greaseball, and if I wasn't a man of me word, I'd duck out right now.
+[51]  | 
+[52]  | 
+[53]  | 
+[54]  | I could tell straight off that Thor was a real cracker!
+[55]  | Right, well, it's like this. I'd like to give it more of a go before I renew, just to make sure.
+[56]  | Strewth, it's Mike! This's a fine how'dyado!
+[57]  | Bloody bug has blinded me!
+[58]  | This is a pain in the arse. What else be there to do?
+[59]  | Quite the sport.
+[60]  | There be a crim about, mate... better be keepin' a close eye.
+[61]  | You can be sure the crim haven't strayed off too far.
+[62]  | Hoo-roo. All right, then...
+[63]  | 
+[64]  | That's the Joey kid, isn't it?
+[65]  | Good to be 'ere, mate. In Oz, we got us a saying, "Do unto others, before they do unto you." Now, you just tell the lady, an' I say that lightly, to keep that in her in little noggin.
+[66]  | Wey hey! They're all dead! Gotta give 'em an "A" for effort, though.
+[67]  | Easy... a wee bit light on this 'ere, aren't we?
+[68]  | No worries. She's no lady. She 'ad it coming. I'll bet she's got back hair combed up over 'er shoulders.
+[69]  | Mountain cat!
+[70]  | Woo-hoo! We showed 'em who's boss, eh? Purty lot, we are! You know, I reckon I'll be goin' 'ome, but not without thanking you. I 'ad me a regular riot, mate!
+[71]  | Ah, they buggered outta here.
+[72]  | Take me a few winks. I get right silly when I don't 'ave me sleep.
+[73]  | I'm up and right where I was.
+[74]  | Same here.
+[75]  | Bloody hell. I'll just bide me time 'til it fixes itself.
+[76]  | Aw, mate... that there's a right fine trap.
+[77]  | Aw, no... looks like danger, mate!
+[78]  | No worries... 'cept I'm drowning!
+[79]  | Hey, mate, the trek's over.
+[80]  | 
+[81]  | Sorry, sport. I hear you're a bit of a galah, and I just don't think we'd click.
+[82]  | Sure, if I wanted to kark it. Sorry, mate.
+[83]  | That's a beaut of an offer, but me Mum'll castrate me if I don't make the family reunion this weekend. Next time, right?
+[84]  | That'd be choice, but I was just heading to the tuckshop. Can't live on bush tucker, right? Chuck me a little more of a head's up next time!
+[85]  | G'day, owyerdoin'? Trevor and Sheila aren't available, they're at the beach. Just leave me a winge, and they'll give you a bell back.
+[86]  | It's been a joy, sport! I'm goin' on holiday, spendin' some time with my Sheila. Hoo-roo.
+[87]  | Sorry, cobber, I'd soon bung me Mum on the barbie than sign-up to work with Fidel. You'll find out why if you keep him on.
+[88]  | 
+[89]  | 
+[90]  | Wanted to ask if you'll be needing my services for another go. Our contract's up, and I'm game for more.
+[91]  | Fair enough sport, you've been straight with me so far. I'm in.
+[92]  | I believe I can give it a fair go. I'm right behind ya.
+[93]  | 
+[94]  | 
+[95]  | I've a few bones to pick about the deal sport, but since Thor's with you, that's recommendation enough for me. I'm in.
+[96]  | Hate to say, I'm not really up for it. This mercenary gig was not as much of a kick as I was hopin' for.
+[97]  | What I said, was...
+[98]  | No worries sport, only I'm a little expensive for you at the moment. Bell me when you're flush, and perhaps we'll give it a go then.
+[99]  | Oh. Well...all right. Sorry I wasn't what you were wantin'. Hoo-roo, then.
+[100] | Sure, if I wanted to kark it. Sorry, mate.
+[101] | Sorry cobber, I'd soon bung me Mum on the barbie than sign-up to work with Fidel. You'll find out why if you keep him on.
+[102] | 
+[103] | 
+[104] | 
+[105] | 
+[106] | I've a few bones to pick about the deal sport, but since Thor's with you, that's recommendation enough for me. I'm in.
+[107] | What I said, was...
+[108] | No worries sport only... I'm a little expensive for you at the moment. Bell me when you're flush, and perhaps we'll give it a go then.
+[109] | Trevor Colby here. Owyerdoin'?
+[110] | If you're looking for a mechanic, I don't think you'll find anyone better'n me, sport. Least I hope not.
+[111] | BO-RING!
+[112] | How long d'ya want me? Y'know, a long contract gets you the most bang for your buck.
+[113] | I'm a busy boy. Bell me when you're feelin' chatty.
+[114] | I should warn you mate, I'm not too happy about havin' that wanker Fidel on the team. Hope 'e stays outta my way.
+[115] | 
+[116] | Almost 'bout time for me to say, "See ya," mate.
+[117] | Look at me, mate! Ya know yer gettin' value for the dollar.

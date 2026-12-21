@@ -1,0 +1,37 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 101.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 29   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Why are you here?
+[2]  | I am surprised to see that you are still here.
+[3]  | The children and the people of Omerta have put their faith in you. We wish you the best.
+[4]  | I wish I could be of more help. But it is not possible.
+[5]  | No thank you.
+[6]  | I would like to spend more time, but I must feed my children.
+[7]  | There is no need to threaten me. I shall not cause you harm.
+[8]  | Me? No. My children are in need of me.
+[9]  | I mu-must seek h-help...
+[10] | Well, I'm a very busy woman.
+[11] | Why are you scaring the child? What is your purpose in Omerta? You are not regular soldiers.
+[12] | You are being watched. If you cause any harm, you will not leave Omerta alive.
+[13] | How could it be that you were sent by Enrico? He has been dead for more than... ten years.
+[14] | Very few people are aware that he's alive. As far as most of the people in Arulco are concerned, he was murdered over a decade ago.
+[15] | We had given up hope of ever hearing from Enrico again. Who would believe that someone living in the comforts of exile would care about this dismal country?
+[16] | Very well, then...
+[17] | Follow me. Do not make any quick moves. Miguel's men will be nervous. You do not wish to intimidate them. Deidranna has brutally bombed and attacked us for over two straight months.
+[18] | You want me to believe that you are working for a dead man? I would suggest that you leave Omerta before you, yourself, become one.
+[19] | Give me a reason to believe that Enrico sent you, and perhaps I will have reason to speak with you.
+[20] | They have been sent by Enrico Chivaldori. They are here to help us, Dimitri. They must speak with Miguel. I would never bring them here without proof of this.
+[21] | Enrico has enlisted mercenaries to aid us in the struggle. I have a letter addressed to Miguel. It is signed by Enrico himself and contains details of the night we helped him flee Arulco. Details only he would know.
+[22] | Here...
+[23] | Who are you? What is this?
+[24] | Hmmm... A letter from Enrico Chivaldori. He has not forgotten us...
+[25] | You have betrayed us. God have mercy on your soul.
+[26] | Have you seen a small boy? Oh, I am worried sick. I have not seen Pacos in hours. I've looked everywhere. He is nowhere to be found.
+[27] | I have no time for anything until I find my boy. I can only pray that the army has not captured him.
+[28] | No, it is not safe to talk now. The Queen's men...
+[29] | I have all that I need.

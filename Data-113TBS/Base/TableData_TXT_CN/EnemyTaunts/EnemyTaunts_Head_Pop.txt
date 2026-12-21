@@ -1,0 +1,20 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts_Head_Pop.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText,szTextCensored
+# ID	字段	译文
+0	szText	好吧，我敢肯定他死定了。
+1	szText	好吧，我敢肯定他死定了。
+2	szText	今天午饭就不吃了。
+3	szText	哈哈啊哈！真他妈爽！
+3	szTextCensored	哈哈啊哈！真的很爽！
+4	szText	去他妈的！我喜欢干这个活！
+4	szTextCensored	哦也！我喜欢干这个活！
+5	szText	没事的，反正你从来没用过它。
+6	szText	嘣，爆头！
+7	szText	哇哦！
+8	szText	脑袋炸掉了！
+9	szText	随便打打而已。
+10	szText	谁拍下来了吗？
+11	szText	痘痘爆掉了！
+12	szText	谁叫个救护车啊！
+13	szText	是不是说明我会远程操控啦？

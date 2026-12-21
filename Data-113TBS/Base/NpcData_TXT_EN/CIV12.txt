@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV12.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | You can't be worse than anything we're used to.
+[2]  | I never thought I'd see you here. Not in my town.
+[3]  | Be fair to us, and we'll be fair to you.
+[4]  | I hope the whole country will be liberated someday.
+[5]  | You offer hope.
+[6]  | The town welcomes your presence.
+[7]  | You are a hero. May the Gods guide you to victory.
+[8]  | We pray this is a start to a better tomorrow.
+[9]  | The town rejoices in your victory.
+[10] | Things can only get better for us now.
+[11] | We have waited for this day most of our lives.
+[12] | You are our saviors.
+[13] | I do not know who sent you, but I thank them.
+[14] | It is a great day for our town.
+[15] | It is hard to believe. You are like a gift.

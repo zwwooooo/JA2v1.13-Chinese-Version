@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 029.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Snapperheads.
+[2]   | Our guests are here.
+[3]   | This is when I'm at my best.
+[4]   | Need a broom!
+[5]   | Bet that'd make a crunch if you stepped on it, man.
+[6]   | Roaches got some appetite.
+[7]   | Hush up! Heard something.
+[8]   | Hoo-wee... haven't smelled nuthin' that bad since the days I shared a room with my sister, man.
+[9]   | Bring it on. I want to kick some ass.
+[10]  | Roach zone. Take your spray cans off safety.
+[11]  | This ain't nuthin', man. My aunt had a couple of these behind her freezer.
+[12]  | Over there.
+[13]  | Got something.
+[14]  | Chamber's empty, man.
+[15]  | Pissin' blood, man!
+[16]  | Blood bit it? Big time downer, man.
+[17]  | If Ice is dead, hell musta froze over.
+[18]  | I got a score to settle with the snapperhead that killed Jimbo!
+[19]  | Brain fart! Lost it, man...What was happenin'?
+[20]  | Piece is screwed!
+[21]  | Your ass is on my platter, snapperhead!
+[22]  | Trying to impress me?
+[23]  | I don't sweat the close ones.
+[24]  | How am I supposed to hit that, man?
+[25]  | Got a skin puncture, man.
+[26]  | Couple of big Z's do me some good.
+[27]  | I need to chill.
+[28]  | So long, Snapperhead!
+[29]  | End of the road, roach.
+[30]  | That uppity bitch grates me, man... Keep Buns outta my hair.
+[31]  | Marty... Come see how clean my gun is.
+[32]  | Bubba's a racist good ol' boy. Keep him close to me, and you'll be pulling him out of a tree.
+[33]  | Here's a family name for him--Mike Gonnabecoldsoon!
+[34]  | It'd be cool if there was a replay or something. Kinda like to see it again in slow-mo, like a couple of times, man.
+[35]  | 
+[36]  | I'm through here.
+[37]  | No flippin' way, man.
+[38]  | The bitch is dead!
+[39]  | Mama roach is history!
+[40]  | Got a real winner here.
+[41]  | Not saying things are boring or anything, but just how many shopping days are there 'til Christmas, man?
+[42]  | What a bag of misfits I find myself in, man.
+[43]  | We got bad birds headed our way.
+[44]  | This is training school crap I'm getting, man.
+[45]  | What is it with these people, man...snapperheads, every last one of them.
+[46]  | Don't ask me why, but the Danish just piss me off.
+[47]  | I'm in tune.
+[48]  | There's a cokehead idea.
+[49]  | Could have taken bets on that.
+[50]  | Why did you bring that stuck-up Buns Sonderguard down here? I know just what she needs! You'd better get her away from me!
+[51]  | You gotta appreciate this... It's that tool, Kaboom!
+[52]  | You be blood, Blood!
+[53]  | The Iceman breaks through, again.
+[54]  | Jimbo... Man... Tell 'em Magic sent ya!
+[55]  | Chill. We'll talk soon.
+[56]  | That hotshot Mike took a job with 'em. He's gonna pay just like the others.
+[57]  | Burnin', man. I'm like seeing nuthin'.
+[58]  | I'm spinnin' my wheels, man.
+[59]  | That was one of the few people I met down here that wasn't a snapperhead.
+[60]  | Snapperhead alert! Hope everyone got the message!
+[61]  | We got strays. Might circle back on us.
+[62]  | 
+[63]  | Ya gotta like that!
+[64]  | I should have known we'd run into that kid here. This is where I'd hangout.
+[65]  | Thanks, man. You chill, and let me go throw a little party for them snapperheads. Already got their presents picked out. Engraved the stones and everything.
+[66]  | Every last one of them. Checked out permanently!
+[67]  | I think someone's done their shopping in our box, man.
+[68]  | One snapperhead less. That one was for the kiddies.
+[69]  | Think of the litterbox, man.
+[70]  | Time to chill out and relax. No more snapperheads breathing down our necks. You need me again, man, it'd be a pleasure. Here, take my beeper number, but don't let it out.
+[71]  | They must have headed to a snapperhead party in another sector.
+[72]  | I need to catch some "z's". Like now.
+[73]  | Magic's back on the job.
+[74]  | Count me in.
+[75]  | This isn't working, man.
+[76]  | Hold up. This thing's got a surprise.
+[77]  | Watch your ass, man. Things don't look right around here.
+[78]  | Hey, man, my ass... is draggin' bottom here...
+[79]  | Like lightnin', man. I'm here and ready to strike.
+[80]  | 
+[81]  | Not gonna happen! I can afford to be picky, man... And I ain't picking someone with your pathetic record.
+[82]  | You gotta be nuts! Place is like cadaver-central. Look elsewhere!
+[83]  | It don't look good, man. I'm booked up solid.
+[84]  | Not possible, man. Got to get back and take care of a few things. Ya shouldn't leave this kinda stuff to the last second.
+[85]  | Magic ain't here right now. You know what to do, so do it.
+[86]  | I thought I could drag this out a bit... guess not. That's cool.
+[87]  | As long as that chick Buns is part and parcel of the scenery, you can forget about me being at the party.
+[88]  | Kaboom should be in a home! I ain't going anywhere near him!
+[89]  | Bubba is a bubblehead, man. A white bread, snapperhead! I ain't gonna be in the team photo. As long as he's in Arulco, don't look for me.
+[90]  | We got business. You extending, or what?
+[91]  | We gonna be seeing some more of each other.
+[92]  | Looks like I got a plane to catch.
+[93]  | I got a couple of problems working with ya, but having Blood on your team is gonna put 'em aside for now.
+[94]  | Ya signed the Iceman, ya signed me.
+[95]  | I ain't happy with way you been doing business, but I hear Jimbo's workin' for ya! And I'd like to hang with him before he gets locked up again.
+[96]  | The whole episode was a deep downer, man... Maybe after a couple days of Prozac, we can talk... but don't count on it.
+[97]  | Melt the wax! I told ya...
+[98]  | We got a problem. No... you got a problem. Ya might want to do business with that half-assed MERC outfit. Hear you don't need money to hire those clowns.
+[99]  | Shoot, man! I just got my bags unpacked.
+[100] | You gotta be nuts! Place is like cadaver-central. Look elsewhere!
+[101] | As long as that chick Buns is part and parcel of the scenery, you can forget about me being at the party.
+[102] | Just cause Kaboom had his brains blown by a bomb doesn't mean the rest of us have to work with him! I want him gone, or I'm leaving!
+[103] | Bubba is a bubblehead, man. A white bread, snapperhead! I ain't gonna be in the team photo. As long as he's in Arulco, don't look for me.
+[104] | I got a couple of problems working with ya, but having Blood on your team is gonna put 'em aside for now.
+[105] | Ya signed the Iceman, ya signed me.
+[106] | If you're talking to Jimbo let him know he should stay away from my phone and my place. The cops got it staked out again.
+[107] | Melt the wax! I told ya...
+[108] | We got a problem. No...you got a problem. Ya might want to do business with that half-assed MERC outfit. Hear you don't need money to hire those clowns.
+[109] | Magic.
+[110] | When I work for you, I'm all there, man. Stuff gets done.
+[111] | What's the deal? Ya on another line or what?
+[112] | I can cut you some slack on a long-term deal, if it's good for you.
+[113] | Whatcha think? Your face is worth staring at? I got a TV, man... think I'll go see what's on. Later!
+[114] | I'll go, only because it's a big country. But ya keep that Danish prune, Buns Sonderguard, outta my face.
+[115] | Just cause Kaboom had his brains blown by a bomb doesn't mean the rest of us have to work with him!
+[116] | Our deal is closing up, man.
+[117] | I go up, man, and so do the dollars. You know what I'm saying? Show me the money.

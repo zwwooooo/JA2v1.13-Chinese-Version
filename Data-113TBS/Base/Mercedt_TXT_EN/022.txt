@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 022.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Got a sap!
+[2]   | Looks like we're gonna be seeing some action, Ace.
+[3]   | My nuts are in a vice, Ace!
+[4]   | Creature, Ace.
+[5]   | Now, what kind of a critter is that? It's the size of a freakin' Buick!
+[6]   | Maybe they're full now?
+[7]   | Caught some noise, Ace.
+[8]   | The place reeks of those freakin' creatures, Ace.
+[9]   | Something's gonna happen. I can feel it, Ace.
+[10]  | Here's hoping this excursion is bug-free, Ace.
+[11]  | They ain't lettin' up, Ace.
+[12]  | Look, Ace.
+[13]  | There's something.
+[14]  | Burned-up my ammo, Ace.
+[15]  | Don't worry about me, Ace. I'm just gonna lie here and bleed to death.
+[16]  | Grunty's gone? Freakin' tragic!
+[17]  | 
+[18]  | Oh, no...not Raven, Ace. Her and I had a future. Though she may not have known it yet.
+[19]  | I'm mixed up, Ace.
+[20]  | Damn! Jammed gun's dangerous, Ace.
+[21]  | Taking heavy fire, Ace.
+[22]  | I wasn't ready for that.
+[23]  | Freakin' lucky!
+[24]  | Attempting a shot like that would probably be a waste of time, Ace.
+[25]  | I need some gauze.
+[26]  | Put in a hell of a shift. Due for some for R & R, Ace.
+[27]  | I gotta get into better shape, or retire.
+[28]  | Be sure to write!
+[29]  | Exterminated!
+[30]  | Jail was too good for you, Upton!
+[31]  | 
+[32]  | How does a squirrel-faced pinhead like that end up landing a babe like Raven? Don't seem right, Ace.
+[33]  | Comes with the territory. Mike knew that!
+[34]  | Ya ain't been in combat, Ace, 'til ya pulled an eyeball out of your pocket.
+[35]  | Not crazy about water, Ace. Unless it's bottled up or in a bathtub.
+[36]  | Ready, Ace.
+[37]  | Maybe another time, Ace.
+[38]  | She was a real piece of work. Now, she's just a piece of meat.
+[39]  | I have to tell ya, Ace... That was a hell of a lot more fun than just spraying the place.
+[40]  | Nimrod...
+[41]  | This little adventure is turning sour, Ace. And fast!
+[42]  | Unless we get a few more professionals down here pronto, this operation is in the toilet.
+[43]  | Keep your heads down and your butts covered! They're comin' in from above!
+[44]  | How's about spending some dough, Ace, and gettin' me some equipment that was actually made in this century.
+[45]  | Kinda wish we weren't in the middle of a war, Ace. Wouldn't mind taking in some of the country and spending some time with the locals.
+[46]  | 
+[47]  | I still got a few things to learn.
+[48]  | Think it out, Ace.
+[49]  | Prop me up, Ace. I can't believe it turned out that way.
+[50]  | I spotted Jimmy, Ace. I wonder if there's still a reward for his head?
+[51]  | 
+[52]  | That Grunty's a firestorm, Ace.
+[53]  | 
+[54]  | That's one talented babe.
+[55]  | Sit on it a bit, Ace. We'll talk later.
+[56]  | I knew Mike had some long-term things going. Didn't expect to see him working for her though.
+[57]  | I can't see a freakin' thing, Ace!
+[58]  | I could try this forever, Ace.
+[59]  | There are some friendly people down here, huh Ace?
+[60]  | Sector's occupied by saps, Ace. Maybe we should fire off a couple of rounds just to let 'em know they're gonna die.
+[61]  | Gettin' to be a drag chasin' 'em, Ace. We go about our business, they'll probably show.
+[62]  | Lookee here, Ace. Jackpot!
+[63]  | 
+[64]  | I think I spotted Joey on the runaway, Ace.
+[65]  | Good to be here, Ace. You can count this one as already in the bag. She's gonna wish she was a housewife.
+[66]  | We're all clear, Ace.
+[67]  | This ain't everything we ordered!
+[68]  | It's people like her that give target practice new meaning, Ace. I mean, it was necessary, you know? Ask me, I don't think there was another way to deal with her.
+[69]  | Freakin' furball!
+[70]  | That's how to win 'em, Ace! Now that Arulco is clear, I think I might spend me some time with the locals, get a tan, do some R & R. I knew we could do it.
+[71]  | They couldn't take the heat, so they got outta the kitchen. Just us here now, Ace.
+[72]  | Taking some R & R, Ace. I'm getting cloudy here.
+[73]  | That's the ticket. I'm up and at 'em.
+[74]  | Hey, Ace! Sign me up, too!
+[75]  | Warranty musta expired on this thing. That's when they break.
+[76]  | Whoa. Sit tight...this is rigged.
+[77]  | Hmm. Looks dangerous, Ace.
+[78]  | You know I... hate... water..., Ace.
+[79]  | Like, I'm there, Ace.
+[80]  | 
+[81]  | Heard plenty of things about you, and none of them good, Ace. Gonna have to pass.
+[82]  | Don't look like anybody leaves here alive, does it, Ace. Been around too long to take a chance on one-sided odds.
+[83]  | Bad timing, Ace, got a rendez-vous with my dietician.
+[84]  | Gotta leave, Ace. Give me a bit a time. You never know, I could be back for the final sweep and the victory bash.
+[85]  | Hitman Hennessy, mercenary for hire! You caught me out and about, Ace. So, leave me a couple of details, and I'll call ya back when I get in. Have a good one.
+[86]  | It was a good stint, Ace. We'll be talking.
+[87]  | Jimmy Upton is nothing but a common criminal! I work with professionals...not jailbirds!
+[88]  | 
+[89]  | Don't ever want to find myself working with Raider again, Ace. Still can't figure out how this guy bagged Raven. Maybe she drinks?
+[90]  | Time's a tickin', Ace... You thinking about keeping me around?
+[91]  | Good news, Ace. I was in no rush to leave. We got work to do.
+[92]  | Count me in, Ace.
+[93]  | Sure, Ace. Grunty's the key to a solid operation. It's a pleasure to work with him.
+[94]  | 
+[95]  | Ya bet, Ace. With bait like Raven, how's a man to say no? Just stay a little more on top of things from here on in.
+[96]  | It's been a long haul, Ace. Think I'm gonna go back to my condo and forget all about you and this God forsaken country.
+[97]  | I was saying, Ace...
+[98]  | You got money problems, Ace. It's too bad, but I got to survive.
+[99]  | You sure you're not being a bit premature here, Ace?
+[100] | Don't look like anybody leaves here alive, does it, Ace. Been around too long to take a chance on one-sided odds.
+[101] | Jimmy Upton is nothing but a common criminal! What's next Ace, child molesters? If he goes out on the next sortie, I won't be here to see it!
+[102] | Time's a tickin', Ace... You thinking about keeping me around?
+[103] | Don't ever want to find myself working with Raider again, Ace. Still can't figure out how this guy bagged Raven. Maybe she drinks?
+[104] | Sure, Ace. Grunty's the key to a solid operation. It's a pleasure to work with him.
+[105] | 
+[106] | Ya bet, Ace. With bait like Raven, how's a man to say no? Just stay a little more on top of things from here on in.
+[107] | I was saying, Ace...
+[108] | You got money problems, Ace. It's too bad, but I got to survive.
+[109] | Hello, Ace...You're talking to Hitman Hennessy, mercenary for hire.
+[110] | Don't believe everything ya read, Ace. I've never felt better.
+[111] | Is this gonna be a while, Ace?
+[112] | How big a bag am I packing?
+[113] | Gotta run, Ace! I left something on the stove!
+[114] | Jimmy Upton is nothing but a common criminal! I work with professionals...not jailbirds!
+[115] | 
+[116] | Almost time for me to say goodbye, Ace.
+[117] | Moving up in the world, Ace. And my rates are moving right up along with me.

@@ -1,0 +1,123 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 049.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 115   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Uninvited guest.
+[2]   | Look alive! We've got unfriendlies.
+[3]   | I'm bein' slit up a treat here!
+[4]   | It's another sewer 'gator, 'swhat it is.
+[5]   | Cor! I seen something like 'at before. The kiddees, they get these little pet alligators 'n flush 'em down the loo. They get all big and albino and malformed from the sewer crud, y'know.
+[6]   | It's the sewer gators runnin' amuck! Ugly bastards doin' nasty stuff.
+[7]   | I heard something.
+[8]   | <sniff> 'At's silent but deadly, eh? Smells o' something sloggin' through the sewer, in me professional opinion.
+[9]   | Somethin' smells wrong here.
+[10]  | Bet there's sewer gators prowlin' around. Makes ya piss your knickers.
+[11]  | They think I'm a bucket of chum!
+[12]  | What's that then?
+[13]  | What's this?
+[14]  | Me ammo's out.
+[15]  | Bloody 'ell! I'm hurtin'!
+[16]  | 
+[17]  | 
+[18]  | 
+[19]  | Dunno where me head's at. I was doin' what again?
+[20]  | Sod it, me gun's jammed.
+[21]  | Back off, you bloody morons!
+[22]  | Like water off a duck's back.
+[23]  | 'At was a close shave, now, wasn't it?
+[24]  | Bloody tough one from 'ere. Yer off your chump.
+[25]  | Oh, mother, I opened a bloody vein. What a mess.
+[26]  | Ready for a catnap.
+[27]  | Take it easy. I'm outta breath.
+[28]  | That's got 'em.
+[29]  | Just controllin' the pet population.
+[30]  | Sidney's a bloody twit, thinks 'e's better'n everybody else. Pig.
+[31]  | What's the deal with hirin' Vicki? I reckon we should hire every bloody crack whore who comes down the pike, then, eh?
+[32]  | Scope's the kind of egghead who makes me ashamed to be a Brit, her with her bloomin' snobbery and her oh-so-precious marksmanship medals. Piss on her!
+[33]  | I'm done with this assignment. You gotta have Scope prancin' around all hoidy-toidy, makin' life retched for everybody, you can just do it without me, then!
+[34]  | That's not something you see every day, is it?
+[35]  | 
+[36]  | Right, that's done. What do ya got next?
+[37]  | No bloody way.
+[38]  | Sorry, me lady. But ya just took early retirement.
+[39]  | Well! How many men get to say they popped the Queen Mum?
+[40]  | What a barmy arsehole.
+[41]  | Someday I'm gonna look back on this contract and puke me guts out.
+[42]  | All great chaps, if you don't mind workin with poofs, spoogewads, and skags.
+[43]  | Bombadiers on the way!
+[44]  | I feel bad about equipment like this. They're antiques. Wouldn't want to damage them by actually USING them.
+[45]  | If anyone's smart, they'll just leave me the 'ell alone.
+[46]  | I'm renouncin' me citizenship. I 'ate the Brits, imperialist, classist buggers. Change me place of birth if I could.
+[47]  | It's about time.
+[48]  | Oi, that's brill.
+[49]  | Gol, who could possibly 'ave predicted that...besides EVERYONE?
+[50]  | All right, I've 'ad all I can stand of Sidney, goddamned poofter. You go on and 'ave fun with his snotty posturing. I'm going on holiday.
+[51]  | I'm finished puttin' up with Vicki. Never shoulda put one o' THEM on the team, and you know what I mean. So, I'm just gonna be movin' along. Goodbye.
+[52]  | 
+[53]  | 
+[54]  | Attaboy, Malice! I knew you had it in ya!
+[55]  | Guess you don't like me work, since I just found out you're not PAYIN'! Up yours, you bloody cheapskate! I'm done with ya.
+[56]  | 
+[57]  | Can't see a bloody thing.
+[58]  | Pissin' away me time for nuthin'.
+[59]  | A friendly bloke. 'Course I'll rough 'em up if need be.
+[60]  | Keep your eyeballs open. We know we got unfriendlies.
+[61]  | Stay awake! We ain't plugged 'em all.
+[62]  | Bloody right! Now we be talkin'.
+[63]  | 
+[64]  | Hey, there be the bloody kid!
+[65]  | Aye, it's your war, pal. I did me duty for ya.
+[66]  | Not so daft, are you now. Buggers are all dead.
+[67]  | Looks like someone copped some 'o this. Not all 'ere.
+[68]  | Bet she's a born Brit. I can tell, right? You see, it's the attitude that gives 'em away. You ask me, aye, you ask anyone, there's no other way to resolve that there.
+[69]  | Bollix!
+[70]  | Right! What teamwork's all about. An' here I am, ready to take on the world. Think I might even get meself a new tattoo an' put all your names 'round it. Could put it right here on me... well, you know.
+[71]  | Ah, the unfriendlies, they run off. Bunch a bullers.
+[72]  | Got to get me a few winks. Right now.
+[73]  | Right. Wakey-wakey. Don't worry. I remember what I was doing.
+[74]  | Deal me in!
+[75]  | Piece of bloody junk this is, I tell ya.
+[76]  | Right. Stay clear. Looks like we got a trap here.
+[77]  | Hmm. Ground looks awfully queer to me...
+[78]  | You poofs! I'm drownin' 'ere!
+[79]  | Made the trek, but I ain't gonna just piss me time away standing 'ere.
+[80]  | 
+[81]  | 
+[82]  | 
+[83]  | 
+[84]  | 
+[85]  | 
+[86]  | 
+[87]  | 
+[88]  | 
+[89]  | 
+[90]  | 
+[91]  | 
+[92]  | 
+[93]  | 
+[94]  | 
+[95]  | 
+[96]  | 
+[97]  | 
+[98]  | 
+[99]  | 
+[100] | 
+[101] | 
+[102] | 
+[103] | 
+[104] | 
+[105] | 
+[106] | 
+[107] | 
+[108] | 
+[109] | 
+[110] | 
+[111] | 
+[112] | 
+[113] | 
+[114] | 
+[115] | 

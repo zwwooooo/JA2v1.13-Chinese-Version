@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: civ62.edt
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | What happened?
+[2]  | I don't remember anything.
+[3]  | Damn, I've been hit.
+[4]  | Damn rebels. This day can't get any worse.
+[5]  | Please, I need help.
+[6]  | Do you know where the nearest army base is? I need to get there.
+[7]  | Who are you?
+[8]  | Please tell me you're not one of those rebels.
+[9]  | Those bastards shot me down!
+[10] | I barely made it out of there.
+[11] | Hey, do you have a radio or something?
+[12] | Ow. i'm bleeding.
+[13] | I need to get out of here.
+[14] | I think I broke a rib!
+[15] | quote 15

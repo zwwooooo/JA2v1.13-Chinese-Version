@@ -1,0 +1,24 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 059.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 16   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | I'm Ira. I came to Arulco five years ago as part of an effort to supply humanitarian aid. I soon realized the only aid they needed was in getting rid of Deidranna. By whichever means possible.
+[2]  | How's it going?
+[3]  | The people's suffering is beyond comprehension.
+[4]  | The people of Arulco have forgotten what freedom is.
+[5]  | Keep it.
+[6]  | The rebel force is a dedicated one. Unfortunately, there are only a few of us left.
+[7]  | Such an attitude serves no purpose.
+[8]  | Sounds interesting, but I'm not sure of you.
+[9]  | I am in need of... medical attention.
+[10] | I have nothing left to say.
+[11] | She is evil. A driven bitch.
+[12] | Miguel's rebel force has been together for almost two decades. They are trustworthy and loyal. They will accept you as one of their own as long as you do no harm.
+[13] | All right. I could be of help with some of the ins and outs of this country and its people. But I must tell you... I'm not a professional like you guys.
+[14] | I'm afraid my marksmanship is a little weak for a soldier. Miguel used me mostly as a medic and a look out. Anyways, I'm sure we'll make out okay. Let's get going... I'll lead the way.
+[15] | You will pay for what you've done!
+[16] | Hmm. Thanks.

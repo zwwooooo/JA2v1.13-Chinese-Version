@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 007.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Agents of enemy!
+[2]   | ДАВНО ПОРА. See enemy now.
+[3]   | ЧЁРТ ВОЗЬМИ. У МЕНЯ ПРОБЛЕМЫ!
+[4]   | Fearsome beast!
+[5]   | Shitbag! ЭТО НАСЕКОМОЕ ВСЕЛЯЕТ СТРАХ В ЛЮДЯХ!
+[6]   | Uh-no. The beast has feasted on innocents locally.
+[7]   | Shh! It is noise.
+[8]   | Ecch! ОТ ЭТИХ ТВАРЕЙ ВОНЯЕТ НАВОЗОМ.
+[9]   | Prepare to be attack.
+[10]  | There be fearsome beasts in area. I think.
+[11]  | ЭТО ОЧЕНЬ НЕПРИЯТНО!
+[12]  | Look.
+[13]  | I am curious about object.
+[14]  | Shitbag! I use all the ammunition for weapon.
+[15]  | ЧЁРТ! Doctor!
+[16]  | Я БЫ ХОТЕЛ, ЧТО БЫ ТЫ БЫЛ СО МНОЙ СЕЙЧАС, ИГОРЬ. МИР ПРАХУ ТВОЕМУ, ТОВАРИЩ.
+[17]  | ГРУНТИ, Я УВАЖАЛ ТЕБЯ. ТЫ КОМПАНЕЙСКИЙ ПАРЕНЬ. Я БУДУ СКУЧАТЬ ПО ТЕБЕ, МОЙ ДРУГ.
+[18]  | 
+[19]  | ПРОГРАММИРЫ НЕ УЧИТЫВАЛИ ЭТУ СИТУАЦИЮ.
+[20]  | Shitbag! Broken gun.
+[21]  | ОНИ ОПРЕДЕЛЁННО РЕШИЛИ УБИТЬ ИВАНА ГРОЗНОГО.
+[22]  | Я ЗАПИНАЮ ЕГО НОГАМИ.
+[23]  | Very close!
+[24]  | I cannot promise this shot.
+[25]  | Blood drip from my body.
+[26]  | МНЕ НУЖНО ПОСПАТЬ. Very tired.
+[27]  | I breathe painfully.
+[28]  | Bye-Bye.
+[29]  | Good! Я УБИЛ ЭТУ ТВАРЬ.
+[30]  | Reuban'a МАМА ТАНЦЕВАЛА НА СТОЛАХ В ОДЕССЕ.
+[31]  | 
+[32]  | Idiot! Я УЧУСЬ НЕНАВИДЕТЬ БУБА, А ОН В ПОЛНОЙ НЕНАВИСТИ И НЕВЕДЕНИИ.
+[33]  | МАЙК ПРИНАДЛЕЖАЛ МНЕ И Я УБИЛ ЕГО. Mike, very big liar!
+[34]  | ПОЭТОМУ МОЙ ПЛЕМЯННИК АЛКОГОЛИК.
+[35]  | 
+[36]  | Finish.
+[37]  | Nyet!
+[38]  | Good! Я УБИЛ ЭТУ СУКУ!
+[39]  | Thanks be to the God! МАМОЧКА ЭТИХ ТВАРЕЙ НАКОНЕЦ-ТО СДОХЛА.
+[40]  | Я НИКОГДА НЕ РАБОТАЛ С ТАКИМ ИДИОТОМ.
+[41]  | ЭТО САМАЯ ХРЕНОВАЯ РАБОТА В МОЕЙ ЖИЗНИ. КОМАНДИР - ИДИОТ.
+[42]  | Я БОЛЬШЕ НЕ УВАЖАЮ ЭТИХ ЛЮДЕЙ.
+[43]  | Watch skies! ПРОТИВНИК НАСТУПАЕТ С НЕБА.
+[44]  | Equipment of poor dangerous quality. ПРОСТО ГОВНО!
+[45]  | 
+[46]  | 
+[47]  | I work hard. Я МНОГО РАБОТАЮ.
+[48]  | МОЙ КОМАНДИР ИДИОТ. И МНЕ НАДО ПОМНИТЬ ОБ ЭТОМ.
+[49]  | Many surprises. ТЫ ИДИОТ.
+[50]  | Я ЗАМЕТИЛ ЭТОГО БЕЗУМНОГО Reuban'a.
+[51]  | 
+[52]  | МОЛОДЕЦ, ПЛЕМЯННИК. Igor is Dolvich!
+[53]  | Grunty superior mercenary!
+[54]  | 
+[55]  | I must take time, to think.
+[56]  | Mike! I have opportunity to kill lying Mike.
+[57]  | ЧЁРТ. НИХРЕНА НЕ ВИЖУ.
+[58]  | Not able to do.
+[59]  | Nice people in godforsaken country.
+[60]  | Enemy force located locally.
+[61]  | Must be careful. Still have enemy here.
+[62]  | ЕСЛИ Я ПРОМОЛЧУ, ТО СМОГУ ОСТАВИТЬ ЭТО СЕБЕ.
+[63]  | 
+[64]  | There...bad boy. ВОТ ЭТОТ БЕГЛЫЙ ДЖОННИ ГРЭХЭМ.
+[65]  | We'll bring her down. I am highly trained killer. И ЧТО ЗА ГЛУПЫЙ АКЦЕНТ У ТЕБЯ.
+[66]  | Good! All dead.
+[67]  | Nyet! The equipment is not complete.
+[68]  | ЭТА СУКА ЗАСЛУЖИЛА УМЕРЕТЬ МЕДЛЕННО И В МУКАХ. Was good thing.
+[69]  | Cat! О! ЧЁРТ ВОЗЬМИ.
+[70]  | НЕ СМОТРЯ НА ТОТ ФАКТ, ЧТО КОМАНДИР ИДИОТ, I proud to serve with you. Mission is complete.
+[71]  | Enemy has vacated property.
+[72]  | I sleep now.
+[73]  | I work now.
+[74]  | Я ТОЖЕ.
+[75]  | Break. ВЫ ЧТО, КУПИЛИ ЭТОТ ХЛАМ У СТАРОЙ РУССКОЙ АРМИИ?
+[76]  | ПОДОЖДИ! It trap.
+[77]  | Keep head to dirt. ЗДЕСЬ ЧТО-ТО НЕ ТАК.
+[78]  | ДУРАК МАЛЬЧИК! Я... <ВЖПУ>... УТОПЛЮСЬ!
+[79]  | I arrive. ИНТЕРЕСНО, О ЧЁМ ДУМАЕТ КОМАНДИР.
+[80]  | 
+[81]  | Nyet! I seek commander who knows what he do. ДУРАК.
+[82]  | Nyet! It is not desire to die working for butcher!
+[83]  | Nyet, thank yous. У МЕНЯ СВИДАНИЕ С КРАСИВОЙ ДЕВУШКОЙ.
+[84]  | Nyet! МОГУ, НО Я НЕ БУДУ ЭТОГО ДЕЛАТЬ. РАНЬШЕ НАДО БЫЛО ДУМАТЬ.
+[85]  | ЭТО ИВАН ДОЛВИЧ. ПОЖАЛУЙСТА, ОСТАВЬТЕ ВАШЕ СООБЩЕНИЕ ПОСЛЕ ГУДКА. Ivan Dolvich. Talk at beep.
+[86]  | Thanks to yous.
+[87]  | Nyet, Reuban!
+[88]  | 
+[89]  | Nyet. Bubba ИДИОТ is on team. I be not happy.
+[90]  | ТВОЙ КОНТРАКТ СО МНОЙ ПОЧТИ ЗАКОНЧИЛСЯ. You want I stay?
+[91]  | Okay, it good.
+[92]  | Good. НАДЕЮСЬ, ЧТО ЭТО НЕ ОБЕРНЁТСЯ КОШМАРОМ.
+[93]  | Okay.ТЫ ИДИОТ, У ТЕБЯ ЖЕ ИГОРЬ В КОМАНДЕ. Igor and me are blood, I go.
+[94]  | Okay. Grunty is with you. ТЫ ИДИОТ, НО Я ПРОЩАЮ ТЕБЕ ЭТО.
+[95]  | 
+[96]  | Nyet. I wish I met you never. ЧТОБ ТЫ СДОХ ОТ СИФИЛИСА.
+[97]  | ИДИОТ! I say...
+[98]  | Nyet! Problem. Money. ДАЖЕ НЕ ДУМАЙ МЕНЯ ОБЛАПОШИТЬ - УБЬЮ, СУКА.
+[99]  | Okay, thanks you. ИДИОТ, ТЫ НЕ ПОНИМАЕШЬ ЧТО ДЕЛАЕШЬ!
+[100] | Nyet! It is not desire to die working for butcher!
+[101] | ВЫГОНИТЕ Reuban'a, И Я ОСТАНУСЬ В ВАШЕЙ КОМАНДЕ.
+[102] | 
+[103] | Nyet. Bubba ИДИОТ is on team. I be not happy.
+[104] | Okay. ТЫ ИДИОТ, У ТЕБЯ ЖЕ ИГОРЬ Б КОМАНДЕ. Igor and me are blood, I go.
+[105] | Okay. Grunty is with you. ТЫ ИДИОТ, НО Я ПРОЩАЮ ТЕБЕ ЭТО.
+[106] | 
+[107] | ИДИОТ! I say...
+[108] | Nyet! Problem. Money. ДАЖЕ НЕ ДУМАЙ МЕНЯ ОБЛАПОШИТЬ - УБЬЮ, СУКА.
+[109] | Ivan Dolvich...
+[110] | You do not speak Russian? Ah, I miss days when Russia was at war with everybody.
+[111] | Я ПЕРЕТЕРПЛЮ. Я ПОНЯЛ ОДНУ ВЕЩЬ: КОГДА ГОВОРИШЬ ПО-АНГЛИЙСКИ, ДУМАЙ НАД КАЖДЫМ СЛОВОМ.
+[112] | Time. How much time?
+[113] | I must do better things. Good-bye.
+[114] | Я ОТОМЩУ ЗА СМЕРТЬ СЕМЬИ Reuban'a.
+[115] | 
+[116] | Time to say goodbye soon СЛАВА БОГУ.
+[117] | Ivan ask more money now.

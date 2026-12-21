@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV06.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | You bring us nothing but trouble.
+[2]  | Deidranna will make us all pay dearly for your foolishness.
+[3]  | We'll never be safe with you in our town.
+[4]  | Don't make yourself too comfortable.
+[5]  | Why don't you leave us alone?
+[6]  | The Arulcan Army will be back.
+[7]  | You are not wanted here.
+[8]  | We do not want your help.
+[9]  | Leave quickly. Your aid is not needed.
+[10] | You have turned our town into a place of war.
+[11] | You are not welcome in our town.
+[12] | I don't trust you.
+[13] | You will get us all killed.
+[14] | Go save someone else. Arulco doesn't need saving.
+[15] | The Queen will get her revenge.

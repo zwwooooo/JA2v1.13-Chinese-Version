@@ -1,0 +1,1739 @@
+# JA2v113XmlTools TXT v1
+# 文件: Items/Items.xml
+# 规则: 标识=uiIndex 条目=ITEMLIST/ITEM 字段=szItemName,szLongItemName,szItemDesc,szBRName,szBRDesc
+# ID	字段	译文
+0	szItemName	Nada
+0	szLongItemName	Nothing
+0	szItemDesc	JA 2 programmers are the best there are... oh.. well maybe not since this message should never come up...
+0	szBRName	Nothing
+0	szBRDesc	JA 2 programmers are the best there are... oh.. well maybe not since this message should never come up...
+1	szItemName	Glock 17
+1	szLongItemName	Glock 17
+1	szItemDesc	Favored by most military officers, this Austrian semi-automatic pistol is considered the defacto standard side-arm worldwide.
+1	szBRName	Glock 17
+1	szBRDesc	Even though most of this Austrian pistol's parts are plastic, it will get detected by airport x-ray machines. The simple design of this recoil operated self-loader contains only 32 components, and is a common army issue worldwide.
+2	szItemName	Glock 18
+2	szLongItemName	Glock 18
+2	szItemDesc	As the fully automatic version of the Glock 17, this Austrian pistol was specifically designed for military use.
+2	szBRName	Glock 18
+2	szBRDesc	Of Austrian origin, the Glock 18 is deserving of the classification of machine pistol. As the Glock 17's successor, it was built to offer the option for automatic fire. Sorry, but parts from the Glock 17 and 18 are not interchangeable.
+3	szItemName	Beretta 92F
+3	szLongItemName	Beretta 92F
+3	szItemDesc	This Italian double action pistol can quickly turn any shooter into a Lethal Weapon.
+3	szBRName	Beretta 92F
+3	szBRDesc	U.S. Army issued, the Beretta 92F is a standard 9mm Parabellum pistol, with a modified trigger-guard to allow a two-handed grip. This is a very functional weapon.
+4	szItemName	Beretta 93R
+4	szLongItemName	Beretta 93R
+4	szItemDesc	The 92F's leaner and meaner cousin. This fully automatic machine pistol could be your best friend in a close range fire fight.
+4	szBRName	Beretta 93R
+4	szBRDesc	The most pistol you'll ever need. Classified as a machine pistol, it features a fold-down front grip and an extendible steel shoulder stock, that attaches at the rear of the butt, to facilitate three-round mode shooting.
+5	szItemName	.38 Special
+5	szLongItemName	.38 Special
+5	szItemDesc	Tried and true by the boys in blue. This American pistol is the most common police service revolver in the world.
+5	szBRName	.38 Special
+5	szBRDesc	The standard Smith and Wesson military and police double-action revolver is ideal for both self-defense and offensive purposes. When the mainspring ages however, the gun is prone to light hammer blows.
+6	szItemName	Barracuda
+6	szLongItemName	Barracuda
+6	szItemDesc	The preferred weapon of Dirty Harry's little brother, this Belgian revolver has found its way into many American police holsters.
+6	szBRName	Barracuda
+6	szBRDesc	The Belgian .357 magnum Barracuda revolver is a powerful choice for both offense and defense. Numerous test trials have shown that both men and women find it easier to handle than most handguns.
+7	szItemName	Desert Eagle .357
+7	szLongItemName	Desert Eagle .357
+7	szItemDesc	This former Israeli pistol that is about as subtle as a hand-held nuke, is now being produced in the good ol' USA.
+7	szBRName	Desert Eagle .357
+7	szBRDesc	This single-action, power-packed, gas-operated pistol is one hundred per cent U.S. made. Originally produced in Israel, it features a rotating bolt for positive lock-up, an ambidextrous safety, a steel frame, and a nickel or chrome finish.
+8	szItemName	M1911A1
+8	szLongItemName	Colt M1911A1
+8	szItemDesc	The Almighty may have created man, but over the last century, this pistol has more than helped to keep them in line.
+8	szBRName	Colt M1911A1
+8	szBRDesc	This American made automatic pistol of classic design, is one of the most successful combat pistols ever invented. A proven man-stopper, it creates a wide wound channel that can cause severe nerve trauma.
+9	szItemName	MP5KA4
+9	szLongItemName	HK MP5KA4
+9	szItemDesc	This German sub-machine gun is the must-have weapon for Die Hard terrorists and two-bit South American drug lords.
+9	szBRName	HK MP5KA4
+9	szBRDesc	Heckler and Koch's MP5K is one of the most compact and deadly German sub-machine guns around. Anti-terrorist groups and drug cartels love this weapon because it's so small and easy to use. This tiny weapon is easily hidden under clothing.
+10	szItemName	MAC-10
+10	szLongItemName	Ingram M10
+10	szItemDesc	The American Uzi. Born in the days of disco, this weapon has been very popular in the land of pink flamingos and snow.
+10	szBRName	Ingram M10
+10	szBRDesc	The U.S. Military Armament Corp. Model-10: a real man's sub-machine gun. Its steadiness allows for single-handed firing and its threaded barrel can fit a 'sound suppressor,' which is similar to a silencer but won't reduce bullet velocity.
+11	szItemName	Thompson M1A1
+11	szLongItemName	Thompson M1A1
+11	szItemDesc	As the successor to the Tommy Gun, this weapon became very popular on the streets of prohibition-Chicago and the beaches of Normandy.
+11	szBRName	Thompson M1A1
+11	szBRDesc	Although heavier than most submachine guns, the 'Tommy Gun' is still favored by Commando and Ranger forces. None have been built since the 1960's, but they are still very common, and have definitely weathered the test of time.
+12	szItemName	Commando
+12	szLongItemName	Colt M4 Commando
+12	szItemDesc	This mini version of the M16 is a prized tool for knocking off noisy neighbors and petty dictators.
+12	szBRName	Colt M4 Commando
+12	szBRDesc	Very small, and yet, very deadly. The Colt 733 Commando is an attractively short and concealable assault rifle that was based on the M16 design. It is extremely popular among several US armed forces.
+13	szItemName	HK 53A3
+13	szLongItemName	HK 53A3
+13	szItemDesc	Only two inches longer than the MP5 submachine gun, the HK53 provides all the hard-hitting firepower of the 5.56mm caliber in a compact package.
+13	szBRName	HK 53A3
+13	szBRDesc	Only two inches longer than the MP5 submachine gun, the HK53 provides all the hard-hitting firepower of the 5.56mm caliber in a compact package.
+14	szItemName	AKS-74U
+14	szLongItemName	AKS-74U
+14	szItemDesc	Commonly used by the Russian Spetsnaz, the muzzle flash from this SMG's short barrel has singed many an eyebrow.
+14	szBRName	AKS-74U
+14	szBRDesc	Russian in origin, this sub-machine gun is a shorter version of the AK-74. It's a combat intensive weapon with a bulbous muzzle attachment to compensate for firing 5.45mm Soviet rifle cartridges in a much shorter barrel.
+15	szItemName	P90
+15	szLongItemName	FN P90
+15	szItemDesc	This Belgian weapon is one of the most advanced submachine guns in the world and is highly coveted by several special forces.
+15	szBRName	FN P90
+15	szBRDesc	Chews through Kevlar like it was butter. The FN-P90 is a blowback machine pistol with truly powerful ballistic capabilities. All controls are fully ambidextrous, with a cocking handle fitted on both sides and two open sights.  Comes complete with reflex sight.
+16	szItemName	Type 85
+16	szLongItemName	Type 85
+16	szItemDesc	Cheap, simple, and rugged. This motto for Chinese military designs is truly reflected in this mass-produced weapon.
+16	szBRName	Type 85
+16	szBRDesc	Of Chinese design, the Type-85 submachine gun is a plain blowback weapon that is remarkably lightweight due to its rotating bolt system. The weapon's manufacturers claim that it also fires the subsonic type-64 cartridge.
+17	szItemName	SKS
+17	szLongItemName	SKS
+17	szItemDesc	This extremely common semi-automatic carbine weapon has seen action in  almost every Communist country in the world.
+17	szBRName	SKS
+17	szBRDesc	The Simonov self-loading SKS automatic rifle has a simple design and is easy to operate. Developed during WWII, it was later distributed to most Warsaw Pact members. Its only weak spot: it's a little heavy for its cartridge.
+18	szItemName	SVD
+18	szLongItemName	Dragunov SVD
+18	szItemDesc	Reach out and touch someone the Russian Army way. This rifle has struck more than fear into the hearts of officers worldwide.
+18	szBRName	Dragunov SVD
+18	szBRDesc	This Russian sniping rifle is known for its accuracy. Standard issues with the rifle are the PSO-1 telescope sight and the image-intensifying NSPU-3 night sight.
+19	szItemName	M24
+19	szLongItemName	M24
+19	szItemDesc	Call on the M24 to deliver your 7.62mm package up to a mile away in two seconds flat. It guarantees delivery every time.
+19	szBRName	M24
+19	szBRDesc	The Remington M24 is the standard sniping rifle of the US Army. This bolt-action rifle's stock is made of synthetic material with an aluminum bedding lock and comes with an adjustable buttplate.
+20	szItemName	AUG-A2
+20	szLongItemName	Steyr AUG-A2
+20	szItemDesc	The 'Evil Assault Rifle' poster-child for US gun control lobbyists is the futuristic looking Austrian army standard rifle.
+20	szBRName	Steyr AUG-A2
+20	szBRDesc	This Austrian automatic rifle has a unique modular design with many interchangeable parts. It was one of the first rifles to use a plastic firing mechanism as well as plastic furniture.
+21	szItemName	G41A2
+21	szLongItemName	HK G41A2
+21	szItemDesc	Harder hitting than a hangover from a night of downing German lager, this G41 will quickly become your enemy's headache.
+21	szBRName	HK G41A2
+21	szBRDesc	Built to NATO weapons standards, this assault rifle is a great piece of German engineering. It features an ejection port dust cover and a hold-open device to keep the bolt open when emptying the mag.
+22	szItemName	Mini-14
+22	szLongItemName	Ruger Mini-14
+22	szItemDesc	This Sturm Ruger rifle is a 70's era mechanical copy of the W.W.II Garand. It makes an ideal gift for the Survivalist in the family.
+22	szBRName	Ruger Mini-14
+22	szBRDesc	Considered to be the great American hunting rifle, it's perfect for paramilitary use. It naturally enhances your ability to hit on target because of its low recoil forces.
+23	szItemName	C7A2
+23	szLongItemName	Diemaco C7A2
+23	szItemDesc	This rifle shouts the Canuck motto, 'Anything the Yanks can do, we can do better.' This version of the M-16 is every merc's dream come true.
+23	szBRName	Diemaco C7A2
+23	szBRDesc	It's the Canadian version of the American M16A2. Trust those crazy Canucks to incorporate such safety devices as a case deflector to prevent empty cases from being flung into the faces of left-handed firers.
+24	szItemName	FAMAS
+24	szLongItemName	FAMAS G2
+24	szItemDesc	Nicknamed 'The Bugle' by French Army Troops, this bullpup rifle packs the utility of the M-16 in under two-and-a-half feet.
+24	szBRName	FAMAS G2
+24	szBRDesc	The French Army's FA-MAS rifle was the first 'bullpup' design to enter military service. It handles well, and shoots quite accurately. A bipod is attached for steadier shooting.
+25	szItemName	AK-74
+25	szLongItemName	AK-74
+25	szItemDesc	This rifle is destined to become one of Russia's greatest exports, second only to tactical nuclear warheads.
+25	szBRName	AK-74
+25	szBRDesc	Used as the Soviet infantry's standard automatic rifle, the AK-74 is a smaller caliber version of the AKM. While highly efficient and steady, with minimal recoil, it can be nasty to bystanders, as muzzle gases are diverted sideways.
+26	szItemName	AKM
+26	szLongItemName	AKM
+26	szItemDesc	The AKM is the newest version of the infamous AK-47. This line of rifles has been used in Vietnam, Afghanistan, and many passenger jets.
+26	szBRName	AKM
+26	szBRDesc	As the modernized version of the AK-47 automatic rifle, it was one of the best and most widely distributed Soviet weapons. Designed for mass production, you'll find one of these automatic rifles slung over every frugal mercenary's shoulder.
+27	szItemName	M14
+27	szLongItemName	M14
+27	szItemDesc	The M14 is about as All-American as apple pie and the 4th of July. Any A-Team equipped with this rifle is gunning for victory.
+27	szBRName	M14
+27	szBRDesc	Truly American through and through. This lighter automatic rifle offers multiple firing options, but is best kept locked at semi-automatic. Unfortunately, without the ability to change its barrel, it can overheat with sustained firing.
+28	szItemName	FN FAL
+28	szLongItemName	FN FAL
+28	szItemDesc	The phrase, 'Help, I've FAL-len and I can't get up,' takes on a whole new meaning when this rifle is involved.
+28	szBRName	FN FAL
+28	szBRDesc	This Belgian automatic rifle set a new standard in weaponry in the early 1950's. Its robust and reliable design made it simple to use and maintain, despite its tendency for excessive climbing in automatic mode.
+29	szItemName	G3A3
+29	szLongItemName	HK G3A3
+29	szItemDesc	Made from sheet metal stampings and plastic furniture, this ugly looking rifle delivers wounds that are equally foul.
+29	szBRName	HK G3A3
+29	szBRDesc	Made from sheet metal stampings and plastic furniture, this Heckler and Koch automatic rifle sure ain't pretty, but it is definitely robust, reliable and highly effective.
+30	szItemName	G11
+30	szLongItemName	HK G11
+30	szItemDesc	The Porsche of assault rifles. This rifle goes from 0 to 3 rounds in under a second, and tears through Kevlar like butter.
+30	szBRName	HK G11
+30	szBRDesc	Germany's Heckler and Koch designed this weapon as the fastest automatic rifle around. Its high velocity shots tear right through Kevlar. Despite its unusual appearance, it is very comfortable to use and shoots extremely accurately.
+31	szItemName	M870
+31	szLongItemName	Remington M870
+31	szItemDesc	This pump-action shotgun is one of the most versatile weapons money can buy. It can be used for hunting, home defense, and lock picking.
+31	szBRName	Remington M870
+31	szBRDesc	A cherished 12-gauge shotgun for its smooth pump-action, it's a favorite of many police forces around the world. Commonly used as a hunting rifle, it can be found for sale in most local hardware stores.
+32	szItemName	SPAS-15
+32	szLongItemName	SPAS-15
+32	szItemDesc	This fearsome looking Italian semi-automatic assault shotgun has been banned in several countries.
+32	szBRName	SPAS-15
+32	szBRDesc	The 12-gauge Franchi SPAS-15 shotgun's design is true Italian brilliance. It provides the options for gas, semi-automatic or manual pump action.
+33	szItemName	CAWS
+33	szLongItemName	HK CAWS
+33	szItemDesc	The experimental Close Assault Weapons System from HK. It fires special 12 gauge belted brass-case ammunition developed by Olin/Winchester that delivers superior range to conventional shotguns.
+33	szBRName	HK CAWS
+33	szBRDesc	Though canceled by the US Military, we're sure you'll love the CAWS! We've just received a limited shipment of these experimental fully automatic shotguns, and their special ammo. Turn your enemies into a gory mess at 240RPM. Comes with built-in scope.
+34	szItemName	Minimi
+34	szLongItemName	FN Minimi
+34	szItemDesc	This light machine gun, also known as the C-9 and M-249, has been known to moonlight as a beefed-up assault rifle.
+34	szBRName	FN Minimi
+34	szBRDesc	Reputed for its reliability, this Belgian machine gun is gas operated, with a simple rotating bolt system. Its design was adopted by the US Army as the M249 machine gun.
+35	szItemName	RPK-74
+35	szLongItemName	RPK-74
+35	szItemDesc	The latest Russian squad support weapon is this light machine gun. It brings new meaning to the concept of 'spray and pray.'
+35	szBRName	RPK-74
+35	szBRDesc	This Russian squad light automatic machine gun is simply a heavy-barreled version of the AK74 rifle. Its only drawback is that it tends to shoot the rifling out of its barrel within 5,000 rounds.
+36	szItemName	HK 21E
+36	szLongItemName	HK 21E
+36	szItemDesc	This German infantry support weapon is a (not so) light machine gun that helps you pump up while mowing down your opposition.
+36	szBRName	HK 21E
+36	szBRDesc	The German Heckler and Koch 21 is a fantastic all-purpose machine gun, featuring a heavy yet easily changeable barrel. Its bipod offers 3 height settings on which the gun can pivot 30 degrees in either direction.
+37	szItemName	Knife
+37	szLongItemName	Combat Knife
+37	szItemDesc	This full-tang bowie-styled combat knife will convert you into a whirling, twirling machine of silent, subtle death.
+37	szBRName	Combat Knife
+37	szBRDesc	When the enemy is too close for comfort, this full-tang bowie-styled combat knife will definitely come in handy. It features a serrated 9" blade, and a wooden handle with a heavy-duty guard and pommel.
+38	szItemName	Throw. Knife
+38	szLongItemName	Throwing Knife
+38	szItemDesc	This finely balanced steel throwing knife brings new meaning to the expression killing them softly. Or, in this case, silently.
+38	szBRName	Throwing Knife
+38	szBRDesc	Polish up on your throwing skills with this double-edged chrome-plated high carbon steel blade. This slim little knife is a perfect choice for both novice and experienced throwers.
+39	szItemName	Rock
+39	szLongItemName	A Rock
+39	szItemDesc	A rock is what you've got in your head if you don't know what one is.
+39	szBRName	A Rock
+39	szBRDesc	Not for sale through BR.
+40	szItemName	M79
+40	szLongItemName	M79 Grenade Launcher
+40	szItemDesc	If quick passage through a brick wall or a cluster of bad guys is what you need, the M79, a 40mm US grenade launcher from the Vietnam era, will terminate your troubles every time.
+40	szBRName	M79 Grenade Launcher
+40	szBRDesc	Known for its accuracy at longer ranges, the 40mm M79 Grenade Launcher is not your average rifle grenade. This breech loaded, single shot, break-open weapon is usually fired from the shoulder. It features a blade foresight and a folding-leaf adjustable rear sight.
+41	szItemName	Mortar
+41	szLongItemName	M224 Mortar
+41	szItemDesc	The M224 is a 60mm caliber lightweight mortar with a finned barrel, sight, M7 base plate, and a bipod. It was built to handle HE bombs.
+41	szBRName	M224 Mortar
+41	szBRDesc	Commonly referred to as the battalion commander's artillery, the M224 mortar is a must-have for the serious mercenary commandant. It is a 60mm caliber lightweight mortar with a finned barrel, sight, M7 base plate and bipod, that was built to specifically accommodate HE shells.
+42	szItemName	Rock
+42	szLongItemName	Another Rock
+42	szItemDesc	A rock usually associated with a roll is a form of modern music that tends to be loud and a preferred choice of adolescents.
+42	szBRName	Another Rock
+42	szBRDesc	Not for sale through BR.
+43	szItemName	YM Claws
+43	szLongItemName	Young Male Claws
+43	szItemDesc	NO DESCRIPTION NECESSARY!
+43	szBRName	Young Male Claws
+43	szBRDesc	Not for sale through BR.
+44	szItemName	AM Claws
+44	szLongItemName	Adult Male Claws
+44	szItemDesc	NO DESCRIPTION NECESSARY!
+44	szBRName	Adult Male Claws
+44	szBRDesc	Not for sale through BR.
+45	szItemName	YF Claws
+45	szLongItemName	Young Female Claws
+45	szItemDesc	NO DESCRIPTION NECESSARY!
+45	szBRName	Young Female Claws
+45	szBRDesc	Not for sale through BR.
+46	szItemName	AF Claws
+46	szLongItemName	Adult Female Creature Claws
+46	szItemDesc	NO DESCRIPTION NECESSARY!
+46	szBRName	Adult Female Creature Claws
+46	szBRDesc	Not for sale through BR.
+47	szItemName	Queen Tentacle
+47	szLongItemName	Queen Tentacle
+47	szItemDesc	NO DESCRIPTION NECESSARY!
+47	szBRName	Queen Tentacle
+47	szBRDesc	Not for sale through BR.
+48	szItemName	Queen Spit
+48	szLongItemName	Queen Creature Spit
+48	szItemDesc	NO DESCRIPTION NECESSARY!
+48	szBRName	Queen Creature Spit
+48	szBRDesc	Not for sale through BR.
+49	szItemName	Dusters
+49	szLongItemName	Knuckle Dusters
+49	szItemDesc	This sturdy set of brass knuckles fits most hands. They will add some power to your punch.
+49	szBRName	Knuckle Dusters
+49	szBRDesc	You'll be packing a real punch with this set of handy brass knuckles. Although sturdy, they're small enough to fit into most back pockets. One size fits all.
+50	szItemName	Talon
+50	szLongItemName	Talon Grenade Launcher
+50	szItemDesc	The "Talon" US military grenade launcher is known to propel enemies into the waiting claws of death.  This GL is basically a carbon copy of the well known Colt M203PI.
+50	szBRName	Talon Grenade Launcher
+50	szBRDesc	Developed by the US military, this launcher can be attached to a wide range of assault rifles and machine guns. It comes equipped with a light folding stock and a special pistol grip stock, allowing it to be fired like a pistol. It is considered to be a good entry weapon.
+51	szItemName	LAW
+51	szLongItemName	M72A4 LAW
+51	szItemDesc	One hit from this Light Anti-Tank Weapon is better than a one way ticket to Judgement Day. No judge, no jury, and all executioner. Extend before firing...
+51	szBRName	M72A4 LAW
+51	szBRDesc	The M72A2 Light Anti-Tank Weapon is a light-weight shoulder-fired rocket launcher which can penetrate a foot of tank armour or destroy small battlefield fortifications.  A one-shot weapon of awesome destructive power.
+52	szItemName	Bloodcat Claws
+52	szLongItemName	Bloodcat Claws
+52	szItemDesc	NO DESCRIPTION NECESSARY!
+52	szBRName	Bloodcat Claws
+52	szBRDesc	Not for sale through BR.
+53	szItemName	Bloodcat Bite
+53	szLongItemName	Bloodcat Bite
+53	szItemDesc	NO DESCRIPTION NECESSARY!
+53	szBRName	Bloodcat Bite
+53	szBRDesc	Not for sale through BR.
+54	szItemName	Machete
+54	szLongItemName	Machete
+54	szItemDesc	Slice 'em, dice 'em, cook 'em 'n' clean 'em. Whether it be man, plant, or beast, this all purpose machete will chop any main course into the finest of cuts.
+54	szBRName	Machete
+54	szBRDesc	Slice 'em, dice 'em, cook 'em 'n' clean 'em. Whether it be man, plant, or beast, this all purpose machete will chop any main course into the finest of cuts.
+55	szItemName	Rocket Rifle
+55	szLongItemName	Rocket Rifle
+55	szItemDesc	Annihilate your opponents with the cutting edge in weapons technology.  This rocket rifle comes with its own laser scope and computer security system.
+55	szBRName	Rocket Rifle
+55	szBRDesc	Annihilate your opponents with the cutting edge in weapons technology.  This rocket rifle comes with its own laser scope and computer security system.
+56	szItemName	Automag III
+56	szLongItemName	Automag III Custom
+56	szItemDesc	This Automag has been modified into a monster of a pistol which fires .50 Beowulf rifle rounds. The name "Big Bertha" has been engraved on its sides.
+56	szBRName	Automag III Custom
+56	szBRDesc	Not for sale through BR.
+57	szItemName	Infant Spit
+57	szLongItemName	Infant Spit
+57	szItemDesc	NO DESCRIPTION NECESSARY!
+57	szBRName	Infant Spit
+57	szBRDesc	Not for sale through BR.
+58	szItemName	Young Male Spit
+58	szLongItemName	Young Male Spit
+58	szItemDesc	NO DESCRIPTION NECESSARY!
+58	szBRName	Young Male Spit
+58	szBRDesc	Not for sale through BR.
+59	szItemName	Old Male Spit
+59	szLongItemName	Old Male Spit
+59	szItemDesc	NO DESCRIPTION NECESSARY!
+59	szBRName	Old Male Spit
+59	szBRDesc	Not for sale through BR.
+60	szItemName	Cannon
+60	szLongItemName	Tank Cannon
+60	szItemDesc	NO DESCRIPTION NECESSARY!
+60	szBRName	Tank Cannon
+60	szBRDesc	Not for sale through BR.
+61	szItemName	Dart Gun
+61	szLongItemName	Dart Gun
+61	szItemDesc	A virtual mute in a riotous crowd of gunpowder-driven killing machines. Use this dart gun to get the job done without even waking up old man Death himself.
+61	szBRName	Dart Gun
+61	szBRDesc	A virtual mute in a riotous crowd of gunpowder-driven killing machines. Use this dart gun to get the job done without even waking up old man Death himself.
+62	szItemName	Bloody Knife
+62	szLongItemName	Bloody Throwing Knife
+62	szItemDesc	A small lightweight throwing knife with a double-edged, chrome-plated, high carbon steel blade that is covered in blood.
+62	szBRName	Bloody Throwing Knife
+62	szBRDesc	Not for sale through BR.
+63	szItemName	Flamethrower
+63	szLongItemName	Flamethrower
+63	szItemDesc	Sorry, guys, but this item didn't make it into the game!
+63	szBRName	Flamethrower
+63	szBRDesc	Not for sale through BR.
+64	szItemName	Crowbar
+64	szLongItemName	Crowbar
+64	szItemDesc	This durable lever tool is a one-piece bar of titanium. While harder and stronger than steel, it weighs less, and won't rust.
+64	szBRName	Crowbar
+64	szBRDesc	This titanium crowbar will come in handy when stuck in a jam. It's a one piece bar of titanium that's harder and stronger than steel, and corrosion resistant. Since it weighs almost nothing, you can take it anywhere.
+65	szItemName	A. R. Rifle
+65	szLongItemName	Auto Rocket Rifle
+65	szItemDesc	The bleeding edge in weapons technology, this experimental version of the rocket rifle is capable of emptying its entire clip in a single devastating burst!
+65	szBRName	Auto Rocket Rifle
+65	szBRDesc	The bleeding edge in weapons technology, this experimental version of the rocket rifle is capable of emptying its entire clip in a single devastating burst!
+66	szItemName	Hartford 6
+66	szLongItemName	Modified EMF Hartford 6 Shooter
+66	szItemDesc	This is a .357 caliber, six shooter modified for Tex Colburn. It has a ten inch barrel and a sculptured ivory handle with TEX engraved in 14kt gold flake.
+66	szBRName	Modified EMF Hartford 6 Shooter
+66	szBRDesc	This is a .357 caliber, six shooter modified for Tex Colburn. It has a ten inch barrel and a sculptured ivory handle with TEX engraved in 14kt gold flake.
+67	szItemName	M-950
+67	szLongItemName	Calico M-950
+67	szItemDesc	An American made, pistol version of the M960. Using the same 50 round clip, it could probably only be classified a pistol in the U.S.A.
+67	szBRName	Calico M-950
+67	szBRDesc	An American made, pistol version of the M960. Using only semi-automatic and limited burst fire & the same 50 round clip, it could probably only be classified a pistol in the U.S.A.
+68	szItemName	M-900
+68	szLongItemName	Calico M-900
+68	szItemDesc	Another reincarnation of the M960, this version has a unusually longer barrel for a 9mm weapon and semi auto-fires with the same 50 round clip.
+68	szBRName	Calico M-900
+68	szBRDesc	Another reincarnation of the M960, this version has a unusually longer barrel for a 9mm weapon and semi auto-fires with the same 50 round clip.
+69	szItemName	M-960A
+69	szLongItemName	Calico M-960A
+69	szItemDesc	Known as the "Mini Sub Machine Gun" this American model uses a helical-feed 50 round magazine of 9mm bullets, and has been making things right since 1990.
+69	szBRName	Calico M-960A
+69	szBRDesc	Known as the "Mini Sub Machine Gun" this American model uses a helical-feed 50 round magazine of 9mm bullets, and has been making things right since 1990.
+70	szItemName	Nada
+70	szLongItemName	Using this slot will cause the game to crash.
+70	szItemDesc	Using this slot will cause the game to crash.
+70	szBRName	Using this slot will cause the game to crash.
+70	szBRDesc	Using this slot will cause the game to crash.
+71	szItemName	9x19mm Mag 15
+71	szLongItemName	9x19mm Pistol Mag, 15
+71	szItemDesc	This magazine holds 15 rounds of 9mm ball ammunition. Although small, this ammo travels at rather high velocities, making it the preferred sidearm round to many military and law enforcement personnel.
+71	szBRName	9x19mm Mag 15
+71	szBRDesc	These 15 rounds of fine quality 115 grain Fiocchi round tip ammunition are ideal for anyone looking for an economical means of personal defense.
+72	szItemName	9x19mm SMG Mag
+72	szLongItemName	9x19mm SMG Mag
+72	szItemDesc	This sub-machine gun magazine contains 30 rounds of 9mm ammunition. As a jacketed round, it has a lesser tendency for barrel leading than its non-jacketed counterpart.
+72	szBRName	9x19mm SMG Mag
+72	szBRDesc	This SMG magazine contains 30 rounds of Fiocchi round tip ammunition. This round is a popular purchase among seasoned mercenaries and up-and-coming soldiers of fortune.
+73	szItemName	9x19mm Mag 15 AP
+73	szLongItemName	9x19mm Pistol Mag, 15 AP
+73	szItemDesc	This magazine contains 15 hardened steel rounds of 9mm ammunition. Even though this round easily cuts through light body armor, it doesn't cause as much damage as jacketed and regular hollow point versions.
+73	szBRName	9x19mm Mag 15 AP
+73	szBRDesc	They've got Kevlar? Have no fear with this magazine; it's brimming with 15 rounds of hardened steel. This low power pistol round is your best bet against Kevlar.
+74	szItemName	9x19mm SMG Mag AP
+74	szLongItemName	9x19mm SMG Mag, AP
+74	szItemDesc	These 30 hardened steel rounds are the best sub-machine gun armor-defeating ammunition.
+74	szBRName	9x19mm SMG Mag AP
+74	szBRDesc	We searched far and wide for this round; the Armor Piercing ability of the 30-round magazine makes it the bane of all unwelcome law enforcement personnel.
+75	szItemName	9x19mm Mag 15 HP
+75	szLongItemName	9x19mm Pistol Mag, 15 HP
+75	szItemDesc	This magazine contains 15 rounds of 9mm federal-135-grain hollow point ammo. While its armor piercing capabilities are questionable, its tendency to expand in tissue more than makes up for its weaknesses.
+75	szBRName	9x19mm Mag 15 HP
+75	szBRDesc	This 15-round magazine of COR-BON 9mm Jacketed Hollow Point ammunition is truly the top of the line. It's a definite deterrent against any unarmored assailant.
+76	szItemName	9x19mm SMG Mag HP
+76	szLongItemName	9x19mm SMG Mag, HP
+76	szItemDesc	This magazine holds 30 rounds of federal jacketed hollow point ammunition. It combines the wound characteristics of hollow point with the penetration abilities of standard ball ammunition.
+76	szBRName	9x19mm SMG Mag HP
+76	szBRDesc	This 30-round mag of 115 grain Jacketed Hollow Point ammunition is a special buy straight from COR-BON. We guarantee it will make your MP-5 the envy of any SWAT team.
+77	szItemName	.38 S-Load
+77	szLongItemName	.38 Speed Loader
+77	szItemDesc	This 6-round speed loader of .38 Special ball ammunition offers average damage and penetration abilities by combining the features of both hollow point and armor piercing ammo.
+77	szBRName	.38 S-Load
+77	szBRDesc	This 6-round speed loader comes filled with 158 grain Winchester standard .38 Special round tip ammunition. For countless years, it has been the tried and true round in law enforcement.
+78	szItemName	.38 S-Load AP
+78	szLongItemName	.38 Speed Loader, AP
+78	szItemDesc	This speed loader contains 6 rounds of .38 caliber armor piercing ammunition. While its armor piercing abilities are due to its steel construction, it tends to create smaller wounds than lead ammo.
+78	szBRName	.38 S-Load AP
+78	szBRDesc	Turn your classic .38 into a force to be reckoned with. Our own custom loaded .38 Full Metal Jacket round guarantees to stop any armored attacker dead in his tracks.
+79	szItemName	.38 S-Load HP
+79	szLongItemName	.38 Speed Loader, HP
+79	szItemDesc	Although these 6 rounds of .38 Special hollow point ammo tend to perform poorly against armor, they makes up for it by creating wider wound channels in unarmored opponents.
+79	szBRName	.38 S-Load HP
+79	szBRDesc	The latest deal from Cor-Bon brought us this 6-round package of .38 Special +P 158 grain ammunition. It packs a punch few will live to forget. Warning: its continuous use in alloy frame revolvers is highly inadvisable.
+80	szItemName	.45 Mag
+80	szLongItemName	.45 Pistol Magazine
+80	szItemDesc	This 7-round magazine contains .45 Automatic Colt pistol ammunition. The  standard .45ACP round creates wound channels that are comparable to those generated by 9mm and .38 hollow point rounds.
+80	szBRName	.45 Mag
+80	szBRDesc	No collection would be complete without this classic man-stopper: a 7-round magazine of 230 grain UMC .45 ACP.
+81	szItemName	.45 SMG Mag
+81	szLongItemName	.45 SMG Magazine
+81	szItemDesc	The .45 standard round tip ball ammunition in this 30-round magazine offers a trade-off between the wound characteristics of hollow point and the penetration abilities of armor piercing ammo.
+81	szBRName	.45 SMG Mag
+81	szBRDesc	Our Pre-Ban 30-round magazines come complete with a full load of UMC .45 ACP.
+82	szItemName	.45 Mag AP
+82	szLongItemName	.45 Pistol Magazine, AP
+82	szItemDesc	These 7 rounds hold .45 automatic armor piercing ammunition. Although this high velocity steel ammo may defeat most light body armor, it causes less tissue damage than lead-based rounds.
+82	szBRName	.45 Mag AP
+82	szBRDesc	These hardened steel Armor Piercing rounds tear through Kevlar like it was butter. This 7-round magazine is known for leaving wide wound cavities.
+83	szItemName	.45 SMG Mag AP
+83	szLongItemName	.45 SMG Magazine, AP
+83	szItemDesc	This 30-round magazine holds .45 caliber armor piercing ammunition. While this ammunition offers better penetration than either ball or hollow point ammo, it tends to do less damage.
+83	szBRName	.45 SMG Mag AP
+83	szBRDesc	Some of the best pistol ammunition money can buy is our 30 rounds of hand-loaded Armor Piercing ammunition. It will quickly send a Kevlar vest to the scrap heap.
+84	szItemName	.45 Mag HP
+84	szLongItemName	.45 Pistol Magazine, HP
+84	szItemDesc	A 7-round mag of .45 ACP hollow point ammo. Its hollow point forces the round to mushroom on impact, creating a large wound channel that is wider than wounds from both standard and armor piercing variants.
+84	szBRName	.45 Mag HP
+84	szBRDesc	If you are serious about your .45 ammo, this 7-round magazine of Golden Sabre Jacketed Hollow Point ammunition is a sure-fire way to prove it.
+85	szItemName	.45 SMG Mag HP
+85	szLongItemName	.45 SMG Magazine, HP
+85	szItemDesc	These 30 rounds of .45 hollow point ammunition expand in soft tissue on impact, causing a large of amount of bleeding and nerve trauma.
+85	szBRName	.45 SMG Mag HP
+85	szBRDesc	Turns your sub machine gun into a lean mean killing machine. This magazine is jam packed with 30 rounds of our high quality Remington .45 Gold Sabre ammunition.
+86	szItemName	.357 S-Load
+86	szLongItemName	.357 Speed Loader
+86	szItemDesc	This speed loader holds 6 rounds of .357 Magnum ammunition. As one of the most powerful handgun rounds around, it packs more of a punch than  .38, .45 or 9mm ammo.
+86	szBRName	.357 S-Load
+86	szBRDesc	Splatter your troubles against a wall with a little help from our 6-round speed loaders of Federal Hydra-Shok .357 Magnum ammunition.
+87	szItemName	.357 Mag
+87	szLongItemName	.357 Magazine
+87	szItemDesc	This magazine holds 9 rounds of .357 Magnum standard ball ammunition. Its power leaves little question about its superiority as a combat handgun round.
+87	szBRName	.357 Mag
+87	szBRDesc	We offer the finest quality rust resistant 9-round magazines, filled with Federal 158 grain .357 ammunition. These babies are a great way to finish off a problem that just won't kick it.
+88	szItemName	.357 S-Load AP
+88	szLongItemName	.357 Speed Loader, AP
+88	szItemDesc	Although these 6 rounds of .357 Magnum hardened steel ammo can punch through armor as though it were tissue paper, they don't tend to fragment on impact, resulting in inferior wounding capabilities.
+88	szBRName	.357 S-Load AP
+88	szBRDesc	They said the White Hippos were a hoax but Bobby Ray's has the real thing that are just itchin' to be fired off by you. This 6-round speed loader is packed with the lastest in Armor Piercing technology.
+89	szItemName	.357 Mag AP
+89	szLongItemName	.357 Magazine, AP
+89	szItemDesc	While these 9 rounds of steel .357 armor piercing ammunition can penetrate walls and body armor, they only create small wound channels with minimal blood loss.
+89	szBRName	.357 Mag AP
+89	szBRDesc	Satisfy your insatiable desire to punch holes through a bullet proof vest with these 9 rounds of White Hippo Armor Piercing ammo. It's exactly what the doctor ordered.
+90	szItemName	.357 S-Load HP
+90	szLongItemName	.357 Speed Loader, HP
+90	szItemDesc	This speed loader contains 6 rounds of .357 hollow point ammunition. Although it lacks armor piercing abilities, it more than makes up for it with its damage potential.
+90	szBRName	.357 S-Load HP
+90	szBRDesc	These 6 rounds of Federal's own Hydra-Shok Jacketed Hollow Point comes complete with a complimentary speed loader when purchasing through this site.
+91	szItemName	.357 Mag HP
+91	szLongItemName	.357 Magazine, HP
+91	szItemDesc	This magazine contains 9 rounds of .357 hollow point ammunition. The hollow point allows for substantial expansion on impact, thus creating a large but shallow wound.
+91	szBRName	.357 Mag HP
+91	szBRDesc	Want that last gunfight to go out with a bang? Then we've got the deal for you. The Federal's own .357 Jacketed Hollow Point Hydra-Shok guarantees to deliver.
+92	szItemName	5.45x39mm Mag 30 AP
+92	szLongItemName	5.45x39mm Magazine, 30 AP
+92	szItemDesc	This 30-round magazine holds 5.45 light armor piercing anti-personnel ammo. Its metal jacketing not only improves its ability to punch through walls, but it can tear through multiple bodies as well.
+92	szBRName	5.45x39mm Mag 30 AP
+92	szBRDesc	One of our hottest commodities is this 30-round mag of 'acquired' Russian 5.45mm Armor Piercing ammunition. This round is guaranteed to make you the death of any party.
+93	szItemName	5.45x39mm Mag 30 HP
+93	szLongItemName	5.45x39mm Mag, 30 HP
+93	szItemDesc	This 30-round magazine contains 5.45 jacketed hollow point ammunition. It features the combined effect of mushrooming on impact, and tumbling within its target to create enormous wound cavities.
+93	szBRName	5.45x39mm Mag 30 HP
+93	szBRDesc	Need a quick sure-shot way to collect on a life insurance policy? These 30 rounds of 5.45mm Hollow Point ammunition will show you the money in no time at all.
+94	szItemName	5.56x45mm Mag 30 AP
+94	szLongItemName	5.56x45mm Mag, 30 AP
+94	szItemDesc	These 30 rounds of NATO standard light armor piercing ammunition have the ability to tumble within its target to create a much larger wound than what is normally expected from a such small bullet.
+94	szBRName	5.56x45mm Mag 30 AP
+94	szBRDesc	This 30-round magazine is filled with our NATO standard 5.56mm. This round's steel penetrator makes it possible to beat all but the best in today's body armor.
+95	szItemName	5.56x45mm Mag 30 HP
+95	szLongItemName	5.56x45mm Mag, 30 HP
+95	szItemDesc	This 30-round magazine of 5.56 Remington hollow point ammo is a variation of the civilian .223 hunting round. Like the .223, it is designed to maximize nerve shock and blood loss.
+95	szBRName	5.56x45mm Mag 30 HP
+95	szBRDesc	This is the economical choice for target shooting, hunting, or stopping potential long-range muggings. These 30 rounds of 50 grain .223 JHP can save your life and your pocket book.
+96	szItemName	7.62x39mm Mag 10 AP
+96	szLongItemName	7.62x39mm Mag, 10 AP
+96	szItemDesc	This 10-round magazine of 7.62 Warsaw Pact issued AP ammunition is noted for its ability to defeat almost all forms of body armor and cause significant damage to unwilling recipients.
+96	szBRName	7.62x39mm 10 AP
+96	szBRDesc	Packaged especially for the aspiring sharpshooter, these 10 rounds of Chinese 7.62mm Armor Piercing ammo is sure to provide you with the 'One Shot, One Kill' that'll make headlines the world over.
+97	szItemName	7.62x39mm Mag 30 AP
+97	szLongItemName	7.62x39mm Mag, 30 AP
+97	szItemDesc	These 30 rounds of Warsaw Pact issued 7.62mm anti-personnel AP ammo tend to maintain their shape on impact. Shape retention may increase its ability to defeat light body armor but it also reduces injury severity.
+97	szBRName	7.62x39mm 30 AP
+97	szBRDesc	Looking for the perfect gift for the terrorist who has it all? Try a magazine of our surplus 7.62mm Warsaw Pact AP. It's the gift to end all gift giving.
+98	szItemName	7.62x39mm Mag 10 HP
+98	szLongItemName	7.62x39mm Mag, 10 HP
+98	szItemDesc	These 10 rounds of 7.62 Warsaw Pact jacketed hollow point ammunition won't penetrate body armor as well as its armor piercing counterpart, but it makes up for it by making larger wound cavities.
+98	szBRName	7.62x39mm Mag 10 HP
+98	szBRDesc	When killing them is simply not enough. A small 10-round box of 7.62mm Hollow Point is a great way to send the point home in true brain splattering style.
+99	szItemName	7.62x39mm Mag 30 HP
+99	szLongItemName	7.62x39mm Mag, 30 HP
+99	szItemDesc	This magazine contains 30 rounds of 7.62 Warsaw Pact hollow point ammo. Although use of this round against light armored opponents can sway a battle in your favor, it's less effective against heavy armor.
+99	szBRName	7.62x39mm Mag 30 HP
+99	szBRDesc	Ever get the urge to turn a person into a bloody sausage with legs? We recommend reaching for 30 rounds of our 7.62mm Hollow Point ammunition.
+100	szItemName	7.62x51mm Bullets 5 AP
+100	szLongItemName	7.62x51mm Bullets, 5 AP
+100	szItemDesc	These 5 loose rounds of 7.62x51mm armor piercing ammo have the ability to defeat body armor at long ranges, making it the ideal sniping round.
+100	szBRName	7.62x51mm Bullets 5 AP
+100	szBRDesc	This Armor Piercing 7.62x51mm ammunition offers an ideal combination of range, penetration and damage that professional snipers demand.
+101	szItemName	7.62x51mm Mag 20 AP
+101	szLongItemName	7.62x51mm Mag, 20 AP
+101	szItemDesc	This mag contains 20 rounds of NATO standard 7.62mm AP ammo. This round has gained favorable attention from armed forces worldwide due to its ability to penetrate a steel helmet at extreme ranges.
+101	szBRName	7.62x51mm Mag 20 AP
+101	szBRDesc	This 7.62mm 20-round magazine is simply brimming with death, especially when it's filled with a surplus of Full Metal Jacketed rounds. This magazine makes armor more or less moot.
+102	szItemName	7.62x51mm Bullets 5 HP
+102	szLongItemName	7.62x51mm Bullets, 5 HP
+102	szItemDesc	What these 5 rounds of civilian .308 Winchester hunting ammunition lack in armor piercing abilities, is compensated for with their ability to cause severe injuries in unarmored opponents.
+102	szBRName	7.62x51mm Bullets 5 HP
+102	szBRDesc	Take advantage of our limited time offer on a price-reduced 5-round sampler box of .308 Winchester Hollow Point ammunition. Whether you're out hunting or sniping, this round will be your one-shot stopper.
+103	szItemName	7.62x51mm Mag 20 HP
+103	szLongItemName	7.62x51mm Mag, 20 HP
+103	szItemDesc	This high capacity magazine holds 20 rounds of .308 Winchester ammunition, the civilian variant of the 7.62 NATO round. It is best suited for hunting unarmored targets.
+103	szBRName	7.62x51mm Mag 20 HP
+103	szBRDesc	If power is what you demand, more power is what you'll get with these 20 rounds of Cor-Bon Tactical .308 Winchester ammunition, the civilian variant of the 7.62x51mm round. It's more than enough power to put any problem 6-feet under.
+104	szItemName	4.7mm Mag 45 AP
+104	szLongItemName	4.7x33mm Mag, 45 AP
+104	szItemDesc	This 45-round magazine contains 4.7mm caseless ammunition. This round possesses wound and range capabilites that are comparable to the 5.56mm NATO round, but is 40 per cent lighter.
+104	szBRName	4.7x33mm Mag 45 AP
+104	szBRDesc	Recovered crates from a classified German warehouse have supplied us with these 45-round magazines. They come complete with a full load of the legandary 4.7mm caseless ammunition.
+105	szItemName	5.7mm Mag 50 AP
+105	szLongItemName	5.7x28mm Mag, 50 AP
+105	szItemDesc	This magazine contains 50 rounds of 5.7mm ammunition. This polymer pistol round performs remarkably well against both armored and unarmored opponents.
+105	szBRName	5.7x28mm Mag 50 AP
+105	szBRDesc	Do you loathe it when your opponents wear body armor? Say hasta la vista to every form of body armor that might stand between your target and Judgement Day with our 50-round magazine of 5.7mm pistol ammo.
+106	szItemName	5.7mm Mag 50 HP
+106	szLongItemName	5.7x28mm Mag, 50 HP
+106	szItemDesc	These 50 rounds of 5.7mm hollow point ammunition have enhanced injury inflicting capabilities over the basic 5.7 and have retained most of its armor piercing capabilities.
+106	szBRName	5.7x28mm Mag 50 HP
+106	szBRDesc	Get the job done right the first time. You're kill-rate will be the best around if you use this 50-round magazine of 5.7mm Hollow Point ammunition. Your victim's chance at survival: roughly zero per cent, give or take a few points.
+107	szItemName	12g Shells 7
+107	szLongItemName	12 Gauge Shells, 7
+107	szItemDesc	This magazine contains 7 rounds of 12 gauge PolyCore slugs. Each round tears through body armor as though it were tissue paper.
+107	szBRName	12g Shells 7
+107	szBRDesc	This is definitely the ammunition for real men only. This magazine contains 7 rounds of 12 gauge PolyCore slugs. Each round tears through body armor as though it were tissue paper.
+108	szItemName	12g Shells 7 BS
+108	szLongItemName	12 Gauge Shells, 7 Buckshot
+108	szItemDesc	This 12 gauge magazine holds 7 rounds of "00" SSG ammunition. Favored by law enforcement personnel, it is very effective in urban firefights against unarmored opponents.
+108	szBRName	12g Shells 7 Buckshot
+108	szBRDesc	The ideal short-range man-stopper round. This 12 gauge magazine holds 7 rounds of '00' SSG ammunition. Law enforcement personnel worldwide favor this round for its effectiveness in urban firefights against unarmored opponents.
+109	szItemName	CAWS Mag AP
+109	szLongItemName	CAWS Magazine AP
+109	szItemDesc	This 10-round CAWS magazine is quite simply brimming with destruction. Each round contains a single tungsten steel composite slug capable of tearing through most forms of body armor and car engine blocks.
+109	szBRName	CAWS Mag AP
+109	szBRDesc	This 10 round CAWS magazine is quite simply brimming with destruction. Each round contains a single tungsten steel composite slug capable of tearing through most forms of body armor and most car engine blocks. No serious mercenary should leave home-base without it.
+110	szItemName	CAWS Mag BS
+110	szLongItemName	CAWS Magazine, Buckshot
+110	szItemDesc	The 10 rounds of "00" sized tungsten buckshot ammunition in this mag can penetrate like armor piercing ammo and produce large wound channels like hollow point without with the limitations of either ammo.
+110	szBRName	CAWS Mag Buckshot
+110	szBRDesc	Have you ever wanted to kill an unwanted intruder and expand your study by knocking down a wall at the same time? Our 10 round magazine of tungsten buckshot ammo allows you to do just that, and much, much more.
+111	szItemName	Minirockets AP
+111	szLongItemName	Minirockets, AP
+111	szItemDesc	Cutting edge technology means cutting edge killing. These armor piercing rockets inflict such spectacular wounds, they would be the envy of any Hollywood special effects artist.
+111	szBRName	Minirockets AP
+111	szBRDesc	Cutting edge technology means cutting edge killing. These armor piercing rockets inflict such spectacular wounds, they would be the envy of any Hollywood special effects artist.
+112	szItemName	Minirockets HE
+112	szLongItemName	Minirockets, HE
+112	szItemDesc	If the Four Horsemen carried pieces, this would be their ammo of choice. These 5 highly explosive minirockets could deliver Armageddon faster than any rock from space.
+112	szBRName	Minirockets HE
+112	szBRDesc	If the Four Horsemen carried pieces, this would be their ammo of choice. These 5 highly explosive minirockets could deliver Armageddon faster than any rock from space.
+113	szItemName	Minirockets HEAP
+113	szLongItemName	Minirockets, HEAP
+113	szItemDesc	Blow open your opposition with high explosive armor piercing minirockets, and watch them fry.
+113	szBRName	Minirockets HEAP
+113	szBRDesc	Blow open your opposition with high explosive armor piercing minirockets, and watch them fry.
+114	szItemName	Dart
+114	szLongItemName	Tranquilizer Dart
+114	szItemDesc	Normally used to take down large game, this dart will put someone under before they can even say, 'feeling woozy.'
+114	szBRName	Tranquilizer Dart
+114	szBRDesc	Normally used to take down large game, this dart will put someone under before they can even say, 'feeling woozy.'
+115	szItemName	Flamethrower Clip
+115	szLongItemName	Flamethrower Clip
+115	szItemDesc	This highly flamable napalm is used for a portable flamethrower.
+115	szBRName	Flamethrower Clip
+115	szBRDesc	This highly flamable napalm is used for a portable flamethrower.
+116	szItemName	.50 BMG Mag AP
+116	szLongItemName	.50 BMG Magazine, AP
+116	szItemDesc	An 10 round magazine of .50 caliber (Browning) bullets for the Barrett M82A2.
+116	szBRName	.50 BMG Mag AP
+116	szBRDesc	An 10 round magazine of .50 caliber (Browning) bullets for the Barrett M82A2.
+117	szItemName	9x39mm Mag AP
+117	szLongItemName	9x39mm Magazine, AP
+117	szItemDesc	Heavier than regular 9mm ammo, this 20 round magazine is manufactured for a unique set of Russian firearms.
+117	szBRName	9x39mm Mag AP
+117	szBRDesc	Heavier than regular 9mm ammo, this 20 round magazine is manufactured for a unique set of Russian firearms, including the ever popular VAL Silent Sniper rifle.
+118	szItemName	9x19mm Lrg Mag
+118	szLongItemName	9x19mm Large Mag
+118	szItemDesc	9mm bullets for a Calico model. A 50-pack for when you know it's gonna be a long night.
+118	szBRName	9x19mm Lrg Mag
+118	szBRDesc	9mm bullets for a Calico model. A 50-pack for when you know it's gonna be a long night.
+119	szItemName	9x19mm Lrg Mag AP
+119	szLongItemName	9x19mm Large Mag, AP
+119	szItemDesc	A 50 round magazine of 9mm AP. ammo for the Calico model.
+119	szBRName	9x19mm Lrg Mag AP
+119	szBRDesc	A 50 round magazine of 9mm AP. ammo for the Calico model.
+120	szItemName	9x19mm Lrg Mag HP
+120	szLongItemName	9x19mm Large Mag, HP
+120	szItemDesc	A 50 round magazine of 9mm HP. ammo for the Calico model.
+120	szBRName	9x19mm Lrg Mag HP
+120	szBRDesc	A 50 round magazine of 9mm HP. ammo for the Calico model.
+121	szItemName	5.45x39mm RPK-Mag AP
+121	szLongItemName	5.45x39mm RPK-Mag, AP
+121	szItemDesc	This 45-round mag holds 5.45 light armor piercing anti-personnel ammo. Its metal jacketing not only improves its ability to punch through walls, but it can tear through multiple bodies as well.
+121	szBRName	5.45x39mm RPK-Mag AP
+121	szBRDesc	This 45-round mag holds 5.45 light armor piercing anti-personnel ammo. Its metal jacketing not only improves its ability to punch through walls, but it can tear through multiple bodies as well.
+122	szItemName	5.45x39mm RPK-Mag HP
+122	szLongItemName	5.45x39mm RPK-Mag, HP
+122	szItemDesc	This 45-round mag contains 5.45 jacketed hollow point ammunition. It features the combined effect of mushrooming on impact, and tumbling within its target to create enormous wound cavities.
+122	szBRName	5.45x39mm RPK-Mag, HP
+122	szBRDesc	This 45-round mag contains 5.45 jacketed hollow point ammunition. It features the combined effect of mushrooming on impact, and tumbling within its target to create enormous wound cavities.
+123	szItemName	5.56x45mm Belt AP
+123	szLongItemName	5.56x45mm Belt, AP
+123	szItemDesc	These 200 rounds of NATO standard light armor piercing ammunition have the ability to tumble within its target to create a much larger wound than what is normally expected from a such small bullet.
+123	szBRName	5.56x45mm Belt AP
+123	szBRDesc	These 200 rounds of NATO standard light armor piercing ammunition have the ability to tumble within its target to create a much larger wound than what is normally expected from a such small bullet.
+124	szItemName	5.56x45mm Belt HP
+124	szLongItemName	5.56x45mm Belt, HP
+124	szItemDesc	This 200-round belt of 5.56 Remington hollow point ammo is a variation of the civilian .223 hunting round. Like the .223, it is designed to maximize nerve shock and blood loss.
+124	szBRName	5.56x45mm Belt HP
+124	szBRDesc	This 200-round belt of 5.56 Remington hollow point ammo is a variation of the civilian .223 hunting round. Like the .223, it is designed to maximize nerve shock and blood loss.
+125	szItemName	7.62x51mm Belt AP
+125	szLongItemName	7.62x51mm Belt, AP
+125	szItemDesc	This belt contains 100 rounds of NATO standard 7.62mm AP ammo. This round has gained favorable attention from armed forces worldwide due to its ability to penetrate a steel helmet at extreme ranges.
+125	szBRName	7.62x51mm Belt AP
+125	szBRDesc	This belt contains 100 rounds of NATO standard 7.62mm AP ammo. This round has gained favorable attention from armed forces worldwide due to its ability to penetrate a steel helmet at extreme ranges.
+126	szItemName	7.62x51mm Belt HP
+126	szLongItemName	7.62x51mm Belt, HP
+126	szItemDesc	This heavy machine gun belt holds 100 rounds of .308 Winchester ammunition, the civilian variant of the 7.62 NATO round. It is best suited for hunting unarmored targets.
+126	szBRName	7.62x51mm Belt HP
+126	szBRDesc	This heavy machine gun belt holds 100 rounds of .308 Winchester ammunition, the civilian variant of the 7.62 NATO round. It is best suited for hunting unarmored targets.
+127	szItemName	7.62x54R Mag 10 AP
+127	szLongItemName	7.62x54R Mag, 10 AP
+127	szItemDesc	10 rounds of long range penetrating power for the 7.62x54R chambered weapon in your collection.
+127	szBRName	7.62x54R Mag 10 AP
+127	szBRDesc	10 rounds of long range penetrating power for the 7.62x54R chambered weapon in your collection.
+128	szItemName	Nada
+128	szLongItemName	Nothing
+128	szItemDesc	Index 270
+128	szBRName	Nothing
+128	szBRDesc	Nothing
+129	szItemName	7.62x25mm SMG Mag AP
+129	szLongItemName	7.62x25mm SMG Mag, AP
+129	szItemDesc	Penetrating power isn't as important when you can shoot your target multiple times. 30-rounds of 7.62x25mm will make sure they stay down.
+129	szBRName	7.62x25mm SMG Mag AP
+129	szBRDesc	Penetrating power isn't as important when you can shoot your target multiple times. 30-rounds of 7.62x25mm will make sure they stay down.
+130	szItemName	7.62x25mm SMG Mag HP
+130	szLongItemName	7.62x25mm SMG Mag, HP
+130	szItemDesc	Great for use on unarmored foes and common household pests.
+130	szBRName	7.62x25mm SMG Mag HP
+130	szBRDesc	Great for use on unarmored foes and common household pests.
+131	szItemName	Stun Grenade
+131	szLongItemName	Stun Grenade
+131	szItemDesc	This grenade creates a massive vacuum which deprives the surrounding impact area of oxygen as waves of air rush back into its core.
+131	szBRName	Stun Grenade
+131	szBRDesc	This grenade creates a massive vacuum which deprives the surrounding impact area of oxygen as waves of air rush back into its core. Anyone standing within the detonated area won't know what hit them as they frantically gasp for air.
+132	szItemName	Tear Gas
+132	szLongItemName	Tear Gas Grenade
+132	szItemDesc	This grenade releases tactical dispersion gas that reeks havoc on exposed eyes and skin.
+132	szBRName	Tear Gas Grenade
+132	szBRDesc	Guaranteed to make its victims cry like the babies they are. This grenade releases tactical dispersion gas that reeks havoc on exposed eyes and skin. It'll send everyone in its radius running for clearer pastures.
+133	szItemName	Mustard Gas
+133	szLongItemName	Mustard Gas Grenade
+133	szItemDesc	This grenade releases a colorless, odorless, and tasteless gas that causes intense burning and blistering of the lungs. Sufferers can die without prompt medical attention.
+133	szBRName	Mustard Gas Grenade
+133	szBRDesc	This ain't no hot dog garnish. This grenade releases a colorless, odorless, and tasteless gas that causes intense burning and blistering of the lungs. Sufferers can die without prompt medical attention.
+134	szItemName	Mini Grenade
+134	szLongItemName	Mini Grenade
+134	szItemDesc	This small TNT loaded grenade was designed to ensure a significant throwing range and effective fragmentation. It has been proven to provide good lethal coverage.
+134	szBRName	Mini Grenade
+134	szBRDesc	This small grenade was developed for maximum throwing range combined with effective fragmentation. The body is loaded with TNT and provides good lethal coverage. Because of its size, even women find this grenade an easy toss.
+135	szItemName	Mk2 Grenade
+135	szLongItemName	Mk2 Defensive Grenade
+135	szItemDesc	An old, but still extremely effective US hand grenade. The MK2 is a defensive grenade packed with TNT, and delivers a wide fragmentation radius. Uses a pull-ring, pressure-released firing trigger.
+135	szBRName	Mk2 Defensive Grenade
+135	szBRDesc	This "pineapple" may be older than you are, but it's no less effective on the modern battlefield. Jam packed with TNT, this pressure-released firing device with pull-ring provides great lethal coverage. Stop 'em dead in their tracks, every time.
+136	szItemName	RDX
+136	szLongItemName	A Jar of RDX Crystals
+136	szItemDesc	A jar filled with RDX crystals is more powerful than TNT and easier to detonate. The only drawback of RDX is its instability; it can be set off by a moderate shock.
+136	szBRName	A Jar of RDX Crystals
+136	szBRDesc	A jar of RDX crystals are more powerful than TNT and easier to detonate. Better be forewarned, this stuff isn't too stable and can be set off by a moderate shock.
+137	szItemName	TNT
+137	szLongItemName	TNT
+137	szItemDesc	Trinitrotoluene is the second oldest and most commonly used explosive known to man - the first is dynamite. These sticks of explosives are highly stable, strawboard rolled, and contain a quarter-pound charge.
+137	szBRName	TNT
+137	szBRDesc	Good old reliable trinitrotoluene is the second oldest and most commonly used explosive known to man-the first is dynamite. These sticks of explosives are highly stable, strawboard rolled and contain a quarter- pound charge.
+138	szItemName	HMX
+138	szLongItemName	HMX
+138	szItemDesc	HMX is a mixture of TNT and RDX at a ratio of 50/50, by weight. Although it is not as powerful as straight RDX, it is certainly more stable.
+138	szBRName	HMX
+138	szBRDesc	This explosive packs a real punch. HMX is a mixture of TNT and RDX at a ratio of 50/50, by weight. Although it is not as powerful as straight RDX, it is certainly more stable.
+139	szItemName	C1
+139	szLongItemName	C1
+139	szItemDesc	Composition C1 is a solution of RDX and a small amount of mineral oil. This combination retains the explosive power of RDX while increasing its stability.
+139	szBRName	C1
+139	szBRDesc	Composition C1 is a highly explosive solution of RDX, mixed with a small amount of mineral oil. This composition is just as effective as straight RDX, but it won't accidentally blow up in your face.
+140	szItemName	Mortar Shell
+140	szLongItemName	60mm Mortar Shell
+140	szItemDesc	This HE bomb features waterproof "horseshoe" snap-off propellant increments and the M734 multi-option fuse. This fuse can be set by hand for a delayed, impact, near-surface, or proximity burst detonation.
+140	szBRName	60mm Mortar Shell
+140	szBRDesc	A real man's mortar. This HE bomb features waterproof "horseshoe" snap-off propellant increments and the M734 multi-option fuse. This fuse can be set by hand for delayed, impact, near-surface or proximity burst detonations.
+141	szItemName	Mine
+141	szLongItemName	Land Mine
+141	szItemDesc	This anti-personnel mine is a blast mine that becomes activated when stepped on. It includes an anti-disturbance device to inhibit clearance, and a sensor that neutralizes the mine after a specified time.
+141	szBRName	Land Mine
+141	szBRDesc	Designed to stop enemies dead in their tracks, or at least slow them up a while. This anti-personnel mine is a blast mine that blows up when stepped on. It includes a built-in anti-disturbance device to inhibit clearance, and a sensor that neutralizes the minefield after a while.
+142	szItemName	C4
+142	szLongItemName	C4
+142	szItemDesc	Composition C4 is a white plastic explosive that is more powerful than TNT. This plastic-covered block has a threaded-cap-well at each end. Unlike C1, its sister composition, this one's odorless.
+142	szBRName	C4
+142	szBRDesc	This white plastic explosive packs a bigger punch than TNT. Composition C4 comes in a plastic-covered block with a threaded-cap-well at each end. Unlike C1, its sister composition, this one's odorless.
+143	szItemName	Trip Flare
+143	szLongItemName	Trip Flare
+143	szItemDesc	It's an illuminating mine with a tripwire attached to it. Pull pressure or cutting the tripwire will ignite the flare, letting mercenaries know of enemy whereabouts.
+143	szBRName	Trip Flare
+143	szBRDesc	This illuminating mine with an attached tripwire will shine light on the situation every time. Pull pressure or cutting the tripwire will ignite the flare, visually announcing that enemies are about.
+144	szItemName	Trip Klaxon
+144	szLongItemName	Trip Klaxon
+144	szItemDesc	This illuminating mine with an attached tripwire will alert mercs of nearby enemies. Pull pressure or cutting the tripwire will ignite the flare, which is followed by a loud wailing siren.
+144	szBRName	Trip Klaxon
+144	szBRDesc	This illuminating mine with an attached tripwire will brighten up the place with a resounding roar. Pull pressure or cutting the tripwire will ignite the flare, which is followed by a wailing siren, letting nearby mercenaries know that enemies are skulking about the area.
+145	szItemName	Shaped Charge
+145	szLongItemName	Shaped Charge
+145	szItemDesc	Place this small tungsten-backed plastique explosive against any door to blow the lock right off.
+145	szBRName	Shaped Charge
+145	szBRDesc	Don't get left out in the cold just because you forgot your key. This trusty shaped-charge will solve all your problems. Place this small tungsten-backed plastique explosive against any door to blow the lock right off.
+146	szItemName	Break Light
+146	szLongItemName	Chemical Break Light
+146	szItemDesc	One time use chemical break lights are an extremely convenient and portable light source. Simply break 'n' throw to brighten your way.
+146	szBRName	Chemical Break Light
+146	szBRDesc	These one time use chemical break lights will certainly help to lighten up those dreary night missions. Stock up on these handy little babies 'cause you'll never know when you'll need them. Simply break 'n' shake to brighten your way.
+147	szItemName	40mm HE
+147	szLongItemName	40mm HE Grenade
+147	szItemDesc	This fragmentation grenade when fired from the 40mm grenade launcher will ignite its encased TNT after a short delay.
+147	szBRName	40mm HE Grenade
+147	szBRDesc	This standard fragmentation grenade features a time-delayed firing device to ignite its encased TNT. Fired from the Talon grenade launcher, this round can provide great lethal coverage.
+148	szItemName	40mm Tear Gas
+148	szLongItemName	40mm Tear Gas Grenade
+148	szItemDesc	This rubber-like round will disperse tear gas after a short delay. These projectiles are meant to be fired from the 40mm grenade launcher.
+148	szBRName	40mm Tear Gas Grenade
+148	szBRDesc	This projectile's body is made of rubbery plastic to prevent impact injuries and keep it from being picked up and thrown back. The rubber melts quickly from the heat of burning. This time-delayed round for the Talon grenade launcher releases an irritant gas when ignited.
+149	szItemName	40mm Stun
+149	szLongItemName	40mm Stun Grenade
+149	szItemDesc	When fired from the 40mm grenade launcher, these projectiles create a massive vacuum that will leave your enemies gasping for air.
+149	szBRName	40mm Stun Grenade
+149	szBRDesc	These grenade launcher projectile rounds create a massive vacuum, depriving the surrounding impact area of oxygen. Anyone standing within the detonated area will be left gasping, as waves of air rush back into its core.
+150	szItemName	40mm Smoke
+150	szLongItemName	40mm Smoke Grenade
+150	szItemDesc	Now they see you, now they don't. When properly employed, this 40mm smoke grenade will leave your opposition thinking they're dealing with Houdini himself.
+150	szBRName	40mm Smoke Grenade
+150	szBRDesc	When fired from a 40mm grenade launcher, this grenade will quickly release a cloud of smoke that will aid in battlefield entry or withdrawal.
+151	szItemName	Smoke Grenade
+151	szLongItemName	Smoke Grenade
+151	szItemDesc	When it comes to generating cover, this hand-held phosphorus-based smoke grenade is proven to be far more effective than any magazine stuffed with bullets.
+151	szBRName	Smoke Grenade
+151	szBRDesc	This hand grenade will help to fulfill a myriad a roles including: unseen advancement on enemy positions, marking possible landing sites, and wreaking havoc with fire-rangers.
+152	szItemName	Tank Shell
+152	szLongItemName	Tank Shell
+152	szItemDesc	NO DESCRIPTION NECESSARY
+152	szBRName	Tank Shell
+152	szBRDesc	Not for sale through BR.
+153	szItemName	Struct Ignite
+153	szLongItemName	Struct Ignite
+153	szItemDesc	INTERNAL ITEM
+153	szBRName	Struct Ignite
+153	szBRDesc	INTERNAL ITEM
+154	szItemName	Cocktail
+154	szLongItemName	Creature cocktail
+154	szItemDesc	AXED
+154	szBRName	Creature cocktail
+154	szBRDesc	AXED
+155	szItemName	Structure Explosion
+155	szLongItemName	Structure Explosion
+155	szItemDesc	INTERNAL ITEM
+155	szBRName	Structure Explosion
+155	szBRDesc	INTERNAL ITEM
+156	szItemName	Great big explosion
+156	szLongItemName	Great big explosion
+156	szItemDesc	INTERNAL ITEM
+156	szBRName	Great big explosion
+156	szBRDesc	INTERNAL ITEM
+157	szItemName	Big Tear Gas
+157	szLongItemName	Big Tear Gas
+157	szItemDesc	INTERNAL ITEM
+157	szBRName	Big Tear Gas
+157	szBRDesc	INTERNAL ITEM
+158	szItemName	Small Creature Gas
+158	szLongItemName	Small Creature Gas
+158	szItemDesc	INTERNAL ITEM
+158	szBRName	Small Creature Gas
+158	szBRDesc	INTERNAL ITEM
+159	szItemName	Large Creature Gas
+159	szLongItemName	Large Creature Gas
+159	szItemDesc	INTERNAL ITEM
+159	szBRName	Large Creature Gas
+159	szBRDesc	INTERNAL ITEM
+160	szItemName	Nada
+160	szLongItemName	Nothing
+160	szItemDesc	Index 270
+160	szBRName	Nothing
+160	szBRDesc	Nothing
+161	szItemName	Flak Jacket
+161	szLongItemName	Flak Jacket
+161	szItemDesc	The Armorshield ultra-light flak jacket is a highly protective sleeveless vest with a neck protector and pelvic plate. Its Velcro fasteners are concealed on the sides.
+161	szBRName	Flak Jacket
+161	szBRDesc	The Armorshield ultra-light flak jacket was designed to be as light and thin as possible without compromising maximum protection. It's a sleeveless vest with a neck protector, pelvic plate, and no front openings as its Velcro fasteners are concealed on the sides.
+162	szItemName	Flak-18 Jacket
+162	szLongItemName	Treated Flak Jacket
+162	szItemDesc	This Armorshield ultra-light flak jacket was dipped in Compound 18 for anti-ballistic type protection. This sleeveless vest comes equipped with neck and pelvic plate protectors.
+162	szBRName	Treated Flak Jacket
+162	szBRDesc	Better than average protection-the Armorshield ultra-light flak jacket dipped in Compound 18 offer true anti-ballistic type protection. This sleeveless vest comes equipped with neck and pelvic plate protectors.
+163	szItemName	C.Flak Jacket
+163	szLongItemName	Coated Flak Jacket
+163	szItemDesc	The Armorshield ultra-light flak jacket with neck protector and pelvic plate was coated with jelly from the queen Crepitus to improve its protectiveness.
+163	szBRName	Coated Flak Jacket
+163	szBRDesc	Not for sale through BR.
+164	szItemName	Kevlar Vest
+164	szLongItemName	Kevlar Vest
+164	szItemDesc	The ballistic panels on this vest are made from 28 piles of Kevlar. It wraps around your shoulders, neck and sides, and includes a stowable groin protector. The waist and chest straps are fully adjustable.
+164	szBRName	Kevlar Vest
+164	szBRDesc	This vest offers 28 piles of Kevlar for better than average anti-ballistic type protection. It provides full protective coverage as it wraps around the shoulders, neck and sides, and includes a stowable groin protector. The waist and chest straps are fully adjustable.
+165	szItemName	Kevlar-18 Vest
+165	szLongItemName	Treated Kevlar Vest
+165	szItemDesc	This vest's ballistic panels, made from 28 piles of Kevlar, offer even more anti-ballistic protection as they have been treated with Compound 18.
+165	szBRName	Treated Kevlar Vest
+165	szBRDesc	If you thought Kevlar was good, it's even better when it has been treated with Compound 18. This vest's ballistic panels, made from 28 piles of Kevlar, offer even more protection as they have been treated with the liquid anti-ballistic solution.
+166	szItemName	C.Kevlar Vest
+166	szLongItemName	Coated Kevlar Vest
+166	szItemDesc	This vest's ballistic panels, made from 28 piles of Kevlar, offer even better protection since they have been treated with Crepitus royal jelly.
+166	szBRName	Coated Kevlar Vest
+166	szBRDesc	Not for sale through BR.
+167	szItemName	Spectra Vest
+167	szLongItemName	Spectra Vest
+167	szItemDesc	This vest is made of Spectra Shield, an ultra high-performance ballistic sheet that dramatically reduces blunt trauma from multiple hits and angled shots. Its carrier pocket can hold an additional trauma plate.
+167	szBRName	Spectra Vest
+167	szBRDesc	The most advanced technology in body armor. This vest is made of Spectra Shield, an ultra high-performance ballistic sheet that dramatically reduces blunt trauma from multiple hits and angled shots. Its carrier pocket can hold an additional trauma plate.
+168	szItemName	Spec-18 Vest
+168	szLongItemName	Treated Spectra Vest
+168	szItemDesc	This Spectra Shield vest, made from an ultra high-performance ballistic sheet to reduce blunt trauma from multiple hits and angled shots, has been treated with Compound 18 to further improve its impenetrability.
+168	szBRName	Treated Spectra Vest
+168	szBRDesc	Advanced body armor technology combined with chemistry produced this Spectra Shield vest. Made from high-performance ballistic sheets, it dramatically reduces blunt trauma from multiple hits and angled shots. Add on Compound-18 and you're virtually invincible.
+169	szItemName	C.Spec Vest
+169	szLongItemName	Coated Spectra Vest
+169	szItemDesc	Made from an ultra high-performance ballistic sheet that reduces blunt trauma from multiple hits and angled shots, this Spectra Shield vest offers even more protection with its coating of queen Crepitus jelly.
+169	szBRName	Coated Spectra Vest
+169	szBRDesc	Not for sale through BR.
+170	szItemName	Kevlar Pants
+170	szLongItemName	Kevlar Leggings
+170	szItemDesc	The ballistic panels on these leggings are made from 28 piles of protective Kevlar. Fully adjustable waist and ankle straps were designed to maintain a snug fit.
+170	szBRName	Kevlar Leggings
+170	szBRDesc	The ballistic panels on these leggings are made from 28 piles of protective Kevlar. Fully adjustable waist and ankle straps were designed to maintain a snug fit without reducing mobility. These should be standard fare in every mercenary's wardrobe.
+171	szItemName	Kevlar-18 Pants
+171	szLongItemName	Treated Kevlar Leggings
+171	szItemDesc	The ballistic panels on these leggings, made from 28 piles of Kevlar, have been treated with Compound 18 for extra anti-ballistic protection.
+171	szBRName	Treated Kevlar Leggings
+171	szBRDesc	Above standard body armor protection--the ballistic panels on these leggings are made from 28 piles of Kevlar, and have been treated with Compound 18 for extra anti-ballistic protection.
+172	szItemName	C.Kevlar Pants
+172	szLongItemName	Coated Kevlar Leggings
+172	szItemDesc	Made from 28 piles of Kevlar, these leggings have been smeared with jelly from the queen Crepitus for extra protection.
+172	szBRName	Coated Kevlar Leggings
+172	szBRDesc	Not for sale through BR.
+173	szItemName	Spectra Pants
+173	szLongItemName	Spectra Leggings
+173	szItemDesc	These Spectra Shield leggings reduces blunt trauma from multiple hits and angled shots. Fully adjustable waist and ankle straps won't restrain mobility.
+173	szBRName	Spectra Leggings
+173	szBRDesc	These Spectra Shield leggings are the most body armor protection available on the market. They reduce blunt trauma from multiple hits and angled shots. Fully adjustable waist and ankle straps make for a snug fit without reduced mobility.
+174	szItemName	Spec-18 Pants
+174	szLongItemName	Treated Spectra Leggings
+174	szItemDesc	These Spectra Shield, Compound 18 treated, leggings offer even more protection against blunt trauma from multiple hits and angled shots, than standard Spectra leggings.
+174	szBRName	Treated Spectra Leggings
+174	szBRDesc	Take the most advanced body armor protection available and make it better--these Spectra Shield Compound 18 treated leggings offer even more protection against blunt trauma, from multiple hits and angled shots, than standard Spectra leggings.
+175	szItemName	C.Spec Pants
+175	szLongItemName	Coated Spectra Leggings
+175	szItemDesc	These Spectra Shield leggings, made from an ultra high-performance ballistic material for reduced trauma from multiple hits and angled shots, have been coated in queen Crepitus jelly for superior protection.
+175	szBRName	Coated Spectra Leggings
+175	szBRDesc	Not for sale through BR.
+176	szItemName	Steel Helmet
+176	szLongItemName	Steel Helmet
+176	szItemDesc	This steel helmet provides protection from small firearms, shrapnel and other projectiles. It has a padded leather and nylon suspension, with an adjustable chin strap.
+176	szBRName	Steel Helmet
+176	szBRDesc	Comfortable and extremely practical. This steel helmet provides protection from small firearms, shrapnel and other projectiles. It has a padded leather and nylon suspension, with an adjustable chin strap.
+177	szItemName	Kevlar Helmet
+177	szLongItemName	Kevlar Helmet
+177	szItemDesc	The Personal Armor System Ground Troops Helmet is made from Kevlar, with a comfortable suspension system, sweatband and chin strap. It also extends further over the ear and neck than standard helmets.
+177	szBRName	Kevlar Helmet
+177	szBRDesc	For above average protection, the wise merc always wears the Personal Armor System Ground Troops Helmet. It's made from Kevlar, and has a comfortable suspension system, sweatband and chin strap. It also extends further over the ear and neck than average helmets.
+178	szItemName	Kvlr-18 Helmet
+178	szLongItemName	Treated Kevlar Helmet
+178	szItemDesc	Made from Kevlar, this Personal Armor System Ground Troops Helmet has been treated with Compound 18 to further enhance its defensive capabilities.
+178	szBRName	Treated Kevlar Helmet
+178	szBRDesc	Made from Kevlar, for above average protection, This Personal Armor System Ground Troops Helmet has been treated with Compound 18 to further enhance its defensive purposes.
+179	szItemName	C.Kvlr Helmet
+179	szLongItemName	Coated Kevlar Helmet
+179	szItemDesc	This Personal Armor System Ground Troops Kevlar Helmet has been covered with queen creature jelly to further protect your noggin.
+179	szBRName	Coated Kevlar Helmet
+179	szBRDesc	Not for sale through BR.
+180	szItemName	Spectra Helmet
+180	szLongItemName	Spectra Helmet
+180	szItemDesc	This light Spectra composite helmet, known for its anti-ballistic qualities,has an IR-absorbing black finish, cushioning foam, and an adjustable harness system with a leather head band and rubber chin strap.
+180	szBRName	Spectra Helmet
+180	szBRDesc	This helmet is made from a light Spectra composite that is famous for its superior anti-ballistic qualities. It features an IR-absorbing black finish, cushioning foam and an adjustable harness system with a leather headband and rubber chin strap.
+181	szItemName	Spec-18 Helmet
+181	szLongItemName	Treated Spectra Helmet
+181	szItemDesc	Dipped in Compound 18, this light Spectra composite helmet offers the maximum available amount of anti-ballistic protection.
+181	szBRName	Treated Spectra Helmet
+181	szBRDesc	Dipped in Compound 18, this light Spectra composite helmet offers the maximum amount of anti-ballistic protection possible. Rumor has it that this type of helmet has made a world of difference for some mercs who actually make it back from the front line.
+182	szItemName	C.Spec Helmet
+182	szLongItemName	Coated Spectra Helmet
+182	szItemDesc	This light Spectra composite helmet that's covered in queen Crepitus jelly offers even more advanced anti-ballistic protection.
+182	szBRName	Coated Spectra Helmet
+182	szBRDesc	Not for sale through BR.
+183	szItemName	Ceramic Plates
+183	szLongItemName	Ceramic Plates
+183	szItemDesc	These hard ceramic plates can be inserted into the front and back of most vests to provide extra protection by dispersing the impact from most standard ammunition loads.
+183	szBRName	Ceramic Plates
+183	szBRDesc	Any mercenary that wants to come out alive, never leaves home without a few of these plates. Made from a hard ceramic composite, they can be inserted into the breast plate of most vests to improve their impenetrability.
+184	szItemName	Infant Hide
+184	szLongItemName	Infant Creature Hide
+184	szItemDesc	NO DESCRIPTION NECESSARY!
+184	szBRName	Infant Creature Hide
+184	szBRDesc	Not for sale through BR.
+185	szItemName	Kiddy Hide
+185	szLongItemName	Young Adult Creature Hide
+185	szItemDesc	NO DESCRIPTION NECESSARY!
+185	szBRName	Young Adult Creature Hide
+185	szBRDesc	Not for sale through BR.
+186	szItemName	Adult Hide
+186	szLongItemName	Adult Creature Hide
+186	szItemDesc	NO DESCRIPTION NECESSARY!
+186	szBRName	Adult Creature Hide
+186	szBRDesc	Not for sale through BR.
+187	szItemName	Queen Hide
+187	szLongItemName	Queen Creature Hide
+187	szItemDesc	NO DESCRIPTION NECESSARY!
+187	szBRName	Queen Creature Hide
+187	szBRDesc	Not for sale through BR.
+188	szItemName	Leather Jacket
+188	szLongItemName	Leather Jacket
+188	szItemDesc	A bomber-style leather aviation jacket.
+188	szBRName	Leather Jacket
+188	szBRDesc	A bomber-style leather aviation jacket.
+189	szItemName	Kvlr Leather
+189	szLongItemName	Leather & Kevlar Jacket
+189	szItemDesc	This bomber-style leather aviation jacket has been lined with Kevlar to provide a minimal amount of protection.
+189	szBRName	Leather & Kevlar Jacket
+189	szBRDesc	This bomber-style leather aviation jacket has been lined with Kevlar to provide a minimal amount of protection.
+190	szItemName	Kvlr-18 Leather
+190	szLongItemName	Treated Leather & Kevlar Jacket
+190	szItemDesc	This bomber-style leather aviation jacket has been lined with Kevlar and treated with compound 18 for added protection.
+190	szBRName	Treated Leather & Kevlar Jacket
+190	szBRDesc	Not for sale through BR.
+191	szItemName	C.Kvlr Leather
+191	szLongItemName	Coated Leather & Kevlar Jacket
+191	szItemDesc	This bomber-style leather aviation jacket has been lined with Kevlar and coated with queen Crepitus jelly to enhance its protectiveness.
+191	szBRName	Coated Leather & Kevlar Jacket
+191	szBRDesc	Not for sale through BR.
+192	szItemName	YF Hide
+192	szLongItemName	Young Female Hide
+192	szItemDesc	NO DESCRIPTION NECESSARY!
+192	szBRName	Young Female Hide
+192	szBRDesc	Not for sale through BR.
+193	szItemName	OF Hide
+193	szLongItemName	Old Female Hide
+193	szItemDesc	NO DESCRIPTION NECESSARY!
+193	szBRName	Old Female Hide
+193	szBRDesc	Not for sale through BR.
+194	szItemName	T-Shirt
+194	szLongItemName	Arulco T-Shirt
+194	szItemDesc	No tourist could ever resist one of these trendy 'I love Arulco' t-shirts. Made from 100 per cent pre-shrunk cotton, it was a popular buy before the days of Deidranna.
+194	szBRName	Arulco T-Shirt
+194	szBRDesc	Not for sale through BR.
+195	szItemName	T-Shirt
+195	szLongItemName	Deidranna T-Shirt
+195	szItemDesc	Show your allegiance to the queen with style. Ever since she acquired power, sporting one of these 'Deidranna rules' t-shirts at government-sponsored events has become a common practice among Arulcans.
+195	szBRName	Deidranna T-Shirt
+195	szBRDesc	Not for sale through BR.
+196	szItemName	Guardian Vest
+196	szLongItemName	Guardian Vest
+196	szItemDesc	This high quality ballistic vest is manufactured from 36 piles of Kevlar by Guardian Armories, Inc.  It is fully adjustable and has a pocket for a ceramic armour insert.
+196	szBRName	Guardian Vest
+196	szBRDesc	This high quality ballistic vest is manufactured from 36 piles of Kevlar by Guardian Armories, Inc.  Also available in tuxedo style for those especially dangerous formal occasions.
+197	szItemName	T. Guard Vest
+197	szLongItemName	Treated Guardian Vest
+197	szItemDesc	This high quality ballistic vest, brought to you by Guardian Armories, has been improved through treatment with Compound 18.
+197	szBRName	Treated Guardian Vest
+197	szBRDesc	Not for sale through BR.
+198	szItemName	C. Guard Vest
+198	szLongItemName	Coated Guardian Vest
+198	szItemDesc	This high quality Guardian Armories ballistic vest has been coated with jelly from the queen Crepitus and now provides amazing protection!
+198	szBRName	Coated Guardian Vest
+198	szBRDesc	Not for sale through BR.
+199	szItemName	Nada
+199	szLongItemName	Nothing
+199	szItemDesc	Index 270
+199	szBRName	Nothing
+199	szBRDesc	Nothing
+200	szItemName	Nada
+200	szLongItemName	Nothing
+200	szItemDesc	Index 270
+200	szBRName	Nothing
+200	szBRDesc	Nothing
+201	szItemName	1st Aid Kit
+201	szLongItemName	First Aid Kit
+201	szItemDesc	This kit contains: antiseptic, cotton rolls, a thermometer, iodine and merthiolate vials, arm slings, safety pins, scissors, forceps, various bandages and a mini first aid manual.
+201	szBRName	First Aid Kit
+201	szBRDesc	From fractures to abrasions, this all-canvas kit-to-go includes everything you'll need to attend to most minor injuries. It includes: bandages, antiseptic, cotton balls, thermometers, iodine, arm slings, safety pins, scissors, and a mini first aid manual.
+202	szItemName	Med Kit
+202	szLongItemName	Medical Kit
+202	szItemDesc	Aside from standard first aid supplies, this kit includes: a suture set and scissors, prep pads, a scalpel, Kelly forceps, tweezers, pain killers, anesthetic, antibiotics, a pen light, and a surgical manual.
+202	szBRName	Medical Kit
+202	szBRDesc	It's a first aid kit and then some. Aside from standard first aid supplies, this kit includes: a suture set, prep pads, suture scissors, a scalpel, Kelly forceps, tweezers, anesthetic, pain killers, antibiotics, a pen light, and the "Emergency War Surgery" manual.
+203	szItemName	Tool Kit
+203	szLongItemName	Tool Kit
+203	szItemDesc	This kit includes: a wide range of screwdrivers, ratchets, pliers, clamps, clasps, a hammer and a sewing kit.
+203	szBRName	Tool Kit
+203	szBRDesc	This kit offers every tool you'll need to repair most combat items. A wide range of screwdrivers, ratchets, pliers, clamps, and clasps are included, as well as a hammer and sewing kit.
+204	szItemName	Locksmith Kit
+204	szLongItemName	Locksmith Kit
+204	szItemDesc	This top-grain cowhide leather zipped case offers expert lockpicking tools including: picks, shims, tension wrenches, warded master keys, a broken key extractor, and a palm-key press.
+204	szBRName	Locksmith Kit
+204	szBRDesc	The perfect solution for getting behind locked doors and into security safes. This kit offers expert lockpicking tools, including: picks, shims, tension wrenches, warded master keys, a broken key extractor, and a palm-key press, all in a top-grain cowhide leather zipped case.
+205	szItemName	Wood Camo Kit
+205	szLongItemName	Wood Camouflage Kit
+205	szItemDesc	The Military Wood Camo Compact includes several green and brown nuanced facial paints, a mirror, and a manual on the proper use and care of your camo compact.
+205	szBRName	Camouflage Kit - Wood
+205	szBRDesc	The Military Wood Camo Compact includes several green and brown nuanced facial paints, and a mirror. This long-lasting, non-running, facial paint can be easily removed with soap and water. The kit also includes a manual that outlines the proper use and care of your compact.
+206	szItemName	Traps Kit
+206	szLongItemName	Boobytrap Kit
+206	szItemDesc	This kit contains everything required to build traps including: trip-wire, explosives, and triggers.
+206	szBRName	Boobytrap Kit
+206	szBRDesc	Everything you need to build the most lethal trap for unsuspecting passers-by, is contained in this kit. From trip-wire to batteries, you'll be entertained for hours.
+207	szItemName	Pistol Supp.
+207	szLongItemName	Pistol Suppressor
+207	szItemDesc	The light, compact design of this silencer can be fitted easily to most handguns and sub-machine guns.
+207	szBRName	Pistol Suppressor
+207	szBRDesc	This is the ideal silencer for both indoor and outdoor missions that have to be kept quiet. Its light and compact design can be fitted easily to most handguns and sub-machine guns.
+208	szItemName	Scope 10x
+208	szLongItemName	Sniper Scope, 10x
+208	szItemDesc	A large scope, too big to fit on most assault rifles and carbines.  Hmmm, maybe it would fit on a sniper rifle?
+208	szBRName	Sniper Scope, Mag.10x
+208	szBRDesc	Dramatically improve your targeting accuracy with this extremely versatile sniper scope. You'll quickly appreciate this scope's accurate windage adjustment, range-finder precision scale, and coated optics.
+209	szItemName	Bipod
+209	szLongItemName	Bipod
+209	szItemDesc	The universal bipod fits most sniper and assault rifles, as well as light machine guns. Made from a die-cast aluminum, it has a coated matte finish. Its legs fold up when not in use for easy storage.
+209	szBRName	Bipod
+209	szBRDesc	Every sensible mercenary packs one of these universal bipods. It fits most sniper and assault rifles, as well as light machine guns. Made from a die-cast aluminum, it has a coated matte finish. Its legs fold up when not in use, for easy storage.
+210	szItemName	Extended Ear
+210	szLongItemName	Extended Ear
+210	szItemDesc	The Bionic Ear Scout is a high fidelity stereo amplifier headset with dual wind-resistant microphones that amplify small sounds and filter out the very loud. Its fully adjustable head strap ensures a snug fit.
+210	szBRName	Extended Ear
+210	szBRDesc	The Bionic Ear Scout offers advanced warning of approaching intruders. This high fidelity stereo amplifier head set features dual wind-resistant micro-phones that amplify small sounds and filter out the very loud. Its fully adjustable head strap ensures a snug fit even when on the run.
+211	szItemName	NVG I
+211	szLongItemName	Night Vision Goggles, Gen. I
+211	szItemDesc	The first generation of light amplification goggles. Picture is somewhat grainy and light amplification has just begun to be researched.
+211	szBRName	Night Vision Goggles I
+211	szBRDesc	The first generation of nightvision gear, still available for those who cannot afford the luxury stuff.
+212	szItemName	Sun Goggles
+212	szLongItemName	Sun Goggles
+212	szItemDesc	These paramilitary eye protectors have triple-lenses: an anti-fog interior acetate lens, a tinted middle lens for reduced glare, and a scratch and shatter resistant exterior lens.
+212	szBRName	Sun Goggles
+212	szBRDesc	These paramilitary eye goggles feature triple-protection lenses: an interior anti-fog acetate lens, a tinted middle lens for reduced glare, and a scratch and shatter resistant exterior lens. And as an added bonus, they can be worn comfortably over prescription glasses.
+213	szItemName	Gas Mask
+213	szLongItemName	Gas Mask
+213	szItemDesc	Replicated from the Russian M-17A1, this rubber mask has cheek filters, scratch-proof lenses, adjustable head straps, and a drinking attachment.  A vinyl shoulder bag and plastic poncho are also included.
+213	szBRName	Gas Mask
+213	szBRDesc	This Russian rubber mask is a copy of the American M-17A1. It has cheek filters, scratch-proof lenses, adjustable head straps, and a unique drinking attachment. It also comes with a vinyl shoulder bag, and plastic poncho to help protect you from blistering agents.
+214	szItemName	Canteen
+214	szLongItemName	Canteen
+214	szItemDesc	This polyethylene canteen is extremely practical. Whenever you encounter a fresh mountain spring, you can refill it again.
+214	szBRName	Canteen
+214	szBRDesc	Any sensible mercenary would carry such a useful item with him. This water-filled polyetherene canteen is refillable and reusable so be sure to have one nearby.
+215	szItemName	Metal Detector
+215	szLongItemName	Metal Detector
+215	szItemDesc	This is an extremely light and powerful transistorized metal detector with aural signalization. All the user has to do is have it on his person and an alarm sounds when metal is detected.
+215	szBRName	Metal Detector
+215	szBRDesc	This hand-held metal detector is extremely powerful-it'll find more than just coins on the beach. It is a lightweight transistorized metal detector with aural signalization that is used most effectively by explosive detection operatives.
+216	szItemName	Compound 18
+216	szLongItemName	Compound 18
+216	szItemDesc	This quick-hardening liquid when administered to most body armor, claims to further advance the protective properties of standard anti-ballistic materials.
+216	szBRName	Compound 18
+216	szBRDesc	Slop on some of this stuff to feel truly invincible. This quick-hardening liquid claims to enhance the protective qualities of your standard Kevlar or Spectra Shield body armor.
+217	szItemName	Jelly
+217	szLongItemName	Royal Jelly
+217	szItemDesc	This is a blob of royal jelly from the queen Crepitus.
+217	szBRName	Royal Jelly
+217	szBRDesc	Not for sale through BR.
+218	szItemName	Elixir
+218	szLongItemName	Jar of Elixir
+218	szItemDesc	A glass jar containing an elixir made from creature blood and Gabby's secret blend of eleven herbs and spices.
+218	szBRName	Jar of Elixir
+218	szBRDesc	Not for sale through BR.
+219	szItemName	Money
+219	szLongItemName	Money
+219	szItemDesc	Cash, coin, moolah, dough. Whatever you call it, it'll buy you stuff.
+219	szBRName	Money
+219	szBRDesc	Cash, coin, moolah, dough. Whatever you call it, it'll buy you stuff.
+220	szItemName	Jar
+220	szLongItemName	Glass Jar
+220	szItemDesc	An empty glass jar is great for storing preserves, grandma's teeth, or anything else for that matter.
+220	szBRName	Glass Jar
+220	szBRDesc	Not for sale through BR.
+221	szItemName	Full Jar
+221	szLongItemName	Jar of Blood
+221	szItemDesc	A glass jar containing what appears to be creature blood.
+221	szBRName	Jar of Blood
+221	szBRDesc	Not for sale through BR.
+222	szItemName	Energy Boost
+222	szLongItemName	Energy Booster
+222	szItemDesc	This hypodermic syringe is filled with a chemical stimulant that will temporarily boost your energy level. Caution: repeated use has been known to cause cardiac arrest.
+222	szBRName	Energy Booster
+222	szBRDesc	Not for sale through BR.
+223	szItemName	Detonator
+223	szLongItemName	Detonator
+223	szItemDesc	This firing device features a timer that can be set anywhere between five seconds and ten minutes to allow you to move to a position of safety before its attached explosive goes off.
+223	szBRName	Detonator
+223	szBRDesc	Attach this baby to an explosive for real power and control. This time-delayed detonator allows you anywhere from five seconds to ten minutes to move to a location of safety before its attached explosive goes off.
+224	szItemName	Remote Det.
+224	szLongItemName	Remote Detonator
+224	szItemDesc	Place this time-delayed firing device onto any explosive to allow you to blow up a target from a position of safety. The detonator won't ignite until you use a separate remote trigger device.
+224	szBRName	Remote Detonator
+224	szBRDesc	A must have for any serious explosives agent. Place this time-delayed firing device to any explosive to blow up a target when you want, from where you want. The detonator won't ignite until you hit the remote trigger.
+225	szItemName	Videotape
+225	szLongItemName	Videotape
+225	szItemDesc	This VHS tape entitled, 'Pant Suit Loretta 6: The Men Are Away,' is an adult XXX film. Parental and viewer discretion is advised.
+225	szBRName	Videotape
+225	szBRDesc	Not for sale through BR.
+226	szItemName	Deed
+226	szLongItemName	Deed
+226	szItemDesc	This is the deed to Angel's leather shop.
+226	szBRName	Deed
+226	szBRDesc	Not for sale through BR.
+227	szItemName	Letter
+227	szLongItemName	Letter from Enrico
+227	szItemDesc	This is the letter Enrico gave you. Deliver it to Miguel, leader of the rebels.
+227	szBRName	Letter from Enrico
+227	szBRDesc	Not for sale through BR.
+228	szItemName	Diskette
+228	szLongItemName	Computer Diskette
+228	szItemDesc	This diskette is labelled, 'Intercept's Most Wanted.' It contains confidential information on known international terrorists. It has been copied onto the laptop computer for easy reference.
+228	szBRName	Computer Diskette
+228	szBRDesc	Not for sale through BR.
+229	szItemName	Chalice
+229	szLongItemName	Chalice of Chance
+229	szItemDesc	Goblet of goodness, tumbler of treasures, glass of gambles. This drinking cup is a national treasure around Arulco, so don't mock it.
+229	szBRName	Chalice of Chance
+229	szBRDesc	Not for sale through BR.
+230	szItemName	Claws
+230	szLongItemName	Bloodcat Claws
+230	szItemDesc	Taken right out from under them, these razor-sharp bloodcat claws could bring you a pretty penny in the right market.
+230	szBRName	Bloodcat Claws
+230	szBRDesc	Not for sale through BR.
+231	szItemName	Teeth
+231	szLongItemName	Bloodcat Teeth
+231	szItemDesc	It takes a real man to rip these babies off. Bloodcat teeth are a rare and treasured commodity in some parts of the world.
+231	szBRName	Bloodcat Teeth
+231	szBRDesc	Not for sale through BR.
+232	szItemName	Pelt
+232	szLongItemName	Bloodcat Pelt
+232	szItemDesc	Skinning a cat is no small feat. The price on this exotic fur won't be cheap.
+232	szBRName	Bloodcat Pelt
+232	szBRDesc	Not for sale through BR.
+233	szItemName	Switch
+233	szLongItemName	Switch
+233	szItemDesc	NO DESCRIPTION NECESSARY!
+233	szBRName	Switch
+233	szBRDesc	Not for sale through BR.
+234	szItemName	Action Item
+234	szLongItemName	Action Item
+234	szItemDesc	NO DESCRIPTION NECESSARY!
+234	szBRName	Action Item
+234	szBRDesc	Not for sale through BR.
+235	szItemName	Regen Boost
+235	szLongItemName	Regeneration Booster
+235	szItemDesc	This hypodermic syringe is filled with 10cc's of a fast-acting healing drug. The warning label reads: "Do not exceed more than 4 doses per day."
+235	szBRName	Regeneration Booster
+235	szBRDesc	Not for sale through BR.
+236	szItemName	Syringe
+236	szLongItemName	Syringe
+236	szItemDesc	NO DESCRIPTION NECESSARY!
+236	szBRName	Syringe
+236	szBRDesc	Not for sale through BR.
+237	szItemName	Syringe
+237	szLongItemName	Syringe
+237	szItemDesc	NO DESCRIPTION NECESSARY!
+237	szBRName	Syringe
+237	szBRDesc	Not for sale through BR.
+238	szItemName	Syringe
+238	szLongItemName	Syringe
+238	szItemDesc	NO DESCRIPTION NECESSARY!
+238	szBRName	Syringe
+238	szBRDesc	Not for sale through BR.
+239	szItemName	Full Jar
+239	szLongItemName	Jar of Human Blood
+239	szItemDesc	A glass jar containing what appears to be human blood. What kind of sicko stores human blood anyway???
+239	szBRName	Jar of Human Blood
+239	szBRDesc	Not for sale through BR.
+240	szItemName	Ownership
+240	szLongItemName	Ownership
+240	szItemDesc	If you can read this, JA2 programmers messed up! NO DESCRIPTION NECESSARY!
+240	szBRName	Ownership
+240	szBRDesc	Not for sale through BR.
+241	szItemName	Laser Sight
+241	szLongItemName	Laser Sight
+241	szItemDesc	The Universal Daylight Laser projects a highly visible red spot at a rather significant range. In a stainless steel housing, it fits onto the trigger guard of most sub-machine guns and pistols.
+241	szBRName	Laser Sight
+241	szBRDesc	You won't lose sight of your target when using one of these. The Universal Daylight Laser projects a highly visible red spot upt to 100ft during the day and over 1,000ft at night. In a stainless steel housing, it fits onto the trigger guard of most weapons.
+242	szItemName	Remote Trigger
+242	szLongItemName	Remote Bomb Trigger
+242	szItemDesc	Once the remote detonator has been placed onto an explosive, it won't ignite until you use this remote trigger device.
+242	szBRName	Remote Bomb Trigger
+242	szBRDesc	This small radio-control device has four preselect channels and is to be used to trigger Remote Detonators. Battery will last a lifetime.
+243	szItemName	Wire Cutters
+243	szLongItemName	Wire Cutters
+243	szItemDesc	Your average everyday handyman's wire cutters.
+243	szBRName	Wire Cutters
+243	szBRDesc	Your average everyday handyman's wire cutters. Extremely useful and versatile-don't leave home without them!
+244	szItemName	Duckbill
+244	szLongItemName	Duckbill
+244	szItemDesc	This metal object, when attached to the end of a shotgun barrel, causes buckshot fired from the shotgun to spread out along a horizontal line instead of its standard circular pattern.
+244	szBRName	Duckbill
+244	szBRDesc	Attach this metal object to the end of a shotgun barrel for a real deadly effect. It causes buckshot fired from the shotgun to spread out along a horizontal line instead of its standard circular pattern. Say good-bye to  anyone who gets into its path.
+245	szItemName	Alcohol
+245	szLongItemName	Bottle of Alcohol
+245	szItemDesc	Booze, spirits, swamp root, hooch. At 80 proof, drinking this stuff will definitely lead to intoxication.
+245	szBRName	Bottle of Alcohol
+245	szBRDesc	Not for sale through BR.
+246	szItemName	NVG II
+246	szLongItemName	Night Vision Goggles, Gen. II
+246	szItemDesc	Second generation nightvision gear has a better intensifier than earlier models. Picture is still somewhat grainy. This type is mostly available to the public.
+246	szBRName	Night Vision Goggles II
+246	szBRDesc	Whether you are a hunter, outdoorsman, or LEO, with this one no prey can hide from you in darkness.
+247	szItemName	Discarded LAW
+247	szLongItemName	Discarded LAW
+247	szItemDesc	Having already delivered the hammer of justice upon its target, this empty LAW rocket launcher will live out the rest of its Dredd-ful existence as a glorified paper weight.
+247	szBRName	Discarded LAW
+247	szBRDesc	Not for sale through BR.
+248	szItemName	Head
+248	szLongItemName	Head
+248	szItemDesc	One unidentified, slightly decaying, human head.
+248	szBRName	Head
+248	szBRDesc	Not for sale through BR.
+249	szItemName	Head
+249	szLongItemName	Impostor's Head
+249	szItemDesc	The Imposter won't be imposing on anyone anymore. You're the proud owner of his slightly decaying head.
+249	szBRName	Impostor's Head
+249	szBRDesc	Not for sale through BR.
+250	szItemName	Head
+250	szLongItemName	T-Rex's Head
+250	szItemDesc	T-Rex may be gone like the dinosaurs, but be sure to hold on to his head for posterity.
+250	szBRName	T-Rex's Head
+250	szBRDesc	Not for sale through BR.
+251	szItemName	Head
+251	szLongItemName	Slay's Head
+251	szItemDesc	Slay's been slain and all that remains is his decomposing head.
+251	szBRName	Slay's Head
+251	szBRDesc	Not for sale through BR.
+252	szItemName	Head
+252	szLongItemName	Druggist's Head
+252	szItemDesc	This Druggist won't be renewing any prescriptions. His head is on your chopping block now.
+252	szBRName	Druggist's Head
+252	szBRDesc	Not for sale through BR.
+253	szItemName	Head
+253	szLongItemName	Matron's Head
+253	szItemDesc	No one's gonna miss MOM, or her head. It's yours for the taking.
+253	szBRName	Matron's Head
+253	szBRDesc	Not for sale through BR.
+254	szItemName	Head
+254	szLongItemName	Tiffany's Head
+254	szItemDesc	Tiffany Eddie may not have profited from using his head but you will, now that he's dead.
+254	szBRName	Tiffany's Head
+254	szBRDesc	Not for sale through BR.
+255	szItemName	Wine
+255	szLongItemName	Wine
+255	szItemDesc	This bottle of Saw Mill Spring's finest red vino combines fermented grape juice with the flavor of wood pulp for a truly unique taste.
+255	szBRName	Wine
+255	szBRDesc	Not for sale through BR.
+256	szItemName	Beer
+256	szLongItemName	Beer
+256	szItemDesc	At 6.9 per cent alcohol, who the hell cares where this stuff came from? This ice beer will even put a Russian under the table.
+256	szBRName	Beer
+256	szBRDesc	Not for sale through BR.
+257	szItemName	Porn
+257	szLongItemName	Porno Magazine
+257	szItemDesc	Bustler magazine, July issue. Features an interesting pictorial by Demi Moon and various articles no one will ever read.
+257	szBRName	Porno Magazine
+257	szBRDesc	Not for sale through BR.
+258	szItemName	Video Camera
+258	szLongItemName	Video Camera
+258	szItemDesc	This VHS camera will record and play back all your favorite memories, including embarrassing wedding moments or local magistrates in compromising positions.
+258	szBRName	Video Camera
+258	szBRDesc	Not for sale through BR.
+259	szItemName	Robot Remote
+259	szLongItemName	Robot Remote Control
+259	szItemDesc	Send your robot out to do your dirty work with this trusty remote control. Let him do your bidding as you sit pretty from a point of safety.
+259	szBRName	Robot Remote Control
+259	szBRDesc	Not for sale through BR.
+260	szItemName	Claw
+260	szLongItemName	Creature Claw
+260	szItemDesc	A razor-sharp claw from one of those repugnant creatures that is thankfully dead.
+260	szBRName	Creature Claw
+260	szBRDesc	Not for sale through BR.
+261	szItemName	Flesh
+261	szLongItemName	Creature Flesh
+261	szItemDesc	A rotting chunk of putrified creature flesh. At least this one's dead now.
+261	szBRName	Creature Flesh
+261	szBRDesc	Not for sale through BR.
+262	szItemName	Organ
+262	szLongItemName	Unidentifiable Creature Organ
+262	szItemDesc	Dead creature innards, just in time for lunch!
+262	szBRName	Unidentifiable Creature Organ
+262	szBRDesc	Not for sale through BR.
+263	szItemName	Remote
+263	szLongItemName	Remote Control
+263	szItemDesc	This is device to control something from a distance. It only has one button on it, though.
+263	szBRName	Remote Control
+263	szBRDesc	Not for sale through BR.
+264	szItemName	Platinum Watch
+264	szLongItemName	Platinum Watch
+264	szItemDesc	Tell time in style with this designer watch featuring a quartz crystal, swiss movement and 4 microns of beautiful platinum plating.
+264	szBRName	Platinum Watch
+264	szBRDesc	Not for sale through BR.
+265	szItemName	Golf Clubs
+265	szLongItemName	Golf Clubs
+265	szItemDesc	This bag of woods and irons is a vintage set that has seen better days on the green. Although slightly beat up, you could still score under par with them.
+265	szBRName	Golf Clubs
+265	szBRDesc	Not for sale through BR.
+266	szItemName	Walkman
+266	szLongItemName	Walkman
+266	szItemDesc	Listen to your favorite tunes wherever you go with this portable cassette player and mini-headphones. They will make any long trek a little more merry.
+266	szBRName	Walkman
+266	szBRDesc	Not for sale through BR.
+267	szItemName	Portable TV
+267	szLongItemName	Portable TV
+267	szItemDesc	You won't miss your favorite cartoon or lose track of the football scores with this portable television. Don't leave home without it!
+267	szBRName	Portable TV
+267	szBRDesc	Not for sale through BR.
+268	szItemName	CurBal
+268	szLongItemName	Current Balance:
+268	szItemDesc	This is how you access your main 'bank account' where you can get your hands on cash by clicking on the different amounts followed by 'Done'. Having cash in hand is sometimes very useful.
+268	szBRName	Current Balance:
+268	szBRDesc	Not for sale through BR.
+269	szItemName	Cigars
+269	szLongItemName	Cigars
+269	szItemDesc	A solid box of robustos. Suitable to be clenched between your teeth in the heat of battle or for hanging around a cigar lounge with a fine glass of port.
+269	szBRName	Cigars
+269	szBRDesc	Not for sale through BR.
+270	szItemName	Very Small Creature Gas
+270	szLongItemName	Very Small Creature Gas
+270	szItemDesc	INTERNAL ITEM
+270	szBRName	Very Small Creature Gas
+270	szBRDesc	INTERNAL ITEM
+271	szItemName	Key
+271	szLongItemName	Small key
+271	szItemDesc	A small gold-coloured key which might fit a cabinet lock.
+271	szBRName	Small key
+271	szBRDesc	Not for sale through BR.
+272	szItemName	Key
+272	szLongItemName	Prison key
+272	szItemDesc	A prison key made of stainless steel.
+272	szBRName	Prison key
+272	szBRDesc	Not for sale through BR.
+273	szItemName	Key
+273	szLongItemName	Cheap key
+273	szItemDesc	A simple key.  Looks like it would fit a pretty crummy lock.
+273	szBRName	Cheap key
+273	szBRDesc	Not for sale through BR.
+274	szItemName	Key
+274	szLongItemName	Dull key
+274	szItemDesc	A dull-coloured key.
+274	szBRName	Dull key
+274	szBRDesc	Not for sale through BR.
+275	szItemName	Key
+275	szLongItemName	Shiny key
+275	szItemDesc	A shiny key which probably fits a more than ordinary lock.
+275	szBRName	Shiny key
+275	szBRDesc	Not for sale through BR.
+276	szItemName	Key
+276	szLongItemName	Padlock key
+276	szItemDesc	A padlock key.
+276	szBRName	Padlock key
+276	szBRDesc	Not for sale through BR.
+277	szItemName	Key
+277	szLongItemName	Electronic Key
+277	szItemDesc	An electronic key with a magnetic strip in place of metal teeth.
+277	szBRName	Electronic Key
+277	szBRDesc	Not for sale through BR.
+278	szItemName	Key card
+278	szLongItemName	Key card
+278	szItemDesc	An electronic key card.
+278	szBRName	Key card
+278	szBRDesc	Not for sale through BR.
+279	szItemName	Nada
+279	szLongItemName	Nothing
+279	szItemDesc	Index 270
+279	szBRName	Nothing
+279	szBRDesc	Nothing
+280	szItemName	Nada
+280	szLongItemName	Nothing
+280	szItemDesc	Index 270
+280	szBRName	Nothing
+280	szBRDesc	Nothing
+281	szItemName	Nada
+281	szLongItemName	Nothing
+281	szItemDesc	Index 270
+281	szBRName	Nothing
+281	szBRDesc	Nothing
+282	szItemName	Nada
+282	szLongItemName	Nothing
+282	szItemDesc	Index 270
+282	szBRName	Nothing
+282	szBRDesc	Nothing
+283	szItemName	Nada
+283	szLongItemName	Nothing
+283	szItemDesc	Index 270
+283	szBRName	Nothing
+283	szBRDesc	Nothing
+284	szItemName	Nada
+284	szLongItemName	Nothing
+284	szItemDesc	Index 270
+284	szBRName	Nothing
+284	szBRDesc	Nothing
+285	szItemName	Nada
+285	szLongItemName	Nothing
+285	szItemDesc	Index 270
+285	szBRName	Nothing
+285	szBRDesc	Nothing
+286	szItemName	Nada
+286	szLongItemName	Nothing
+286	szItemDesc	Index 270
+286	szBRName	Nothing
+286	szBRDesc	Nothing
+287	szItemName	Nada
+287	szLongItemName	Nothing
+287	szItemDesc	Index 270
+287	szBRName	Nothing
+287	szBRDesc	Nothing
+288	szItemName	Nada
+288	szLongItemName	Nothing
+288	szItemDesc	Index 270
+288	szBRName	Nothing
+288	szBRDesc	Nothing
+289	szItemName	Nada
+289	szLongItemName	Nothing
+289	szItemDesc	Index 270
+289	szBRName	Nothing
+289	szBRDesc	Nothing
+290	szItemName	Nada
+290	szLongItemName	Nothing
+290	szItemDesc	Index 270
+290	szBRName	Nothing
+290	szBRDesc	Nothing
+291	szItemName	Nada
+291	szLongItemName	Nothing
+291	szItemDesc	Index 270
+291	szBRName	Nothing
+291	szBRDesc	Nothing
+292	szItemName	Nada
+292	szLongItemName	Nothing
+292	szItemDesc	Index 270
+292	szBRName	Nothing
+292	szBRDesc	Nothing
+293	szItemName	Nada
+293	szLongItemName	Nothing
+293	szItemDesc	Index 270
+293	szBRName	Nothing
+293	szBRDesc	Nothing
+294	szItemName	Nada
+294	szLongItemName	Nothing
+294	szItemDesc	Index 270
+294	szBRName	Nothing
+294	szBRDesc	Nothing
+295	szItemName	Nada
+295	szLongItemName	Nothing
+295	szItemDesc	Index 270
+295	szBRName	Nothing
+295	szBRDesc	Nothing
+296	szItemName	T-Shirt
+296	szLongItemName	T-Shirt
+296	szItemDesc	Oh Yeah?  Well, same to you buddy!
+296	szBRName	T-Shirt
+296	szBRDesc	Not for sale through BR.
+297	szItemName	Retractable Baton
+297	szLongItemName	Retractable Baton
+297	szItemDesc	Standard issue for security guards in many countries, this retractable baton is greating for whipping out and beating.
+297	szBRName	Retractable Baton
+297	szBRDesc	Standard retractable baton.  Popular with security guards.
+298	szItemName	Nightstick
+298	szLongItemName	Nightstick
+298	szItemDesc	Long, hard and good for a serious beating.
+298	szBRName	Nightstick
+298	szBRDesc	Go Rodney-King on someone's ass with this police nightstick.
+299	szItemName	Utility Knife
+299	szLongItemName	Utility Knife
+299	szItemDesc	Pry open locks and stab your enemies with this all purpose utility knife.
+299	szBRName	Utility Knife
+299	szBRDesc	Pry open locks and stab your enemies with this all purpose utility knife.
+300	szItemName	Light Knife
+300	szLongItemName	Light Knife
+300	szItemDesc	A small, well-balanced knife.
+300	szBRName	Light Knife
+300	szBRDesc	A small, well-balanced blade that does a little less damage that our standard combat knife, but can be swung a bit faster.
+301	szItemName	Exacto Knife
+301	szLongItemName	Exacto Knife
+301	szItemDesc	Exactly what you'd need if you were going to cut through some cardboard.  Pretty much useless in combat though.
+301	szBRName	Exacto Knife
+301	szBRDesc	Not for sale through BR.
+302	szItemName	Camo St. Helm
+302	szLongItemName	Camo Steel Helmet
+302	szItemDesc	This steel helmet provides protection from small firearms, shrapnel and other projectiles. It has been painted with camouflage.
+302	szBRName	Camo Steel Helmet
+302	szBRDesc	Comfortable and extremely practical. This steel helmet provides protection from small firearms, shrapnel and other projectiles. It has a padded leather and nylon suspension, with an adjustable chin strap.  Provides limited camouflage.
+303	szItemName	Platter
+303	szLongItemName	Silver Platter
+303	szItemDesc	This rather tarnished silver platter bears no inscription. It looks as though it may have been a thoughtful gift at one time.
+303	szBRName	Silver Platter
+303	szBRDesc	Not for sale through BR.
+304	szItemName	Duct Tape
+304	szLongItemName	Duct Tape
+304	szItemDesc	This roll of gray, 2-inch wide heavy-duty tape is great for patching holes and keeping things together.
+304	szBRName	Duct Tape
+304	szBRDesc	Not for sale through BR.
+305	szItemName	Rod
+305	szLongItemName	Aluminum Rod
+305	szItemDesc	This aluminum curtain rod is broken at both ends. Wonder what happened to the curtains.
+305	szBRName	Aluminum Rod
+305	szBRDesc	Not for sale through BR.
+306	szItemName	Spring
+306	szLongItemName	Spring
+306	szItemDesc	This small, heavy-duty, metal coil spring is common to many household appliances.
+306	szBRName	Spring
+306	szBRDesc	Not for sale through BR.
+307	szItemName	Rod & Spring
+307	szLongItemName	Rod & Spring
+307	szItemDesc	Install this smart, well-crafted spring and bolt replacement in a firearm to boost its rate of fire!
+307	szBRName	Rod & Spring
+307	szBRDesc	Not for sale through BR.
+308	szItemName	Steel Tube
+308	szLongItemName	Steel Tube
+308	szItemDesc	A basic raw piece of steel, looking for a home.
+308	szBRName	Steel Tube
+308	szBRDesc	Not for sale through BR.
+309	szItemName	Quick Glue
+309	szLongItemName	Quick Glue
+309	szItemDesc	Once this glue gets a grip, it doesn't let go. It will permanently stick to most substances in less than 3 minutes.
+309	szBRName	Quick Glue
+309	szBRDesc	Not for sale through BR.
+310	szItemName	Extender
+310	szLongItemName	Gun Barrel Extender
+310	szItemDesc	Attach this nifty chunk of hardware to any gun barrel and watch your range soar.
+310	szBRName	Gun Barrel Extender
+310	szBRDesc	Not for sale through BR.
+311	szItemName	String
+311	szLongItemName	String
+311	szItemDesc	A 19-foot piece of typical white string.
+311	szBRName	String
+311	szBRDesc	Not for sale through BR.
+312	szItemName	Can
+312	szLongItemName	Soda Can
+312	szItemDesc	This old soda can looks as though it's been kicking around for quite some time.
+312	szBRName	Soda Can
+312	szBRDesc	Not for sale through BR.
+313	szItemName	Can w/ String
+313	szLongItemName	Soda Can with String
+313	szItemDesc	A piece of string attached to a soda can makes a great noise-maker when tied to a car bumper at a wedding party procession.
+313	szBRName	Soda Can with String
+313	szBRDesc	Not for sale through BR.
+314	szItemName	Marbles
+314	szLongItemName	Marbles
+314	szItemDesc	These round, shiny, colorful, and surprisingly heavy balls of glass are usually found in young boys' pockets. They are used mostly for amusement.
+314	szBRName	Marbles
+314	szBRDesc	Not for sale through BR.
+315	szItemName	LameBoy
+315	szLongItemName	LameBoy Display
+315	szItemDesc	A Liquid Crystal Display ripped out of a small, portable, grayscale game machine.
+315	szBRName	LameBoy Display
+315	szBRDesc	Not for sale through BR.
+316	szItemName	Copper Wire
+316	szLongItemName	Copper Wire
+316	szItemDesc	Your everyday copper wire, great for electronics.
+316	szBRName	Copper Wire
+316	szBRDesc	Not for sale through BR.
+317	szItemName	Display Unit
+317	szLongItemName	Display Unit
+317	szItemDesc	This contraption is essentially a LameBoy LCD rigged with copper wiring.
+317	szBRName	Display Unit
+317	szBRDesc	Not for sale through BR.
+318	szItemName	FumblePak
+318	szLongItemName	FumblePak
+318	szItemDesc	This Kid-tendo Fumble Pak device vibrates a video game joystick during gameplay. Warning: it may cause the player to lose his grip.
+318	szBRName	FumblePak
+318	szBRDesc	Not for sale through BR.
+319	szItemName	X-ray Tube
+319	szLongItemName	X-ray Tube
+319	szItemDesc	This is a piece of a hospital x-ray machine.
+319	szBRName	X-ray Tube
+319	szBRDesc	Not for sale through BR.
+320	szItemName	Gum
+320	szLongItemName	Pack of Gum
+320	szItemDesc	A pack of sugurless, spearmint flavored chewing gum. Dentists recommend chewing after every meal and between brushings.
+320	szBRName	Pack of Gum
+320	szBRDesc	Not for sale through BR.
+321	szItemName	X-ray Device
+321	szLongItemName	X-ray Device
+321	szItemDesc	This is a nifty looking, but sticky device made from various parts. It looks like it could light up and vibrate.
+321	szBRName	X-ray Device
+321	szBRDesc	Not for sale through BR.
+322	szItemName	Batteries
+322	szLongItemName	Batteries
+322	szItemDesc	NeverReady double 'A' batteries. This may sound like a description of some woman you know, and just like a woman, these batteries will likely conk out on you, just when you need them the most.
+322	szBRName	Batteries
+322	szBRDesc	Not for sale through BR.
+323	szItemName	Rubber Band
+323	szLongItemName	Rubber Band
+323	szItemDesc	Elasticity at its best. This rather old invention is still great for keeping a few things together.
+323	szBRName	Rubber Band
+323	szBRDesc	Not for sale through BR.
+324	szItemName	X-ray Detector
+324	szLongItemName	X-ray Detector
+324	szItemDesc	This homemade x-ray device looks like it will actually function, flashing a vibrating x-ray pulse and crudely displaying the results on its LCD. Batteries required.
+324	szBRName	X-ray Detector
+324	szBRDesc	Not for sale through BR.
+325	szItemName	Silver
+325	szLongItemName	Silver Nugget
+325	szItemDesc	A nugget of pure silver, probably right out of Arulco's silver mines.
+325	szBRName	Silver Nugget
+325	szBRDesc	Not for sale through BR.
+326	szItemName	Gold
+326	szLongItemName	Gold Nugget
+326	szItemDesc	Just like cash, only heavier. This is a shiny, impressive nugget of pure gold, compliments of Arulco's rather meager mineral mines.
+326	szBRName	Gold Nugget
+326	szBRDesc	Not for sale through BR.
+327	szItemName	Gas
+327	szLongItemName	Tank of Gas
+327	szItemDesc	Use this tank of gas wisely. They are extremely hard to come by, here in Arulco.
+327	szBRName	Tank of Gas
+327	szBRDesc	Not for sale through BR.
+328	szItemName	5.56x45mm Mag 10 AP
+328	szLongItemName	5.56x45mm Mag, 10 AP
+328	szItemDesc	Call it 5.56 or .223, it still puts neat holes and ugly wound channels in the opposition.
+328	szBRName	5.56x45mm Mag 10 AP
+328	szBRDesc	Call it 5.56 or .223, it still puts neat holes and ugly wound channels in the opposition.
+329	szItemName	5.56x45mm Mag 10 HP
+329	szLongItemName	5.56x45mm Mag, 10 HP
+329	szItemDesc	Banned for military use by conventions and agreements.  (We won't tell them if you won't.)
+329	szBRName	5.56x45mm Mag 10 HP
+329	szBRDesc	Banned for military use by conventions and agreements.  (We won't tell them if you won't.)
+330	szItemName	Micro-Uzi
+330	szLongItemName	Micro-Uzi
+330	szItemDesc	The name says it all, it's an Uzi. First there was the Mini-Uzi, now the Micro-Uzi. One can only wonder when the Pocket-Uzi will roll-off the Israeli assembly line.
+330	szBRName	Micro-Uzi
+330	szBRDesc	The name says it all, it's an Uzi. First there was the Mini-Uzi, now the Micro-Uzi. One can only wonder when the Pocket-Uzi will roll-off the Israeli assembly line.
+331	szItemName	L85A2
+331	szLongItemName	Enfield L85A2
+331	szItemDesc	This British weapon was actually made in Nottingham, not Enfield, where computer controlled tools were finally able to eliminate all of its serious defects.
+331	szBRName	Enfield L85A2
+331	szBRDesc	This British weapon was actually made in Nottingham, not Enfield, where computer controlled tools were finally able to eliminate all of its serious defects.
+332	szItemName	TAR 21
+332	szLongItemName	Tavor TAR 21
+332	szItemDesc	This new Israeli high-tech machine gun will bullpup your socks off. Weighing only 5.5 pounds empty, this weapon of death can fire off 900 5.56mm bullets a minute.
+332	szBRName	Tavor TAR 21
+332	szBRDesc	This new Israeli high-tech machine gun will bullpup your socks off. Weighing only 5.5 pounds empty, this weapon of death can fire off 900 5.56mm bullets a minute.
+333	szItemName	VSS
+333	szLongItemName	VSS Vintorez
+333	szItemDesc	This silent sniper rifle from Russia fires heavy 9mm bullets at subsonic speeds and apparently can pierce all types of body armor at over 400 meters.
+333	szBRName	VSS Vintorez
+333	szBRDesc	This silent sniper rifle from Russia fires heavy 9mm bullets at subsonic speeds and apparently can pierce all types of body armor at over 400 meters.
+334	szItemName	PSG1
+334	szLongItemName	HK PSG1
+334	szItemDesc	This German made weapon exemplifies the country's reputation for precision and is a sniper's weapon of choice.
+334	szBRName	HK PSG1
+334	szBRDesc	This German made weapon exemplifies the country's reputation for precision and is a sniper's weapon of choice.
+335	szItemName	M82A2
+335	szLongItemName	Barrett M82A2
+335	szItemDesc	This modified M82A2's bullpup layout places the action and barrel further back in the stock, retaining its barrel length while shortening its overall size.
+335	szBRName	Barrett M82A2
+335	szBRDesc	This modified M82A2's bullpup layout places the action and barrel further back in the stock, retaining its barrel length while shortening its overall size.
+336	szItemName	Hand Mortar
+336	szLongItemName	Hand Mortar
+336	szItemDesc	Just your standard 18th century hand mortar with a stubby brass barrel and JOURSON engraved on the lock. Worth a fortune on the collector's market.
+336	szBRName	Hand Mortar
+336	szBRDesc	Not for sale through BR.
+337	szItemName	Garver Knife
+337	szLongItemName	Sam Garver Combat Knife
+337	szItemDesc	This limited edition, Sam Garver combat knife, is authenticated with a serial number and signed by Sam himself. It's galvanized steel blade and gator-skinned elegance have made it a highly sought-after collectable.
+337	szBRName	Sam Garver Combat Knife
+337	szBRDesc	Not for sale through BR.
+338	szItemName	Cannon Ball
+338	szLongItemName	Cannon Ball
+338	szItemDesc	A hand-crafted cast-iron projectile for a hand mortar.
+338	szBRName	Cannon Ball
+338	szBRDesc	Not for sale through BR.
+339	szItemName	Transmitter
+339	szLongItemName	Laptop Transmitter
+339	szItemDesc	This satellite transmitter enables a laptop computer to connect to the Internet from anywhere in the world. N.B. Works with operating system other than Windows.
+339	szBRName	Laptop Transmitter
+339	szBRDesc	Not for sale through BR.
+340	szItemName	Video
+340	szLongItemName	Attack of the Clydesdales
+340	szItemDesc	A sushi-western classic. All Hell breaks loose in a small mid-western town when a full-team of eight Clydesdales knock over the beer wagon and get into the suds.
+340	szBRName	Attack of the Clydesdales
+340	szBRDesc	Not for sale through BR.
+341	szItemName	Video
+341	szLongItemName	Wild, Wild East
+341	szItemDesc	Not to be confused with the American film Wild, Wild West, which was a dud, this Sushi-western, starring Will Smithero and Tex Colburn, is a hilarious romp through time.
+341	szBRName	Wild, Wild East
+341	szBRDesc	Not for sale through BR.
+342	szItemName	Video
+342	szLongItemName	Have Honda, Will Travel
+342	szItemDesc	Perhaps one of the greatest films ever directed by Francis Honda Copella, this sushi-western replaces the horse as a means of travel with raw sub-compact horsepower.
+342	szBRName	Have Honda, Will Travel
+342	szBRDesc	Not for sale through BR.
+343	szItemName	Canteen
+343	szLongItemName	Che Guevara Canteen
+343	szItemDesc	This rebel essential is made from hand-crafted tin and enclosed in insulated Mayan wool. Filled to capacity with fresh spring water from the French Alps, no guerrilla campaign would be complete without one.
+343	szBRName	Che Guevara Canteen
+343	szBRDesc	Not for sale through BR.
+344	szItemName	Wrist Watch
+344	szLongItemName	MERC Wrist Watch
+344	szItemDesc	This is a timepiece like no other. An official M.E.R.C. wristwatch with Flo, in the skimpiest of bikinis, showing you the exact time with her limbs. It's even water resistant, so she'll never fog up.
+344	szBRName	MERC Wrist Watch
+344	szBRDesc	Not for sale through BR.
+345	szItemName	Umbrella
+345	szLongItemName	MERC Umbrella
+345	szItemDesc	From formal wear to fatigues, this highly versatile umbrella will accompany you anywhere in style. It is also extremely durable; boasting a teflon-treated cloth guaranteed to withstand hail and sleet.
+345	szBRName	MERC Umbrella
+345	szBRDesc	Not for sale through BR.
+346	szItemName	Instructions
+346	szLongItemName	Morris' Launch Instructions
+346	szItemDesc	The note contains origin and destination coordinates as well as precise instructions to launch missiles. It includes a number of towns in Arulco and the launch facility in Tracona.
+346	szBRName	Morris' Launch Instructions
+346	szBRDesc	Not for sale through BR.

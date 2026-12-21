@@ -1,0 +1,21 @@
+# JA2v113XmlTools TXT v1
+# 文件: Map/ShippingDestinations.xml
+# 规则: 标识=uiIndex 条目=DESTINATIONLIST/DESTINATION 字段=name
+# ID	字段	译文
+0	name	Austin
+1	name	Baghdad
+2	name	Drassen
+3	name	Hong Kong
+4	name	Beirut
+5	name	London
+6	name	Los Angeles
+7	name	Meduna
+8	name	Metavira
+9	name	Miami
+10	name	Moscow
+11	name	New York
+12	name	Ottawa
+13	name	Paris
+14	name	Tripoli
+15	name	Tokyo
+16	name	Vancouver

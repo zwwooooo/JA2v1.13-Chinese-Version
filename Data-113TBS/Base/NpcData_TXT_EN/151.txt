@@ -1,0 +1,52 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 151.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 44   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Welcome to my establishment. I am one of de Santos Bartending Brothers. We are famous Arulco-wide for our drinks.
+[2]  | Hello again. Is good to see you.
+[3]  | We import all of our drinks except de rum. It was made locally before de war began.
+[4]  | Poor Manny, he tries very hard.
+[5]  | No. But I do accept cash tips.
+[6]  | Tell you dis. De people, dey know about you. Some like, some no like.
+[7]  | Maybe you need drink more than I think you do, no?
+[8]  | No thank you. It is too dangerous for me out dere.
+[9]  | Oh... is doctor here?
+[10] | Call name if you need anything.
+[11] | Thank you for de tip. You get good service.
+[12] | De best liquor around! Only number-one brand names.
+[13] | Everything looks good, yes...
+[14] | Maybe something cool to take off de heat?
+[15] | Hm. I am sorry. We only accept cash for de drinks.
+[16] | Hmm. Much misery. I have no money to buy anything.
+[17] | Is very interesting. Yes.
+[18] | 
+[19] | I am sorry, but dis is only a cash bar.
+[20] | 
+[21] | 
+[22] | 
+[23] | In Arulco, good service is awarded tip. So you know now...
+[24] | Enjoy. And thank you for de tip.
+[25] | You need another, you let me know. I make it perfect for you.
+[26] | Well, you think about it.
+[27] | Don't forget, your drink is here.
+[28] | 
+[29] | You low life!
+[30] | Oh, is so much better.
+[31] | Is not safe to do business now. Can no enjoy drink! Stop fighting first!
+[32] | Is time for you to go now. We stay open late for you, then everybody want it, and I never sleep.
+[33] | De Santos are also known for our amazing similarities. Dere are five of us, we are identical quintuplets. It is funny. We sound same, speak same things, and we are all bartenders in Arulco.
+[34] | Well, everyone except Manny. Poor Manny. He was born a day after de rest of us. He has spent his entire life trying to catch up. We hope one day he will be one of de Santos bartending brothers too.
+[35] | For now, he is a barboy. He sweeps floors, clean toilets and fills condom machines. We teach him drink-making when family gets together. He is getting much better.
+[36] | I believe you know of us. My brother has spoken of you, de soldiers who are going to save Arulco. I tell you, we wish you de best of luck cleaning out de mess dis country is in.
+[37] | My brothers tell me about you. We no meet yet. But, meet one, you meet them all, no? Heh. This what people say... Women, dey confuse us all de time. And me, I confuse de woman, let me tell you dis.
+[38] | But you cannot tell my brothers. He, he, I have passed nights with each of their wives, except for Manny's. Poor Manny. My carpet is more beautiful den his wife. It has been good for their marriage.
+[39] | Their wives do not look at dem de same after spendin' time with me. It is not dat I brag of de gift God has given me, but only to show you how close de Santos bartending brothers truly are.
+[40] | I bet you think you have seen me before. I have heard very much about you from my brothers and de others. You are de one who will give birth to a new Arulco, an Arulco free and equal for everyone. De people are in awe of you.
+[41] | It is a great time in de history of de Santos brothers. We are all bartenders now, even Manny, who many said would never be able to open a beer, has joined us. Our dead father sheds his tears in pride.
+[42] | Yes, you are not the first to notice dat we look very similar. I do not understand, since de differences are obvious to me.
+[43] | Yes. Many have mentioned dat I am de most handsome of de brothers.
+[44] | Perhaps, you have had too much to drink already.

@@ -1,15 +1,23 @@
-You're turn will come!
-You will suffer worse than me. This is a promise.
-Look what you have done. I am innocent civilian!
-You are heartless!
-You will be next to suffer.
-Pain! The pain!
-You sick soldier! I am unarmed.
-You are worse than Satan.
-Harming the defenseless. You must be proud.
-Killing civilians... is... against international... law.
-What kind of a soldier are you?
-Ugh...They will hold a trial for you.
-You are a cold-hearted killer... I was not a threat.
-What did I do to you? Have you no mercy?
-Why? Why... Why?
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV42.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | You're turn will come!
+[2]  | You will suffer worse than me. This is a promise.
+[3]  | Look what you have done. I am innocent civilian!
+[4]  | You are heartless!
+[5]  | You will be next to suffer.
+[6]  | Pain! The pain!
+[7]  | You sick soldier! I am unarmed.
+[8]  | You are worse than Satan.
+[9]  | Harming the defenseless. You must be proud.
+[10] | Killing civilians... is... against international... law.
+[11] | What kind of a soldier are you?
+[12] | Ugh...They will hold a trial for you.
+[13] | You are a cold-hearted killer... I was not a threat.
+[14] | What did I do to you? Have you no mercy?
+[15] | Why? Why... Why?

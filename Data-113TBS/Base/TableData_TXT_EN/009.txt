@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 009.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Enemy ho!
+[2]   | Enemies in sight. This means war.
+[3]   | Game over, man, game over!
+[4]   | Big worm...
+[5]   | Holy Lucky Strike. That looks like the worm at bottom of tequila bottle... I would not like to see bottle.
+[6]   | What a mess. That worm has bad side.
+[7]   | I do not like sound of...whatever that sound was.
+[8]   | Ugh, the smell of worms...like broken wind.
+[9]   | There is trouble in air here. I wish I had brought vodka.
+[10]  | I have a sense that we're about to meet the worms...with none of usual pleasure.
+[11]  | This is like bad drunk I once had!
+[12]  | Something useful?
+[13]  | Object.
+[14]  | This gun needs ammunition.
+[15]  | I have been seriously injured... perhaps some whiskey would help and some vodka to clean the wounds?
+[16]  | Uncle Ivan... Aunt Natalia asked me to look out for your safety. What will I tell her now? I will have to make you proud of me. I drink to your memory, Ivan Dolvich, and I carry on your name.
+[17]  | Grunty... I have much admiration for you. A good soldier, a kind man... you should have been Russian, yes? I drink in your memory, Helmut Grunty!
+[18]  | 
+[19]  | Maybe I black out for a moment. What was I doing?
+[20]  | This weapon is jammed!
+[21]  | I must take charge of situation!
+[22]  | If this is best enemy can do, we have no problem.
+[23]  | I need foxhole.
+[24]  | I give no guarantee from this location.
+[25]  | Blood is spilling at my feet. This must stop.
+[26]  | Much fatigue. I must close eyes.
+[27]  | Unless I stop and catch breath, I shall become faint.
+[28]  | The enemy is cold.
+[29]  | I kill worm...
+[30]  | 
+[31]  | 
+[32]  | 
+[33]  | My uncle will be proud of me. He was not fond of this man.
+[34]  | Barbaric. As Tolstoy wrote, "War... what is it good for?"
+[35]  | 
+[36]  | This task is complete.
+[37]  | I must, in good conscience, refuse.
+[38]  | Haha! The drinks are on me!
+[39]  | Hahaha! Success! It is vodka time!
+[40]  | What a dishonorable, undeserving son-of-a-Cossack.
+[41]  | I have made bad choice. This is not job for me.
+[42]  | These soldiers are soft and not used to self-sacrifice.
+[43]  | Incoming enemies in flying machines!
+[44]  | These are not the weapons and armor of men. They are children's toys.
+[45]  | 
+[46]  | 
+[47]  | I'm from family of good learners.
+[48]  | This strategy does not appear to be reasonable one.
+[49]  | Given this amateurish plan, I am not shocked by results.
+[50]  | 
+[51]  | 
+[52]  | My uncle makes me proud to be a Dolvich!
+[53]  | Grunty is good enough to be a Dolvich, I think.
+[54]  | 
+[55]  | I will decide when the time comes. I have concerns about you.
+[56]  | That Mike is here. I dislike battling compatriots, but Mike is an enemy of the Dolvich's.
+[57]  | I feel like time when I get bad vodka in eyes. It is like fire on my face.
+[58]  | This task, you ask I do... I cannot complete.
+[59]  | This is someone I could share drink with.
+[60]  | We are in territory occupied by our enemies. I salivate in anticipation.
+[61]  | It is like our work is unfinished. Our enemies take cover under carpet.
+[62]  | 
+[63]  | Thank you! Thank you, very much!
+[64]  | It is that disrespectful boy...I believe.
+[65]  | Thank you. No Dolvich has disappointed. We will toast to days to come... ah, when we locate vodka.
+[66]  | All enemies are defeated and disgraced.
+[67]  | There are items missing in box.
+[68]  | Let us have drink to celebrate passing of this woman! This is great day for people, especially children!
+[69]  | Cujo!
+[70]  | Dolvich always succeeds. Let us drink! Vodka up, down and to the sides! To you, to friendship and to all our together times. A toast!
+[71]  | Our enemies retreat to safety. We are rulers of land.
+[72]  | I am not efficient. I sleep and rise soon.
+[73]  | I am awake and return to duty.
+[74]  | Yes. I join in this thought.
+[75]  | Right here, yes, I see clear now...it say "Crap" on label. It is ready for garbage!
+[76]  | Aha! This is trap of amateur!
+[77]  | Whoa... I do not like what I see on ground. And I no talk about dog droppings.
+[78]  | I... drink.... too much!
+[79]  | Yes, I occupy the destination of your choosing.
+[80]  | 
+[81]  | With my commanders, I have high expectations which, I am afraid, you do not meet. I am sorry to have to refuse.
+[82]  | Too many of those under your command return only in bits and pieces. I do not go to my death so readily. I must dismiss your request.
+[83]  | I am taking tour of American vineyards. I am sorry.
+[84]  | I apologize for my inavailability. I am opening small microbrewery in my home town. Tell me further in advance of your need next time, and I will try to accommodate you.
+[85]  | Welcome to the machine of Igor Dolvich. You leave me name and telephone number, and I will call you back to discuss it. Wait for noise of tone.
+[86]  | I am sorry we could not work together for longer time. Perhaps we will work together in future or at least share a drink, no?
+[87]  | 
+[88]  | 
+[89]  | 
+[90]  | I must alert you to the approaching conclusion of my contract. Should we discuss new contract at this point?
+[91]  | It pleases me greatly to update this contract.
+[92]  | I heartily endorse this contract.
+[93]  | I am always honored to serve wherever my illustrious uncle chooses to serve. I accept!
+[94]  | I defer to judgment of my friend Grunty who has been mercenary longer than me. He has accepted you, so I accept you.
+[95]  | 
+[96]  | I have been disappointed with the results of our partnership. I say no. Maybe we can discuss it again over beverages some day. Though I doubt this is possible.
+[97]  | I believe I said...
+[98]  | You barely have enough money to buy good bottle of Scotch, nevermind pay for my services.
+[99]  | I depart under protest as I believe you have not permitted me to display my talents to their best advantage.
+[100] | Too many of those under your command return only in bits and pieces. I do not go to my death so readily. I must dismiss your request.
+[101] | 
+[102] | 
+[103] | 
+[104] | I am always honored to serve wherever my illustrious uncle chooses to serve. I accept!
+[105] | I defer to judgment of my friend Grunty who has been mercenary longer than me. He has accepted you, so I accept you.
+[106] | 
+[107] | I believe I said...
+[108] | You barely have enough money to buy good bottle of Scotch, let alone pay for my services.
+[109] | This is Igor Dolvich.
+[110] | I am sure you know of my uncle, the great Ivan Dolvich. Well, I am his nephew, then.
+[111] | I know you are there.
+[112] | What kind of contract do you require?
+[113] | I am hanging up now. You can call me when you have decided.
+[114] | 
+[115] | 
+[116] | My time here is almost completed. They prepare celebration at home for my arrival.
+[117] | My uncle would be proud! I will soon be asking same price as the great Ivan.

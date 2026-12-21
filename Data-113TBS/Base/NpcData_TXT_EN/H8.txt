@@ -1,0 +1,11 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: H8.edt
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 3   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1] | There is talk of a hidden city. I do not know its name or even if it has one. It is said that weapons, very powerful weapons, are made there.
+[2] | It makes me sad to see our country like this. To think once tourists came from all over to visit the ruins in Chitzena. It seems like a long time ago.
+[3] | Are we safe from the missile site just south of here? They have many powerful weapons!

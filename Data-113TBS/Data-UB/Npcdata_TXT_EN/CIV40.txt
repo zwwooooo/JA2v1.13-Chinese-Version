@@ -1,15 +1,23 @@
-I will teach you!
-Intruder!
-I will defend Tracona to my last breath!
-You die now!
-Invaders must die.
-Take that!
-Yankee go home in a box!
-I will make you pay!
-You will go no further!
-I kill you now!
-I defend my country!
-You must die!
-Your road ends here!
-I am happy for the chance to kill you!
-It is your turn now!
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV40.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | I will teach you!
+[2]  | Intruder!
+[3]  | I will defend Tracona to my last breath!
+[4]  | You die now!
+[5]  | Invaders must die.
+[6]  | Take that!
+[7]  | Yankee go home in a box!
+[8]  | I will make you pay!
+[9]  | You will go no further!
+[10] | I kill you now!
+[11] | I defend my country!
+[12] | You must die!
+[13] | Your road ends here!
+[14] | I am happy for the chance to kill you!
+[15] | It is your turn now!

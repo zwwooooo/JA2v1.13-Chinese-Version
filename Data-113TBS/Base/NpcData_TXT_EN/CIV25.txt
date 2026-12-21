@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV25.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | I have no money to drink.
+[2]  | Frank won't give me anymore credit.
+[3]  | They took all my money.
+[4]  | I gotta get it bad.
+[5]  | Got some coin for a thirsty man?
+[6]  | Somebody stole my wallet.
+[7]  | I need financial assistance. Madame Layla's girls took my money.
+[8]  | I have no money because of this town.
+[9]  | I am poor. Kingpin is rich, but I am poor.
+[10] | If only I could fight, I could maybe earn some money.
+[11] | Beware of your money in this town - it will end up in Kingpin's pocket before you realize it.
+[12] | Kingpin will break my legs if I don't pay my debt soon.
+[13] | Bandits took all my money.
+[14] | I lost my money in the extreme fighting competition.
+[15] | Beware! This town will rid you of all your earnings.

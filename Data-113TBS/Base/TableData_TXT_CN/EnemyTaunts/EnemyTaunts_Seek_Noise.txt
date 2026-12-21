@@ -1,0 +1,24 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts_Seek_Noise.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText,szTextCensored
+# ID	字段	译文
+0	szText	我听到了！
+1	szText	谁在那儿？
+2	szText	那是什么？
+3	szText	嘿！这是...
+4	szText	出来吧！
+5	szText	警告你...我的警觉能力十分的敏锐！
+6	szText	那是什么鬼东西？
+7	szText	我不是聋子，你知道吗？
+8	szText	嘿！
+9	szText	出来吧，胆小鬼！
+10	szText	嘿！谁在那儿吵吵？
+11	szText	快出来吧，不管你在哪儿！
+12	szText	嘿！我听见了什么可疑的声音！
+13	szText	有人在那儿吗？
+14	szText	应该过去看看。
+15	szText	谁在耍小聪明吗？
+16	szText	奇怪的声音...
+17	szText	只是一阵风...等等，根本就没有风！
+18	szText	出来吧！我们是好人...我们不会打仗。
+19	szText	我有一种不妙的感觉。

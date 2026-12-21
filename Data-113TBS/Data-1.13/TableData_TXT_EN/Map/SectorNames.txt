@@ -1,1024 +1,1028 @@
-A1:SECTOR_NAMES/SECTOR[0]/szUnexploredName:Tropical
-A1:SECTOR_NAMES/SECTOR[0]/szDetailedUnexploredName:Tropical
-A1:SECTOR_NAMES/SECTOR[0]/szExploredName:Tropical
-A1:SECTOR_NAMES/SECTOR[0]/szDetailedExploredName:Tropical
-A2:SECTOR_NAMES/SECTOR[1]/szUnexploredName:Chitzena
-A2:SECTOR_NAMES/SECTOR[1]/szDetailedUnexploredName:Chitzena
-A2:SECTOR_NAMES/SECTOR[1]/szExploredName:Chitzena
-A2:SECTOR_NAMES/SECTOR[1]/szDetailedExploredName:Chitzena
-A3:SECTOR_NAMES/SECTOR[2]/szUnexploredName:Plains
-A3:SECTOR_NAMES/SECTOR[2]/szDetailedUnexploredName:Plains
-A3:SECTOR_NAMES/SECTOR[2]/szExploredName:Plains
-A3:SECTOR_NAMES/SECTOR[2]/szDetailedExploredName:Plains
-A4:SECTOR_NAMES/SECTOR[3]/szUnexploredName:Unknown
-A4:SECTOR_NAMES/SECTOR[3]/szDetailedUnexploredName:Unknown
-A4:SECTOR_NAMES/SECTOR[3]/szExploredName:Unknown
-A4:SECTOR_NAMES/SECTOR[3]/szDetailedExploredName:Unknown
-A5:SECTOR_NAMES/SECTOR[4]/szUnexploredName:Unknown
-A5:SECTOR_NAMES/SECTOR[4]/szDetailedUnexploredName:Unknown
-A5:SECTOR_NAMES/SECTOR[4]/szExploredName:Unknown
-A5:SECTOR_NAMES/SECTOR[4]/szDetailedExploredName:Unknown
-A6:SECTOR_NAMES/SECTOR[5]/szUnexploredName:Hills
-A6:SECTOR_NAMES/SECTOR[5]/szDetailedUnexploredName:Hills
-A6:SECTOR_NAMES/SECTOR[5]/szExploredName:Hills
-A6:SECTOR_NAMES/SECTOR[5]/szDetailedExploredName:Hills
-A7:SECTOR_NAMES/SECTOR[6]/szUnexploredName:Hills
-A7:SECTOR_NAMES/SECTOR[6]/szDetailedUnexploredName:Hills
-A7:SECTOR_NAMES/SECTOR[6]/szExploredName:Hills
-A7:SECTOR_NAMES/SECTOR[6]/szDetailedExploredName:Hills
-A8:SECTOR_NAMES/SECTOR[7]/szUnexploredName:Hills
-A8:SECTOR_NAMES/SECTOR[7]/szDetailedUnexploredName:Hills
-A8:SECTOR_NAMES/SECTOR[7]/szExploredName:Hills
-A8:SECTOR_NAMES/SECTOR[7]/szDetailedExploredName:Hills
-A9:SECTOR_NAMES/SECTOR[8]/szUnexploredName:Omerta
-A9:SECTOR_NAMES/SECTOR[8]/szDetailedUnexploredName:Omerta
-A9:SECTOR_NAMES/SECTOR[8]/szExploredName:Omerta
-A9:SECTOR_NAMES/SECTOR[8]/szDetailedExploredName:Omerta
-A10:SECTOR_NAMES/SECTOR[9]/szUnexploredName:Omerta
-A10:SECTOR_NAMES/SECTOR[9]/szDetailedUnexploredName:Omerta
-A10:SECTOR_NAMES/SECTOR[9]/szExploredName:Omerta
-A10:SECTOR_NAMES/SECTOR[9]/szDetailedExploredName:Omerta
-A11:SECTOR_NAMES/SECTOR[10]/szUnexploredName:Farmland
-A11:SECTOR_NAMES/SECTOR[10]/szDetailedUnexploredName:Farmland
-A11:SECTOR_NAMES/SECTOR[10]/szExploredName:Farmland
-A11:SECTOR_NAMES/SECTOR[10]/szDetailedExploredName:Farmland
-A12:SECTOR_NAMES/SECTOR[11]/szUnexploredName:Forest
-A12:SECTOR_NAMES/SECTOR[11]/szDetailedUnexploredName:Forest
-A12:SECTOR_NAMES/SECTOR[11]/szExploredName:Forest
-A12:SECTOR_NAMES/SECTOR[11]/szDetailedExploredName:Forest
-A13:SECTOR_NAMES/SECTOR[12]/szUnexploredName:Woods
-A13:SECTOR_NAMES/SECTOR[12]/szDetailedUnexploredName:Woods
-A13:SECTOR_NAMES/SECTOR[12]/szExploredName:Woods
-A13:SECTOR_NAMES/SECTOR[12]/szDetailedExploredName:Woods
-A14:SECTOR_NAMES/SECTOR[13]/szUnexploredName:Plains
-A14:SECTOR_NAMES/SECTOR[13]/szDetailedUnexploredName:Plains
-A14:SECTOR_NAMES/SECTOR[13]/szExploredName:Plains
-A14:SECTOR_NAMES/SECTOR[13]/szDetailedExploredName:Plains
-A15:SECTOR_NAMES/SECTOR[14]/szUnexploredName:Forest
-A15:SECTOR_NAMES/SECTOR[14]/szDetailedUnexploredName:Forest
-A15:SECTOR_NAMES/SECTOR[14]/szExploredName:Forest
-A15:SECTOR_NAMES/SECTOR[14]/szDetailedExploredName:Forest
-A16:SECTOR_NAMES/SECTOR[15]/szUnexploredName:Unknown
-A16:SECTOR_NAMES/SECTOR[15]/szDetailedUnexploredName:Unknown
-A16:SECTOR_NAMES/SECTOR[15]/szExploredName:Unknown
-A16:SECTOR_NAMES/SECTOR[15]/szDetailedExploredName:Unknown
-B1:SECTOR_NAMES/SECTOR[16]/szUnexploredName:Tropical
-B1:SECTOR_NAMES/SECTOR[16]/szDetailedUnexploredName:Tropical
-B1:SECTOR_NAMES/SECTOR[16]/szExploredName:Tropical
-B1:SECTOR_NAMES/SECTOR[16]/szDetailedExploredName:Tropical
-B2:SECTOR_NAMES/SECTOR[17]/szUnexploredName:Chitzena Mine
-B2:SECTOR_NAMES/SECTOR[17]/szDetailedUnexploredName:Chitzena Mine
-B2:SECTOR_NAMES/SECTOR[17]/szExploredName:Chitzena Mine
-B2:SECTOR_NAMES/SECTOR[17]/szDetailedExploredName:Chitzena Mine
-B3:SECTOR_NAMES/SECTOR[18]/szUnexploredName:Woods
-B3:SECTOR_NAMES/SECTOR[18]/szDetailedUnexploredName:Woods
-B3:SECTOR_NAMES/SECTOR[18]/szExploredName:Woods
-B3:SECTOR_NAMES/SECTOR[18]/szDetailedExploredName:Woods
-B4:SECTOR_NAMES/SECTOR[19]/szUnexploredName:Woods
-B4:SECTOR_NAMES/SECTOR[19]/szDetailedUnexploredName:Woods
-B4:SECTOR_NAMES/SECTOR[19]/szExploredName:Woods
-B4:SECTOR_NAMES/SECTOR[19]/szDetailedExploredName:Woods
-B5:SECTOR_NAMES/SECTOR[20]/szUnexploredName:Farmland
-B5:SECTOR_NAMES/SECTOR[20]/szDetailedUnexploredName:Farmland
-B5:SECTOR_NAMES/SECTOR[20]/szExploredName:Farmland
-B5:SECTOR_NAMES/SECTOR[20]/szDetailedExploredName:Farmland
-B6:SECTOR_NAMES/SECTOR[21]/szUnexploredName:Farmland
-B6:SECTOR_NAMES/SECTOR[21]/szDetailedUnexploredName:Farmland
-B6:SECTOR_NAMES/SECTOR[21]/szExploredName:Farmland
-B6:SECTOR_NAMES/SECTOR[21]/szDetailedExploredName:Farmland
-B7:SECTOR_NAMES/SECTOR[22]/szUnexploredName:Plains
-B7:SECTOR_NAMES/SECTOR[22]/szDetailedUnexploredName:Plains
-B7:SECTOR_NAMES/SECTOR[22]/szExploredName:Plains
-B7:SECTOR_NAMES/SECTOR[22]/szDetailedExploredName:Plains
-B8:SECTOR_NAMES/SECTOR[23]/szUnexploredName:Farmland
-B8:SECTOR_NAMES/SECTOR[23]/szDetailedUnexploredName:Farmland
-B8:SECTOR_NAMES/SECTOR[23]/szExploredName:Farmland
-B8:SECTOR_NAMES/SECTOR[23]/szDetailedExploredName:Farmland
-B9:SECTOR_NAMES/SECTOR[24]/szUnexploredName:Plains, road
-B9:SECTOR_NAMES/SECTOR[24]/szDetailedUnexploredName:Plains, road
-B9:SECTOR_NAMES/SECTOR[24]/szExploredName:Plains, road
-B9:SECTOR_NAMES/SECTOR[24]/szDetailedExploredName:Plains, road
-B10:SECTOR_NAMES/SECTOR[25]/szUnexploredName:Woods
-B10:SECTOR_NAMES/SECTOR[25]/szDetailedUnexploredName:Woods
-B10:SECTOR_NAMES/SECTOR[25]/szExploredName:Woods
-B10:SECTOR_NAMES/SECTOR[25]/szDetailedExploredName:Woods
-B11:SECTOR_NAMES/SECTOR[26]/szUnexploredName:Woods
-B11:SECTOR_NAMES/SECTOR[26]/szDetailedUnexploredName:Woods
-B11:SECTOR_NAMES/SECTOR[26]/szExploredName:Woods
-B11:SECTOR_NAMES/SECTOR[26]/szDetailedExploredName:Woods
-B12:SECTOR_NAMES/SECTOR[27]/szUnexploredName:Farm, road
-B12:SECTOR_NAMES/SECTOR[27]/szDetailedUnexploredName:Farm, road
-B12:SECTOR_NAMES/SECTOR[27]/szExploredName:Farm, road
-B12:SECTOR_NAMES/SECTOR[27]/szDetailedExploredName:Farm, road
-B13:SECTOR_NAMES/SECTOR[28]/szUnexploredName:Drassen Airport
-B13:SECTOR_NAMES/SECTOR[28]/szDetailedUnexploredName:Drassen Airport
-B13:SECTOR_NAMES/SECTOR[28]/szExploredName:Drassen Airport
-B13:SECTOR_NAMES/SECTOR[28]/szDetailedExploredName:Drassen Airport
-B14:SECTOR_NAMES/SECTOR[29]/szUnexploredName:Water
-B14:SECTOR_NAMES/SECTOR[29]/szDetailedUnexploredName:Water
-B14:SECTOR_NAMES/SECTOR[29]/szExploredName:Water
-B14:SECTOR_NAMES/SECTOR[29]/szDetailedExploredName:Water
-B15:SECTOR_NAMES/SECTOR[30]/szUnexploredName:Swamp
-B15:SECTOR_NAMES/SECTOR[30]/szDetailedUnexploredName:Swamp
-B15:SECTOR_NAMES/SECTOR[30]/szExploredName:Swamp
-B15:SECTOR_NAMES/SECTOR[30]/szDetailedExploredName:Swamp
-B16:SECTOR_NAMES/SECTOR[31]/szUnexploredName:Forest
-B16:SECTOR_NAMES/SECTOR[31]/szDetailedUnexploredName:Forest
-B16:SECTOR_NAMES/SECTOR[31]/szExploredName:Forest
-B16:SECTOR_NAMES/SECTOR[31]/szDetailedExploredName:Forest
-C1:SECTOR_NAMES/SECTOR[32]/szUnexploredName:Tropical
-C1:SECTOR_NAMES/SECTOR[32]/szDetailedUnexploredName:Tropical
-C1:SECTOR_NAMES/SECTOR[32]/szExploredName:Tropical
-C1:SECTOR_NAMES/SECTOR[32]/szDetailedExploredName:Tropical
-C2:SECTOR_NAMES/SECTOR[33]/szUnexploredName:Tropical, road
-C2:SECTOR_NAMES/SECTOR[33]/szDetailedUnexploredName:Tropical, road
-C2:SECTOR_NAMES/SECTOR[33]/szExploredName:Tropical, road
-C2:SECTOR_NAMES/SECTOR[33]/szDetailedExploredName:Tropical, road
-C3:SECTOR_NAMES/SECTOR[34]/szUnexploredName:Tropical, road
-C3:SECTOR_NAMES/SECTOR[34]/szDetailedUnexploredName:Tropical, road
-C3:SECTOR_NAMES/SECTOR[34]/szExploredName:Tropical, road
-C3:SECTOR_NAMES/SECTOR[34]/szDetailedExploredName:Tropical, road
-C4:SECTOR_NAMES/SECTOR[35]/szUnexploredName:Woods
-C4:SECTOR_NAMES/SECTOR[35]/szDetailedUnexploredName:Woods
-C4:SECTOR_NAMES/SECTOR[35]/szExploredName:Woods
-C4:SECTOR_NAMES/SECTOR[35]/szDetailedExploredName:Woods
-C5:SECTOR_NAMES/SECTOR[36]/szUnexploredName:San Mona
-C5:SECTOR_NAMES/SECTOR[36]/szDetailedUnexploredName:San Mona
-C5:SECTOR_NAMES/SECTOR[36]/szExploredName:San Mona
-C5:SECTOR_NAMES/SECTOR[36]/szDetailedExploredName:San Mona
-C6:SECTOR_NAMES/SECTOR[37]/szUnexploredName:San Mona
-C6:SECTOR_NAMES/SECTOR[37]/szDetailedUnexploredName:San Mona
-C6:SECTOR_NAMES/SECTOR[37]/szExploredName:San Mona
-C6:SECTOR_NAMES/SECTOR[37]/szDetailedExploredName:San Mona
-C7:SECTOR_NAMES/SECTOR[38]/szUnexploredName:Plains, road
-C7:SECTOR_NAMES/SECTOR[38]/szDetailedUnexploredName:Plains, road
-C7:SECTOR_NAMES/SECTOR[38]/szExploredName:Plains, road
-C7:SECTOR_NAMES/SECTOR[38]/szDetailedExploredName:Plains, road
-C8:SECTOR_NAMES/SECTOR[39]/szUnexploredName:Woods
-C8:SECTOR_NAMES/SECTOR[39]/szDetailedUnexploredName:Woods
-C8:SECTOR_NAMES/SECTOR[39]/szExploredName:Woods
-C8:SECTOR_NAMES/SECTOR[39]/szDetailedExploredName:Woods
-C9:SECTOR_NAMES/SECTOR[40]/szUnexploredName:Plains, road
-C9:SECTOR_NAMES/SECTOR[40]/szDetailedUnexploredName:Plains, road
-C9:SECTOR_NAMES/SECTOR[40]/szExploredName:Plains, road
-C9:SECTOR_NAMES/SECTOR[40]/szDetailedExploredName:Plains, road
-C10:SECTOR_NAMES/SECTOR[41]/szUnexploredName:Woods
-C10:SECTOR_NAMES/SECTOR[41]/szDetailedUnexploredName:Woods
-C10:SECTOR_NAMES/SECTOR[41]/szExploredName:Woods
-C10:SECTOR_NAMES/SECTOR[41]/szDetailedExploredName:Woods
-C11:SECTOR_NAMES/SECTOR[42]/szUnexploredName:Forest
-C11:SECTOR_NAMES/SECTOR[42]/szDetailedUnexploredName:Forest
-C11:SECTOR_NAMES/SECTOR[42]/szExploredName:Forest
-C11:SECTOR_NAMES/SECTOR[42]/szDetailedExploredName:Forest
-C12:SECTOR_NAMES/SECTOR[43]/szUnexploredName:Woods
-C12:SECTOR_NAMES/SECTOR[43]/szDetailedUnexploredName:Woods
-C12:SECTOR_NAMES/SECTOR[43]/szExploredName:Woods
-C12:SECTOR_NAMES/SECTOR[43]/szDetailedExploredName:Woods
-C13:SECTOR_NAMES/SECTOR[44]/szUnexploredName:Drassen
-C13:SECTOR_NAMES/SECTOR[44]/szDetailedUnexploredName:Drassen
-C13:SECTOR_NAMES/SECTOR[44]/szExploredName:Drassen
-C13:SECTOR_NAMES/SECTOR[44]/szDetailedExploredName:Drassen
-C14:SECTOR_NAMES/SECTOR[45]/szUnexploredName:Water
-C14:SECTOR_NAMES/SECTOR[45]/szDetailedUnexploredName:Water
-C14:SECTOR_NAMES/SECTOR[45]/szExploredName:Water
-C14:SECTOR_NAMES/SECTOR[45]/szDetailedExploredName:Water
-C15:SECTOR_NAMES/SECTOR[46]/szUnexploredName:Swamp
-C15:SECTOR_NAMES/SECTOR[46]/szDetailedUnexploredName:Swamp
-C15:SECTOR_NAMES/SECTOR[46]/szExploredName:Swamp
-C15:SECTOR_NAMES/SECTOR[46]/szDetailedExploredName:Swamp
-C16:SECTOR_NAMES/SECTOR[47]/szUnexploredName:Swamp
-C16:SECTOR_NAMES/SECTOR[47]/szDetailedUnexploredName:Swamp
-C16:SECTOR_NAMES/SECTOR[47]/szExploredName:Swamp
-C16:SECTOR_NAMES/SECTOR[47]/szDetailedExploredName:Swamp
-D1:SECTOR_NAMES/SECTOR[48]/szUnexploredName:Impassable
-D1:SECTOR_NAMES/SECTOR[48]/szDetailedUnexploredName:Impassable
-D1:SECTOR_NAMES/SECTOR[48]/szExploredName:Impassable
-D1:SECTOR_NAMES/SECTOR[48]/szDetailedExploredName:Impassable
-D2:SECTOR_NAMES/SECTOR[49]/szUnexploredName:Tropical
-D2:SECTOR_NAMES/SECTOR[49]/szDetailedUnexploredName:Tropical
-D2:SECTOR_NAMES/SECTOR[49]/szExploredName:SAM Site
-D2:SECTOR_NAMES/SECTOR[49]/szDetailedExploredName:Tropical, SAM Site
-D3:SECTOR_NAMES/SECTOR[50]/szUnexploredName:Plains, road
-D3:SECTOR_NAMES/SECTOR[50]/szDetailedUnexploredName:Plains, road
-D3:SECTOR_NAMES/SECTOR[50]/szExploredName:Plains, road
-D3:SECTOR_NAMES/SECTOR[50]/szDetailedExploredName:Plains, road
-D4:SECTOR_NAMES/SECTOR[51]/szUnexploredName:San Mona Mine
-D4:SECTOR_NAMES/SECTOR[51]/szDetailedUnexploredName:San Mona Mine
-D4:SECTOR_NAMES/SECTOR[51]/szExploredName:San Mona Mine
-D4:SECTOR_NAMES/SECTOR[51]/szDetailedExploredName:San Mona Mine
-D5:SECTOR_NAMES/SECTOR[52]/szUnexploredName:San Mona
-D5:SECTOR_NAMES/SECTOR[52]/szDetailedUnexploredName:San Mona
-D5:SECTOR_NAMES/SECTOR[52]/szExploredName:San Mona
-D5:SECTOR_NAMES/SECTOR[52]/szDetailedExploredName:San Mona
-D6:SECTOR_NAMES/SECTOR[53]/szUnexploredName:Farmland
-D6:SECTOR_NAMES/SECTOR[53]/szDetailedUnexploredName:Farmland
-D6:SECTOR_NAMES/SECTOR[53]/szExploredName:Farmland
-D6:SECTOR_NAMES/SECTOR[53]/szDetailedExploredName:Farmland
-D7:SECTOR_NAMES/SECTOR[54]/szUnexploredName:Forest, road
-D7:SECTOR_NAMES/SECTOR[54]/szDetailedUnexploredName:Forest, road
-D7:SECTOR_NAMES/SECTOR[54]/szExploredName:Forest, road
-D7:SECTOR_NAMES/SECTOR[54]/szDetailedExploredName:Forest, road
-D8:SECTOR_NAMES/SECTOR[55]/szUnexploredName:Forest
-D8:SECTOR_NAMES/SECTOR[55]/szDetailedUnexploredName:Forest
-D8:SECTOR_NAMES/SECTOR[55]/szExploredName:Forest
-D8:SECTOR_NAMES/SECTOR[55]/szDetailedExploredName:Forest
-D9:SECTOR_NAMES/SECTOR[56]/szUnexploredName:Plains, road
-D9:SECTOR_NAMES/SECTOR[56]/szDetailedUnexploredName:Plains, road
-D9:SECTOR_NAMES/SECTOR[56]/szExploredName:Plains, road
-D9:SECTOR_NAMES/SECTOR[56]/szDetailedExploredName:Plains, road
-D10:SECTOR_NAMES/SECTOR[57]/szUnexploredName:Plains
-D10:SECTOR_NAMES/SECTOR[57]/szDetailedUnexploredName:Plains
-D10:SECTOR_NAMES/SECTOR[57]/szExploredName:Plains
-D10:SECTOR_NAMES/SECTOR[57]/szDetailedExploredName:Plains
-D11:SECTOR_NAMES/SECTOR[58]/szUnexploredName:Woods
-D11:SECTOR_NAMES/SECTOR[58]/szDetailedUnexploredName:Woods
-D11:SECTOR_NAMES/SECTOR[58]/szExploredName:Woods
-D11:SECTOR_NAMES/SECTOR[58]/szDetailedExploredName:Woods
-D12:SECTOR_NAMES/SECTOR[59]/szUnexploredName:Swamp
-D12:SECTOR_NAMES/SECTOR[59]/szDetailedUnexploredName:Swamp
-D12:SECTOR_NAMES/SECTOR[59]/szExploredName:Swamp
-D12:SECTOR_NAMES/SECTOR[59]/szDetailedExploredName:Swamp
-D13:SECTOR_NAMES/SECTOR[60]/szUnexploredName:Drassen Mine
-D13:SECTOR_NAMES/SECTOR[60]/szDetailedUnexploredName:Drassen Mine
-D13:SECTOR_NAMES/SECTOR[60]/szExploredName:Drassen Mine
-D13:SECTOR_NAMES/SECTOR[60]/szDetailedExploredName:Drassen Mine
-D14:SECTOR_NAMES/SECTOR[61]/szUnexploredName:Water
-D14:SECTOR_NAMES/SECTOR[61]/szDetailedUnexploredName:Water
-D14:SECTOR_NAMES/SECTOR[61]/szExploredName:Water
-D14:SECTOR_NAMES/SECTOR[61]/szDetailedExploredName:Water
-D15:SECTOR_NAMES/SECTOR[62]/szUnexploredName:Woods
-D15:SECTOR_NAMES/SECTOR[62]/szDetailedUnexploredName:Woods
-D15:SECTOR_NAMES/SECTOR[62]/szExploredName:SAM Site
-D15:SECTOR_NAMES/SECTOR[62]/szDetailedExploredName:Woods, SAM Site
-D16:SECTOR_NAMES/SECTOR[63]/szUnexploredName:Forest
-D16:SECTOR_NAMES/SECTOR[63]/szDetailedUnexploredName:Forest
-D16:SECTOR_NAMES/SECTOR[63]/szExploredName:Forest
-D16:SECTOR_NAMES/SECTOR[63]/szDetailedExploredName:Forest
-E1:SECTOR_NAMES/SECTOR[64]/szUnexploredName:Impassable
-E1:SECTOR_NAMES/SECTOR[64]/szDetailedUnexploredName:Impassable
-E1:SECTOR_NAMES/SECTOR[64]/szExploredName:Impassable
-E1:SECTOR_NAMES/SECTOR[64]/szDetailedExploredName:Impassable
-E2:SECTOR_NAMES/SECTOR[65]/szUnexploredName:Tropical
-E2:SECTOR_NAMES/SECTOR[65]/szDetailedUnexploredName:Tropical
-E2:SECTOR_NAMES/SECTOR[65]/szExploredName:Tropical
-E2:SECTOR_NAMES/SECTOR[65]/szDetailedExploredName:Tropical
-E3:SECTOR_NAMES/SECTOR[66]/szUnexploredName:Plains, road
-E3:SECTOR_NAMES/SECTOR[66]/szDetailedUnexploredName:Plains, road
-E3:SECTOR_NAMES/SECTOR[66]/szExploredName:Plains, road
-E3:SECTOR_NAMES/SECTOR[66]/szDetailedExploredName:Plains, road
-E4:SECTOR_NAMES/SECTOR[67]/szUnexploredName:Hills
-E4:SECTOR_NAMES/SECTOR[67]/szDetailedUnexploredName:Hills
-E4:SECTOR_NAMES/SECTOR[67]/szExploredName:Hills
-E4:SECTOR_NAMES/SECTOR[67]/szDetailedExploredName:Hills
-E5:SECTOR_NAMES/SECTOR[68]/szUnexploredName:Hills
-E5:SECTOR_NAMES/SECTOR[68]/szDetailedUnexploredName:Hills
-E5:SECTOR_NAMES/SECTOR[68]/szExploredName:Hills
-E5:SECTOR_NAMES/SECTOR[68]/szDetailedExploredName:Hills
-E6:SECTOR_NAMES/SECTOR[69]/szUnexploredName:Plains
-E6:SECTOR_NAMES/SECTOR[69]/szDetailedUnexploredName:Plains
-E6:SECTOR_NAMES/SECTOR[69]/szExploredName:Plains
-E6:SECTOR_NAMES/SECTOR[69]/szDetailedExploredName:Plains
-E7:SECTOR_NAMES/SECTOR[70]/szUnexploredName:Farm, road
-E7:SECTOR_NAMES/SECTOR[70]/szDetailedUnexploredName:Farm, road
-E7:SECTOR_NAMES/SECTOR[70]/szExploredName:Farm, road
-E7:SECTOR_NAMES/SECTOR[70]/szDetailedExploredName:Farm, road
-E8:SECTOR_NAMES/SECTOR[71]/szUnexploredName:Farmland
-E8:SECTOR_NAMES/SECTOR[71]/szDetailedUnexploredName:Farmland
-E8:SECTOR_NAMES/SECTOR[71]/szExploredName:Farmland
-E8:SECTOR_NAMES/SECTOR[71]/szDetailedExploredName:Farmland
-E9:SECTOR_NAMES/SECTOR[72]/szUnexploredName:Farm, road
-E9:SECTOR_NAMES/SECTOR[72]/szDetailedUnexploredName:Farm, road
-E9:SECTOR_NAMES/SECTOR[72]/szExploredName:Farm, road
-E9:SECTOR_NAMES/SECTOR[72]/szDetailedExploredName:Farm, road
-E10:SECTOR_NAMES/SECTOR[73]/szUnexploredName:Swamp
-E10:SECTOR_NAMES/SECTOR[73]/szDetailedUnexploredName:Swamp
-E10:SECTOR_NAMES/SECTOR[73]/szExploredName:Swamp
-E10:SECTOR_NAMES/SECTOR[73]/szDetailedExploredName:Swamp
-E11:SECTOR_NAMES/SECTOR[74]/szUnexploredName:Woods
-E11:SECTOR_NAMES/SECTOR[74]/szDetailedUnexploredName:Woods
-E11:SECTOR_NAMES/SECTOR[74]/szExploredName:Woods
-E11:SECTOR_NAMES/SECTOR[74]/szDetailedExploredName:Woods
-E12:SECTOR_NAMES/SECTOR[75]/szUnexploredName:Woods
-E12:SECTOR_NAMES/SECTOR[75]/szDetailedUnexploredName:Woods
-E12:SECTOR_NAMES/SECTOR[75]/szExploredName:Woods
-E12:SECTOR_NAMES/SECTOR[75]/szDetailedExploredName:Woods
-E13:SECTOR_NAMES/SECTOR[76]/szUnexploredName:Water
-E13:SECTOR_NAMES/SECTOR[76]/szDetailedUnexploredName:Water
-E13:SECTOR_NAMES/SECTOR[76]/szExploredName:Water
-E13:SECTOR_NAMES/SECTOR[76]/szDetailedExploredName:Water
-E14:SECTOR_NAMES/SECTOR[77]/szUnexploredName:Swamp
-E14:SECTOR_NAMES/SECTOR[77]/szDetailedUnexploredName:Swamp
-E14:SECTOR_NAMES/SECTOR[77]/szExploredName:Swamp
-E14:SECTOR_NAMES/SECTOR[77]/szDetailedExploredName:Swamp
-E15:SECTOR_NAMES/SECTOR[78]/szUnexploredName:Forest, road
-E15:SECTOR_NAMES/SECTOR[78]/szDetailedUnexploredName:Forest, road
-E15:SECTOR_NAMES/SECTOR[78]/szExploredName:Forest, road
-E15:SECTOR_NAMES/SECTOR[78]/szDetailedExploredName:Forest, road
-E16:SECTOR_NAMES/SECTOR[79]/szUnexploredName:Unknown
-E16:SECTOR_NAMES/SECTOR[79]/szDetailedUnexploredName:Unknown
-E16:SECTOR_NAMES/SECTOR[79]/szExploredName:Unknown
-E16:SECTOR_NAMES/SECTOR[79]/szDetailedExploredName:Unknown
-F1:SECTOR_NAMES/SECTOR[80]/szUnexploredName:Impassable
-F1:SECTOR_NAMES/SECTOR[80]/szDetailedUnexploredName:Impassable
-F1:SECTOR_NAMES/SECTOR[80]/szExploredName:Impassable
-F1:SECTOR_NAMES/SECTOR[80]/szDetailedExploredName:Impassable
-F2:SECTOR_NAMES/SECTOR[81]/szUnexploredName:Coastline
-F2:SECTOR_NAMES/SECTOR[81]/szDetailedUnexploredName:Coastline
-F2:SECTOR_NAMES/SECTOR[81]/szExploredName:Coastline
-F2:SECTOR_NAMES/SECTOR[81]/szDetailedExploredName:Coastline
-F3:SECTOR_NAMES/SECTOR[82]/szUnexploredName:Plains, road
-F3:SECTOR_NAMES/SECTOR[82]/szDetailedUnexploredName:Plains, road
-F3:SECTOR_NAMES/SECTOR[82]/szExploredName:Plains, road
-F3:SECTOR_NAMES/SECTOR[82]/szDetailedExploredName:Plains, road
-F4:SECTOR_NAMES/SECTOR[83]/szUnexploredName:Hills
-F4:SECTOR_NAMES/SECTOR[83]/szDetailedUnexploredName:Hills
-F4:SECTOR_NAMES/SECTOR[83]/szExploredName:Hills
-F4:SECTOR_NAMES/SECTOR[83]/szDetailedExploredName:Hills
-F5:SECTOR_NAMES/SECTOR[84]/szUnexploredName:Hills
-F5:SECTOR_NAMES/SECTOR[84]/szDetailedUnexploredName:Hills
-F5:SECTOR_NAMES/SECTOR[84]/szExploredName:Hills
-F5:SECTOR_NAMES/SECTOR[84]/szDetailedExploredName:Hills
-F6:SECTOR_NAMES/SECTOR[85]/szUnexploredName:Hills
-F6:SECTOR_NAMES/SECTOR[85]/szDetailedUnexploredName:Hills
-F6:SECTOR_NAMES/SECTOR[85]/szExploredName:Hills
-F6:SECTOR_NAMES/SECTOR[85]/szDetailedExploredName:Hills
-F7:SECTOR_NAMES/SECTOR[86]/szUnexploredName:Mountain, road
-F7:SECTOR_NAMES/SECTOR[86]/szDetailedUnexploredName:Mountain, road
-F7:SECTOR_NAMES/SECTOR[86]/szExploredName:Mountain, road
-F7:SECTOR_NAMES/SECTOR[86]/szDetailedExploredName:Mountain, road
-F8:SECTOR_NAMES/SECTOR[87]/szUnexploredName:Cambria, Hospital
-F8:SECTOR_NAMES/SECTOR[87]/szDetailedUnexploredName:Cambria, Hospital
-F8:SECTOR_NAMES/SECTOR[87]/szExploredName:Cambria, Hospital
-F8:SECTOR_NAMES/SECTOR[87]/szDetailedExploredName:Cambria, Hospital
-F9:SECTOR_NAMES/SECTOR[88]/szUnexploredName:Cambria
-F9:SECTOR_NAMES/SECTOR[88]/szDetailedUnexploredName:Cambria
-F9:SECTOR_NAMES/SECTOR[88]/szExploredName:Cambria
-F9:SECTOR_NAMES/SECTOR[88]/szDetailedExploredName:Cambria
-F10:SECTOR_NAMES/SECTOR[89]/szUnexploredName:Farmland
-F10:SECTOR_NAMES/SECTOR[89]/szDetailedUnexploredName:Farmland
-F10:SECTOR_NAMES/SECTOR[89]/szExploredName:Farmland
-F10:SECTOR_NAMES/SECTOR[89]/szDetailedExploredName:Farmland
-F11:SECTOR_NAMES/SECTOR[90]/szUnexploredName:Plains
-F11:SECTOR_NAMES/SECTOR[90]/szDetailedUnexploredName:Plains
-F11:SECTOR_NAMES/SECTOR[90]/szExploredName:Plains
-F11:SECTOR_NAMES/SECTOR[90]/szDetailedExploredName:Plains
-F12:SECTOR_NAMES/SECTOR[91]/szUnexploredName:Woods
-F12:SECTOR_NAMES/SECTOR[91]/szDetailedUnexploredName:Woods
-F12:SECTOR_NAMES/SECTOR[91]/szExploredName:Woods
-F12:SECTOR_NAMES/SECTOR[91]/szDetailedExploredName:Woods
-F13:SECTOR_NAMES/SECTOR[92]/szUnexploredName:Woods
-F13:SECTOR_NAMES/SECTOR[92]/szDetailedUnexploredName:Woods
-F13:SECTOR_NAMES/SECTOR[92]/szExploredName:Woods
-F13:SECTOR_NAMES/SECTOR[92]/szDetailedExploredName:Woods
-F14:SECTOR_NAMES/SECTOR[93]/szUnexploredName:Plains, road
-F14:SECTOR_NAMES/SECTOR[93]/szDetailedUnexploredName:Plains, road
-F14:SECTOR_NAMES/SECTOR[93]/szExploredName:Plains, road
-F14:SECTOR_NAMES/SECTOR[93]/szDetailedExploredName:Plains, road
-F15:SECTOR_NAMES/SECTOR[94]/szUnexploredName:Forest, road
-F15:SECTOR_NAMES/SECTOR[94]/szDetailedUnexploredName:Forest, road
-F15:SECTOR_NAMES/SECTOR[94]/szExploredName:Forest, road
-F15:SECTOR_NAMES/SECTOR[94]/szDetailedExploredName:Forest, road
-F16:SECTOR_NAMES/SECTOR[95]/szUnexploredName:Unknown
-F16:SECTOR_NAMES/SECTOR[95]/szDetailedUnexploredName:Unknown
-F16:SECTOR_NAMES/SECTOR[95]/szExploredName:Unknown
-F16:SECTOR_NAMES/SECTOR[95]/szDetailedExploredName:Unknown
-G1:SECTOR_NAMES/SECTOR[96]/szUnexploredName:Grumm
-G1:SECTOR_NAMES/SECTOR[96]/szDetailedUnexploredName:Grumm
-G1:SECTOR_NAMES/SECTOR[96]/szExploredName:Grumm
-G1:SECTOR_NAMES/SECTOR[96]/szDetailedExploredName:Grumm
-G2:SECTOR_NAMES/SECTOR[97]/szUnexploredName:Grumm
-G2:SECTOR_NAMES/SECTOR[97]/szDetailedUnexploredName:Grumm
-G2:SECTOR_NAMES/SECTOR[97]/szExploredName:Grumm
-G2:SECTOR_NAMES/SECTOR[97]/szDetailedExploredName:Grumm
-G3:SECTOR_NAMES/SECTOR[98]/szUnexploredName:Coastal, road
-G3:SECTOR_NAMES/SECTOR[98]/szDetailedUnexploredName:Coastal, road
-G3:SECTOR_NAMES/SECTOR[98]/szExploredName:Coastal, road
-G3:SECTOR_NAMES/SECTOR[98]/szDetailedExploredName:Coastal, road
-G4:SECTOR_NAMES/SECTOR[99]/szUnexploredName:Mountain, road
-G4:SECTOR_NAMES/SECTOR[99]/szDetailedUnexploredName:Mountain, road
-G4:SECTOR_NAMES/SECTOR[99]/szExploredName:Mountain, road
-G4:SECTOR_NAMES/SECTOR[99]/szDetailedExploredName:Mountain, road
-G5:SECTOR_NAMES/SECTOR[100]/szUnexploredName:Mountain, road
-G5:SECTOR_NAMES/SECTOR[100]/szDetailedUnexploredName:Mountain, road
-G5:SECTOR_NAMES/SECTOR[100]/szExploredName:Mountain, road
-G5:SECTOR_NAMES/SECTOR[100]/szDetailedExploredName:Mountain, road
-G6:SECTOR_NAMES/SECTOR[101]/szUnexploredName:Mountain, road
-G6:SECTOR_NAMES/SECTOR[101]/szDetailedUnexploredName:Mountain, road
-G6:SECTOR_NAMES/SECTOR[101]/szExploredName:Mountain, road
-G6:SECTOR_NAMES/SECTOR[101]/szDetailedExploredName:Mountain, road
-G7:SECTOR_NAMES/SECTOR[102]/szUnexploredName:Farm, road
-G7:SECTOR_NAMES/SECTOR[102]/szDetailedUnexploredName:Farm, road
-G7:SECTOR_NAMES/SECTOR[102]/szExploredName:Farm, road
-G7:SECTOR_NAMES/SECTOR[102]/szDetailedExploredName:Farm, road
-G8:SECTOR_NAMES/SECTOR[103]/szUnexploredName:Cambria
-G8:SECTOR_NAMES/SECTOR[103]/szDetailedUnexploredName:Cambria
-G8:SECTOR_NAMES/SECTOR[103]/szExploredName:Cambria
-G8:SECTOR_NAMES/SECTOR[103]/szDetailedExploredName:Cambria
-G9:SECTOR_NAMES/SECTOR[104]/szUnexploredName:Cambria
-G9:SECTOR_NAMES/SECTOR[104]/szDetailedUnexploredName:Cambria
-G9:SECTOR_NAMES/SECTOR[104]/szExploredName:Cambria
-G9:SECTOR_NAMES/SECTOR[104]/szDetailedExploredName:Cambria
-G10:SECTOR_NAMES/SECTOR[105]/szUnexploredName:Desert, road
-G10:SECTOR_NAMES/SECTOR[105]/szDetailedUnexploredName:Desert, road
-G10:SECTOR_NAMES/SECTOR[105]/szExploredName:Desert, road
-G10:SECTOR_NAMES/SECTOR[105]/szDetailedExploredName:Desert, road
-G11:SECTOR_NAMES/SECTOR[106]/szUnexploredName:Desert, road
-G11:SECTOR_NAMES/SECTOR[106]/szDetailedUnexploredName:Desert, road
-G11:SECTOR_NAMES/SECTOR[106]/szExploredName:Desert, road
-G11:SECTOR_NAMES/SECTOR[106]/szDetailedExploredName:Desert, road
-G12:SECTOR_NAMES/SECTOR[107]/szUnexploredName:Plains, road
-G12:SECTOR_NAMES/SECTOR[107]/szDetailedUnexploredName:Plains, road
-G12:SECTOR_NAMES/SECTOR[107]/szExploredName:Plains, road
-G12:SECTOR_NAMES/SECTOR[107]/szDetailedExploredName:Plains, road
-G13:SECTOR_NAMES/SECTOR[108]/szUnexploredName:Plains
-G13:SECTOR_NAMES/SECTOR[108]/szDetailedUnexploredName:Plains
-G13:SECTOR_NAMES/SECTOR[108]/szExploredName:Plains
-G13:SECTOR_NAMES/SECTOR[108]/szDetailedExploredName:Plains
-G14:SECTOR_NAMES/SECTOR[109]/szUnexploredName:Plains, road
-G14:SECTOR_NAMES/SECTOR[109]/szDetailedUnexploredName:Plains, road
-G14:SECTOR_NAMES/SECTOR[109]/szExploredName:Plains, road
-G14:SECTOR_NAMES/SECTOR[109]/szDetailedExploredName:Plains, road
-G15:SECTOR_NAMES/SECTOR[110]/szUnexploredName:Forest
-G15:SECTOR_NAMES/SECTOR[110]/szDetailedUnexploredName:Forest
-G15:SECTOR_NAMES/SECTOR[110]/szExploredName:Forest
-G15:SECTOR_NAMES/SECTOR[110]/szDetailedExploredName:Forest
-G16:SECTOR_NAMES/SECTOR[111]/szUnexploredName:Swamp
-G16:SECTOR_NAMES/SECTOR[111]/szDetailedUnexploredName:Swamp
-G16:SECTOR_NAMES/SECTOR[111]/szExploredName:Swamp
-G16:SECTOR_NAMES/SECTOR[111]/szDetailedExploredName:Swamp
-H1:SECTOR_NAMES/SECTOR[112]/szUnexploredName:Grumm
-H1:SECTOR_NAMES/SECTOR[112]/szDetailedUnexploredName:Grumm
-H1:SECTOR_NAMES/SECTOR[112]/szExploredName:Grumm
-H1:SECTOR_NAMES/SECTOR[112]/szDetailedExploredName:Grumm
-H2:SECTOR_NAMES/SECTOR[113]/szUnexploredName:Grumm
-H2:SECTOR_NAMES/SECTOR[113]/szDetailedUnexploredName:Grumm
-H2:SECTOR_NAMES/SECTOR[113]/szExploredName:Grumm
-H2:SECTOR_NAMES/SECTOR[113]/szDetailedExploredName:Grumm
-H3:SECTOR_NAMES/SECTOR[114]/szUnexploredName:Grumm Mine
-H3:SECTOR_NAMES/SECTOR[114]/szDetailedUnexploredName:Grumm Mine
-H3:SECTOR_NAMES/SECTOR[114]/szExploredName:Grumm Mine
-H3:SECTOR_NAMES/SECTOR[114]/szDetailedExploredName:Grumm Mine
-H4:SECTOR_NAMES/SECTOR[115]/szUnexploredName:Forest
-H4:SECTOR_NAMES/SECTOR[115]/szDetailedUnexploredName:Forest
-H4:SECTOR_NAMES/SECTOR[115]/szExploredName:Forest
-H4:SECTOR_NAMES/SECTOR[115]/szDetailedExploredName:Forest
-H5:SECTOR_NAMES/SECTOR[116]/szUnexploredName:Hills
-H5:SECTOR_NAMES/SECTOR[116]/szDetailedUnexploredName:Hills
-H5:SECTOR_NAMES/SECTOR[116]/szExploredName:Hills
-H5:SECTOR_NAMES/SECTOR[116]/szDetailedExploredName:Hills
-H6:SECTOR_NAMES/SECTOR[117]/szUnexploredName:Mountain, road
-H6:SECTOR_NAMES/SECTOR[117]/szDetailedUnexploredName:Mountain, road
-H6:SECTOR_NAMES/SECTOR[117]/szExploredName:Mountain, road
-H6:SECTOR_NAMES/SECTOR[117]/szDetailedExploredName:Mountain, road
-H7:SECTOR_NAMES/SECTOR[118]/szUnexploredName:Plains
-H7:SECTOR_NAMES/SECTOR[118]/szDetailedUnexploredName:Plains
-H7:SECTOR_NAMES/SECTOR[118]/szExploredName:Plains
-H7:SECTOR_NAMES/SECTOR[118]/szDetailedExploredName:Plains
-H8:SECTOR_NAMES/SECTOR[119]/szUnexploredName:Cambria Mine
-H8:SECTOR_NAMES/SECTOR[119]/szDetailedUnexploredName:Cambria Mine
-H8:SECTOR_NAMES/SECTOR[119]/szExploredName:Cambria Mine
-H8:SECTOR_NAMES/SECTOR[119]/szDetailedExploredName:Cambria Mine
-H9:SECTOR_NAMES/SECTOR[120]/szUnexploredName:Plains
-H9:SECTOR_NAMES/SECTOR[120]/szDetailedUnexploredName:Plains
-H9:SECTOR_NAMES/SECTOR[120]/szExploredName:Plains
-H9:SECTOR_NAMES/SECTOR[120]/szDetailedExploredName:Plains
-H10:SECTOR_NAMES/SECTOR[121]/szUnexploredName:Desert
-H10:SECTOR_NAMES/SECTOR[121]/szDetailedUnexploredName:Desert
-H10:SECTOR_NAMES/SECTOR[121]/szExploredName:Desert
-H10:SECTOR_NAMES/SECTOR[121]/szDetailedExploredName:Desert
-H11:SECTOR_NAMES/SECTOR[122]/szUnexploredName:Desert
-H11:SECTOR_NAMES/SECTOR[122]/szDetailedUnexploredName:Desert
-H11:SECTOR_NAMES/SECTOR[122]/szExploredName:Desert
-H11:SECTOR_NAMES/SECTOR[122]/szDetailedExploredName:Desert
-H12:SECTOR_NAMES/SECTOR[123]/szUnexploredName:Plains, road
-H12:SECTOR_NAMES/SECTOR[123]/szDetailedUnexploredName:Plains, road
-H12:SECTOR_NAMES/SECTOR[123]/szExploredName:Plains, road
-H12:SECTOR_NAMES/SECTOR[123]/szDetailedExploredName:Plains, road
-H13:SECTOR_NAMES/SECTOR[124]/szUnexploredName:Alma
-H13:SECTOR_NAMES/SECTOR[124]/szDetailedUnexploredName:Alma
-H13:SECTOR_NAMES/SECTOR[124]/szExploredName:Alma
-H13:SECTOR_NAMES/SECTOR[124]/szDetailedExploredName:Alma
-H14:SECTOR_NAMES/SECTOR[125]/szUnexploredName:Alma
-H14:SECTOR_NAMES/SECTOR[125]/szDetailedUnexploredName:Alma
-H14:SECTOR_NAMES/SECTOR[125]/szExploredName:Alma
-H14:SECTOR_NAMES/SECTOR[125]/szDetailedExploredName:Alma
-H15:SECTOR_NAMES/SECTOR[126]/szUnexploredName:Swamp
-H15:SECTOR_NAMES/SECTOR[126]/szDetailedUnexploredName:Swamp
-H15:SECTOR_NAMES/SECTOR[126]/szExploredName:Swamp
-H15:SECTOR_NAMES/SECTOR[126]/szDetailedExploredName:Swamp
-H16:SECTOR_NAMES/SECTOR[127]/szUnexploredName:Woods
-H16:SECTOR_NAMES/SECTOR[127]/szDetailedUnexploredName:Woods
-H16:SECTOR_NAMES/SECTOR[127]/szExploredName:Woods
-H16:SECTOR_NAMES/SECTOR[127]/szDetailedExploredName:Woods
-I1:SECTOR_NAMES/SECTOR[128]/szUnexploredName:Impassable
-I1:SECTOR_NAMES/SECTOR[128]/szDetailedUnexploredName:Impassable
-I1:SECTOR_NAMES/SECTOR[128]/szExploredName:Impassable
-I1:SECTOR_NAMES/SECTOR[128]/szDetailedExploredName:Impassable
-I2:SECTOR_NAMES/SECTOR[129]/szUnexploredName:Impassable
-I2:SECTOR_NAMES/SECTOR[129]/szDetailedUnexploredName:Impassable
-I2:SECTOR_NAMES/SECTOR[129]/szExploredName:Impassable
-I2:SECTOR_NAMES/SECTOR[129]/szDetailedExploredName:Impassable
-I3:SECTOR_NAMES/SECTOR[130]/szUnexploredName:Coastal, road
-I3:SECTOR_NAMES/SECTOR[130]/szDetailedUnexploredName:Coastal, road
-I3:SECTOR_NAMES/SECTOR[130]/szExploredName:Coastal, road
-I3:SECTOR_NAMES/SECTOR[130]/szDetailedExploredName:Coastal, road
-I4:SECTOR_NAMES/SECTOR[131]/szUnexploredName:Forest
-I4:SECTOR_NAMES/SECTOR[131]/szDetailedUnexploredName:Forest
-I4:SECTOR_NAMES/SECTOR[131]/szExploredName:Forest
-I4:SECTOR_NAMES/SECTOR[131]/szDetailedExploredName:Forest
-I5:SECTOR_NAMES/SECTOR[132]/szUnexploredName:Woods
-I5:SECTOR_NAMES/SECTOR[132]/szDetailedUnexploredName:Woods
-I5:SECTOR_NAMES/SECTOR[132]/szExploredName:Woods
-I5:SECTOR_NAMES/SECTOR[132]/szDetailedExploredName:Woods
-I6:SECTOR_NAMES/SECTOR[133]/szUnexploredName:Estoni
-I6:SECTOR_NAMES/SECTOR[133]/szDetailedUnexploredName:Estoni
-I6:SECTOR_NAMES/SECTOR[133]/szExploredName:Estoni
-I6:SECTOR_NAMES/SECTOR[133]/szDetailedExploredName:Estoni
-I7:SECTOR_NAMES/SECTOR[134]/szUnexploredName:Woods
-I7:SECTOR_NAMES/SECTOR[134]/szDetailedUnexploredName:Woods
-I7:SECTOR_NAMES/SECTOR[134]/szExploredName:Woods
-I7:SECTOR_NAMES/SECTOR[134]/szDetailedExploredName:Woods
-I8:SECTOR_NAMES/SECTOR[135]/szUnexploredName:Desert
-I8:SECTOR_NAMES/SECTOR[135]/szDetailedUnexploredName:Desert
-I8:SECTOR_NAMES/SECTOR[135]/szExploredName:SAM Site
-I8:SECTOR_NAMES/SECTOR[135]/szDetailedExploredName:Desert, SAM Site
-I9:SECTOR_NAMES/SECTOR[136]/szUnexploredName:Desert
-I9:SECTOR_NAMES/SECTOR[136]/szDetailedUnexploredName:Desert
-I9:SECTOR_NAMES/SECTOR[136]/szExploredName:Desert
-I9:SECTOR_NAMES/SECTOR[136]/szDetailedExploredName:Desert
-I10:SECTOR_NAMES/SECTOR[137]/szUnexploredName:Desert
-I10:SECTOR_NAMES/SECTOR[137]/szDetailedUnexploredName:Desert
-I10:SECTOR_NAMES/SECTOR[137]/szExploredName:Desert
-I10:SECTOR_NAMES/SECTOR[137]/szDetailedExploredName:Desert
-I11:SECTOR_NAMES/SECTOR[138]/szUnexploredName:Plains
-I11:SECTOR_NAMES/SECTOR[138]/szDetailedUnexploredName:Plains
-I11:SECTOR_NAMES/SECTOR[138]/szExploredName:Plains
-I11:SECTOR_NAMES/SECTOR[138]/szDetailedExploredName:Plains
-I12:SECTOR_NAMES/SECTOR[139]/szUnexploredName:Plains
-I12:SECTOR_NAMES/SECTOR[139]/szDetailedUnexploredName:Plains
-I12:SECTOR_NAMES/SECTOR[139]/szExploredName:Plains
-I12:SECTOR_NAMES/SECTOR[139]/szDetailedExploredName:Plains
-I13:SECTOR_NAMES/SECTOR[140]/szUnexploredName:Alma
-I13:SECTOR_NAMES/SECTOR[140]/szDetailedUnexploredName:Alma
-I13:SECTOR_NAMES/SECTOR[140]/szExploredName:Alma
-I13:SECTOR_NAMES/SECTOR[140]/szDetailedExploredName:Alma
-I14:SECTOR_NAMES/SECTOR[141]/szUnexploredName:Alma Mine
-I14:SECTOR_NAMES/SECTOR[141]/szDetailedUnexploredName:Alma Mine
-I14:SECTOR_NAMES/SECTOR[141]/szExploredName:Alma Mine
-I14:SECTOR_NAMES/SECTOR[141]/szDetailedExploredName:Alma Mine
-I15:SECTOR_NAMES/SECTOR[142]/szUnexploredName:Woods
-I15:SECTOR_NAMES/SECTOR[142]/szDetailedUnexploredName:Woods
-I15:SECTOR_NAMES/SECTOR[142]/szExploredName:Woods
-I15:SECTOR_NAMES/SECTOR[142]/szDetailedExploredName:Woods
-I16:SECTOR_NAMES/SECTOR[143]/szUnexploredName:Woods
-I16:SECTOR_NAMES/SECTOR[143]/szDetailedUnexploredName:Woods
-I16:SECTOR_NAMES/SECTOR[143]/szExploredName:Woods
-I16:SECTOR_NAMES/SECTOR[143]/szDetailedExploredName:Woods
-J1:SECTOR_NAMES/SECTOR[144]/szUnexploredName:Impassable
-J1:SECTOR_NAMES/SECTOR[144]/szDetailedUnexploredName:Impassable
-J1:SECTOR_NAMES/SECTOR[144]/szExploredName:Impassable
-J1:SECTOR_NAMES/SECTOR[144]/szDetailedExploredName:Impassable
-J2:SECTOR_NAMES/SECTOR[145]/szUnexploredName:Coastal, road
-J2:SECTOR_NAMES/SECTOR[145]/szDetailedUnexploredName:Coastal, road
-J2:SECTOR_NAMES/SECTOR[145]/szExploredName:Coastal, road
-J2:SECTOR_NAMES/SECTOR[145]/szDetailedExploredName:Coastal, road
-J3:SECTOR_NAMES/SECTOR[146]/szUnexploredName:Coastal, road
-J3:SECTOR_NAMES/SECTOR[146]/szDetailedUnexploredName:Coastal, road
-J3:SECTOR_NAMES/SECTOR[146]/szExploredName:Coastal, road
-J3:SECTOR_NAMES/SECTOR[146]/szDetailedExploredName:Coastal, road
-J4:SECTOR_NAMES/SECTOR[147]/szUnexploredName:Swamp
-J4:SECTOR_NAMES/SECTOR[147]/szDetailedUnexploredName:Swamp
-J4:SECTOR_NAMES/SECTOR[147]/szExploredName:Swamp
-J4:SECTOR_NAMES/SECTOR[147]/szDetailedExploredName:Swamp
-J5:SECTOR_NAMES/SECTOR[148]/szUnexploredName:Swamp
-J5:SECTOR_NAMES/SECTOR[148]/szDetailedUnexploredName:Swamp
-J5:SECTOR_NAMES/SECTOR[148]/szExploredName:Swamp
-J5:SECTOR_NAMES/SECTOR[148]/szDetailedExploredName:Swamp
-J6:SECTOR_NAMES/SECTOR[149]/szUnexploredName:Woods
-J6:SECTOR_NAMES/SECTOR[149]/szDetailedUnexploredName:Woods
-J6:SECTOR_NAMES/SECTOR[149]/szExploredName:Woods
-J6:SECTOR_NAMES/SECTOR[149]/szDetailedExploredName:Woods
-J7:SECTOR_NAMES/SECTOR[150]/szUnexploredName:Woods
-J7:SECTOR_NAMES/SECTOR[150]/szDetailedUnexploredName:Woods
-J7:SECTOR_NAMES/SECTOR[150]/szExploredName:Woods
-J7:SECTOR_NAMES/SECTOR[150]/szDetailedExploredName:Woods
-J8:SECTOR_NAMES/SECTOR[151]/szUnexploredName:Desert
-J8:SECTOR_NAMES/SECTOR[151]/szDetailedUnexploredName:Desert
-J8:SECTOR_NAMES/SECTOR[151]/szExploredName:Desert
-J8:SECTOR_NAMES/SECTOR[151]/szDetailedExploredName:Desert
-J9:SECTOR_NAMES/SECTOR[152]/szUnexploredName:Desert
-J9:SECTOR_NAMES/SECTOR[152]/szDetailedUnexploredName:Desert
-J9:SECTOR_NAMES/SECTOR[152]/szExploredName:Tixa
-J9:SECTOR_NAMES/SECTOR[152]/szDetailedExploredName:Tixa
-J10:SECTOR_NAMES/SECTOR[153]/szUnexploredName:Desert
-J10:SECTOR_NAMES/SECTOR[153]/szDetailedUnexploredName:Desert
-J10:SECTOR_NAMES/SECTOR[153]/szExploredName:Desert
-J10:SECTOR_NAMES/SECTOR[153]/szDetailedExploredName:Desert
-J11:SECTOR_NAMES/SECTOR[154]/szUnexploredName:Desert
-J11:SECTOR_NAMES/SECTOR[154]/szDetailedUnexploredName:Desert
-J11:SECTOR_NAMES/SECTOR[154]/szExploredName:Desert
-J11:SECTOR_NAMES/SECTOR[154]/szDetailedExploredName:Desert
-J12:SECTOR_NAMES/SECTOR[155]/szUnexploredName:Woods
-J12:SECTOR_NAMES/SECTOR[155]/szDetailedUnexploredName:Woods
-J12:SECTOR_NAMES/SECTOR[155]/szExploredName:Woods
-J12:SECTOR_NAMES/SECTOR[155]/szDetailedExploredName:Woods
-J13:SECTOR_NAMES/SECTOR[156]/szUnexploredName:Woods
-J13:SECTOR_NAMES/SECTOR[156]/szDetailedUnexploredName:Woods
-J13:SECTOR_NAMES/SECTOR[156]/szExploredName:Woods
-J13:SECTOR_NAMES/SECTOR[156]/szDetailedExploredName:Woods
-J14:SECTOR_NAMES/SECTOR[157]/szUnexploredName:Farm, road
-J14:SECTOR_NAMES/SECTOR[157]/szDetailedUnexploredName:Farm, road
-J14:SECTOR_NAMES/SECTOR[157]/szExploredName:Farm, road
-J14:SECTOR_NAMES/SECTOR[157]/szDetailedExploredName:Farm, road
-J15:SECTOR_NAMES/SECTOR[158]/szUnexploredName:Woods
-J15:SECTOR_NAMES/SECTOR[158]/szDetailedUnexploredName:Woods
-J15:SECTOR_NAMES/SECTOR[158]/szExploredName:Woods
-J15:SECTOR_NAMES/SECTOR[158]/szDetailedExploredName:Woods
-J16:SECTOR_NAMES/SECTOR[159]/szUnexploredName:Unknown
-J16:SECTOR_NAMES/SECTOR[159]/szDetailedUnexploredName:Unknown
-J16:SECTOR_NAMES/SECTOR[159]/szExploredName:Unknown
-J16:SECTOR_NAMES/SECTOR[159]/szDetailedExploredName:Unknown
-K1:SECTOR_NAMES/SECTOR[160]/szUnexploredName:Impassable
-K1:SECTOR_NAMES/SECTOR[160]/szDetailedUnexploredName:Impassable
-K1:SECTOR_NAMES/SECTOR[160]/szExploredName:Impassable
-K1:SECTOR_NAMES/SECTOR[160]/szDetailedExploredName:Impassable
-K2:SECTOR_NAMES/SECTOR[161]/szUnexploredName:Coastal, road
-K2:SECTOR_NAMES/SECTOR[161]/szDetailedUnexploredName:Coastal, road
-K2:SECTOR_NAMES/SECTOR[161]/szExploredName:Coastal, road
-K2:SECTOR_NAMES/SECTOR[161]/szDetailedExploredName:Coastal, road
-K3:SECTOR_NAMES/SECTOR[162]/szUnexploredName:Swamp
-K3:SECTOR_NAMES/SECTOR[162]/szDetailedUnexploredName:Swamp
-K3:SECTOR_NAMES/SECTOR[162]/szExploredName:Swamp
-K3:SECTOR_NAMES/SECTOR[162]/szDetailedExploredName:Swamp
-K4:SECTOR_NAMES/SECTOR[163]/szUnexploredName:Swamp
-K4:SECTOR_NAMES/SECTOR[163]/szDetailedUnexploredName:Swamp
-K4:SECTOR_NAMES/SECTOR[163]/szExploredName:Orta
-K4:SECTOR_NAMES/SECTOR[163]/szDetailedExploredName:Orta Military Base
-K5:SECTOR_NAMES/SECTOR[164]/szUnexploredName:Swamp
-K5:SECTOR_NAMES/SECTOR[164]/szDetailedUnexploredName:Swamp
-K5:SECTOR_NAMES/SECTOR[164]/szExploredName:Swamp
-K5:SECTOR_NAMES/SECTOR[164]/szDetailedExploredName:Swamp
-K6:SECTOR_NAMES/SECTOR[165]/szUnexploredName:Plains, road
-K6:SECTOR_NAMES/SECTOR[165]/szDetailedUnexploredName:Plains, road
-K6:SECTOR_NAMES/SECTOR[165]/szExploredName:Plains, road
-K6:SECTOR_NAMES/SECTOR[165]/szDetailedExploredName:Plains, road
-K7:SECTOR_NAMES/SECTOR[166]/szUnexploredName:Desert, road
-K7:SECTOR_NAMES/SECTOR[166]/szDetailedUnexploredName:Desert, road
-K7:SECTOR_NAMES/SECTOR[166]/szExploredName:Desert, road
-K7:SECTOR_NAMES/SECTOR[166]/szDetailedExploredName:Desert, road
-K8:SECTOR_NAMES/SECTOR[167]/szUnexploredName:Desert, road
-K8:SECTOR_NAMES/SECTOR[167]/szDetailedUnexploredName:Desert, road
-K8:SECTOR_NAMES/SECTOR[167]/szExploredName:Desert, road
-K8:SECTOR_NAMES/SECTOR[167]/szDetailedExploredName:Desert, road
-K9:SECTOR_NAMES/SECTOR[168]/szUnexploredName:Desert, road
-K9:SECTOR_NAMES/SECTOR[168]/szDetailedUnexploredName:Desert, road
-K9:SECTOR_NAMES/SECTOR[168]/szExploredName:Desert, road
-K9:SECTOR_NAMES/SECTOR[168]/szDetailedExploredName:Desert, road
-K10:SECTOR_NAMES/SECTOR[169]/szUnexploredName:Desert, road
-K10:SECTOR_NAMES/SECTOR[169]/szDetailedUnexploredName:Desert, road
-K10:SECTOR_NAMES/SECTOR[169]/szExploredName:Desert, road
-K10:SECTOR_NAMES/SECTOR[169]/szDetailedExploredName:Desert, road
-K11:SECTOR_NAMES/SECTOR[170]/szUnexploredName:Desert, road
-K11:SECTOR_NAMES/SECTOR[170]/szDetailedUnexploredName:Desert, road
-K11:SECTOR_NAMES/SECTOR[170]/szExploredName:Desert, road
-K11:SECTOR_NAMES/SECTOR[170]/szDetailedExploredName:Desert, road
-K12:SECTOR_NAMES/SECTOR[171]/szUnexploredName:Desert, road
-K12:SECTOR_NAMES/SECTOR[171]/szDetailedUnexploredName:Desert, road
-K12:SECTOR_NAMES/SECTOR[171]/szExploredName:Desert, road
-K12:SECTOR_NAMES/SECTOR[171]/szDetailedExploredName:Desert, road
-K13:SECTOR_NAMES/SECTOR[172]/szUnexploredName:Woods
-K13:SECTOR_NAMES/SECTOR[172]/szDetailedUnexploredName:Woods
-K13:SECTOR_NAMES/SECTOR[172]/szExploredName:Woods
-K13:SECTOR_NAMES/SECTOR[172]/szDetailedExploredName:Woods
-K14:SECTOR_NAMES/SECTOR[173]/szUnexploredName:Woods
-K14:SECTOR_NAMES/SECTOR[173]/szDetailedUnexploredName:Woods
-K14:SECTOR_NAMES/SECTOR[173]/szExploredName:Woods
-K14:SECTOR_NAMES/SECTOR[173]/szDetailedExploredName:Woods
-K15:SECTOR_NAMES/SECTOR[174]/szUnexploredName:Forest
-K15:SECTOR_NAMES/SECTOR[174]/szDetailedUnexploredName:Forest
-K15:SECTOR_NAMES/SECTOR[174]/szExploredName:Forest
-K15:SECTOR_NAMES/SECTOR[174]/szDetailedExploredName:Forest
-K16:SECTOR_NAMES/SECTOR[175]/szUnexploredName:Unknown
-K16:SECTOR_NAMES/SECTOR[175]/szDetailedUnexploredName:Unknown
-K16:SECTOR_NAMES/SECTOR[175]/szExploredName:Unknown
-K16:SECTOR_NAMES/SECTOR[175]/szDetailedExploredName:Unknown
-L1:SECTOR_NAMES/SECTOR[176]/szUnexploredName:Coastline
-L1:SECTOR_NAMES/SECTOR[176]/szDetailedUnexploredName:Coastline
-L1:SECTOR_NAMES/SECTOR[176]/szExploredName:Coastline
-L1:SECTOR_NAMES/SECTOR[176]/szDetailedExploredName:Coastline
-L2:SECTOR_NAMES/SECTOR[177]/szUnexploredName:Coastal, road
-L2:SECTOR_NAMES/SECTOR[177]/szDetailedUnexploredName:Coastal, road
-L2:SECTOR_NAMES/SECTOR[177]/szExploredName:Coastal, road
-L2:SECTOR_NAMES/SECTOR[177]/szDetailedExploredName:Coastal, road
-L3:SECTOR_NAMES/SECTOR[178]/szUnexploredName:Swamp
-L3:SECTOR_NAMES/SECTOR[178]/szDetailedUnexploredName:Swamp
-L3:SECTOR_NAMES/SECTOR[178]/szExploredName:Swamp
-L3:SECTOR_NAMES/SECTOR[178]/szDetailedExploredName:Swamp
-L4:SECTOR_NAMES/SECTOR[179]/szUnexploredName:Swamp
-L4:SECTOR_NAMES/SECTOR[179]/szDetailedUnexploredName:Swamp
-L4:SECTOR_NAMES/SECTOR[179]/szExploredName:Swamp
-L4:SECTOR_NAMES/SECTOR[179]/szDetailedExploredName:Swamp
-L5:SECTOR_NAMES/SECTOR[180]/szUnexploredName:Forest
-L5:SECTOR_NAMES/SECTOR[180]/szDetailedUnexploredName:Forest
-L5:SECTOR_NAMES/SECTOR[180]/szExploredName:Forest
-L5:SECTOR_NAMES/SECTOR[180]/szDetailedExploredName:Forest
-L6:SECTOR_NAMES/SECTOR[181]/szUnexploredName:Plains, road
-L6:SECTOR_NAMES/SECTOR[181]/szDetailedUnexploredName:Plains, road
-L6:SECTOR_NAMES/SECTOR[181]/szExploredName:Plains, road
-L6:SECTOR_NAMES/SECTOR[181]/szDetailedExploredName:Plains, road
-L7:SECTOR_NAMES/SECTOR[182]/szUnexploredName:Plains
-L7:SECTOR_NAMES/SECTOR[182]/szDetailedUnexploredName:Plains
-L7:SECTOR_NAMES/SECTOR[182]/szExploredName:Plains
-L7:SECTOR_NAMES/SECTOR[182]/szDetailedExploredName:Plains
-L8:SECTOR_NAMES/SECTOR[183]/szUnexploredName:Desert
-L8:SECTOR_NAMES/SECTOR[183]/szDetailedUnexploredName:Desert
-L8:SECTOR_NAMES/SECTOR[183]/szExploredName:Desert
-L8:SECTOR_NAMES/SECTOR[183]/szDetailedExploredName:Desert
-L9:SECTOR_NAMES/SECTOR[184]/szUnexploredName:Plains
-L9:SECTOR_NAMES/SECTOR[184]/szDetailedUnexploredName:Plains
-L9:SECTOR_NAMES/SECTOR[184]/szExploredName:Plains
-L9:SECTOR_NAMES/SECTOR[184]/szDetailedExploredName:Plains
-L10:SECTOR_NAMES/SECTOR[185]/szUnexploredName:Woods
-L10:SECTOR_NAMES/SECTOR[185]/szDetailedUnexploredName:Woods
-L10:SECTOR_NAMES/SECTOR[185]/szExploredName:Woods
-L10:SECTOR_NAMES/SECTOR[185]/szDetailedExploredName:Woods
-L11:SECTOR_NAMES/SECTOR[186]/szUnexploredName:Balime
-L11:SECTOR_NAMES/SECTOR[186]/szDetailedUnexploredName:Balime
-L11:SECTOR_NAMES/SECTOR[186]/szExploredName:Balime
-L11:SECTOR_NAMES/SECTOR[186]/szDetailedExploredName:Balime
-L12:SECTOR_NAMES/SECTOR[187]/szUnexploredName:Balime
-L12:SECTOR_NAMES/SECTOR[187]/szDetailedUnexploredName:Balime
-L12:SECTOR_NAMES/SECTOR[187]/szExploredName:Balime
-L12:SECTOR_NAMES/SECTOR[187]/szDetailedExploredName:Balime
-L13:SECTOR_NAMES/SECTOR[188]/szUnexploredName:Coastline
-L13:SECTOR_NAMES/SECTOR[188]/szDetailedUnexploredName:Coastline
-L13:SECTOR_NAMES/SECTOR[188]/szExploredName:Coastline
-L13:SECTOR_NAMES/SECTOR[188]/szDetailedExploredName:Coastline
-L14:SECTOR_NAMES/SECTOR[189]/szUnexploredName:Swamp
-L14:SECTOR_NAMES/SECTOR[189]/szDetailedUnexploredName:Swamp
-L14:SECTOR_NAMES/SECTOR[189]/szExploredName:Swamp
-L14:SECTOR_NAMES/SECTOR[189]/szDetailedExploredName:Swamp
-L15:SECTOR_NAMES/SECTOR[190]/szUnexploredName:Forest
-L15:SECTOR_NAMES/SECTOR[190]/szDetailedUnexploredName:Forest
-L15:SECTOR_NAMES/SECTOR[190]/szExploredName:Forest
-L15:SECTOR_NAMES/SECTOR[190]/szDetailedExploredName:Forest
-L16:SECTOR_NAMES/SECTOR[191]/szUnexploredName:Unknown
-L16:SECTOR_NAMES/SECTOR[191]/szDetailedUnexploredName:Unknown
-L16:SECTOR_NAMES/SECTOR[191]/szExploredName:Unknown
-L16:SECTOR_NAMES/SECTOR[191]/szDetailedExploredName:Unknown
-M1:SECTOR_NAMES/SECTOR[192]/szUnexploredName:Impassable
-M1:SECTOR_NAMES/SECTOR[192]/szDetailedUnexploredName:Impassable
-M1:SECTOR_NAMES/SECTOR[192]/szExploredName:Impassable
-M1:SECTOR_NAMES/SECTOR[192]/szDetailedExploredName:Impassable
-M2:SECTOR_NAMES/SECTOR[193]/szUnexploredName:Coastal, road
-M2:SECTOR_NAMES/SECTOR[193]/szDetailedUnexploredName:Coastal, road
-M2:SECTOR_NAMES/SECTOR[193]/szExploredName:Coastal, road
-M2:SECTOR_NAMES/SECTOR[193]/szDetailedExploredName:Coastal, road
-M3:SECTOR_NAMES/SECTOR[194]/szUnexploredName:Swamp, road
-M3:SECTOR_NAMES/SECTOR[194]/szDetailedUnexploredName:Swamp, road
-M3:SECTOR_NAMES/SECTOR[194]/szExploredName:Swamp, road
-M3:SECTOR_NAMES/SECTOR[194]/szDetailedExploredName:Swamp, road
-M4:SECTOR_NAMES/SECTOR[195]/szUnexploredName:Farmland
-M4:SECTOR_NAMES/SECTOR[195]/szDetailedUnexploredName:Farmland
-M4:SECTOR_NAMES/SECTOR[195]/szExploredName:Farmland
-M4:SECTOR_NAMES/SECTOR[195]/szDetailedExploredName:Farmland
-M5:SECTOR_NAMES/SECTOR[196]/szUnexploredName:Forest, road
-M5:SECTOR_NAMES/SECTOR[196]/szDetailedUnexploredName:Forest, road
-M5:SECTOR_NAMES/SECTOR[196]/szExploredName:Forest, road
-M5:SECTOR_NAMES/SECTOR[196]/szDetailedExploredName:Forest, road
-M6:SECTOR_NAMES/SECTOR[197]/szUnexploredName:Forest, road
-M6:SECTOR_NAMES/SECTOR[197]/szDetailedUnexploredName:Forest, road
-M6:SECTOR_NAMES/SECTOR[197]/szExploredName:Forest, road
-M6:SECTOR_NAMES/SECTOR[197]/szDetailedExploredName:Forest, road
-M7:SECTOR_NAMES/SECTOR[198]/szUnexploredName:Plains
-M7:SECTOR_NAMES/SECTOR[198]/szDetailedUnexploredName:Plains
-M7:SECTOR_NAMES/SECTOR[198]/szExploredName:Plains
-M7:SECTOR_NAMES/SECTOR[198]/szDetailedExploredName:Plains
-M8:SECTOR_NAMES/SECTOR[199]/szUnexploredName:Plains
-M8:SECTOR_NAMES/SECTOR[199]/szDetailedUnexploredName:Plains
-M8:SECTOR_NAMES/SECTOR[199]/szExploredName:Plains
-M8:SECTOR_NAMES/SECTOR[199]/szDetailedExploredName:Plains
-M9:SECTOR_NAMES/SECTOR[200]/szUnexploredName:Plains
-M9:SECTOR_NAMES/SECTOR[200]/szDetailedUnexploredName:Plains
-M9:SECTOR_NAMES/SECTOR[200]/szExploredName:Plains
-M9:SECTOR_NAMES/SECTOR[200]/szDetailedExploredName:Plains
-M10:SECTOR_NAMES/SECTOR[201]/szUnexploredName:Tropical, road
-M10:SECTOR_NAMES/SECTOR[201]/szDetailedUnexploredName:Tropical, road
-M10:SECTOR_NAMES/SECTOR[201]/szExploredName:Tropical, road
-M10:SECTOR_NAMES/SECTOR[201]/szDetailedExploredName:Tropical, road
-M11:SECTOR_NAMES/SECTOR[202]/szUnexploredName:Impassable
-M11:SECTOR_NAMES/SECTOR[202]/szDetailedUnexploredName:Impassable
-M11:SECTOR_NAMES/SECTOR[202]/szExploredName:Impassable
-M11:SECTOR_NAMES/SECTOR[202]/szDetailedExploredName:Impassable
-M12:SECTOR_NAMES/SECTOR[203]/szUnexploredName:Impassable
-M12:SECTOR_NAMES/SECTOR[203]/szDetailedUnexploredName:Impassable
-M12:SECTOR_NAMES/SECTOR[203]/szExploredName:Impassable
-M12:SECTOR_NAMES/SECTOR[203]/szDetailedExploredName:Impassable
-M13:SECTOR_NAMES/SECTOR[204]/szUnexploredName:Woods
-M13:SECTOR_NAMES/SECTOR[204]/szDetailedUnexploredName:Woods
-M13:SECTOR_NAMES/SECTOR[204]/szExploredName:Woods
-M13:SECTOR_NAMES/SECTOR[204]/szDetailedExploredName:Woods
-M14:SECTOR_NAMES/SECTOR[205]/szUnexploredName:Swamp
-M14:SECTOR_NAMES/SECTOR[205]/szDetailedUnexploredName:Swamp
-M14:SECTOR_NAMES/SECTOR[205]/szExploredName:Swamp
-M14:SECTOR_NAMES/SECTOR[205]/szDetailedExploredName:Swamp
-M15:SECTOR_NAMES/SECTOR[206]/szUnexploredName:Unknown
-M15:SECTOR_NAMES/SECTOR[206]/szDetailedUnexploredName:Unknown
-M15:SECTOR_NAMES/SECTOR[206]/szExploredName:Unknown
-M15:SECTOR_NAMES/SECTOR[206]/szDetailedExploredName:Unknown
-M16:SECTOR_NAMES/SECTOR[207]/szUnexploredName:Unknown
-M16:SECTOR_NAMES/SECTOR[207]/szDetailedUnexploredName:Unknown
-M16:SECTOR_NAMES/SECTOR[207]/szExploredName:Unknown
-M16:SECTOR_NAMES/SECTOR[207]/szDetailedExploredName:Unknown
-N1:SECTOR_NAMES/SECTOR[208]/szUnexploredName:Impassable
-N1:SECTOR_NAMES/SECTOR[208]/szDetailedUnexploredName:Impassable
-N1:SECTOR_NAMES/SECTOR[208]/szExploredName:Impassable
-N1:SECTOR_NAMES/SECTOR[208]/szDetailedExploredName:Impassable
-N2:SECTOR_NAMES/SECTOR[209]/szUnexploredName:Impassable
-N2:SECTOR_NAMES/SECTOR[209]/szDetailedUnexploredName:Impassable
-N2:SECTOR_NAMES/SECTOR[209]/szExploredName:Impassable
-N2:SECTOR_NAMES/SECTOR[209]/szDetailedExploredName:Impassable
-N3:SECTOR_NAMES/SECTOR[210]/szUnexploredName:Meduna Airport
-N3:SECTOR_NAMES/SECTOR[210]/szDetailedUnexploredName:Meduna Airport
-N3:SECTOR_NAMES/SECTOR[210]/szExploredName:Meduna Airport
-N3:SECTOR_NAMES/SECTOR[210]/szDetailedExploredName:Meduna Airport
-N4:SECTOR_NAMES/SECTOR[211]/szUnexploredName:Meduna
-N4:SECTOR_NAMES/SECTOR[211]/szDetailedUnexploredName:Meduna
-N4:SECTOR_NAMES/SECTOR[211]/szExploredName:SAM Site
-N4:SECTOR_NAMES/SECTOR[211]/szDetailedExploredName:Meduna, SAM Site
-N5:SECTOR_NAMES/SECTOR[212]/szUnexploredName:Meduna
-N5:SECTOR_NAMES/SECTOR[212]/szDetailedUnexploredName:Meduna
-N5:SECTOR_NAMES/SECTOR[212]/szExploredName:Meduna
-N5:SECTOR_NAMES/SECTOR[212]/szDetailedExploredName:Meduna
-N6:SECTOR_NAMES/SECTOR[213]/szUnexploredName:Tropical, road
-N6:SECTOR_NAMES/SECTOR[213]/szDetailedUnexploredName:Tropical, road
-N6:SECTOR_NAMES/SECTOR[213]/szExploredName:Tropical, road
-N6:SECTOR_NAMES/SECTOR[213]/szDetailedExploredName:Tropical, road
-N7:SECTOR_NAMES/SECTOR[214]/szUnexploredName:Coastal, road
-N7:SECTOR_NAMES/SECTOR[214]/szDetailedUnexploredName:Coastal, road
-N7:SECTOR_NAMES/SECTOR[214]/szExploredName:Coastal, road
-N7:SECTOR_NAMES/SECTOR[214]/szDetailedExploredName:Coastal, road
-N8:SECTOR_NAMES/SECTOR[215]/szUnexploredName:Coastal, road
-N8:SECTOR_NAMES/SECTOR[215]/szDetailedUnexploredName:Coastal, road
-N8:SECTOR_NAMES/SECTOR[215]/szExploredName:Coastal, road
-N8:SECTOR_NAMES/SECTOR[215]/szDetailedExploredName:Coastal, road
-N9:SECTOR_NAMES/SECTOR[216]/szUnexploredName:Tropical, road
-N9:SECTOR_NAMES/SECTOR[216]/szDetailedUnexploredName:Tropical, road
-N9:SECTOR_NAMES/SECTOR[216]/szExploredName:Tropical, road
-N9:SECTOR_NAMES/SECTOR[216]/szDetailedExploredName:Tropical, road
-N10:SECTOR_NAMES/SECTOR[217]/szUnexploredName:Tropical, road
-N10:SECTOR_NAMES/SECTOR[217]/szDetailedUnexploredName:Tropical, road
-N10:SECTOR_NAMES/SECTOR[217]/szExploredName:Tropical, road
-N10:SECTOR_NAMES/SECTOR[217]/szDetailedExploredName:Tropical, road
-N11:SECTOR_NAMES/SECTOR[218]/szUnexploredName:Impassable
-N11:SECTOR_NAMES/SECTOR[218]/szDetailedUnexploredName:Impassable
-N11:SECTOR_NAMES/SECTOR[218]/szExploredName:Impassable
-N11:SECTOR_NAMES/SECTOR[218]/szDetailedExploredName:Impassable
-N12:SECTOR_NAMES/SECTOR[219]/szUnexploredName:Impassable
-N12:SECTOR_NAMES/SECTOR[219]/szDetailedUnexploredName:Impassable
-N12:SECTOR_NAMES/SECTOR[219]/szExploredName:Impassable
-N12:SECTOR_NAMES/SECTOR[219]/szDetailedExploredName:Impassable
-N13:SECTOR_NAMES/SECTOR[220]/szUnexploredName:Unknown
-N13:SECTOR_NAMES/SECTOR[220]/szDetailedUnexploredName:Unknown
-N13:SECTOR_NAMES/SECTOR[220]/szExploredName:Unknown
-N13:SECTOR_NAMES/SECTOR[220]/szDetailedExploredName:Unknown
-N14:SECTOR_NAMES/SECTOR[221]/szUnexploredName:Unknown
-N14:SECTOR_NAMES/SECTOR[221]/szDetailedUnexploredName:Unknown
-N14:SECTOR_NAMES/SECTOR[221]/szExploredName:Unknown
-N14:SECTOR_NAMES/SECTOR[221]/szDetailedExploredName:Unknown
-N15:SECTOR_NAMES/SECTOR[222]/szUnexploredName:Unknown
-N15:SECTOR_NAMES/SECTOR[222]/szDetailedUnexploredName:Unknown
-N15:SECTOR_NAMES/SECTOR[222]/szExploredName:Unknown
-N15:SECTOR_NAMES/SECTOR[222]/szDetailedExploredName:Unknown
-N16:SECTOR_NAMES/SECTOR[223]/szUnexploredName:Unknown
-N16:SECTOR_NAMES/SECTOR[223]/szDetailedUnexploredName:Unknown
-N16:SECTOR_NAMES/SECTOR[223]/szExploredName:Unknown
-N16:SECTOR_NAMES/SECTOR[223]/szDetailedExploredName:Unknown
-O1:SECTOR_NAMES/SECTOR[224]/szUnexploredName:Impassable
-O1:SECTOR_NAMES/SECTOR[224]/szDetailedUnexploredName:Impassable
-O1:SECTOR_NAMES/SECTOR[224]/szExploredName:Impassable
-O1:SECTOR_NAMES/SECTOR[224]/szDetailedExploredName:Impassable
-O2:SECTOR_NAMES/SECTOR[225]/szUnexploredName:Impassable
-O2:SECTOR_NAMES/SECTOR[225]/szDetailedUnexploredName:Impassable
-O2:SECTOR_NAMES/SECTOR[225]/szExploredName:Impassable
-O2:SECTOR_NAMES/SECTOR[225]/szDetailedExploredName:Impassable
-O3:SECTOR_NAMES/SECTOR[226]/szUnexploredName:Meduna
-O3:SECTOR_NAMES/SECTOR[226]/szDetailedUnexploredName:Meduna
-O3:SECTOR_NAMES/SECTOR[226]/szExploredName:Meduna
-O3:SECTOR_NAMES/SECTOR[226]/szDetailedExploredName:Meduna
-O4:SECTOR_NAMES/SECTOR[227]/szUnexploredName:Meduna
-O4:SECTOR_NAMES/SECTOR[227]/szDetailedUnexploredName:Meduna
-O4:SECTOR_NAMES/SECTOR[227]/szExploredName:Meduna
-O4:SECTOR_NAMES/SECTOR[227]/szDetailedExploredName:Meduna
-O5:SECTOR_NAMES/SECTOR[228]/szUnexploredName:Impassable
-O5:SECTOR_NAMES/SECTOR[228]/szDetailedUnexploredName:Impassable
-O5:SECTOR_NAMES/SECTOR[228]/szExploredName:Impassable
-O5:SECTOR_NAMES/SECTOR[228]/szDetailedExploredName:Impassable
-O6:SECTOR_NAMES/SECTOR[229]/szUnexploredName:Impassable
-O6:SECTOR_NAMES/SECTOR[229]/szDetailedUnexploredName:Impassable
-O6:SECTOR_NAMES/SECTOR[229]/szExploredName:Impassable
-O6:SECTOR_NAMES/SECTOR[229]/szDetailedExploredName:Impassable
-O7:SECTOR_NAMES/SECTOR[230]/szUnexploredName:Impassable
-O7:SECTOR_NAMES/SECTOR[230]/szDetailedUnexploredName:Impassable
-O7:SECTOR_NAMES/SECTOR[230]/szExploredName:Impassable
-O7:SECTOR_NAMES/SECTOR[230]/szDetailedExploredName:Impassable
-O8:SECTOR_NAMES/SECTOR[231]/szUnexploredName:Tropical
-O8:SECTOR_NAMES/SECTOR[231]/szDetailedUnexploredName:Tropical
-O8:SECTOR_NAMES/SECTOR[231]/szExploredName:Tropical
-O8:SECTOR_NAMES/SECTOR[231]/szDetailedExploredName:Tropical
-O9:SECTOR_NAMES/SECTOR[232]/szUnexploredName:Tropical
-O9:SECTOR_NAMES/SECTOR[232]/szDetailedUnexploredName:Tropical
-O9:SECTOR_NAMES/SECTOR[232]/szExploredName:Tropical
-O9:SECTOR_NAMES/SECTOR[232]/szDetailedExploredName:Tropical
-O10:SECTOR_NAMES/SECTOR[233]/szUnexploredName:Impassable
-O10:SECTOR_NAMES/SECTOR[233]/szDetailedUnexploredName:Impassable
-O10:SECTOR_NAMES/SECTOR[233]/szExploredName:Impassable
-O10:SECTOR_NAMES/SECTOR[233]/szDetailedExploredName:Impassable
-O11:SECTOR_NAMES/SECTOR[234]/szUnexploredName:Impassable
-O11:SECTOR_NAMES/SECTOR[234]/szDetailedUnexploredName:Impassable
-O11:SECTOR_NAMES/SECTOR[234]/szExploredName:Impassable
-O11:SECTOR_NAMES/SECTOR[234]/szDetailedExploredName:Impassable
-O12:SECTOR_NAMES/SECTOR[235]/szUnexploredName:Impassable
-O12:SECTOR_NAMES/SECTOR[235]/szDetailedUnexploredName:Impassable
-O12:SECTOR_NAMES/SECTOR[235]/szExploredName:Impassable
-O12:SECTOR_NAMES/SECTOR[235]/szDetailedExploredName:Impassable
-O13:SECTOR_NAMES/SECTOR[236]/szUnexploredName:Impassable
-O13:SECTOR_NAMES/SECTOR[236]/szDetailedUnexploredName:Impassable
-O13:SECTOR_NAMES/SECTOR[236]/szExploredName:Impassable
-O13:SECTOR_NAMES/SECTOR[236]/szDetailedExploredName:Impassable
-O14:SECTOR_NAMES/SECTOR[237]/szUnexploredName:Unknown
-O14:SECTOR_NAMES/SECTOR[237]/szDetailedUnexploredName:Unknown
-O14:SECTOR_NAMES/SECTOR[237]/szExploredName:Unknown
-O14:SECTOR_NAMES/SECTOR[237]/szDetailedExploredName:Unknown
-O15:SECTOR_NAMES/SECTOR[238]/szUnexploredName:Unknown
-O15:SECTOR_NAMES/SECTOR[238]/szDetailedUnexploredName:Unknown
-O15:SECTOR_NAMES/SECTOR[238]/szExploredName:Unknown
-O15:SECTOR_NAMES/SECTOR[238]/szDetailedExploredName:Unknown
-O16:SECTOR_NAMES/SECTOR[239]/szUnexploredName:Unknown
-O16:SECTOR_NAMES/SECTOR[239]/szDetailedUnexploredName:Unknown
-O16:SECTOR_NAMES/SECTOR[239]/szExploredName:Unknown
-O16:SECTOR_NAMES/SECTOR[239]/szDetailedExploredName:Unknown
-P1:SECTOR_NAMES/SECTOR[240]/szUnexploredName:Impassable
-P1:SECTOR_NAMES/SECTOR[240]/szDetailedUnexploredName:Impassable
-P1:SECTOR_NAMES/SECTOR[240]/szExploredName:Impassable
-P1:SECTOR_NAMES/SECTOR[240]/szDetailedExploredName:Impassable
-P2:SECTOR_NAMES/SECTOR[241]/szUnexploredName:Impassable
-P2:SECTOR_NAMES/SECTOR[241]/szDetailedUnexploredName:Impassable
-P2:SECTOR_NAMES/SECTOR[241]/szExploredName:Impassable
-P2:SECTOR_NAMES/SECTOR[241]/szDetailedExploredName:Impassable
-P3:SECTOR_NAMES/SECTOR[242]/szUnexploredName:Meduna
-P3:SECTOR_NAMES/SECTOR[242]/szDetailedUnexploredName:Meduna
-P3:SECTOR_NAMES/SECTOR[242]/szExploredName:Meduna
-P3:SECTOR_NAMES/SECTOR[242]/szDetailedExploredName:Meduna
-P4:SECTOR_NAMES/SECTOR[243]/szUnexploredName:Impassable
-P4:SECTOR_NAMES/SECTOR[243]/szDetailedUnexploredName:Impassable
-P4:SECTOR_NAMES/SECTOR[243]/szExploredName:Impassable
-P4:SECTOR_NAMES/SECTOR[243]/szDetailedExploredName:Impassable
-P5:SECTOR_NAMES/SECTOR[244]/szUnexploredName:Impassable
-P5:SECTOR_NAMES/SECTOR[244]/szDetailedUnexploredName:Impassable
-P5:SECTOR_NAMES/SECTOR[244]/szExploredName:Impassable
-P5:SECTOR_NAMES/SECTOR[244]/szDetailedExploredName:Impassable
-P6:SECTOR_NAMES/SECTOR[245]/szUnexploredName:Impassable
-P6:SECTOR_NAMES/SECTOR[245]/szDetailedUnexploredName:Impassable
-P6:SECTOR_NAMES/SECTOR[245]/szExploredName:Impassable
-P6:SECTOR_NAMES/SECTOR[245]/szDetailedExploredName:Impassable
-P7:SECTOR_NAMES/SECTOR[246]/szUnexploredName:Impassable
-P7:SECTOR_NAMES/SECTOR[246]/szDetailedUnexploredName:Impassable
-P7:SECTOR_NAMES/SECTOR[246]/szExploredName:Impassable
-P7:SECTOR_NAMES/SECTOR[246]/szDetailedExploredName:Impassable
-P8:SECTOR_NAMES/SECTOR[247]/szUnexploredName:Impassable
-P8:SECTOR_NAMES/SECTOR[247]/szDetailedUnexploredName:Impassable
-P8:SECTOR_NAMES/SECTOR[247]/szExploredName:Impassable
-P8:SECTOR_NAMES/SECTOR[247]/szDetailedExploredName:Impassable
-P9:SECTOR_NAMES/SECTOR[248]/szUnexploredName:Impassable
-P9:SECTOR_NAMES/SECTOR[248]/szDetailedUnexploredName:Impassable
-P9:SECTOR_NAMES/SECTOR[248]/szExploredName:Impassable
-P9:SECTOR_NAMES/SECTOR[248]/szDetailedExploredName:Impassable
-P10:SECTOR_NAMES/SECTOR[249]/szUnexploredName:Impassable
-P10:SECTOR_NAMES/SECTOR[249]/szDetailedUnexploredName:Impassable
-P10:SECTOR_NAMES/SECTOR[249]/szExploredName:Impassable
-P10:SECTOR_NAMES/SECTOR[249]/szDetailedExploredName:Impassable
-P11:SECTOR_NAMES/SECTOR[250]/szUnexploredName:Impassable
-P11:SECTOR_NAMES/SECTOR[250]/szDetailedUnexploredName:Impassable
-P11:SECTOR_NAMES/SECTOR[250]/szExploredName:Impassable
-P11:SECTOR_NAMES/SECTOR[250]/szDetailedExploredName:Impassable
-P12:SECTOR_NAMES/SECTOR[251]/szUnexploredName:Impassable
-P12:SECTOR_NAMES/SECTOR[251]/szDetailedUnexploredName:Impassable
-P12:SECTOR_NAMES/SECTOR[251]/szExploredName:Impassable
-P12:SECTOR_NAMES/SECTOR[251]/szDetailedExploredName:Impassable
-P13:SECTOR_NAMES/SECTOR[252]/szUnexploredName:Impassable
-P13:SECTOR_NAMES/SECTOR[252]/szDetailedUnexploredName:Impassable
-P13:SECTOR_NAMES/SECTOR[252]/szExploredName:Impassable
-P13:SECTOR_NAMES/SECTOR[252]/szDetailedExploredName:Impassable
-P14:SECTOR_NAMES/SECTOR[253]/szUnexploredName:Unknown
-P14:SECTOR_NAMES/SECTOR[253]/szDetailedUnexploredName:Unknown
-P14:SECTOR_NAMES/SECTOR[253]/szExploredName:Unknown
-P14:SECTOR_NAMES/SECTOR[253]/szDetailedExploredName:Unknown
-P15:SECTOR_NAMES/SECTOR[254]/szUnexploredName:Unknown
-P15:SECTOR_NAMES/SECTOR[254]/szDetailedUnexploredName:Unknown
-P15:SECTOR_NAMES/SECTOR[254]/szExploredName:Unknown
-P15:SECTOR_NAMES/SECTOR[254]/szDetailedExploredName:Unknown
-P16:SECTOR_NAMES/SECTOR[255]/szUnexploredName:Unknown
-P16:SECTOR_NAMES/SECTOR[255]/szDetailedUnexploredName:Unknown
-P16:SECTOR_NAMES/SECTOR[255]/szExploredName:Unknown
-P16:SECTOR_NAMES/SECTOR[255]/szDetailedExploredName:Unknown
+# JA2v113XmlTools TXT v1
+# 文件: Map/SectorNames.xml
+# 规则: 标识=SectorGrid 条目=SECTOR_NAMES/SECTOR 字段=szUnexploredName,szDetailedUnexploredName,szExploredName,szDetailedExploredName
+# ID	字段	译文
+A1	szUnexploredName	Tropical
+A1	szDetailedUnexploredName	Tropical
+A1	szExploredName	Tropical
+A1	szDetailedExploredName	Tropical
+A2	szUnexploredName	Chitzena
+A2	szDetailedUnexploredName	Chitzena
+A2	szExploredName	Chitzena
+A2	szDetailedExploredName	Chitzena
+A3	szUnexploredName	Plains
+A3	szDetailedUnexploredName	Plains
+A3	szExploredName	Plains
+A3	szDetailedExploredName	Plains
+A4	szUnexploredName	Unknown
+A4	szDetailedUnexploredName	Unknown
+A4	szExploredName	Unknown
+A4	szDetailedExploredName	Unknown
+A5	szUnexploredName	Unknown
+A5	szDetailedUnexploredName	Unknown
+A5	szExploredName	Unknown
+A5	szDetailedExploredName	Unknown
+A6	szUnexploredName	Hills
+A6	szDetailedUnexploredName	Hills
+A6	szExploredName	Hills
+A6	szDetailedExploredName	Hills
+A7	szUnexploredName	Hills
+A7	szDetailedUnexploredName	Hills
+A7	szExploredName	Hills
+A7	szDetailedExploredName	Hills
+A8	szUnexploredName	Hills
+A8	szDetailedUnexploredName	Hills
+A8	szExploredName	Hills
+A8	szDetailedExploredName	Hills
+A9	szUnexploredName	Omerta
+A9	szDetailedUnexploredName	Omerta
+A9	szExploredName	Omerta
+A9	szDetailedExploredName	Omerta
+A10	szUnexploredName	Omerta
+A10	szDetailedUnexploredName	Omerta
+A10	szExploredName	Omerta
+A10	szDetailedExploredName	Omerta
+A11	szUnexploredName	Farmland
+A11	szDetailedUnexploredName	Farmland
+A11	szExploredName	Farmland
+A11	szDetailedExploredName	Farmland
+A12	szUnexploredName	Forest
+A12	szDetailedUnexploredName	Forest
+A12	szExploredName	Forest
+A12	szDetailedExploredName	Forest
+A13	szUnexploredName	Woods
+A13	szDetailedUnexploredName	Woods
+A13	szExploredName	Woods
+A13	szDetailedExploredName	Woods
+A14	szUnexploredName	Plains
+A14	szDetailedUnexploredName	Plains
+A14	szExploredName	Plains
+A14	szDetailedExploredName	Plains
+A15	szUnexploredName	Forest
+A15	szDetailedUnexploredName	Forest
+A15	szExploredName	Forest
+A15	szDetailedExploredName	Forest
+A16	szUnexploredName	Unknown
+A16	szDetailedUnexploredName	Unknown
+A16	szExploredName	Unknown
+A16	szDetailedExploredName	Unknown
+B1	szUnexploredName	Tropical
+B1	szDetailedUnexploredName	Tropical
+B1	szExploredName	Tropical
+B1	szDetailedExploredName	Tropical
+B2	szUnexploredName	Chitzena Mine
+B2	szDetailedUnexploredName	Chitzena Mine
+B2	szExploredName	Chitzena Mine
+B2	szDetailedExploredName	Chitzena Mine
+B3	szUnexploredName	Woods
+B3	szDetailedUnexploredName	Woods
+B3	szExploredName	Woods
+B3	szDetailedExploredName	Woods
+B4	szUnexploredName	Woods
+B4	szDetailedUnexploredName	Woods
+B4	szExploredName	Woods
+B4	szDetailedExploredName	Woods
+B5	szUnexploredName	Farmland
+B5	szDetailedUnexploredName	Farmland
+B5	szExploredName	Farmland
+B5	szDetailedExploredName	Farmland
+B6	szUnexploredName	Farmland
+B6	szDetailedUnexploredName	Farmland
+B6	szExploredName	Farmland
+B6	szDetailedExploredName	Farmland
+B7	szUnexploredName	Plains
+B7	szDetailedUnexploredName	Plains
+B7	szExploredName	Plains
+B7	szDetailedExploredName	Plains
+B8	szUnexploredName	Farmland
+B8	szDetailedUnexploredName	Farmland
+B8	szExploredName	Farmland
+B8	szDetailedExploredName	Farmland
+B9	szUnexploredName	Plains, road
+B9	szDetailedUnexploredName	Plains, road
+B9	szExploredName	Plains, road
+B9	szDetailedExploredName	Plains, road
+B10	szUnexploredName	Woods
+B10	szDetailedUnexploredName	Woods
+B10	szExploredName	Woods
+B10	szDetailedExploredName	Woods
+B11	szUnexploredName	Woods
+B11	szDetailedUnexploredName	Woods
+B11	szExploredName	Woods
+B11	szDetailedExploredName	Woods
+B12	szUnexploredName	Farm, road
+B12	szDetailedUnexploredName	Farm, road
+B12	szExploredName	Farm, road
+B12	szDetailedExploredName	Farm, road
+B13	szUnexploredName	Drassen Airport
+B13	szDetailedUnexploredName	Drassen Airport
+B13	szExploredName	Drassen Airport
+B13	szDetailedExploredName	Drassen Airport
+B14	szUnexploredName	Water
+B14	szDetailedUnexploredName	Water
+B14	szExploredName	Water
+B14	szDetailedExploredName	Water
+B15	szUnexploredName	Swamp
+B15	szDetailedUnexploredName	Swamp
+B15	szExploredName	Swamp
+B15	szDetailedExploredName	Swamp
+B16	szUnexploredName	Forest
+B16	szDetailedUnexploredName	Forest
+B16	szExploredName	Forest
+B16	szDetailedExploredName	Forest
+C1	szUnexploredName	Tropical
+C1	szDetailedUnexploredName	Tropical
+C1	szExploredName	Tropical
+C1	szDetailedExploredName	Tropical
+C2	szUnexploredName	Tropical, road
+C2	szDetailedUnexploredName	Tropical, road
+C2	szExploredName	Tropical, road
+C2	szDetailedExploredName	Tropical, road
+C3	szUnexploredName	Tropical, road
+C3	szDetailedUnexploredName	Tropical, road
+C3	szExploredName	Tropical, road
+C3	szDetailedExploredName	Tropical, road
+C4	szUnexploredName	Woods
+C4	szDetailedUnexploredName	Woods
+C4	szExploredName	Woods
+C4	szDetailedExploredName	Woods
+C5	szUnexploredName	San Mona
+C5	szDetailedUnexploredName	San Mona
+C5	szExploredName	San Mona
+C5	szDetailedExploredName	San Mona
+C6	szUnexploredName	San Mona
+C6	szDetailedUnexploredName	San Mona
+C6	szExploredName	San Mona
+C6	szDetailedExploredName	San Mona
+C7	szUnexploredName	Plains, road
+C7	szDetailedUnexploredName	Plains, road
+C7	szExploredName	Plains, road
+C7	szDetailedExploredName	Plains, road
+C8	szUnexploredName	Woods
+C8	szDetailedUnexploredName	Woods
+C8	szExploredName	Woods
+C8	szDetailedExploredName	Woods
+C9	szUnexploredName	Plains, road
+C9	szDetailedUnexploredName	Plains, road
+C9	szExploredName	Plains, road
+C9	szDetailedExploredName	Plains, road
+C10	szUnexploredName	Woods
+C10	szDetailedUnexploredName	Woods
+C10	szExploredName	Woods
+C10	szDetailedExploredName	Woods
+C11	szUnexploredName	Forest
+C11	szDetailedUnexploredName	Forest
+C11	szExploredName	Forest
+C11	szDetailedExploredName	Forest
+C12	szUnexploredName	Woods
+C12	szDetailedUnexploredName	Woods
+C12	szExploredName	Woods
+C12	szDetailedExploredName	Woods
+C13	szUnexploredName	Drassen
+C13	szDetailedUnexploredName	Drassen
+C13	szExploredName	Drassen
+C13	szDetailedExploredName	Drassen
+C14	szUnexploredName	Water
+C14	szDetailedUnexploredName	Water
+C14	szExploredName	Water
+C14	szDetailedExploredName	Water
+C15	szUnexploredName	Swamp
+C15	szDetailedUnexploredName	Swamp
+C15	szExploredName	Swamp
+C15	szDetailedExploredName	Swamp
+C16	szUnexploredName	Swamp
+C16	szDetailedUnexploredName	Swamp
+C16	szExploredName	Swamp
+C16	szDetailedExploredName	Swamp
+D1	szUnexploredName	Impassable
+D1	szDetailedUnexploredName	Impassable
+D1	szExploredName	Impassable
+D1	szDetailedExploredName	Impassable
+D2	szUnexploredName	Tropical
+D2	szDetailedUnexploredName	Tropical
+D2	szExploredName	SAM Site
+D2	szDetailedExploredName	Tropical, SAM Site
+D3	szUnexploredName	Plains, road
+D3	szDetailedUnexploredName	Plains, road
+D3	szExploredName	Plains, road
+D3	szDetailedExploredName	Plains, road
+D4	szUnexploredName	San Mona Mine
+D4	szDetailedUnexploredName	San Mona Mine
+D4	szExploredName	San Mona Mine
+D4	szDetailedExploredName	San Mona Mine
+D5	szUnexploredName	San Mona
+D5	szDetailedUnexploredName	San Mona
+D5	szExploredName	San Mona
+D5	szDetailedExploredName	San Mona
+D6	szUnexploredName	Farmland
+D6	szDetailedUnexploredName	Farmland
+D6	szExploredName	Farmland
+D6	szDetailedExploredName	Farmland
+D7	szUnexploredName	Forest, road
+D7	szDetailedUnexploredName	Forest, road
+D7	szExploredName	Forest, road
+D7	szDetailedExploredName	Forest, road
+D8	szUnexploredName	Forest
+D8	szDetailedUnexploredName	Forest
+D8	szExploredName	Forest
+D8	szDetailedExploredName	Forest
+D9	szUnexploredName	Plains, road
+D9	szDetailedUnexploredName	Plains, road
+D9	szExploredName	Plains, road
+D9	szDetailedExploredName	Plains, road
+D10	szUnexploredName	Plains
+D10	szDetailedUnexploredName	Plains
+D10	szExploredName	Plains
+D10	szDetailedExploredName	Plains
+D11	szUnexploredName	Woods
+D11	szDetailedUnexploredName	Woods
+D11	szExploredName	Woods
+D11	szDetailedExploredName	Woods
+D12	szUnexploredName	Swamp
+D12	szDetailedUnexploredName	Swamp
+D12	szExploredName	Swamp
+D12	szDetailedExploredName	Swamp
+D13	szUnexploredName	Drassen Mine
+D13	szDetailedUnexploredName	Drassen Mine
+D13	szExploredName	Drassen Mine
+D13	szDetailedExploredName	Drassen Mine
+D14	szUnexploredName	Water
+D14	szDetailedUnexploredName	Water
+D14	szExploredName	Water
+D14	szDetailedExploredName	Water
+D15	szUnexploredName	Woods
+D15	szDetailedUnexploredName	Woods
+D15	szExploredName	SAM Site
+D15	szDetailedExploredName	Woods, SAM Site
+D16	szUnexploredName	Forest
+D16	szDetailedUnexploredName	Forest
+D16	szExploredName	Forest
+D16	szDetailedExploredName	Forest
+E1	szUnexploredName	Impassable
+E1	szDetailedUnexploredName	Impassable
+E1	szExploredName	Impassable
+E1	szDetailedExploredName	Impassable
+E2	szUnexploredName	Tropical
+E2	szDetailedUnexploredName	Tropical
+E2	szExploredName	Tropical
+E2	szDetailedExploredName	Tropical
+E3	szUnexploredName	Plains, road
+E3	szDetailedUnexploredName	Plains, road
+E3	szExploredName	Plains, road
+E3	szDetailedExploredName	Plains, road
+E4	szUnexploredName	Hills
+E4	szDetailedUnexploredName	Hills
+E4	szExploredName	Hills
+E4	szDetailedExploredName	Hills
+E5	szUnexploredName	Hills
+E5	szDetailedUnexploredName	Hills
+E5	szExploredName	Hills
+E5	szDetailedExploredName	Hills
+E6	szUnexploredName	Plains
+E6	szDetailedUnexploredName	Plains
+E6	szExploredName	Plains
+E6	szDetailedExploredName	Plains
+E7	szUnexploredName	Farm, road
+E7	szDetailedUnexploredName	Farm, road
+E7	szExploredName	Farm, road
+E7	szDetailedExploredName	Farm, road
+E8	szUnexploredName	Farmland
+E8	szDetailedUnexploredName	Farmland
+E8	szExploredName	Farmland
+E8	szDetailedExploredName	Farmland
+E9	szUnexploredName	Farm, road
+E9	szDetailedUnexploredName	Farm, road
+E9	szExploredName	Farm, road
+E9	szDetailedExploredName	Farm, road
+E10	szUnexploredName	Swamp
+E10	szDetailedUnexploredName	Swamp
+E10	szExploredName	Swamp
+E10	szDetailedExploredName	Swamp
+E11	szUnexploredName	Woods
+E11	szDetailedUnexploredName	Woods
+E11	szExploredName	Woods
+E11	szDetailedExploredName	Woods
+E12	szUnexploredName	Woods
+E12	szDetailedUnexploredName	Woods
+E12	szExploredName	Woods
+E12	szDetailedExploredName	Woods
+E13	szUnexploredName	Water
+E13	szDetailedUnexploredName	Water
+E13	szExploredName	Water
+E13	szDetailedExploredName	Water
+E14	szUnexploredName	Swamp
+E14	szDetailedUnexploredName	Swamp
+E14	szExploredName	Swamp
+E14	szDetailedExploredName	Swamp
+E15	szUnexploredName	Forest, road
+E15	szDetailedUnexploredName	Forest, road
+E15	szExploredName	Forest, road
+E15	szDetailedExploredName	Forest, road
+E16	szUnexploredName	Unknown
+E16	szDetailedUnexploredName	Unknown
+E16	szExploredName	Unknown
+E16	szDetailedExploredName	Unknown
+F1	szUnexploredName	Impassable
+F1	szDetailedUnexploredName	Impassable
+F1	szExploredName	Impassable
+F1	szDetailedExploredName	Impassable
+F2	szUnexploredName	Coastline
+F2	szDetailedUnexploredName	Coastline
+F2	szExploredName	Coastline
+F2	szDetailedExploredName	Coastline
+F3	szUnexploredName	Plains, road
+F3	szDetailedUnexploredName	Plains, road
+F3	szExploredName	Plains, road
+F3	szDetailedExploredName	Plains, road
+F4	szUnexploredName	Hills
+F4	szDetailedUnexploredName	Hills
+F4	szExploredName	Hills
+F4	szDetailedExploredName	Hills
+F5	szUnexploredName	Hills
+F5	szDetailedUnexploredName	Hills
+F5	szExploredName	Hills
+F5	szDetailedExploredName	Hills
+F6	szUnexploredName	Hills
+F6	szDetailedUnexploredName	Hills
+F6	szExploredName	Hills
+F6	szDetailedExploredName	Hills
+F7	szUnexploredName	Mountain, road
+F7	szDetailedUnexploredName	Mountain, road
+F7	szExploredName	Mountain, road
+F7	szDetailedExploredName	Mountain, road
+F8	szUnexploredName	Cambria, Hospital
+F8	szDetailedUnexploredName	Cambria, Hospital
+F8	szExploredName	Cambria, Hospital
+F8	szDetailedExploredName	Cambria, Hospital
+F9	szUnexploredName	Cambria
+F9	szDetailedUnexploredName	Cambria
+F9	szExploredName	Cambria
+F9	szDetailedExploredName	Cambria
+F10	szUnexploredName	Farmland
+F10	szDetailedUnexploredName	Farmland
+F10	szExploredName	Farmland
+F10	szDetailedExploredName	Farmland
+F11	szUnexploredName	Plains
+F11	szDetailedUnexploredName	Plains
+F11	szExploredName	Plains
+F11	szDetailedExploredName	Plains
+F12	szUnexploredName	Woods
+F12	szDetailedUnexploredName	Woods
+F12	szExploredName	Woods
+F12	szDetailedExploredName	Woods
+F13	szUnexploredName	Woods
+F13	szDetailedUnexploredName	Woods
+F13	szExploredName	Woods
+F13	szDetailedExploredName	Woods
+F14	szUnexploredName	Plains, road
+F14	szDetailedUnexploredName	Plains, road
+F14	szExploredName	Plains, road
+F14	szDetailedExploredName	Plains, road
+F15	szUnexploredName	Forest, road
+F15	szDetailedUnexploredName	Forest, road
+F15	szExploredName	Forest, road
+F15	szDetailedExploredName	Forest, road
+F16	szUnexploredName	Unknown
+F16	szDetailedUnexploredName	Unknown
+F16	szExploredName	Unknown
+F16	szDetailedExploredName	Unknown
+G1	szUnexploredName	Grumm
+G1	szDetailedUnexploredName	Grumm
+G1	szExploredName	Grumm
+G1	szDetailedExploredName	Grumm
+G2	szUnexploredName	Grumm
+G2	szDetailedUnexploredName	Grumm
+G2	szExploredName	Grumm
+G2	szDetailedExploredName	Grumm
+G3	szUnexploredName	Coastal, road
+G3	szDetailedUnexploredName	Coastal, road
+G3	szExploredName	Coastal, road
+G3	szDetailedExploredName	Coastal, road
+G4	szUnexploredName	Mountain, road
+G4	szDetailedUnexploredName	Mountain, road
+G4	szExploredName	Mountain, road
+G4	szDetailedExploredName	Mountain, road
+G5	szUnexploredName	Mountain, road
+G5	szDetailedUnexploredName	Mountain, road
+G5	szExploredName	Mountain, road
+G5	szDetailedExploredName	Mountain, road
+G6	szUnexploredName	Mountain, road
+G6	szDetailedUnexploredName	Mountain, road
+G6	szExploredName	Mountain, road
+G6	szDetailedExploredName	Mountain, road
+G7	szUnexploredName	Farm, road
+G7	szDetailedUnexploredName	Farm, road
+G7	szExploredName	Farm, road
+G7	szDetailedExploredName	Farm, road
+G8	szUnexploredName	Cambria
+G8	szDetailedUnexploredName	Cambria
+G8	szExploredName	Cambria
+G8	szDetailedExploredName	Cambria
+G9	szUnexploredName	Cambria
+G9	szDetailedUnexploredName	Cambria
+G9	szExploredName	Cambria
+G9	szDetailedExploredName	Cambria
+G10	szUnexploredName	Desert, road
+G10	szDetailedUnexploredName	Desert, road
+G10	szExploredName	Desert, road
+G10	szDetailedExploredName	Desert, road
+G11	szUnexploredName	Desert, road
+G11	szDetailedUnexploredName	Desert, road
+G11	szExploredName	Desert, road
+G11	szDetailedExploredName	Desert, road
+G12	szUnexploredName	Plains, road
+G12	szDetailedUnexploredName	Plains, road
+G12	szExploredName	Plains, road
+G12	szDetailedExploredName	Plains, road
+G13	szUnexploredName	Plains
+G13	szDetailedUnexploredName	Plains
+G13	szExploredName	Plains
+G13	szDetailedExploredName	Plains
+G14	szUnexploredName	Plains, road
+G14	szDetailedUnexploredName	Plains, road
+G14	szExploredName	Plains, road
+G14	szDetailedExploredName	Plains, road
+G15	szUnexploredName	Forest
+G15	szDetailedUnexploredName	Forest
+G15	szExploredName	Forest
+G15	szDetailedExploredName	Forest
+G16	szUnexploredName	Swamp
+G16	szDetailedUnexploredName	Swamp
+G16	szExploredName	Swamp
+G16	szDetailedExploredName	Swamp
+H1	szUnexploredName	Grumm
+H1	szDetailedUnexploredName	Grumm
+H1	szExploredName	Grumm
+H1	szDetailedExploredName	Grumm
+H2	szUnexploredName	Grumm
+H2	szDetailedUnexploredName	Grumm
+H2	szExploredName	Grumm
+H2	szDetailedExploredName	Grumm
+H3	szUnexploredName	Grumm Mine
+H3	szDetailedUnexploredName	Grumm Mine
+H3	szExploredName	Grumm Mine
+H3	szDetailedExploredName	Grumm Mine
+H4	szUnexploredName	Forest
+H4	szDetailedUnexploredName	Forest
+H4	szExploredName	Forest
+H4	szDetailedExploredName	Forest
+H5	szUnexploredName	Hills
+H5	szDetailedUnexploredName	Hills
+H5	szExploredName	Hills
+H5	szDetailedExploredName	Hills
+H6	szUnexploredName	Mountain, road
+H6	szDetailedUnexploredName	Mountain, road
+H6	szExploredName	Mountain, road
+H6	szDetailedExploredName	Mountain, road
+H7	szUnexploredName	Plains
+H7	szDetailedUnexploredName	Plains
+H7	szExploredName	Plains
+H7	szDetailedExploredName	Plains
+H8	szUnexploredName	Cambria Mine
+H8	szDetailedUnexploredName	Cambria Mine
+H8	szExploredName	Cambria Mine
+H8	szDetailedExploredName	Cambria Mine
+H9	szUnexploredName	Plains
+H9	szDetailedUnexploredName	Plains
+H9	szExploredName	Plains
+H9	szDetailedExploredName	Plains
+H10	szUnexploredName	Desert
+H10	szDetailedUnexploredName	Desert
+H10	szExploredName	Desert
+H10	szDetailedExploredName	Desert
+H11	szUnexploredName	Desert
+H11	szDetailedUnexploredName	Desert
+H11	szExploredName	Desert
+H11	szDetailedExploredName	Desert
+H12	szUnexploredName	Plains, road
+H12	szDetailedUnexploredName	Plains, road
+H12	szExploredName	Plains, road
+H12	szDetailedExploredName	Plains, road
+H13	szUnexploredName	Alma
+H13	szDetailedUnexploredName	Alma
+H13	szExploredName	Alma
+H13	szDetailedExploredName	Alma
+H14	szUnexploredName	Alma
+H14	szDetailedUnexploredName	Alma
+H14	szExploredName	Alma
+H14	szDetailedExploredName	Alma
+H15	szUnexploredName	Swamp
+H15	szDetailedUnexploredName	Swamp
+H15	szExploredName	Swamp
+H15	szDetailedExploredName	Swamp
+H16	szUnexploredName	Woods
+H16	szDetailedUnexploredName	Woods
+H16	szExploredName	Woods
+H16	szDetailedExploredName	Woods
+I1	szUnexploredName	Impassable
+I1	szDetailedUnexploredName	Impassable
+I1	szExploredName	Impassable
+I1	szDetailedExploredName	Impassable
+I2	szUnexploredName	Impassable
+I2	szDetailedUnexploredName	Impassable
+I2	szExploredName	Impassable
+I2	szDetailedExploredName	Impassable
+I3	szUnexploredName	Coastal, road
+I3	szDetailedUnexploredName	Coastal, road
+I3	szExploredName	Coastal, road
+I3	szDetailedExploredName	Coastal, road
+I4	szUnexploredName	Forest
+I4	szDetailedUnexploredName	Forest
+I4	szExploredName	Forest
+I4	szDetailedExploredName	Forest
+I5	szUnexploredName	Woods
+I5	szDetailedUnexploredName	Woods
+I5	szExploredName	Woods
+I5	szDetailedExploredName	Woods
+I6	szUnexploredName	Estoni
+I6	szDetailedUnexploredName	Estoni
+I6	szExploredName	Estoni
+I6	szDetailedExploredName	Estoni
+I7	szUnexploredName	Woods
+I7	szDetailedUnexploredName	Woods
+I7	szExploredName	Woods
+I7	szDetailedExploredName	Woods
+I8	szUnexploredName	Desert
+I8	szDetailedUnexploredName	Desert
+I8	szExploredName	SAM Site
+I8	szDetailedExploredName	Desert, SAM Site
+I9	szUnexploredName	Desert
+I9	szDetailedUnexploredName	Desert
+I9	szExploredName	Desert
+I9	szDetailedExploredName	Desert
+I10	szUnexploredName	Desert
+I10	szDetailedUnexploredName	Desert
+I10	szExploredName	Desert
+I10	szDetailedExploredName	Desert
+I11	szUnexploredName	Plains
+I11	szDetailedUnexploredName	Plains
+I11	szExploredName	Plains
+I11	szDetailedExploredName	Plains
+I12	szUnexploredName	Plains
+I12	szDetailedUnexploredName	Plains
+I12	szExploredName	Plains
+I12	szDetailedExploredName	Plains
+I13	szUnexploredName	Alma
+I13	szDetailedUnexploredName	Alma
+I13	szExploredName	Alma
+I13	szDetailedExploredName	Alma
+I14	szUnexploredName	Alma Mine
+I14	szDetailedUnexploredName	Alma Mine
+I14	szExploredName	Alma Mine
+I14	szDetailedExploredName	Alma Mine
+I15	szUnexploredName	Woods
+I15	szDetailedUnexploredName	Woods
+I15	szExploredName	Woods
+I15	szDetailedExploredName	Woods
+I16	szUnexploredName	Woods
+I16	szDetailedUnexploredName	Woods
+I16	szExploredName	Woods
+I16	szDetailedExploredName	Woods
+J1	szUnexploredName	Impassable
+J1	szDetailedUnexploredName	Impassable
+J1	szExploredName	Impassable
+J1	szDetailedExploredName	Impassable
+J2	szUnexploredName	Coastal, road
+J2	szDetailedUnexploredName	Coastal, road
+J2	szExploredName	Coastal, road
+J2	szDetailedExploredName	Coastal, road
+J3	szUnexploredName	Coastal, road
+J3	szDetailedUnexploredName	Coastal, road
+J3	szExploredName	Coastal, road
+J3	szDetailedExploredName	Coastal, road
+J4	szUnexploredName	Swamp
+J4	szDetailedUnexploredName	Swamp
+J4	szExploredName	Swamp
+J4	szDetailedExploredName	Swamp
+J5	szUnexploredName	Swamp
+J5	szDetailedUnexploredName	Swamp
+J5	szExploredName	Swamp
+J5	szDetailedExploredName	Swamp
+J6	szUnexploredName	Woods
+J6	szDetailedUnexploredName	Woods
+J6	szExploredName	Woods
+J6	szDetailedExploredName	Woods
+J7	szUnexploredName	Woods
+J7	szDetailedUnexploredName	Woods
+J7	szExploredName	Woods
+J7	szDetailedExploredName	Woods
+J8	szUnexploredName	Desert
+J8	szDetailedUnexploredName	Desert
+J8	szExploredName	Desert
+J8	szDetailedExploredName	Desert
+J9	szUnexploredName	Desert
+J9	szDetailedUnexploredName	Desert
+J9	szExploredName	Tixa
+J9	szDetailedExploredName	Tixa
+J10	szUnexploredName	Desert
+J10	szDetailedUnexploredName	Desert
+J10	szExploredName	Desert
+J10	szDetailedExploredName	Desert
+J11	szUnexploredName	Desert
+J11	szDetailedUnexploredName	Desert
+J11	szExploredName	Desert
+J11	szDetailedExploredName	Desert
+J12	szUnexploredName	Woods
+J12	szDetailedUnexploredName	Woods
+J12	szExploredName	Woods
+J12	szDetailedExploredName	Woods
+J13	szUnexploredName	Woods
+J13	szDetailedUnexploredName	Woods
+J13	szExploredName	Woods
+J13	szDetailedExploredName	Woods
+J14	szUnexploredName	Farm, road
+J14	szDetailedUnexploredName	Farm, road
+J14	szExploredName	Farm, road
+J14	szDetailedExploredName	Farm, road
+J15	szUnexploredName	Woods
+J15	szDetailedUnexploredName	Woods
+J15	szExploredName	Woods
+J15	szDetailedExploredName	Woods
+J16	szUnexploredName	Unknown
+J16	szDetailedUnexploredName	Unknown
+J16	szExploredName	Unknown
+J16	szDetailedExploredName	Unknown
+K1	szUnexploredName	Impassable
+K1	szDetailedUnexploredName	Impassable
+K1	szExploredName	Impassable
+K1	szDetailedExploredName	Impassable
+K2	szUnexploredName	Coastal, road
+K2	szDetailedUnexploredName	Coastal, road
+K2	szExploredName	Coastal, road
+K2	szDetailedExploredName	Coastal, road
+K3	szUnexploredName	Swamp
+K3	szDetailedUnexploredName	Swamp
+K3	szExploredName	Swamp
+K3	szDetailedExploredName	Swamp
+K4	szUnexploredName	Swamp
+K4	szDetailedUnexploredName	Swamp
+K4	szExploredName	Orta
+K4	szDetailedExploredName	Orta Military Base
+K5	szUnexploredName	Swamp
+K5	szDetailedUnexploredName	Swamp
+K5	szExploredName	Swamp
+K5	szDetailedExploredName	Swamp
+K6	szUnexploredName	Plains, road
+K6	szDetailedUnexploredName	Plains, road
+K6	szExploredName	Plains, road
+K6	szDetailedExploredName	Plains, road
+K7	szUnexploredName	Desert, road
+K7	szDetailedUnexploredName	Desert, road
+K7	szExploredName	Desert, road
+K7	szDetailedExploredName	Desert, road
+K8	szUnexploredName	Desert, road
+K8	szDetailedUnexploredName	Desert, road
+K8	szExploredName	Desert, road
+K8	szDetailedExploredName	Desert, road
+K9	szUnexploredName	Desert, road
+K9	szDetailedUnexploredName	Desert, road
+K9	szExploredName	Desert, road
+K9	szDetailedExploredName	Desert, road
+K10	szUnexploredName	Desert, road
+K10	szDetailedUnexploredName	Desert, road
+K10	szExploredName	Desert, road
+K10	szDetailedExploredName	Desert, road
+K11	szUnexploredName	Desert, road
+K11	szDetailedUnexploredName	Desert, road
+K11	szExploredName	Desert, road
+K11	szDetailedExploredName	Desert, road
+K12	szUnexploredName	Desert, road
+K12	szDetailedUnexploredName	Desert, road
+K12	szExploredName	Desert, road
+K12	szDetailedExploredName	Desert, road
+K13	szUnexploredName	Woods
+K13	szDetailedUnexploredName	Woods
+K13	szExploredName	Woods
+K13	szDetailedExploredName	Woods
+K14	szUnexploredName	Woods
+K14	szDetailedUnexploredName	Woods
+K14	szExploredName	Woods
+K14	szDetailedExploredName	Woods
+K15	szUnexploredName	Forest
+K15	szDetailedUnexploredName	Forest
+K15	szExploredName	Forest
+K15	szDetailedExploredName	Forest
+K16	szUnexploredName	Unknown
+K16	szDetailedUnexploredName	Unknown
+K16	szExploredName	Unknown
+K16	szDetailedExploredName	Unknown
+L1	szUnexploredName	Coastline
+L1	szDetailedUnexploredName	Coastline
+L1	szExploredName	Coastline
+L1	szDetailedExploredName	Coastline
+L2	szUnexploredName	Coastal, road
+L2	szDetailedUnexploredName	Coastal, road
+L2	szExploredName	Coastal, road
+L2	szDetailedExploredName	Coastal, road
+L3	szUnexploredName	Swamp
+L3	szDetailedUnexploredName	Swamp
+L3	szExploredName	Swamp
+L3	szDetailedExploredName	Swamp
+L4	szUnexploredName	Swamp
+L4	szDetailedUnexploredName	Swamp
+L4	szExploredName	Swamp
+L4	szDetailedExploredName	Swamp
+L5	szUnexploredName	Forest
+L5	szDetailedUnexploredName	Forest
+L5	szExploredName	Forest
+L5	szDetailedExploredName	Forest
+L6	szUnexploredName	Plains, road
+L6	szDetailedUnexploredName	Plains, road
+L6	szExploredName	Plains, road
+L6	szDetailedExploredName	Plains, road
+L7	szUnexploredName	Plains
+L7	szDetailedUnexploredName	Plains
+L7	szExploredName	Plains
+L7	szDetailedExploredName	Plains
+L8	szUnexploredName	Desert
+L8	szDetailedUnexploredName	Desert
+L8	szExploredName	Desert
+L8	szDetailedExploredName	Desert
+L9	szUnexploredName	Plains
+L9	szDetailedUnexploredName	Plains
+L9	szExploredName	Plains
+L9	szDetailedExploredName	Plains
+L10	szUnexploredName	Woods
+L10	szDetailedUnexploredName	Woods
+L10	szExploredName	Woods
+L10	szDetailedExploredName	Woods
+L11	szUnexploredName	Balime
+L11	szDetailedUnexploredName	Balime
+L11	szExploredName	Balime
+L11	szDetailedExploredName	Balime
+L12	szUnexploredName	Balime
+L12	szDetailedUnexploredName	Balime
+L12	szExploredName	Balime
+L12	szDetailedExploredName	Balime
+L13	szUnexploredName	Coastline
+L13	szDetailedUnexploredName	Coastline
+L13	szExploredName	Coastline
+L13	szDetailedExploredName	Coastline
+L14	szUnexploredName	Swamp
+L14	szDetailedUnexploredName	Swamp
+L14	szExploredName	Swamp
+L14	szDetailedExploredName	Swamp
+L15	szUnexploredName	Forest
+L15	szDetailedUnexploredName	Forest
+L15	szExploredName	Forest
+L15	szDetailedExploredName	Forest
+L16	szUnexploredName	Unknown
+L16	szDetailedUnexploredName	Unknown
+L16	szExploredName	Unknown
+L16	szDetailedExploredName	Unknown
+M1	szUnexploredName	Impassable
+M1	szDetailedUnexploredName	Impassable
+M1	szExploredName	Impassable
+M1	szDetailedExploredName	Impassable
+M2	szUnexploredName	Coastal, road
+M2	szDetailedUnexploredName	Coastal, road
+M2	szExploredName	Coastal, road
+M2	szDetailedExploredName	Coastal, road
+M3	szUnexploredName	Swamp, road
+M3	szDetailedUnexploredName	Swamp, road
+M3	szExploredName	Swamp, road
+M3	szDetailedExploredName	Swamp, road
+M4	szUnexploredName	Farmland
+M4	szDetailedUnexploredName	Farmland
+M4	szExploredName	Farmland
+M4	szDetailedExploredName	Farmland
+M5	szUnexploredName	Forest, road
+M5	szDetailedUnexploredName	Forest, road
+M5	szExploredName	Forest, road
+M5	szDetailedExploredName	Forest, road
+M6	szUnexploredName	Forest, road
+M6	szDetailedUnexploredName	Forest, road
+M6	szExploredName	Forest, road
+M6	szDetailedExploredName	Forest, road
+M7	szUnexploredName	Plains
+M7	szDetailedUnexploredName	Plains
+M7	szExploredName	Plains
+M7	szDetailedExploredName	Plains
+M8	szUnexploredName	Plains
+M8	szDetailedUnexploredName	Plains
+M8	szExploredName	Plains
+M8	szDetailedExploredName	Plains
+M9	szUnexploredName	Plains
+M9	szDetailedUnexploredName	Plains
+M9	szExploredName	Plains
+M9	szDetailedExploredName	Plains
+M10	szUnexploredName	Tropical, road
+M10	szDetailedUnexploredName	Tropical, road
+M10	szExploredName	Tropical, road
+M10	szDetailedExploredName	Tropical, road
+M11	szUnexploredName	Impassable
+M11	szDetailedUnexploredName	Impassable
+M11	szExploredName	Impassable
+M11	szDetailedExploredName	Impassable
+M12	szUnexploredName	Impassable
+M12	szDetailedUnexploredName	Impassable
+M12	szExploredName	Impassable
+M12	szDetailedExploredName	Impassable
+M13	szUnexploredName	Woods
+M13	szDetailedUnexploredName	Woods
+M13	szExploredName	Woods
+M13	szDetailedExploredName	Woods
+M14	szUnexploredName	Swamp
+M14	szDetailedUnexploredName	Swamp
+M14	szExploredName	Swamp
+M14	szDetailedExploredName	Swamp
+M15	szUnexploredName	Unknown
+M15	szDetailedUnexploredName	Unknown
+M15	szExploredName	Unknown
+M15	szDetailedExploredName	Unknown
+M16	szUnexploredName	Unknown
+M16	szDetailedUnexploredName	Unknown
+M16	szExploredName	Unknown
+M16	szDetailedExploredName	Unknown
+N1	szUnexploredName	Impassable
+N1	szDetailedUnexploredName	Impassable
+N1	szExploredName	Impassable
+N1	szDetailedExploredName	Impassable
+N2	szUnexploredName	Impassable
+N2	szDetailedUnexploredName	Impassable
+N2	szExploredName	Impassable
+N2	szDetailedExploredName	Impassable
+N3	szUnexploredName	Meduna Airport
+N3	szDetailedUnexploredName	Meduna Airport
+N3	szExploredName	Meduna Airport
+N3	szDetailedExploredName	Meduna Airport
+N4	szUnexploredName	Meduna
+N4	szDetailedUnexploredName	Meduna
+N4	szExploredName	SAM Site
+N4	szDetailedExploredName	Meduna, SAM Site
+N5	szUnexploredName	Meduna
+N5	szDetailedUnexploredName	Meduna
+N5	szExploredName	Meduna
+N5	szDetailedExploredName	Meduna
+N6	szUnexploredName	Tropical, road
+N6	szDetailedUnexploredName	Tropical, road
+N6	szExploredName	Tropical, road
+N6	szDetailedExploredName	Tropical, road
+N7	szUnexploredName	Coastal, road
+N7	szDetailedUnexploredName	Coastal, road
+N7	szExploredName	Coastal, road
+N7	szDetailedExploredName	Coastal, road
+N8	szUnexploredName	Coastal, road
+N8	szDetailedUnexploredName	Coastal, road
+N8	szExploredName	Coastal, road
+N8	szDetailedExploredName	Coastal, road
+N9	szUnexploredName	Tropical, road
+N9	szDetailedUnexploredName	Tropical, road
+N9	szExploredName	Tropical, road
+N9	szDetailedExploredName	Tropical, road
+N10	szUnexploredName	Tropical, road
+N10	szDetailedUnexploredName	Tropical, road
+N10	szExploredName	Tropical, road
+N10	szDetailedExploredName	Tropical, road
+N11	szUnexploredName	Impassable
+N11	szDetailedUnexploredName	Impassable
+N11	szExploredName	Impassable
+N11	szDetailedExploredName	Impassable
+N12	szUnexploredName	Impassable
+N12	szDetailedUnexploredName	Impassable
+N12	szExploredName	Impassable
+N12	szDetailedExploredName	Impassable
+N13	szUnexploredName	Unknown
+N13	szDetailedUnexploredName	Unknown
+N13	szExploredName	Unknown
+N13	szDetailedExploredName	Unknown
+N14	szUnexploredName	Unknown
+N14	szDetailedUnexploredName	Unknown
+N14	szExploredName	Unknown
+N14	szDetailedExploredName	Unknown
+N15	szUnexploredName	Unknown
+N15	szDetailedUnexploredName	Unknown
+N15	szExploredName	Unknown
+N15	szDetailedExploredName	Unknown
+N16	szUnexploredName	Unknown
+N16	szDetailedUnexploredName	Unknown
+N16	szExploredName	Unknown
+N16	szDetailedExploredName	Unknown
+O1	szUnexploredName	Impassable
+O1	szDetailedUnexploredName	Impassable
+O1	szExploredName	Impassable
+O1	szDetailedExploredName	Impassable
+O2	szUnexploredName	Impassable
+O2	szDetailedUnexploredName	Impassable
+O2	szExploredName	Impassable
+O2	szDetailedExploredName	Impassable
+O3	szUnexploredName	Meduna
+O3	szDetailedUnexploredName	Meduna
+O3	szExploredName	Meduna
+O3	szDetailedExploredName	Meduna
+O4	szUnexploredName	Meduna
+O4	szDetailedUnexploredName	Meduna
+O4	szExploredName	Meduna
+O4	szDetailedExploredName	Meduna
+O5	szUnexploredName	Impassable
+O5	szDetailedUnexploredName	Impassable
+O5	szExploredName	Impassable
+O5	szDetailedExploredName	Impassable
+O6	szUnexploredName	Impassable
+O6	szDetailedUnexploredName	Impassable
+O6	szExploredName	Impassable
+O6	szDetailedExploredName	Impassable
+O7	szUnexploredName	Impassable
+O7	szDetailedUnexploredName	Impassable
+O7	szExploredName	Impassable
+O7	szDetailedExploredName	Impassable
+O8	szUnexploredName	Tropical
+O8	szDetailedUnexploredName	Tropical
+O8	szExploredName	Tropical
+O8	szDetailedExploredName	Tropical
+O9	szUnexploredName	Tropical
+O9	szDetailedUnexploredName	Tropical
+O9	szExploredName	Tropical
+O9	szDetailedExploredName	Tropical
+O10	szUnexploredName	Impassable
+O10	szDetailedUnexploredName	Impassable
+O10	szExploredName	Impassable
+O10	szDetailedExploredName	Impassable
+O11	szUnexploredName	Impassable
+O11	szDetailedUnexploredName	Impassable
+O11	szExploredName	Impassable
+O11	szDetailedExploredName	Impassable
+O12	szUnexploredName	Impassable
+O12	szDetailedUnexploredName	Impassable
+O12	szExploredName	Impassable
+O12	szDetailedExploredName	Impassable
+O13	szUnexploredName	Impassable
+O13	szDetailedUnexploredName	Impassable
+O13	szExploredName	Impassable
+O13	szDetailedExploredName	Impassable
+O14	szUnexploredName	Unknown
+O14	szDetailedUnexploredName	Unknown
+O14	szExploredName	Unknown
+O14	szDetailedExploredName	Unknown
+O15	szUnexploredName	Unknown
+O15	szDetailedUnexploredName	Unknown
+O15	szExploredName	Unknown
+O15	szDetailedExploredName	Unknown
+O16	szUnexploredName	Unknown
+O16	szDetailedUnexploredName	Unknown
+O16	szExploredName	Unknown
+O16	szDetailedExploredName	Unknown
+P1	szUnexploredName	Impassable
+P1	szDetailedUnexploredName	Impassable
+P1	szExploredName	Impassable
+P1	szDetailedExploredName	Impassable
+P2	szUnexploredName	Impassable
+P2	szDetailedUnexploredName	Impassable
+P2	szExploredName	Impassable
+P2	szDetailedExploredName	Impassable
+P3	szUnexploredName	Meduna
+P3	szDetailedUnexploredName	Meduna
+P3	szExploredName	Meduna
+P3	szDetailedExploredName	Meduna
+P4	szUnexploredName	Impassable
+P4	szDetailedUnexploredName	Impassable
+P4	szExploredName	Impassable
+P4	szDetailedExploredName	Impassable
+P5	szUnexploredName	Impassable
+P5	szDetailedUnexploredName	Impassable
+P5	szExploredName	Impassable
+P5	szDetailedExploredName	Impassable
+P6	szUnexploredName	Impassable
+P6	szDetailedUnexploredName	Impassable
+P6	szExploredName	Impassable
+P6	szDetailedExploredName	Impassable
+P7	szUnexploredName	Impassable
+P7	szDetailedUnexploredName	Impassable
+P7	szExploredName	Impassable
+P7	szDetailedExploredName	Impassable
+P8	szUnexploredName	Impassable
+P8	szDetailedUnexploredName	Impassable
+P8	szExploredName	Impassable
+P8	szDetailedExploredName	Impassable
+P9	szUnexploredName	Impassable
+P9	szDetailedUnexploredName	Impassable
+P9	szExploredName	Impassable
+P9	szDetailedExploredName	Impassable
+P10	szUnexploredName	Impassable
+P10	szDetailedUnexploredName	Impassable
+P10	szExploredName	Impassable
+P10	szDetailedExploredName	Impassable
+P11	szUnexploredName	Impassable
+P11	szDetailedUnexploredName	Impassable
+P11	szExploredName	Impassable
+P11	szDetailedExploredName	Impassable
+P12	szUnexploredName	Impassable
+P12	szDetailedUnexploredName	Impassable
+P12	szExploredName	Impassable
+P12	szDetailedExploredName	Impassable
+P13	szUnexploredName	Impassable
+P13	szDetailedUnexploredName	Impassable
+P13	szExploredName	Impassable
+P13	szDetailedExploredName	Impassable
+P14	szUnexploredName	Unknown
+P14	szDetailedUnexploredName	Unknown
+P14	szExploredName	Unknown
+P14	szDetailedExploredName	Unknown
+P15	szUnexploredName	Unknown
+P15	szDetailedUnexploredName	Unknown
+P15	szExploredName	Unknown
+P15	szDetailedExploredName	Unknown
+P16	szUnexploredName	Unknown
+P16	szDetailedUnexploredName	Unknown
+P16	szExploredName	Unknown
+P16	szDetailedExploredName	Unknown

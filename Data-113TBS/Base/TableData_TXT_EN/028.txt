@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 028.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Well, look who's here.
+[2]   | Well, look what the cat finally dragged in.
+[3]   | Got my testicles in a sling here!
+[4]   | Come to papa, little tapeworm.
+[5]   | Jesus H. If that's a tapeworm, I'd hate to see the guy who passed it, eh?
+[6]   | Betcha it was one of those tapeworms.
+[7]   | Something's shifting around.
+[8]   | Smells like those tapeworms have irritable bowel syndrome.
+[9]   | It's too quiet. I'm waiting for the other shoe to drop.
+[10]  | I'm half-expecting one of those tapeworms to jump out at me.
+[11]  | I'm up to my ass in parasites!
+[12]  | What's that?
+[13]  | Over there.
+[14]  | Need another round.
+[15]  | Got the crap... kicked outta me... don't think I'll bounce back.
+[16]  | 
+[17]  | 
+[18]  | 
+[19]  | I blanked out for a moment.
+[20]  | Great time for my gun to jam.
+[21]  | They're putting in a serious effort on me here!
+[22]  | Aah, won't slow me down a bit.
+[23]  | Nothing like a near-death experience, eh?
+[24]  | I'm in a bad position for that shot.
+[25]  | This laceration is causing significant blood loss.
+[26]  | I can't concentrate anymore. I need sleep.
+[27]  | Overexerted myself.
+[28]  | Minus one.
+[29]  | There's something satisfying about killing those.
+[30]  | Steroid... he's as dumb as a firetruck.
+[31]  | That Bubba's so damn racist even the Klan won't have anything to do with him.
+[32]  | Biff's mother should've exercised her right to choose.
+[33]  | My God, I killed Mike! I didn't think ANYbody could kill Mike!
+[34]  | Isn't there a famous quote about the man who cried because he had no hat, until he met a man who had no head? Something like that... I don't know...just seemed appropriate.
+[35]  | 
+[36]  | Need something else to do.
+[37]  | Not gonna do it!
+[38]  | She's not half the woman she used to be, eh?
+[39]  | Hey! Now there's a head I'd like to put on a plaque in my living room!
+[40]  | Pond scum!
+[41]  | I don't know about anyone else, but I'm thinking of defecting.
+[42]  | What a bunch of sub-delta morons.
+[43]  | Warplanes coming over!
+[44]  | These supplies aren't just inadequate, they're outright insulting.
+[45]  | I wish they'd just let me go off and do my own thing.
+[46]  | Women shouldn't be in this line of work. They lack the skeletal structure and muscular strength.
+[47]  | I've always been a good learner.
+[48]  | Looks like decisions get made by dartboard around here.
+[49]  | Bet Einstein's turning in his grave.
+[50]  | F.Y.I. No-neck grunts like Steroid Gontarski drive me up the wall. If he'd been on this team when you asked me to join, I would've laughed in your face.
+[51]  | For future reference, if you're going to hire white trash like Bubba, don't bother asking me along. Good thing for you, I'm honoring the rest of my contract.
+[52]  | 
+[53]  | 
+[54]  | 
+[55]  | Not ready to commit yet. I gotta see how we do. Well, how YOU do.
+[56]  | Oh, Jesus, it's Mike. I was hoping this day would never come.
+[57]  | Jesus! I'm as blind as a kitten at birth.
+[58]  | There's got to be a better way for me to spend my time.
+[59]  | He was pretty helpful.
+[60]  | The quicker we flush these guys out, the better.
+[61]  | We can pick up the pace, but we'd better stay on our toes.
+[62]  | Now we're brewing! Hope it's in good shape.
+[63]  | 
+[64]  | Looks like he could be the kid on the lam. Should probably have a chat with him.
+[65]  | Well, you know you've got our support. Wonder if she knows what she's got coming.
+[66]  | No one left! Another sold out trip to rigor mortis!
+[67]  | As if we don't have enough to worry about. Now we're being short-shipped.
+[68]  | I get a kick out of this - but when someone deserves what they get, it's like icing on the cake.
+[69]  | Jesus H. Cat!
+[70]  | There's nothing like finishing a job, eh? Makes me think about Desert Storm. You know, with this team, we could have sandblasted the hell out of Saddam. U.N. inspectors be looking for his body, instead of weapons.
+[71]  | Cleared out! Guess they forgot something at home.
+[72]  | No sleep and all work makes me crazy. I'll turn in and get back on the job in a flash.
+[73]  | I'm back to work.
+[74]  | You can count me in, too.
+[75]  | Damn it. Proper maintenance may have prevented this.
+[76]  | Ooo! Got a live one here.
+[77]  | Watch out. Area's got "trouble" written all over it.
+[78]  | I... don't know... if I... can make it.
+[79]  | I'm here already. Not looking to stand around all day.
+[80]  | 
+[81]  | From where I sit, you run a pretty Mickey Mouse operation. And I've already been to Disneyland.
+[82]  | Not with your stats, my friend. The life I save, may be my own.
+[83]  | One of the pharmaceutical companies is sending me to the Caribbean for a few days. Tough life, eh?
+[84]  | You'll have to give me more notice next time. I'm a busy man.
+[85]  | This is Dr. Daniel Quinten. Please leave me a message. If this is a medical emergency, you can call my service.
+[86]  | I'm a little surprised, but I won't stay around where I'm not wanted.
+[87]  | I don't like going into battle with drug users. They're notoriously unstable. I'm referring specifically to Steroid Gontarski, although there may be others on the team as well.
+[88]  | Somehow, I doubt that Bubba Jones and rednecks like him appreciate my presence. Nor I, theirs. I'm not your man.
+[89]  | Biff Apscott is a disgrace to this profession. His lack of gonads is a severe threat to team safety. I won't work with him.
+[90]  | Will you be renewing my contract? I'll have to know soon if you expect me to remain available.
+[91]  | That's perfectly acceptable. Thank you.
+[92]  | I'll be happy to accept the contract. Thank you.
+[93]  | 
+[94]  | 
+[95]  | 
+[96]  | I have certain minimal standards. I could barely get out of bed in the morning while working for you. Needless to say, I do not accept.
+[97]  | Please pay attention. I said...
+[98]  | Apparently you're not in the financial position to sign me up at the moment. When you are, get back to me.
+[99]  | I'm a little surprised, but I certainly won't stay where I'm not wanted.
+[100] | Not with your stats, my friend. The life I save, may be my own.
+[101] | I don't like going into battle with drug users. They're notoriously unstable. I'm referring specifically to Steroid Gontarski, although there may be others on the team as well.
+[102] | Somehow, I doubt that Bubba Jones and rednecks like him appreciate my presence. Nor I, theirs. I'm not your man.
+[103] | Biff Apscott is a disgrace to this profession. His lack of gonads is a severe threat to team safety. I won't work with him.
+[104] | 
+[105] | 
+[106] | 
+[107] | Please pay attention. I said...
+[108] | Apparently, you're not in the financial position to sign me up at the moment. When you are, get back to me.
+[109] | Yes, Dr. Quinten here.
+[110] | As you probably know, I specialize in medical treatment in the field.
+[111] | I have patients waiting for me. And little patience waiting for you.
+[112] | What length of time did you have in mind for me?
+[113] | Please don't waste my time. Contact me when you know what you want.
+[114] | By working on a team with Steroid Gontarski, there's an implication that I condone his use of drugs. As this is professionally and personally abhorrent to me, I'd request that you keep us on separate teams.
+[115] | I find Bubba's presence a serious detriment to professionalism and an affront to common decency. Please keep him on a different, less crucial team.
+[116] | Yup. It's getting 'bout time to think about leaving.
+[117] | So, I was thinking, if I had all this experience, I should be asking for more. Right?

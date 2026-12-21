@@ -1,0 +1,88 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 070.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 80   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Sighting!
+[2]  | Have enemy in view!
+[3]  | I may need help!
+[4]  | Remain calm! Is just bug.
+[5]  | What the hell is that? Is some kind of joke? Wait. Remain calm. I will be in charge here.
+[6]  | Leftovers.
+[7]  | Shh, a noise.
+[8]  | This smell can't be good for me, or anyone.
+[9]  | No need to be nervous. I am in charge.
+[10] | Could be more bugs in area. I suggest killing them quickly.
+[11] | One at time, no rush, you will all die!
+[12] | Object.
+[13] | I found it.
+[14] | No bullets! Need better planning.
+[15] | Drop everything! I require medical attention!
+[16] | Iggy, you were a valiant servant. Rot in peace.
+[17] | 
+[18] | Oh, Stephen. Too bad you die. You had potential.
+[19] | Focus. Focus. Where was I?
+[20] | Jammed! Need better maintenance.
+[21] | I have no fear!
+[22] | It was nothing.
+[23] | Obviously, I did not train them.
+[24] | Anyone with half brain would not attempt this shot.
+[25] | Blood. Must stop it.
+[26] | Need sleep. Now.
+[27] | Wait. I catch my breath.
+[28] | Defeated. Of course.
+[29] | I am good!
+[30] | 
+[31] | 
+[32] | There is no room on this squad for drug abusers like Larry. I refuse to be in the company of such ingrates. They are not trainable.
+[33] | I have reached my limit for Roachburn. I will take my leave now! Obviously, you do not realize how important I am.
+[34] | It was nothing. I teach people how to do this!
+[35] | Water is no place for a soldier, unless in boat.
+[36] | Assignment completed.
+[37] | Not on your life.
+[38] | She is dead. I am happy. She never pay me on time.
+[39] | The big creature is dead.
+[40] | Not an acceptable human.
+[41] | This is the kindergarden of military training.
+[42] | If only they would use me as an example. Maybe then, this entire thing could improve.
+[43] | Overhead!
+[44] | Apparently, someone has forgotten that I am one of the best military men alive and, as such, should get the top equipment available.
+[45] | Everybody looks up to me. I sign autographs sometimes.
+[46] | 
+[47] | I am not surprised. I train toward perfection.
+[48] | I see you have had no formal instruction.
+[49] | The outcome was on the first page. In very big letters.
+[50] | 
+[51] | 
+[52] | Iggy, you are good.
+[53] | 
+[54] | Stephan, good job.
+[55] | There has been an oversight... I have not been paid.
+[56] | I am leaving. I should have known this outfit was not properly trained OR financially secure! Goodbye!
+[57] | I can't see! Remain... calm comrade.
+[58] | My training is not of use.
+[59] | Hm. Properly motivated...
+[60] | Enemies are in the area.
+[61] | Remember, just because we don't see them does not mean that we can rest. Stay alert! Listen to me.
+[62] | 
+[63] | In a master's hands, you see what you can do?
+[64] | There is the young man. Get him!
+[65] | Not a wise decision. Obviously, you were not paying attention to my greatness.
+[66] | Well done. All enemies are ready for box.
+[67] | This is not acceptable. The thief will die for this.
+[68] | She is dead. She deserved it. There is nothing left to see here.
+[69] | A bloodcat!
+[70] | Obviously, it was my supreme military background which achieved this win. Thank you for... for what, I am not sure, but thank you.
+[71] | The enemies have fled. They were unprepared to stay and fight.
+[72] | I require sleep before I continue my work.
+[73] | I have resumed my assignment.
+[74] | Me too, and I am more important.
+[75] | What? I must be given functional tools to do job.
+[76] | There is trap. It must be disarmed.
+[77] | My fine skills have alerted me to danger. I am good.
+[78] | I cannot swim... No! Not drowning, oh god!... <glub> Remain..<glub> calm... Swallow less...
+[79] | I am in position. What great task shall I undertake now?
+[80] | 

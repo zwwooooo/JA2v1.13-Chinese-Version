@@ -1,0 +1,5 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText
+# ID	字段	译文
+0	szText	Taunt! (320 letters)

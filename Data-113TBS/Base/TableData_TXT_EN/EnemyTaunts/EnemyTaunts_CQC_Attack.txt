@@ -1,0 +1,23 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts_CQC_Attack.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText,szTextCensored
+# ID	字段	译文
+0	szText	Let's see what's inside this pinata!
+1	szText	When I'm finished with you, you'll sing soprano!
+2	szText	Hey, your shoelaces are untied!
+3	szText	There's mustard on your shirt!
+4	szText	I'll break every single bone in your body!
+5	szText	Need a nose job?
+6	szText	Normally, I wouldn't hit a woman... oh, who am I kidding!
+7	szText	Punish!
+8	szText	I think you'll enjoy this.
+9	szText	I'll squash you like a bug!
+10	szText	I'll stab you until you say 'ouch, I'm dead'!
+11	szText	I'll carve ya up like a chicken!
+12	szText	Bleed for me!
+13	szText	I can't believe they're paying me for this!
+14	szText	Chop chop chop!
+15	szText	I'll gut you like a fish!
+16	szText	You could use a shave!
+17	szText	Time for harakiri, asshole!
+18	szText	I'm going to cut out your living guts!

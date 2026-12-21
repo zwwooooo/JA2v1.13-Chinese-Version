@@ -1,0 +1,35 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 098.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 27   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | I'm Pablo Greco. I run cargo department at airport. You want something, you see me.
+[2]  | You again.
+[3]  | Ya... It's nice talking to you, but I got a lot of friends. What I never got enough of is spending money.
+[4]  | I never stop, I tell you. Pace around here would bury somebody like you.
+[5]  | I already got enough stuff to keep track of.
+[6]  | I really don't care who you are or why you're here.
+[7]  | Relax...
+[8]  | Nah...
+[9]  | It hurts... I fraggin' hurt.
+[10] | I got a lot of work to do.
+[11] | Coffee money. Help me keep my eyes open, if you know what I mean.
+[12] | Well... Whatever you were expecting isn't here. Could try again tomorrow.
+[13] | Ya... I got something for you.
+[14] | A small package came in...uh, just hope I didn't misplace it somewhere...
+[15] | If I remember right, it was a decent size, too...
+[16] | Oh, it's fraggin' heavy, too. Nearly pulled out my back. You movin' down here or something?
+[17] | And, ah... In case you're not aware, I'm, ah... we're not responsible for anything that might be missing.
+[18] | It wasn't me, man, I swear.
+[19] | You don't scare me. I don't care what you do to me. I don't know nothing about your missing stuff.
+[20] | Okay, don't go crazy on me. I'll see what I can do... I'll ask around. But I'll need time. Uh, maybe you can come back tomorrow.
+[21] | I have good news for you. It wasn't easy, but I managed to find your missing stuff. Even threw in a couple of extra things I found lying around just to make up for the inconvenience.
+[22] | A lot of people come in and out of here, you know. I can't be babysitting your shipments. Well, at least not for free.
+[23] | Ah, thank you for your help.
+[24] | Take care of the fighting, then I take care of you.
+[25] | Personally, I don't care who wins the war. I just don't want no more shooting near the airport.
+[26] | We, uh, have a problem with your shipment. I wasn't here, you understand, but when the plane landed, some people in Drassen would not let your stuff be unloaded. The pilot left with your goods still on the plane.
+[27] | What is wrong with you!

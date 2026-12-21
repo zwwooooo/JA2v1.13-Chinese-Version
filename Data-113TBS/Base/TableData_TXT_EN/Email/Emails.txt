@@ -1,0 +1,290 @@
+# JA2v113XmlTools TXT v1
+# 文件: Email/Emails.xml
+# 规则: 标识= 条目=EMAILS/EMAIL 字段=Subject,Message
+# ID	字段	译文
+#0	Subject	Inquiry
+#0	Message[0]	You do not know me, however, I have been informed that you are in a position to help me. I wish to avoid divulging details of my predicament electronically, and wonder whether you can meet with me at your earliest convenience. ±
+#0	Message[1]	Yours Truly, ± Enrico Chivaldori ±
+#1	Subject	Follow up
+#1	Message[0]	Further to our discussion last night, I find your terms agreeable. I will need a couple of days to raise the money. While I am doing so, I trust you will be looking into my story, and we shall be able to conclude our deal shortly. ±
+#1	Message[1]	Yours Truly, ± Enrico Chivaldori ±
+#2	Subject	Confirmed
+#2	Message[0]	I am available to meet with you at Petrinska Kavarna in Prague at the time and date you prescribed. I will bring the funds as required. ± ± Thank you. ±
+#2	Message[1]	Yours Truly, ± Enrico Chivaldori ±
+#3	Subject	Good luck in Arulco
+#3	Message[0]	Just wanted to say that my thoughts are with you. Best of luck. Remember to seek out Miguel and deliver my letter to him. I'm sure you'll find him invaluable. ±
+#3	Message[1]	Enrico ±
+#4	Subject	Great news
+#4	Message[0]	I was happy to hear Miguel Cordona is alive and you have made contact with him. Please tell him I have never forgotten what he did for me and that I would have returned sooner had I the money or the means to do so. ± ± Thank you for keeping me abreast of the operation. ±
+#4	Message[1]	Yours Truly, ± Enrico Chivaldori ±
+#5	Subject	RE: Progress
+#5	Message[0]	From what I understand, it seems you have established a foothold in my country. It is a start, a commendable one, considering who you are up against and how long she has had to fortify her position. ±
+#5	Message[1]	Yours Truly, ± Enrico Chivaldori ±
+#6	Subject	Keep up the Good Work
+#6	Message[0]	Your message was most encouraging. I am finally beginning to accept that this cause is not hopeless. Do not misinterpret what I mean. I have always believed in you, otherwise I would not given you everything I owned. However, after all these years, it is hard to believe that Arulco may be freed. ±
+#6	Message[1]	Yours Truly, ± Enrico Chivaldori ±
+#7	Subject	The Final Push
+#7	Message[0]	I could not have received better news. I urge you to push forward and resist the temptation to celebrate prematurely. Until Deidranna is removed from power, no man can rest. ±
+#7	Message[1]	Yours Truly, ± Enrico Chivaldori ±
+#8	Subject	RE: Setback
+#8	Message[0]	I trust you will recover from this setback. The news, though distressing, I hope will only serve to strengthen your resolve. Deidranna is a formidable opponent, of that, I am well-aware. Do not despair. ±
+#8	Message[1]	Yours Truly, ± Enrico Chivaldori ±
+#9	Subject	Bad News
+#9	Message[0]	Do not allow your confidence to waiver. The situation is temporary. It was only a matter of time before Deidranna's forces made the necessary adjustments. ± ± I have faith in you and your team. ±
+#9	Message[1]	Yours Truly, ± Enrico Chivaldori ±
+#10	Subject	Most Troubling
+#10	Message[0]	I must say, it is hard to believe such a beast exists. However, if they do, I have no doubt that Deidranna is somehow behind them. I trust our arrangement includes their removal from the country as well. ±
+#10	Message[1]	I wish you luck locating the source of these beasts. ± ± Yours Truly, ± Enrico Chivaldori ±
+#11	Subject	Concerned
+#11	Message[0]	I understand that the operation is not an easy one. Your lack of progress, however, causes me grave concern. I hope the situation is only temporary, and your team will be taking the offensive shortly. ±
+#11	Message[1]	Yours Truly, ± Enrico Chivaldori ±
+#12	Subject	Getting Worried
+#12	Message[0]	You must understand that the needs of my people are urgent. Their suffering immeasurable. For every day that passes under her rule more innocent lives are lost. I beg you to consider a more aggressive course of action. ±
+#12	Message[1]	Thanking you in advance, ± Enrico Chivaldori ±
+#13	Subject	EXTREMELY IMPORTANT
+#13	Message[0]	I am growing impatient. Had I known you were this cautious I would have hired someone else. Your lack of initiative is unacceptable. I regret that my poor judgment has once again caused my people to suffer. ±
+#13	Message[1]	A terribly disappointed, ± Enrico Chivaldori ±
+#14	Subject	Organizing your team
+#14	Message[0]	I have learned that you have begun training the people of Arulco in fighting back the army. ±
+#14	Message[1]	This is a very important step. To help you organize your (hopefully expanding) forces, I've set up a small website. There you can look through your militia's records. I hope this will be useful to you. ±
+#14	Message[2]	Yours Truly, ± Enrico Chivaldori ±
+#15	Subject	Your first steps in handling delicate information
+#15	Message[0]	It has come to my attention that you have obtained information that might help you to strike against my estranged wife in indirect fashion. I hope you will continue to do so. ±
+#15	Message[1]	There are several ways for you to profit from this development. In order to better identify important targets, you might find the services of RIS (they made your initial Recon Report) worthwhile. ±
+#15	Message[2]	I have also contacted a group willing to... trade... any information you provide them for classified equipment. You can find an associate of theirs in San Mona. Be careful though, the black market is none to be trifled with. ±
+#15	Message[3]	Be careful, my friend. ± Enrico Chivaldori ±
+#16	Subject	We Know What You're Thinking
+#16	Message[0]	² ³ *** KNOW YOUR CHARACTER *** ³ ³ Can You Be Your Own Worst Enemy? ³ ³ How Can You Best Use Your Talents? ³
+#16	Message[1]	² ³ FIND OUT WHO YOU REALLY ARE AT ... ³
+#16	Message[2]	² ³ I.M.P. ³ ³ Institute for Mercenary Profiling ³ ³ http://www.I.M.P.com ³
+#16	Message[3]	At IMP, we know the mercenary trade. We know the pressures you're under, and we know what it takes - advice you won't find at any candy-ass "PC" site. Our profiles are designed to elicit honest answers, accurate results and information you need to know. ±
+#16	Message[4]	² Why you need us: ² As professional armed "servicemen", you need psychological profiling (and sometimes counseling) to get ahead in your profession and to use your God-and-Smith-&-Wesson given talents to their fullest potential. IMP takes you there. ±
+#16	Message[5]	² What you get: ² IMP analyzes you scientifically. We look at your personality, your skills, your physical attributes ... right down to voice and portrait identification. You get a look at your character, an in-depth profile of who you are and what makes you tick (or get clocked). ±
+#16	Message[6]	² How much: ² WITH THIS SPECIAL EMAIL OFFER, you get it all for only $3,000! A savings of $2,500 off regularly advertised prices! ±
+#16	Message[7]	This is a *limited* offer by invitation only. ² Your SECRET Activation Code: ² XEP624 ±
+#16	Message[8]	Law Enforcement Agencies are requested to note that this is for entertainment only, and IMP does not (in any way that can be proven in a court of law - technically) supply actual mercenaries. ±
+#17	Subject	A *little* knowledge is a dangerous thing...
+#17	Message[0]	³ ² *** HEY!!! WHAT ARE YOU WAITING FOR? *** ³ ± ± ³ KNOW YOUR CHARACTER ³ ± ± ³ We already do! ² ³ ± ±
+#17	Message[1]	At IMP, the Institute for Mercenary Profiling, we've already figured out that you're likely to pass up really good opportunities -- things that could make or break you out in the field. We know that you have a tendency to rush into things without checking out all possibilities. ±
+#17	Message[2]	You may also have a tendency to procrastinate. ±
+#17	Message[3]	FOR ONLY $3,000 we'll tell you a lot more about your character! ±
+#17	Message[4]	This is your last chance! (OK, not really, but pretend it is) ± ± Visit IMP now, and use your ² SECRET activation code: ² XEP624 ±
+#18	Subject	A New Recruiting Alternative
+#18	Message[0]	This is not spam! ±
+#18	Message[1]	Excuse me. I have received your name from a friend of a friend. I am Speck T. Kline, co-proprietor of a new mercenary recruitment center M.E.R.C. (More Economic Recruiting Center) that I think you'll find very interesting. ±
+#18	Message[2]	As an ex-member of A.I.M., and extremely familiar with their operations, I am confident that we can offer services on par with theirs. In fact, I know we can outperform A.I.M. in almost every aspect. ± ± For more information please visit our site at http://www.M.E.R.C.com. ±
+#18	Message[3]	Speck T. Kline ±
+#19	Subject	New Site Address
+#19	Message	Please be advised our site has moved to a new location for improved connection speed. ± ± The site is now at: http://www.M.E.R.C.net. ± ± Speck T. Kline ±
+#20	Subject	Important notice!
+#20	Message	I'd like to take this moment to invite you to visit the M.E.R.C. website. It's been awhile since we last spoke, and I, for one, would greatly appreciate the opportunity to converse again. ± ± Speck T. Kline ±
+#21	Subject	New Personnel!
+#21	Message	It is with supreme pleasure that I announce the expansion of M.E.R.C. We have recently acquired the services of some of the top talent in the business. Therefore, I invite you to visit our site, and profit from some of the most amazing deals being offered in the industry today. ± ± Speck T. Kline ±
+#22	Subject	Please Pay.
+#22	Message	Apparently, there's been an oversight on your part. An outstanding balance remains on your account. I urge you to visit the M.E.R.C. website as soon as possible and correct this most troubling situation. It is as simple as authorizing payment directly and conveniently on our accounts page. ± ± Speck T. Kline ±
+#23	Subject	Past Due!
+#23	Message	It has come to my attention that your account is delinquent. It would trouble me deeply to have to revoke your privileges, so please take a moment of your time and go to M.E.R.C. and AUTHORIZE the payment. ± ± Speck T. Kline ±
+#24	Subject	R.I.S. REPORT
+#24	Message	As you have requested, please find the background information on Arulco as a file attachment to this message. ± ± Thank you for choosing our services. ± ± R.I.S. ± ± <attachment moved to FILES area> ±
+#25	Subject	Insurance Claim: $MERCNAME$
+#25	Message[0]	We have received a claim for benefits filed on your behalf by A.I.M. with regards to the unfortunate death of $MERCNAME$. ± ± This claim has been approved, and a deposit of $AMOUN$ has been made directly to your account as requested. ±
+#25	Message[1]	Brian Smily ± Claims Manager ± Malleus, Incus and Stapes ±
+#26	Subject	Insurance Claim: $MERCNAME$
+#26	Message[0]	We have on file a claim for death benefits with regards to the demise of $MERCNAME$. ± ± Due to the suspicious nature of the death, this claim will undergo further investigation. You will be notified when this process is complete and a decision rendered. ±
+#26	Message[1]	Brian Smily ± Claims Manager ± Malleus, Incus and Stapes ±
+#27	Subject	Insurance Claim: $MERCNAME$
+#27	Message[0]	Our investigation has been completed. Though certain matters concerning the death of $MERCNAME$ remain unclear, we have decided to award you the full amount of said claim. ± ± A check for $AMOUN$ has been deposited directly to your account. ±
+#27	Message[1]	Brian Smily ± Claims Manager ± Malleus, Incus and Stapes ±
+#28	Subject	Insurance claim: $MERCNAME$
+#28	Message[0]	We have received a death benefits claim for $MERCNAME$. Due to your history of suspicious filing, your current claim has been flagged for a complete and thorough investigation. ± ± We ask that you remain patient. A decision will be rendered in due course. ±
+#28	Message[1]	Brian Smily ± Claims Manager ± Malleus, Incus and Stapes ±
+#29	Subject	Insurance Claim: $MERCNAME$
+#29	Message[0]	After a thorough investigation, we regret to inform you that your death benefit claim for $MERCNAME$ has been refused. As you may, or may not be aware, your policy contains a one hour exemption clause. Please refer to the Policy Regulations section of your policy for further details. ±
+#29	Message[1]	Yours Truly, ± Brian Smily ± Claims Manager ± Malleus, Incus and Stapes ±
+#30	Subject	Insurance Claim: $MERCNAME$
+#30	Message[0]	After a thorough investigation, we regret to inform you that your death benefit claim for $MERCNAME$ has been refused. The particular nature of said death violates the contract you agreed upon. Please refer to the Policy Regulations section of your policy for further details. ±
+#30	Message[1]	Yours Truly, ± Brian Smily ± Claims Manager ± Malleus, Incus and Stapes ±
+#31	Subject	Thank You for Visiting Our Site
+#31	Message[0]	Your email address was captured upon your recent visit to Bobby Ray's Guns and Things website. ±
+#31	Message[1]	This is to notify you that, while the site was down for a temporary period of time, it is now fully operational. ± ± We look forward to your next visit. ±
+#32	Subject	Shipment From Bobby Ray's Guns and Things
+#32	Message[0]	This is an automated email generated by our shipping system software to coincide with the expected arrival of your order.  ±
+#32	Message[1]	Your order was shipped without delays and should have now arrived in the $DESTINATIONNAME$ Shipping and Receiving Department.  ±
+#32	Message[2]	Thank you for your patronage! ±
+#33	Subject	Shipment From Bobby Ray's Guns and Things
+#33	Message[0]	This is an automated email generated by our shipping system software to coincide with the expected arrival of your order.  ±
+#33	Message[1]	Your order was shipped without delays and should have now arrived in the Meduna Airport. ±
+#33	Message[2]	Thank you for your patronage! ±
+#34	Subject	READ NOW!
+#34	Message[0]	Let me get to the point, I know you took MY money. You have 48 hours to show up at my house and give it back to me, personally. And you're to bring an extra 25 per cent to cover my aggravation. ±
+#34	Message[1]	If you don't, my men will track you down and kill you as though you were partridge. Just so we're clear; I had no trouble finding you now, and they'll have no trouble finding you later. ±
+#34	Message[2]	Waiting for your prompt visit, ± ± Kingpin ±
+#35	Subject	Job Opportunity
+#35	Message[0]	My associates have informed me that you are beginning to make quite an impression as of lately. Perhaps we can be of mutual assistance. ±
+#35	Message[1]	I am embarrassed to say that I have recently been the victim of a theft. Something quite valuable to me has been stolen. I am - for the moment - not sure who pulled the strings behind this one, but I soon will be. As you can imagine, I cannot let this stand.  ±
+#35	Message[2]	To get to the point: two siblings - Angel and Maria DaSilva - are trying to leave the country. They are likely hiding out in some farm in northern Arulco. I want them dead. You have one week. ±
+#35	Message[3]	I am offering a significant reward to whoever cleans up this problem for me. As we do not yet have an exclusive business relation, I also made this offer to other interest groups. Let me know if you are interested. ±
+#35	Message[4]	Regards, ± ± Kingpin ±
+#36	Subject	Well done
+#36	Message[0]	I am impressed. You carried out the job as I wanted. I've released the promised funds to you.  ±
+#36	Message[1]	This could be the beginning of a mutually beneficial cooperation. ±
+#36	Message[2]	Regards, ± ± Kingpin ±
+#37	Subject	Failure
+#37	Message[0]	It seems my initial assessment of your abilities was wrong. You had ample time to give me what I wanted, yet you failed. ±
+#37	Message[1]	Thankfully, someone more capable than you finished the job. ±
+#37	Message[2]	Disappointed, ± ± Kingpin ±
+#38	Subject	Failure
+#38	Message[0]	It seems my initial assessment of your abilities was wrong. You had ample time to give me what I wanted, yet you failed. ±
+#38	Message[1]	My contacts inform me that other parties on the same job ran into some... obstacles. I hope for your sake you had nothing to do with it. ±
+#38	Message[2]	Disappointed, ± ± Kingpin. ±
+#39	Subject	Well Hello There
+#39	Message[0]	It's me. John Kulba from Cleveland, Ohio. Just wanted to drop you a note to thank you for everything you've done. ± ± Can't tell you how happy I am to be back in the United States of America. A country with enough sense to never even have had a woman run for President. ±
+#39	Message[1]	I sent those guns I promised you off the other day. Sent them Express courier, so they should be in Drassen by now. Be careful with them. I made some modifications to those puppies - give ya a real bang for the buck. You'll want to make sure both your feet are firmly planted. ±
+#39	Message[2]	Anyway, you find yourself anywhere near the Gateway to the Great Lakes, you pop on in for a visit. I'll show you around. ± ± Thanks again, ± John Kulba ±
+#40	Subject	Well, It's embarrassing
+#40	Message[0]	It's me. John Kulba from Cleveland, Ohio. Thanks for giving me chance to fulfill my dream. Unfortunately, there's a small problem. ± ± I was just flying to Arulco to help you out, when I fell asleep on the plane, and missed the connecting flight. ±
+#40	Message[1]	Now I'm stuck in Tracona. I'll try to get to you as soon as possible, but it might take some time. I barely even managed to send this message, there's like a single laptop device with working network transmitter in an entire country. ± ± See ya soon, ± John Kulba ±
+#41	Subject	Almost there
+#41	Message[0]	It's me. John Kulba from Cleveland, Ohio. Looks like we've got another delay. ± ± I hired a helicopter pilot to fly me over the border to Arulco. But that punk crash-landed us in the middle of a goddamn nowhere! Never should've trust a damn hippie. ±
+#41	Message[1]	Good thing I didn't break my computer device during crash, so I can send you this message. Gotta figure out another mean of transportation. ± ± See ya soon, ± John Kulba ±
+#42	Subject	So close
+#42	Message[0]	It's me. John Kulba from Cleveland, Ohio. ± ± OK, so this time I hired a guide to get me to Arulco on foot. Next thing I know, we're surrounded by a pack of overgrown kitties, and that punk just makes a run for it, leaving me behind. Me, an American citizen, left as a cat treat! ±
+#42	Message[1]	Had to spend half a day on a tree before they were gone. I think this time I'll just get back to city and wait for the next direct flight. No need to worry. By the way, Arulco is spelled "Arulco" in Traconian too, right? ± ± See ya soon, ± John Kulba ±
+#43	Subject	A.I.M. - Notification of Death
+#43	Message[0]	As a valued client of A.I.M., an organization concerned with your ability to plan your future combat needs, we must inform you of an unexpected departure from our personnel. ±
+#43	Message[1]	It is with regret that we announce $MERCNAME$ died in action, bravely, while serving on assignment in the Philippines. ±
+#43	Message[2]	We hope this news poses no unnecessary hardships for you, and wish to remind you of A.I.M.'s vast and diverse selection of mercenaries. ±
+#43	Message[3]	We trust we will continue to meet your needs and we look forward to doing business with you. ± ± Hans Yorgan ± Director of Personnel ±
+#44	Subject	Refund Applied to Account
+#44	Message[0]	This will confirm the transfer of $AMOUN$ to your account, representing a full refund of medical deposit for $MERCNAME$. ±
+#44	Message[1]	Hans Yorgan ± Director of A.I.M. Personnel ±
+#45	Subject	Partial Refund Applied to Account
+#45	Message[0]	This will confirm the transfer of $AMOUN$ to your account, representing a partial refund of medical deposit for $MERCNAME$. ± ± As per A.I.M. policy, you are not entitled to full reimbursement as this person returned from your employment injured and the amount for treatment was deducted from said deposit. ±
+#45	Message[1]	Hans Yorgan ± Director of A.I.M. Personnel ±
+#46	Subject	Medical Deposit Garnished
+#46	Message[0]	Due to the death of $MERCNAME$ while under your employ, we regret to inform you that the related medical deposit has been garnished as per subsection 9.4 of A.I.M. policy. ±
+#46	Message[1]	Hans Yorgan ± Director of A.I.M. Personnel ±
+#47	Subject	An exciting offer
+#47	Message[0]	We at Kerberus Inc. offer a wide range of security personnel training and employ a significant number of trained security professionals. It has come to our attention that, in light of recent events, you might be needing to considerably expand your law enforcement forces. ±
+#47	Message[1]	Should that be the case, we would gladly be of service to you. Feel free to visit our website at http://www.kerberus.com for more information. ± ± Regards, ± Stan Duke, Chairman ±
+#48	Subject	Thank you (again)
+#48	Message[0]	Thank you, oh thank you again, my friend! We don't know how he learned, but Kingpin must have sent bounty hunters after us. They almost had us, but then disappeared. ±
+#48	Message[1]	Perhaps you kept them occupied, perhaps it was sheer luck (I believe the former). We've finally left the country and are now in a safer place. ±
+#48	Message[2]	May you be successful in your struggle. ± Angel & Maria DaSilva ±
+#49	Subject	Help!!!
+#49	Message[0]	I am sorry, but once again I must beg for your services. Arulco has come under a new threat. Yesterday, Tixa was destroyed by a missile attack. It was most fortunate that the prison is not being used, and only a few people were injured. ±
+#49	Message[1]	Hours later, I received a call from the Ricci Mining and Exploration Corporation. They are the company that depleted Arulco's mines for the benefit of Deidranna. They are a company famous for depleting the resources of most of the countries in this part of the world. ±
+#49	Message[2]	They are also known for corruption, manipulating local politics, and hiring mercenaries to protect their operations. This time, it seems, they have set up a base in Tracona, the country directly north of Arulco. It would be easy for them to do. Tracona is run by its military. ±
+#49	Message[3]	I have a contact in the country who has confirmed that a missile facility was built. Ricci Mining wants immediate access to Arulco's mines or they will begin to destroy other towns. They promise it will rain missiles unless they are allowed back into my country. ±
+#49	Message[4]	I have no army, and my people are tired and weary of war. I do not want a conflict with Tracona, but the missiles facility must be destroyed. This threat against my country must be removed, and I can think of no better person for the job than you. ±
+#49	Message[5]	I have made arrangements to transport a team of up to six mercenaries into the country by helicopter. An amount, which I believe should cover your fees, has been deposited in the same bank account as usual. I will stay in contact. ±
+#49	Message[6]	Best of luck, my friend. ± ± Enrico Chivaldori ±
+#50	Subject	Inquiry
+#50	Message	I have not heard from the pilot, Capt. Jerry Melo. I hope everything is all right. I expected him to be back by now, but still no word. Please advise. ± ± Enrico Chivaldori
+#51	Subject	Still No Word
+#51	Message[0]	I have not heard from you since you left Arulco and the pilot has not yet returned. Please advise. Have you landed in Tracona? The fate of my country is in your hands. I must know of your progress. There are some who believe you have fled with our money. ±
+#51	Message[1]	I have assured them that this is not the case, yet I am still very troubled by this lack of news. ± ± I hope everything is all right.  ± Enrico Chivaldori
+#52	Subject	I have heard the Good News.
+#52	Message[0]	Word has come from Omerta that you are in Tracona and have met Manuel. He is a good man. He has devoted his life, even abandoning his family, for the people of Arulco. Yet, I am still concerned. Why you have not contacted me since your arrival. Are you facing more resistance than anticipated? ±
+#52	Message[1]	I have also learned that Manuel is aiding you with your mission. I do not know how much help he will be, however his loyalty is without question and his determination has made him a hero to our country. He is a man you can place your faith in. ±
+#52	Message[2]	I will end this letter by saying that I am happy that you are indeed in Tracona, and once again on your way to liberating my people from those that wish us harm.  ± ± Good Luck. ± Enrico Chivaldori
+#53	Subject	Concerned.
+#53	Message	It is true that I do not know when an attack will be launched on my country, yet I worry with each hour that passes that we are getting closer to total destruction. I beg you to end this threat quickly. ± ± Enrico Chivaldori ±
+#54	Subject	Urgent
+#54	Message[0]	The Ricci Company is becoming more threatening. They know you are in the country, and blame Arulco for your visit. You must move quicker. I fear they will launch the missiles soon to teach us, and other neighboring countries, a terrible lesson. ±
+#54	Message[1]	I know it is not easy, but you must find a way to bring this matter to an end. ± ± I beg of you, ± Enrico Chivaldori
+#55	Subject	Now I Understand
+#55	Message[0]	I received your mail. I am sorry for the problems the pilot caused you. I realize no communication to the outside must have made things difficult. He was the only pilot I could find quickly. He was not from Arulco. He was not cheap, either. And, he still has not been seen by anyone. ±
+#55	Message[1]	I trust this letter finds you safe and in control of your fate. ± ± Yours truly, ± Enrico Chivaldori
+#56	Subject	Now I Understand
+#56	Message[0]	I received your mail. I am sorry for the problems the pilot caused you. I realize no communication to the outside must have made things difficult. He was the only pilot I could find quickly. He was not from Arulco. He was not cheap, either. And, he still has not been seen by anyone. ±
+#56	Message[1]	I wish to compensate you for the extra difficulties you have faced because of his incompetence. I have made another deposit in your account. I hope it is sufficient. At least your team suffered no casualties in the crash. ±
+#56	Message[2]	I trust this letter finds you safe and in control of your fate. ± ± Yours truly, ± Enrico Chivaldori
+#57	Subject	Pilot Found
+#57	Message	I do not know how this will make you feel, but a pair of eyeglasses similar to the ones the pilot wore were found in a bloodcat den. They were found next to a pile of bones and a small quantity of narcotics. ± ± Enrico Chivaldori ±
+#58	Subject	CONGRATULATIONS
+#58	Message[0]	Once again, the country of Arulco, my country, owes its survival to you. You have proven time and again that your experience and commitment can make a difference to those unable to defend themselves. My people are grateful for the existence of soldiers like you. ±
+#58	Message[1]	Many of the countries in this part of the world have also expressed their relief over the destruction of the missile facility. We all have no doubt that nothing good was to come from these rockets. Ricci Mining and Exploration would have only held them over our heads like a dark cloud. ±
+#58	Message[2]	Again, I offer my deepest thanks for your brave efforts. I hope you do not take it personal when I tell you that I do not wish to need you again. ± ± My extreme gratitude, ± Enrico Chivaldori
+#59	Subject	CONGRATULATIONS
+#59	Message[0]	Once again, the country of Arulco, my country, owes its survival to you. You have proven time and again that your experience and commitment can make a difference to those unable to defend themselves. My people are grateful for the existence of soldiers like you. ±
+#59	Message[1]	Miguel Cordona has been told of your achievements. He is very weak. It is most likely that he will not survive the night. However, he did manage a smile, and appears very much at peace. Like you, he will find his rightful place in the history of my country. ±
+#59	Message[2]	Many of the countries in this part of the world have also expressed their relief over the destruction of the missile facility. We all have no doubt that nothing good was to come from these rockets. Ricci Mining and Exploration would have only held them over our heads like a dark cloud. ±
+#59	Message[3]	Again, I offer my deepest thanks for your brave efforts. I hope you do not take it personal when I tell you that I do not wish to need you again. ± ± My extreme gratitude, ± Enrico Chivaldori
+#60	Subject	CONGRATULATIONS
+#60	Message[0]	Once again, the country of Arulco, my country, owes its survival to you. You have proven time and again that your experience and commitment can make a difference to those unable to defend themselves. My people are grateful for the existence of soldiers like you. ±
+#60	Message[1]	Miguel Cordona has been told of your achievements. He is very weak. It is most likely that he will not survive the night. However, he did manage a smile, and appears very much at peace. Like you, he will find his rightful place in the history of my country. ±
+#60	Message[2]	The passing of Manuel was left a dark memory over the town of Omerta. However, Fatima is a strong woman. She understands the need to sacrifice for greater good and has done so many times in the past. I am sorry for Pacos, but he shall grow up to be the son of a hero. ±
+#60	Message[3]	Many of the countries in this part of the world have also expressed their relief over the destruction of the missile facility. We all have no doubt that nothing good was to come from these rockets. Ricci Mining and Exploration would have only held them over our heads like a dark cloud. ±
+#60	Message[4]	Again, I offer my deepest thanks for your brave efforts. I hope you do not take it personal when I tell you that I do not wish to need you again. ± ± My extreme gratitude, ± Enrico Chivaldori
+#61	Subject	CONGRATULATIONS
+#61	Message[0]	Once again, the country of Arulco, my country, owes its survival to you. You have proven time and again that your experience and commitment can make a difference to those unable to defend themselves. My people are grateful for the existence of soldiers like you. ±
+#61	Message[1]	Miguel Cordona has been told of your achievements. He is very weak. It is most likely that he will not survive the night. However, he did manage a smile, and appears very much at peace. Like you, he will find his rightful place in the history of my country. ±
+#61	Message[2]	I have spoken with Fatima recently. She eagerly awaits the return of her husband, Manuel. He, like you, has come to the aid of Arulco on two separate occasions. Men such as this are rare indeed. ±
+#61	Message[3]	Many of the countries in this part of the world have also expressed their relief over the destruction of the missile facility. We all have no doubt that nothing good was to come from these rockets. Ricci Mining and Exploration would have only held them over our heads like a dark cloud. ±
+#61	Message[4]	Again, I offer my deepest thanks for your brave efforts. I hope you do not take it personal when I tell you that I do not wish to need you again. ± ± My extreme gratitude, ± Enrico Chivaldori
+#62	Subject	CONGRATULATIONS
+#62	Message[0]	Once again, the country of Arulco, my country, owes its survival to you. You have proven time and again that your experience and commitment can make a difference to those unable to defend themselves. My people are grateful for the existence of soldiers like you. ±
+#62	Message[1]	The passing of Manuel was left a dark memory over the town of Omerta. However, Fatima is a strong woman. She understands the need to sacrifice for greater good and has done so many times in the past. I am sorry for Pacos, but he shall grow up to be the son of a hero. ±
+#62	Message[2]	Many of the countries in this part of the world have also expressed their relief over the destruction of the missile facility. We all have no doubt that nothing good was to come from these rockets. Ricci Mining and Exploration would have only held them over our heads like a dark cloud. ±
+#62	Message[3]	Again, I offer my deepest thanks for your brave efforts. I hope you do not take it personal when I tell you that I do not wish to need you again. ± ± My extreme gratitude, ± Enrico Chivaldori
+#63	Subject	CONGRATULATIONS
+#63	Message[0]	Once again, the country of Arulco, my country, owes its survival to you. You have proven time and again that your experience and commitment can make a difference to those unable to defend themselves. My people are grateful for the existence of soldiers like you. ±
+#63	Message[1]	I have spoken with Fatima recently. She eagerly awaits the return of her husband, Manuel. He, like you, has come to the aid of Arulco on two separate occasions. Men such as this are rare indeed.  ±
+#63	Message[2]	Many of the countries in this part of the world have also expressed their relief over the destruction of the missile facility. We all have no doubt that nothing good was to come from these rockets. Ricci Mining and Exploration would have only held them over our heads like a dark cloud. ±
+#63	Message[3]	Again, I offer my deepest thanks for your brave efforts. I hope you do not take it personal when I tell you that I do not wish to need you again. ± ± My extreme gratitude, ± Enrico Chivaldori
+#64	Subject	We Know What You Need.
+#64	Message[0]	² ³ *** TO KNOW YOURSELF *** ³ ³ To understand your character, abilities and talents,  ³ ³ and to benefit from the knowledge of your limitations.  ³
+#64	Message[1]	² ³ Discover who really are, ³ ³ and make it work for you now. ³ ³ All you have to do is visit us at : ³
+#64	Message[2]	² ³ I.M.P. ³ ³ The Institute for Mercenary Profiling ³ ³ http://www.I.M.P.com ³ ± ³ We're only a CLICK away... ³
+#64	Message[3]	Our Institute has been profiling mercenaries and accurately interpreting the results for over five years. We have serviced the needs of domestic and foreign military services, Fortune 500 companies, and rag-tag tribal warriors. We know, what you need to know. ±
+#64	Message[4]	And what you need to know is how to stay alive. By applying our time-tested methods, you'll learn to understand yourself like you understand your weapon; the strengths and the weaknesses, when to go the extreme, and when to take cover. It's simple, proven, and affordable. ±
+#64	Message[5]	For over half a decade, we've learned from your feedback and have updated our process with the very latest scientifically-based profiling methods. We've streamlined our testing by eliminating all the long forms to fill out and the intrusive questioning. ±
+#64	Message[6]	We've made our service as painless as changing your regulation boxers, while improving the focus and depth of our analysis. Your career is a matter of life and death - use our updated techniques to get the job done safely. For a small fee, we've brought over 80% of our clients home alive. ±
+#64	Message[7]	² Your Private Activation Code is: GP97SL ² ± ± This code has been pre-selected for you. It can be used by you, and only you. This extra measure of security has been implemented for your personal protection. ±
+#64	Message[8]	Law Enforcement Agencies are requested to note that this is for ENTERTAINMENT purposes only, and IMP does not supply actual mercenaries, nor engage in any illegal activities. ±
+#65	Subject	An Important Reminder from IMP.
+#65	Message[0]	Our automated tracking system has alerted us to the fact you have not visited our site and taken advantage of our services. Your personal activation code, GP97SL, will be expire shortly. We urge you to visit us now, and discover the tremendous opportunity that awaits. ±
+#65	Message[1]	At IMP, the Institute for Mercenary Profiling, we've already diagnosed that you're skeptical of opportunities that sound too good to be true. You're leery of the unknown, yet so eager for action that you fail to properly evaluate the details that could save your life. ±
+#65	Message[2]	You are, as we all ready know, the ideal person to benefit from our services. For the small fee of $3000, we can tell you a lot more about yourself if you'll only take a couple of moments of your time and visit us. ±
+#65	Message[3]	VISIT US NOW! ± ± You'll be grateful you did. ± And we'll already be on the road to helping you. ±
+#66	Subject	Hello Old Friend.
+#66	Message[0]	I sorry I be late in sending message to you. Enrico tell me there be problem making contact with you. I want to wish you luck. I most grateful that you be helping us. You be one with skill to make dream of my country real. ±
+#66	Message[1]	I sleep good knowing you take care of business. ± Thank you again and again, ± ± Miguel Cordona ±
+#67	Subject	I Sorry.
+#67	Message[0]	It be with sadness that I not show myself to be leader. I not well. Enrico has taken over my duties. I will know more of my condition in days to come. I want you to know I wish I be with you fighting for what is very important. ±
+#67	Message[1]	When I better, I go to Tracona and help you with struggle. I would like this very much. ± ± Thank you, again and again, ± Miguel Cordona
+#68	Subject	I Sorry.
+#68	Message[0]	It be with sadness that I not show myself to be leader. I not well. Enrico has taken over my duties. I will know more of my condition in days to come. I want you to know I wish I be with you fighting for what is very important. ±
+#68	Message[1]	I be told good friend Manuel be part of team. He be special man. No man has taken chance for Arulco like Manuel. He know danger for his life before he go to army. It must be very hard to live with enemy every day of life knowing if they find truth, they kill you. ±
+#68	Message[2]	I will know what be wrong with me soon. When I better, I go to Tracona and help you with struggle. I would like this very much. ± ± Thank you, again and again, ± Miguel Cordona
+#69	Subject	News be no good.
+#69	Message[0]	I have talk with doctor. The news be no good. They tell me I have short time to live. I will not get better. I am try very hard to understand what they say to me, but it no be easy. It be strange that a man like me face bullets and bombs, but get sick from cigarettes. ±
+#69	Message[1]	There be nothing to be done. God and time will change this. I ask you make Arulco safe soon, so I be sure my country be free from danger. ± ± Miguel Cordona
+#70	Subject	A Special Offer from A.I.M.
+#70	Message[0]	± Dear valued client, ± ± Due to recent changes in the market place, A.I.M. has decided to reward its past clients with a unique offer. Unlike certain competitors, which offer low-end talent for low prices, we are introducing a totally new concept. ±
+#70	Message[1]	Our entire roster - every truly-gifted member - is now available for a limited time for the duration of an entire mission for one simple payment. That's right! You can have the services of any of our mercenaries until the job is done, simply by paying a single fee in advance. ±
+#70	Message[2]	And, as if that wasn't enough, as part of the same promotion A.I.M. is currently throwing in, at no extra charge, each mercenary's personal equipment. You read that correctly! One single charge covers the mercenary and their starting equipment for the duration of the mission! ±
+#70	Message[3]	I urge you to visit A.I.M.'s official web site now and take advantage of this incredible offer before time runs out. It's simply too good to pass on.
+#70	Message[4]	Yours truly, ± ± Howard "Carp" Melfield ± Marketing Manager ± Association of International Mercenaries ±
+#70	Message[5]	N.B. Offer applies to former clients only. ± Void in countries where prohibited. ± Cannot be used in conjunction with any other promotions. ± Mercenaries engagements are offered on a first come - first served basis.
+#71	Subject	A Bonus Offer from A.I.M.
+#71	Message[0]	Dear valued client, ± ± It is with great excitement that I announce an unbelievable bonus to our current promotion. For a limited time, A.I.M. will be giving away an original "Che Guevara" canteen with every mercenary engagement. ±
+#71	Message[1]	Made from hand-hammered tin and enclosed in Mayan wool, this canteen comes filled with fresh spring water from the French Alps. It is a collector's classic. And it's yours free, when you make A.I.M. your choice for your next mercenary engagement. ±
+#71	Message[2]	Yours truly, ± ± Howard "Carp" Melfield ± Marketing Manager ± Association of International Mercenaries ±
+#72	Subject	A Special Bonus Offer from A.I.M.
+#72	Message[0]	± Dear valued client, ± ± We understand that in these days of increased competition, you, the client, sometimes gets lost in the shuffle. There's just so many offers out there that the whole process simply becomes confusing. ±
+#72	Message[1]	So, we're here to keep you focused on what matters - USEFUL mercenaries bearing USEFUL gifts. That's right! And in that spirit, let me tell you about our new special bonus gift - an authentic, autographed, combat knife from Sam Garver's Alligator Ranch and Gift Shop. ±
+#72	Message[2]	Famous throughout the world for its galvanized blade and gatorskin-handled elegance, this knife will help you get the job done right. Just like our mercenaries will. So remember, these rare beauties are ONLY available at A.I.M. with your next mercenary engagement. ±
+#72	Message[3]	Yours truly, ± ± Howard "Carp" Melfield ± Marketing Manager ± Association of International Mercenaries ±
+#73	Subject	Credit to Account
+#73	Message[0]	In accordance with our new policy regarding dismissal before departure, A.I.M. has credited your account for the full amount of the mission fee for $MERCNAME$. ±
+#73	Message[1]	We apologize for any inconvenience this may have caused. ± ± Hans Yorgan ± Director of A.I.M. Personnel ±
+#74	Subject	An Even Better Offer from M.E.R.C.
+#74	Message[0]	Hello there, ± ± Doing business with M.E.R.C has it's advantages. Like receiving this message from the owner of the agency himself, rather than some flunky, has-been, ex-mercenary, who barely saw action even in his prime. That's right! ±
+#74	Message[1]	You're dealing direct, and I'm here to respond to your needs. That's why I'm able to offer you a free, official, M.E.R.C. wristwatch the next time you hire from the More Economical Recruitment Center. And let me tell you, this timepiece is something special. ±
+#74	Message[2]	Biff convinced Flo to pose in her tiniest bikini. Then, highly-skilled Taiwanese watchmakers transposed her body and limbs onto the centerpiece. The results are stunning to say the least. So now, you can wear our shock resistant calender girl into combat, and allow to Flo show you the time. ±
+#74	Message[3]	Trust me, you'll be wishing it was 9:15 all the time. ± ± Speck T. Kline ±
+#75	Subject	Indecision
+#75	Message[0]	Apparently, you have changed your mind about hiring $MERCNAME$. Although I am unhappy with this unexpected turn of events, I have reluctantly returned the monies you paid less a $10 processing fee. ±
+#75	Message[1]	I would appreciate if the members of my organization are not toyed with in this matter in the future. ± ± Speck T. Kline ±

@@ -1,0 +1,41 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 109.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 33   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Hello. I'm Martha Graham.
+[2]  | Hello again.
+[3]  | The weather has been lovely lately.
+[4]  | Best of luck.
+[5]  | I wouldn't know what to do with it.
+[6]  | I never thought I'd see the day Deidranna was removed from power, but I'm starting to believe I may just live long enough.
+[7]  | There's no reason to get mad at me. I have nothing to do with what's going on around here.
+[8]  | I'm just a housewife. I wouldn't be of any use to you.
+[9]  | Help! I need... a... doctor.
+[10] | I really must be going.
+[11] | Normally, I would't take money from a stranger, but we really need it. I'll see that it gets put to good use.
+[12] | You go to your room, mister. And you just wait 'til your father gets home.
+[13] | That boy... He's a good kid, you know. He just has a little bit of a wild streak in him. Thank you... I'll try and keep a closer eye on him next time.
+[14] | My husband works up at the hospital in Cambria. He's good friends with Doctor Willis. You mention our name if ever you need him. I'm sure he'll be of help...
+[15] | Joey was in San Mona, huh. Wonder what he was doing there?
+[16] | I can't thank you enough. Joey seems to be doing so much better now.
+[17] | I need your help. My boy, Joey, has run away from home. He's only fifteen, and I haven't seen him in three days. I've checked with everyone. None of his friends seem to know where he is.
+[18] | By chance have you seen him? He has an earring in his left ear. Well...you know, they all have one these days. It really doesn't mean anything anymore...
+[19] | His hair is parted in the middle. I think Joey was wearing his blue jacket, but I can't be sure. Could've had on his yellow shirt with it. He didn't pack anything, and they're missing, so he could be wearing them.
+[20] | Well...maybe you could keep an eye out for him. He's probably in one of the towns. He was never much for the wilderness. Maybe Estoni? There's plenty of adventure in those junkyards.
+[21] | He might have gone to the ruins in Chitzena... Or the town of Alma, nah... there's too many soldiers there. I just hope he didn't go up to San Mona. There's nothing but hookers, booze and trouble there...
+[22] | If you find him, could you please bring him back? I can't ask the army, they'd only recruit him. And the last thing I want is to see Joey working for the army and her.
+[23] | Have you found him yet?
+[24] | I know you're really busy, and I know you've already helped me out before, but Joey is gone again. I can't find him anywhere. Could you please keep an eye out for him?
+[25] | I don't know what's with that boy. He's been such a rebel lately.
+[26] | It seems like only yesterday I was changing his diapers.
+[27] | I'm worried sick. Joey always manages to find trouble.
+[28] | Oh, my God... Oh, my heart can't take...
+[29] | Why? Why?
+[30] | I've been hoping to see you. I wanted to thank you for returning my Joey. I'm trying to keep a better eye on him... He's a bundle of energy, that boy. Maybe there's something I can do to show our appreciation...
+[31] | Thank you for your concern.
+[32] | Protect me. Please...
+[33] | I have heard that the Queen is worried. She is getting desperate and will try anything to stop you. Please be careful.

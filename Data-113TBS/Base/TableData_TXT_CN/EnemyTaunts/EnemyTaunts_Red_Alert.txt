@@ -1,0 +1,36 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts_Red_Alert.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText,szTextCensored
+# ID	字段	译文
+0	szText	他们在这儿！
+1	szText	现在好戏才开始！
+2	szText	我已经等了很久了。
+3	szText	杀人数最少的买单！
+4	szText	他们根本不知道自己犯下了多大的错误...
+5	szText	大家做好准备！
+6	szText	杀戮时间！
+7	szText	从尸体上撸来的火箭发射器我预定了！
+8	szText	终于！可以大开杀戒了！
+9	szText	嗷，我已经忍不住要对他们动手了！
+10	szText	终于可以展示我的训练成果了。
+11	szText	大家都醒醒！
+12	szText	赚工资的时候到了...
+13	szText	现在我能证明自己了。
+14	szText	我们有战术上的优势！
+15	szText	说不定我能拿到一枚奖章！
+16	szText	我们遭到攻击了！
+17	szText	哦，那不是很棒吗？
+18	szText	难道就不能在这儿好好睡上一觉？
+19	szText	敌军进攻。头一次听说。
+20	szText	是啊。“因为没有人料到”。
+21	szText	只要我们要输我就离开。
+22	szText	感谢你们把糟糕的一天变成彻底的灾难，混蛋们！
+23	szText	各就各位！
+24	szText	我希望这一切都没有发生...
+25	szText	随意开火！
+26	szText	这注定终将发生。
+27	szText	警报！警报！
+28	szText	入侵者！
+29	szText	我们有伴了！
+30	szText	监测到敌人！
+31	szText	敌人在这儿！

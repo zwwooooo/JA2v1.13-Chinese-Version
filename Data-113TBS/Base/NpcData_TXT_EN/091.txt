@@ -1,0 +1,37 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 091.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 29   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Yes.
+[2]  | A returning customer...
+[3]  | The demand for firearms is growing quickly.
+[4]  | Weapons. They are a good business to be in right now.
+[5]  | I do not want that.
+[6]  | I have nothing really to say to you.
+[7]  | Keep it down. The walls are like cardboard.
+[8]  | That will not happen. I am very comfortable here in my business.
+[9]  | A doctor... A doctor soon.
+[10] | I am terribly sorry. I do not have any more time.
+[11] | Maybe you should show me what you want to buy...
+[12] | Point out what it is you are interested in.
+[13] | The selection this time of year is excellent.
+[14] | It is okay. Take your time.
+[15] | You wish to consider a trade, right?
+[16] | You are interested in selling, is this correct?
+[17] | Hmm. Let me see what we have here...
+[18] | I regret I am only interested in weapons and their accessories.
+[19] | Worthless...
+[20] | It is third market, second market at best. There is only so much I can do.
+[21] | There is value to this. I will pay a fair price.
+[22] | Unfortunately, it's not enough to buy the things you wanted.
+[23] | The deal is done. Anything else?
+[24] | All right, there's your purchase and your change.
+[25] | Very good. You know where to find me if you are interested in doing more business.
+[26] | Perhaps, next time things will be different.
+[27] | Excuse me. You are forgetting your stuff.
+[28] | No, I cannot afford to buy anything else at the moment.
+[29] | You, are a dead bastard!

@@ -1,0 +1,31 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 139.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 23   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | I'm Doreen Harrows, the factory manager.
+[2]  | What do you want this time?
+[3]  | This isn't going anywhere.
+[4]  | You are only wasting time. Mine included.
+[5]  | I don't want any of your gifts.
+[6]  | You should just go back to wherever you came from.
+[7]  | Okay... I'd like to help you, but I only know about making baseball caps and sweatshirts.
+[8]  | I care nothing about you, or this country.
+[9]  | Ohhh...the pain. The pain is unbearable!
+[10] | I really don't have time for this.
+[11] | I hope you're not expecting me to do anything for it... because I won't.
+[12] | This is a private company, you have no business being here. You'll find nothing that concerns you, or your war. We make baseball caps and sweatshirts for a celebrity-endorsed clothing line.
+[13] | I understand your concern about the age of the workers. I, too, was fooled the first time I saw them. They are all a lot older than they look.
+[14] | It's the exceptional working conditions. Keeps them looking youthful.
+[15] | They should be in school? They are in school... This is the school.
+[16] | Look! I've had enough of this. I have a business to run. And I'll run it any damn way I choose. You don't like it, too bad.
+[17] | You're right! You are absolutely right... They're kids. I'll shut the factory down. I never liked this job anyway.
+[18] | Mary Lynn will have to get her clothing line manufactured somewhere else. I never liked that woman either. Thought she was really something cause she had her own TV show.
+[19] | I've seen the light. I don't know what I was thinking before, but you straightened me out, and I'm grateful for it.
+[20] | You idiot!
+[21] | Get away from me. I don't want your help.
+[22] | The Queen will deal with you soon enough. Her word will be final, so enjoy life while you can.
+[23] | Not now... You're a walking target, in case you hadn't noticed.

@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 015.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Inferiors!
+[2]   | Finally, the company has arrived.
+[3]   | I've been in better predicaments.
+[4]   | Another grotesque visitor.
+[5]   | By jove! Looks like a bloody ant, or, or worm, with kangaroo legs.
+[6]   | Those buggers have quite the appetite.
+[7]   | I heard something rather distinct, yet I am unsure as to what it was.
+[8]   | What an offensive odor!
+[9]   | It would be unwise to let down our guard around here.
+[10]  | Perhaps we could use Biff Apscott as bait to draw out those bloody big ants.
+[11]  | Blasted ants are making a picnic of me!
+[12]  | An article of interest here.
+[13]  | Something has caught my eye.
+[14]  | My firearm is in need of reloading.
+[15]  | I doubt I shall see another day... send the Queen my regards.
+[16]  | I prefer not to have to fight this one without you, Scope. You made our country proud.
+[17]  | 
+[18]  | Stephan Rothman is dead? I fail to grasp the reality of it. He was so young, so professional... so neutral.
+[19]  | Sorry, but I am a tad disoriented.
+[20]  | Oh, bloody hell! My firearm is jammed.
+[21]  | Rather determined blokes aren't they.
+[22]  | Most unpleasant! I'll be retiring on a hard surface tonight.
+[23]  | That was rather unsettling.
+[24]  | The result could be a disappointment, I am afraid.
+[25]  | I have a knick that requires medical attention.
+[26]  | My apologies, but I feel the need to retire for a shift.
+[27]  | I need time to recuperate.
+[28]  | Pity...
+[29]  | Good.
+[30]  | I can think of none more deserving. Skitz should've been made a ward of the state years ago.
+[31]  | 
+[32]  | I am searching for the proper way to phrase this. Haywire is FREAKING BLOODY BONKERS! Keep him away from me, please. Though I doubt this country is large enough.
+[33]  | So long old chum. You should never have gone against the grain.
+[34]  | I could rattle off a couple of bad hat jokes. However, that would be most distasteful.
+[35]  | 
+[36]  | Assignment completed.
+[37]  | Terribly sorry, but I cannot fulfill your request.
+[38]  | The gall... referring to herself as Queen. Cadaver seems so much more appropriate.
+[39]  | Jolly good! Let's hope she was the sole source of those gigantic ants.
+[40]  | Quite the wastrel.
+[41]  | This operation is beginning to leave a rather vulgar taste in my mouth.
+[42]  | I, for one, have always believed that there should be certain standards with regards to the personnel permitted to enter this line of work.
+[43]  | Seek shelter!
+[44]  | The equipment I have been getting appears to be bought from some manufacturer on a Saturday morning, or that shifty Irishman, O'Brien.
+[45]  | Tomorrow will be a better day.
+[46]  | The Aussies... not an ounce of class amongst them.
+[47]  | Refining my skills.
+[48]  | I assume you've weighed the consequences.
+[49]  | I must say, the writing was on the wall.
+[50]  | Apparently Skitz is on the loose! If I'm not mistaken, that's him over there.
+[51]  | 
+[52]  | I'd marry that girl, if she wasn't already married, of course.
+[53]  | 
+[54]  | That young Swiss chap is a true professional.
+[55]  | Sorry, but I can't commit to anything right now.
+[56]  | Either Mike has lost his mind, or they're paying him a bloody fortune.
+[57]  | Oh, lovely! Splashed into my eyes and blinded me.
+[58]  | Sorry but I am unable to accomplish that.
+[59]  | A likable enough chap.
+[60]  | Enemies detected in this area.
+[61]  | Prudence is the operative word. We have not disposed of all our foes.
+[62]  | 
+[63]  | I do believe I owe my firearm a thorough cleaning.
+[64]  | I believe we've located the imp on the run.
+[65]  | Fret not, Miguel. We will thwart her at every turn.
+[66]  | Jolly good! That's the last of them.
+[67]  | Can't say I didn't see this coming. There's stuff missing from this blasted lot.
+[68]  | That was no lady. I'm afraid she didn't leave us much choice. Pity.
+[69]  | Blasted tiger!
+[70]  | Bloody well right, I say! We showed them how things get done in the civil manner of the first world. Perhaps, they'll erect a statue in our honor.
+[71]  | The rascals have scattered. I believe they've recognized their inferiority.
+[72]  | I shall retire and resume work shortly.
+[73]  | Good, then, I'm back to work.
+[74]  | My sentiments exactly!
+[75]  | Blasted second-rate equipment!
+[76]  | Bloody hell... have a live one here.
+[77]  | Tread carefully. It could get a slight bit nasty around here.
+[78]  | Help me... tiring rather... help!
+[79]  | Right-o. I'm here and awaiting assignment.
+[80]  | 
+[81]  | Sorry. If I were in your shoes, I'd change my name when recruiting. Word does get around, old chap.
+[82]  | No. Sorry... Arulco is already rather littered with your casualties.
+[83]  | I am terribly sorry, but I'm on my way out to a cricket match. The chaps would be a tad testy if I missed yet another one.
+[84]  | It is a shame really. I was sort of hoping that you would ask, but when you didn't, I accepted another assignment.
+[85]  | Sorry, Sidney Nettleson is currently unavailable. However, if you'd be kind enough to leave your particulars, I shall attempt to make contact with you shortly.
+[86]  | I must say, I was looking forward to seeing this conflict through to its conclusion. However, I could very well be back. Tally-ho!
+[87]  | Sorr, but Skitz is on your team.
+[88]  | 
+[89]  | During my years in A.I.M., I have worked with some highly unsavory characters. Reuban springs to mind. Yet I never refused to join a team due to one of its members. However, Haywire I am afraid, has changed all that.
+[90]  | Sorry for the intrusion. I am currently soliciting offers for future employment and thought you might be interested in proposing a contract extension?
+[91]  | Jolly good! I enjoy getting those minor technicalities out of the way so I can concentrate on the matters at hand.
+[92]  | We are in agreement. I shall be there without any unnecessary delay.
+[93]  | Regardless of any personal concerns, I would never pass up the opportunity to work with Scope. Consider me signed on.
+[94]  | 
+[95]  | Working alongside Stephan Rothman has been an unexpected pleasure, one I would gladly repeat despite the leeriness I have for your operation.
+[96]  | Sorry, but this assignment was, perhaps, the worst in recent memory. I have no doubt something better will come along.
+[97]  | Sorry, I said...
+[98]  | Unfortunately your bank returned with rather distressing news. Looks like I won't be working for you after all, old chap.
+[99]  | It was a rather long flight, oh well... now that you know what I'm capable of, perhaps my next stint will be a tad more satisfying.
+[100] | No. Sorry... Arulco is already rather littered with your casualties.
+[101] | It's your choice, dear boy. But if Skitz Bonner stays on your team, I won't.
+[102] | 
+[103] | During my years in A.I.M., I have worked with some highly unsavory characters. Reuban springs to mind. Yet I never refused to join a team due to one of its members. However, Haywire I am afraid, has changed all that.
+[104] | Regardless of any personal concerns, I would never pass up the opportunity to work with Scope. Consider me signed on.
+[105] | 
+[106] | Working alongside Stephan Rothman has been an unexpected pleasure, one I would gladly repeat despite the leeriness I have for your operation.
+[107] | Sorry, I said...
+[108] | Unfortunately your bank returned with rather distressing news. Looks like I won't be working for you after all, old chap.
+[109] | Sidney Nettleson at your service.
+[110] | If you won't be in need of your telephone for the next couple of hours, I'd be more than willing to fax you my references.
+[111] | This is taking a tad bit longer than I expected.
+[112] | And precisely how long will you be in need of my services?
+[113] | You don't appear to be prepared to make a commitment at this moment. Perhaps I'll be here when you're ready. Tally-ho!
+[114] | 
+[115] | 
+[116] | Sorry for the bother, but I thought I should mention that my contract shall be completed in full shortly.
+[117] | Oh yes, pardon me, there's been a relatively minor rate adjustment.

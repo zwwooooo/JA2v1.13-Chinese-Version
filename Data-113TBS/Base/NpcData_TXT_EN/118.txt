@@ -1,0 +1,38 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 118.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 30   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Good to meet ya. John Kulba from Cleveland, Ohio. The Gateway to the Great Lakes.
+[2]  | Remember me? John Kulba from Cleveland, Ohio. The Gateway to the Great Lakes.
+[3]  | I used to work up at the steel plant. Been retired for over two years now.
+[4]  | Kind of a backwards country down here, ain't it?
+[5]  | I don't have any room in my luggage. My wife bought a whole bunch of those Mary Lynn caps and T-shirts from the factory in Drassen. Haven't got a clue how we're gonna get it all back into the States.
+[6]  | Just between you, me, and the lamppost, I know what's going on down here. If you ask me, they were just begging for trouble when they elected a woman in charge.
+[7]  | Harassing an American abroad can get you in a lot of trouble. You don't want me reporting you to the embassy, do you?
+[8]  | I understand why you want me. Did a long stint with the Reserve. But, I been promising Mary a proper vacation for years. She'd be none too happy with me if I joined.
+[9]  | Goddamn... goddamn...
+[10] | Well... we'll be seeing ya.
+[11] | I can't take money from you.
+[12] | Excuse me... but I don't remember Drassen looking like this.
+[13] | I'm afraid we really messed up good. Mary and I were supposed to be going to Aruba. My wife booked the tickets through one of her travel agent friends. Didn't know we were in the wrong country 'til we landed.
+[14] | Mary, please, I'm trying to talk. I know the ticket said Arulco, but how was I supposed to know that's not how the Arubans spell Aruba. I mean... these people speak Arubic.
+[15] | Anyway, that guy, Pablo, at the airport didn't tell us nothing about any war. He even went on about all the tourist attractions this country has to offer, including this pile of rubble.
+[16] | I wouldn't trust that slippery man to park my car. Now, I'm stuck here without a safe way to get back to the airport in Drassen. I can't wait to get my feet back on to American soil.
+[17] | I was wondering, maybe, if you can help. Could you give us a military escort to the airport in Drassen? I'm sure, somehow or other, I can compensate you for your efforts.
+[18] | I can't wait to get on the plane and into the sky.
+[19] | You're worse than them!
+[20] | It's good to finally be here, but... losing Mary, it's hard to be grateful. I have no idea what to tell the children... and the grandchildren. It was a vacation I will never put behind me... Goodbye.
+[21] | Can't believe I'm finally seeing this place. A dead town in a dead-end country.
+[22] | Mary, do you have any money we can give to say thanks for all they've done?
+[23] | Come to think of it, I have something you can use, but it's at home. They wouldn't let me take it on the plane. Customized myself a pair of real handy  sidearms to take care of any burglars that might need to be shot.
+[24] | I'll send it to you once I get back. I'm really kind of proud of them. Pack one darn mean punch. Thanks for everything. I realize you went out of your way.
+[25] | I can't wait to be bowling with my buddies again. Be none too soon to get all this behind me as far as I'm concerned.
+[26] | You must help my wife...
+[27] | Thank you... We appreciate what you've done.
+[28] | Is Mary all right... She is okay, right?
+[29] | We can't carry on a conversation now! It's too darn dangerous.
+[30] | Ya had me a little worried there. Didn't know if I'd ever see Drassen.

@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: civ65.edt
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Wait a minute! You're not the administrator!
+[2]  | This is a waste of my time!
+[3]  | Begone, peasant!
+[4]  | I surrender!
+[5]  | Oh no. You're one of them...
+[6]  | HELP!!!
+[7]  | This is uncomfortable.
+[8]  | Ehm... hi?
+[9]  | *cough*
+[10] | Please, I am unarmed!
+[11] | This day keeps getting better and better.
+[12] | I knew i should have gone to Vancouver instead.
+[13] | I'm not military, I just code!
+[14] | Don't mind me. I'll see myself out.
+[15] | quote 15

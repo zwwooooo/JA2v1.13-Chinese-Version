@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 014.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | I have an encounter.
+[2]   | Get ready! They're here.
+[3]   | This is not looking very good.
+[4]   | Not another one!
+[5]   | Look at the size of it! Oh, my... I hate insects. Even the ones you can squash with your foot.
+[6]   | Those bugs are hideous.
+[7]   | Shhhh! Noise.
+[8]   | What a terrible smell!
+[9]   | My nerves are wracked. I sense something's about to happen, and it's not good.
+[10]  | God! I hope there's none of those hideous insects around here.
+[11]  | Oh my Lord! What a nightmare!
+[12]  | There's something.
+[13]  | What's that lying around?
+[14]  | I'm in need of ammo.
+[15]  | I don't think I'm going to make it.
+[16]  | Wolfy... our time together was so... so limited. You were the best. I can't believe you're really gone.
+[17]  | 
+[18]  | Ahhh... Grizzly, you were my teddy bear. I wish I had known you for longer.
+[19]  | Sorry, I'm a little confused.
+[20]  | Bullet's stuck!
+[21]  | They've got me pinned.
+[22]  | I've had back rubs worse than that.
+[23]  | That was close.
+[24]  | I'll never connect with that.
+[25]  | I'm going to have to do something about this bleeding.
+[26]  | I need my beauty sleep. Soon!
+[27]  | Need a moment to catch my breath.
+[28]  | Sweet dreams!
+[29]  | Even dead, they bother me.
+[30]  | I wish somebody would take the air out of that macho idiot Steroid.
+[31]  | I'm all yours, Pops. Just come and get me!
+[32]  | That Haywire makes me extremely uncomfortable.
+[33]  | I dated Mike. He had about as much life in him as he does now.
+[34]  | I don't believe I needed to see that.
+[35]  | I've always hated insects. Spiders are the worst.
+[36]  | Ready to move on.
+[37]  | Not in your lifetime.
+[38]  | It's about time. She was really getting on my nerves.
+[39]  | Please! Make that be the end of them.
+[40]  | What a slimeball.
+[41]  | This is nothing like I expected it to be.
+[42]  | I've never been around so many horny people in all my life. Well... at least not since I left All Saints private school.
+[43]  | Look for cover!
+[44]  | I'm tired of using the leftovers. I should be getting the best equipment. Especially armor. I've got a body to protect.
+[45]  | Nothing in my life ever works out.
+[46]  | Some of these people need to be introduced to soap.
+[47]  | It pays to pay attention.
+[48]  | I really don't understand why we'd want to do that.
+[49]  | That was absolutely brilliant.
+[50]  | Steroid gives me the creeps. If he has to be in the same country, keep him away from me.
+[51]  | Pops McGillicutty is a pervert, a sex fiend! Get him out of my face, or I'm quitting.
+[52]  | Wolfy, you're the best!
+[53]  | 
+[54]  | Way to go, Teddy bear.
+[55]  | That would be a bit premature. Let's wait and see.
+[56]  | I don't believe it! Mike took a job with the other side?
+[57]  | What did that thing spit in my eyes? I'm blind!
+[58]  | Sorry, but I can't manage it.
+[59]  | There's something about him that kinda intrigues me.
+[60]  | Get ready! They're here.
+[61]  | We mustn't forget the ones we didn't get.
+[62]  | Too much! Now this was worth bending over for.
+[63]  | 
+[64]  | That kid looks like he doesn't belong here.
+[65]  | She won't get very far, Miguel, now that I'm here. Trust me, when it comes to the female mind, I'm a master. Maybe later, you and I could talk more about it.
+[66]  | Yeah! We did 'em all. I love that.
+[67]  | Hey! I think something's missing here!
+[68]  | It's women like her who give all of us a bad name. I, for one, am glad to see her dead, and I bet I'm not the only one.
+[69]  | I see one, I think "fireplace"...
+[70]  | Hey hey! What a way to lay 'em out! It makes me feel so good, so warm, so excited all over. I wish there was some way I could thank all of you.
+[71]  | Whoa... where are they? They pulled out early.
+[72]  | I need a quick nap. Sweet dreams!
+[73]  | I'm up and back on top. It does my body a world of good.
+[74]  | You're not the only one.
+[75]  | What's a girl have to do to get something that works around here?
+[76]  | Wait a sec. I don't trust it any more than I do a man's zipper.
+[77]  | This looks more suspicious than lipstick on a man's collar.
+[78]  | Wolfy? Grizzly? I'm so wet! I'm going down! Someone... Help me!
+[79]  | I'm in position and available. As always.
+[80]  | 
+[81]  | Sorry, there's been a lot of talk about you... none of it good.
+[82]  | Sorry, I have a major concern. It's called dying. And too many people who work for you are doing it.
+[83]  | Sorry, I just got a call from a major Hollywood producer. He says I'm being considered to debut in a feature film, and he wants to see me at his place right away. I could be the next female action hero.
+[84]  | Perhaps with more notice, but I can't right now. I've made other commitments.
+[85]  | Hello. This is Cynthia Guzzman. I'm kinda of tied up at the moment. If you'd like me to get back to you, leave a message. If you'd rather I ignored your call, breathe heavy--just once.
+[86]  | Well... you're running the show. Maybe you'll need me again sometime. Be sure to call.
+[87]  | Forget it! I wouldn't give it a second thought as long as that pumped-up, pushy Pollack is working for you.
+[88]  | You still have that old pervert Pops working for you? I haven't changed my mind since I left. As long as he works for you - I don't.
+[89]  | Sorry, but Haywire is as scary as they get. My future certainly doesn't have us together in the same country.
+[90]  | I'm a busy girl. You don't want to leave the status of my contract to the final minute.
+[91]  | Sounds good to me.
+[92]  | I'll get my things together, and I'll be there as soon as possible.
+[93]  | Normally I wouldn't jump on your bandwagon, but since Wolfy's on the job, I guess I will be too.
+[94]  | 
+[95]  | I've worked with Grizzly for a little while now. I wouldn't say I know Teddy Bear inside out, but I'll put aside my hesitations for the chance to work with him.
+[96]  | For reasons I don't care to get into, I'd rather go home and shave my legs.
+[97]  | Like I said...
+[98]  | Your bank tells me that you're short a deposit. And please, spare me the bad sperm jokes.
+[99]  | That was a lot shorter than I expected. On the other hand, it might be better that way.
+[100] | Sorry, I have a major concern. It's called dying. And too many people who work for you are doing it.
+[101] | Forget it! I wouldn't give it a second thought as long as that pumped-up, pushy Pollack is working for you.
+[102] | Pops McGillicutty is a pervert, a sex fiend! Get him out of my face, or I'm quitting.
+[103] | Sorry, but Haywire is as scary as they get. My future certainly doesn't have us together in the same country.
+[104] | Normally I wouldn't jump on your bandwagon, but since Wolfy's on the job, I guess I will be, too.
+[105] | 
+[106] | I've worked with Grizzly for a little while now. I wouldn't say I know Teddy Bear inside out, but I'll put aside my hesitations for the chance to work with him.
+[107] | Like I said...
+[108] | Your bank tells me that you're short a deposit. And please, spare me the bad sperm jokes.
+[109] | The Fox is listening.
+[110] | Don't let my looks deceive you. While I take care of myself, I'm also quite capable of taking care of others, too.
+[111] | You're not wearing pants, are you?
+[112] | Okay, I imagine you'll want to get maximum value and go long-term?
+[113] | This is taking longer than I have. Think about it, then call me back.
+[114] | I can't tell you how skeptical I am about being in the same country as Steroid, but I'll give it my best shot. It's a big country right?
+[115] | I'm all yours, Pops. Just come and get me!
+[116] | We'll be splitting up shortly. My contract's almost up.
+[117] | Been getting better at this. A good woman's worth more money, don't you think?

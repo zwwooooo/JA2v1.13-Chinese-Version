@@ -1,91 +1,99 @@
-Got a reptile!
-I could kill this reptile without being seen.
-Encountered some renegades!
-Got a reptile!
-I tell ya! You run into family in the strangest places.
-It can happen to anyone.
-I hear a green platoon...
-It's gonna be dangerous!
-It's gonna be dangerous!
-I'm the only Roachburn for the job.
-C'mon!
-Something here!
-Something here!
-Get me ammo now!
-Ain't gonna make it! Blood everywhere... Make sure my kids don't get a damn thing!
-Sorry Sammy... Old Sammy's been knocked off, huh. Well... We better win this thing in his honor!
-
-
-I'm lost!
-Jammed gun!
-What the hell are you doing?
-That's gotta be rough on the pacemaker.
-Can't believe my luck.
-I could save a bullet and wait for a better chance!
-Bleeding here!
-I can't go... I got a kidney stone!
-When do you get to rest in this man's army?
-Chew on that, lightweight!
-Chew on that, lightweight!
-Blooming dogfish... You're worse than Larry!
-Blooming dogfish... You're worse than Larry!
-
-I should have done this years ago!
-Not too shabby for a rusty, old man!
-I'm lost!
-Colonel Roachburn is back in business.
-Orders like that ain't confidence builders!
-Ah... Just like the old days... Moments worth savoring!
-If you're looking to hire a Roachburn, I'm the only Roachburn for the job!
-I'd have made love with your mother, but I didn't have the exact change!
-The indecisiveness of the incompetent!
-Since you're paying me a good buck, I'll tell you few tales...
-Now would be an excellent time to raise the pay out on your life insurance!
-They don't make these things like they used to.
-Apparently... word hasn't gotten around yet. You made the only offer.
-Just don't compare me to my kids... Heck, I don't even know if they are my kids. Their mother was a tramp. She was raised in a trailer. A tent trailer!
-Feels great to be back! I never shoulda retired.
-Orders like that ain't confidence builders.
-The last time you did that I woke up with a severe rash!
-I can't stand my kids! They're always looking for money or causing me grief. They're just like their spoiled little mother!
-I cant' think of a better way to put some distance between me and my family. They all drive me nuts!
-Sam and I go back at least thirty years.
-
-
-What do you figure? I'm gonna take a check for the difference? Come on! I wasn't born yesterday. I got back taxes to take care of... What would you do?
-After I kill you, ligthweight, I'm gonna mount your head just above the fireplace! You'll like it there! You'll have a great view of a lake!
-God... I hope it passes soon!
-Blooming dogfish... 
-I man has gotta have his pride, you know.
-It's combat time!
-It may look peaceful, but it won't last!
-
-Now would be an excellent time to raise the payout on your life insurance!
-You're just a kid, aren't ya?
-What I do wrong?!
-Platoon annihilated!
-And if they keep paying through their nose for new equipment, they're going be looking for a new line of work.
-There was a time when I thought we could work this out, but you're just a lot of smoke!
-C'mon!
-It was good to get back into the swing of things. I'd probably be up to doing it again, if you needed me.
-Looks like it's my turn to pay!
-Don't hold back.
-Colonel Roachburn is back in business.
-I can't believe the response.
-They don't make these things like they used to.
-It's coming down to the wire. Better watch the clock!
-Whoever attempted to boobytrap this area did a pitiful job at covering their tracks!
-I'm losing strength... Feel weak... I can't swim anymore...
-It would make my day...
-
-
-
-
-What do you think you are? Family?
-What do you think you are? Family?
-
-
-
-
-I can't stand being around my kids. They all drive me nuts! Do something about it, or I will.
-I can't stand being around my kids. They all drive me nuts! Do something about it, or I will.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 222.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 91   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Got a reptile!
+[2]  | I could kill this reptile without being seen.
+[3]  | Encountered some renegades!
+[4]  | Got a reptile!
+[5]  | I tell ya! You run into family in the strangest places.
+[6]  | It can happen to anyone.
+[7]  | I hear a green platoon...
+[8]  | It's gonna be dangerous!
+[9]  | It's gonna be dangerous!
+[10] | I'm the only Roachburn for the job.
+[11] | C'mon!
+[12] | Something here!
+[13] | Something here!
+[14] | Get me ammo now!
+[15] | Ain't gonna make it! Blood everywhere... Make sure my kids don't get a damn thing!
+[16] | Sorry Sammy... Old Sammy's been knocked off, huh. Well... We better win this thing in his honor!
+[17] | 
+[18] | 
+[19] | I'm lost!
+[20] | Jammed gun!
+[21] | What the hell are you doing?
+[22] | That's gotta be rough on the pacemaker.
+[23] | Can't believe my luck.
+[24] | I could save a bullet and wait for a better chance!
+[25] | Bleeding here!
+[26] | I can't go... I got a kidney stone!
+[27] | When do you get to rest in this man's army?
+[28] | Chew on that, lightweight!
+[29] | Chew on that, lightweight!
+[30] | Blooming dogfish... You're worse than Larry!
+[31] | Blooming dogfish... You're worse than Larry!
+[32] | 
+[33] | I should have done this years ago!
+[34] | Not too shabby for a rusty, old man!
+[35] | I'm lost!
+[36] | Colonel Roachburn is back in business.
+[37] | Orders like that ain't confidence builders!
+[38] | Ah... Just like the old days... Moments worth savoring!
+[39] | If you're looking to hire a Roachburn, I'm the only Roachburn for the job!
+[40] | I'd have made love with your mother, but I didn't have the exact change!
+[41] | The indecisiveness of the incompetent!
+[42] | Since you're paying me a good buck, I'll tell you few tales...
+[43] | Now would be an excellent time to raise the pay out on your life insurance!
+[44] | They don't make these things like they used to.
+[45] | Apparently... word hasn't gotten around yet. You made the only offer.
+[46] | Just don't compare me to my kids... Heck, I don't even know if they are my kids. Their mother was a tramp. She was raised in a trailer. A tent trailer!
+[47] | Feels great to be back! I never shoulda retired.
+[48] | Orders like that ain't confidence builders.
+[49] | The last time you did that I woke up with a severe rash!
+[50] | I can't stand my kids! They're always looking for money or causing me grief. They're just like their spoiled little mother!
+[51] | I cant' think of a better way to put some distance between me and my family. They all drive me nuts!
+[52] | Sam and I go back at least thirty years.
+[53] | 
+[54] | 
+[55] | What do you figure? I'm gonna take a check for the difference? Come on! I wasn't born yesterday. I got back taxes to take care of... What would you do?
+[56] | After I kill you, ligthweight, I'm gonna mount your head just above the fireplace! You'll like it there! You'll have a great view of a lake!
+[57] | God... I hope it passes soon!
+[58] | Blooming dogfish... 
+[59] | I man has gotta have his pride, you know.
+[60] | It's combat time!
+[61] | It may look peaceful, but it won't last!
+[62] | 
+[63] | Now would be an excellent time to raise the payout on your life insurance!
+[64] | You're just a kid, aren't ya?
+[65] | What I do wrong?!
+[66] | Platoon annihilated!
+[67] | And if they keep paying through their nose for new equipment, they're going be looking for a new line of work.
+[68] | There was a time when I thought we could work this out, but you're just a lot of smoke!
+[69] | C'mon!
+[70] | It was good to get back into the swing of things. I'd probably be up to doing it again, if you needed me.
+[71] | Looks like it's my turn to pay!
+[72] | Don't hold back.
+[73] | Colonel Roachburn is back in business.
+[74] | I can't believe the response.
+[75] | They don't make these things like they used to.
+[76] | It's coming down to the wire. Better watch the clock!
+[77] | Whoever attempted to boobytrap this area did a pitiful job at covering their tracks!
+[78] | I'm losing strength... Feel weak... I can't swim anymore...
+[79] | It would make my day...
+[80] | 
+[81] | 
+[82] | 
+[83] | 
+[84] | What do you think you are? Family?
+[85] | What do you think you are? Family?
+[86] | 
+[87] | 
+[88] | 
+[89] | 
+[90] | I can't stand being around my kids. They all drive me nuts! Do something about it, or I will.
+[91] | I can't stand being around my kids. They all drive me nuts! Do something about it, or I will.

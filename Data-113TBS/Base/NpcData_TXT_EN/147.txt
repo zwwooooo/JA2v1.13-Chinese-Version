@@ -1,0 +1,50 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 147.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 42   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Welcome! Best prices in Arulco, guaranteed!
+[2]  | Well, well... Nice to see you again.
+[3]  | You know, if I had to do it all over again, I wouldn't. Life just don't make the sense it used to.
+[4]  | Sometimes, life just sucks, you know that.
+[5]  | Thanks, but no thanks. You keep it.
+[6]  | You know, this country's going nuts lately. For Christ's sake, you even got women picking up guns now, and if you ask me, that's just a big, big accident waitin' to happen. No offense.
+[7]  | Hey, hey, calm down, man! I haven't done anything to you. Enough stress around here already.
+[8]  | I got drafted back in the eighties. Didn't go then, I ain't planning to go now. It just ain't for me. I'd rather just sit home and have the Mrs. bring me my dinner.
+[9]  | Man, this hurts like hell.
+[10] | Well, you take care. I gotta make myself busy.
+[11] | Round here, people generally choose their purchases before they pay for 'em.
+[12] | Remember, I got the best prices. Let me know what interests you.
+[13] | No rush. Safe in here most of the time.
+[14] | Stuff moves pretty quick here. Get it in, and I can usually turn her around in a day or two.
+[15] | Looks like you're interested in doing a bit of dealing. That's my game, man.
+[16] | I buy stuff all the time, so if you're just looking to sell...
+[17] | Sure thing, man. Let me get my manager's cap on.
+[18] | Yeah, well uh... I only take stuff I can move, you know?
+[19] | I'll be straight with you: I don't think you'll get a dime anywhere.
+[20] | You beat this with a heavy stick? Looks rough, man. I can't give you full value for it.
+[21] | Yeah, okay. Looks all right. Let me make you a deal here.
+[22] | It's not quite enough to cover what you're looking to buy, though.
+[23] | Right on. That's that then.
+[24] | Let's see, you're covered. Got some change coming, too.
+[25] | Well, good doing business with you. Keep me in mind.
+[26] | You know where to find me if you get wise.
+[27] | Hey, you left some stuff here.
+[28] | Sorry, man... Funds are limited. Ain't got any more purchasing power.
+[29] | You asked for it man... and here it comes!
+[30] | Finish what you started, and then we can talk.
+[31] | Look. It's nothing personal, but I gotta make a living. People see me yakking with you, and I'm back hawking porno in San Mona.
+[32] | There's a good buzz going around about you guys. People starting to get on your bandwagon. Starting to smell ten years of hell coming to an end.
+[33] | Cool. You saved my skin...
+[34] | Sorry, man, but I got a life, too. We're closed for the night, so if you want to hurry it along, I'd appreciate it.
+[35] | About the only thing you won't find here is guns. Can't keep 'em. Every time I get one to sell, one of them hillbilly Hicks comes down here and steals it. That fraggin' family has been terrorizing Cambria for years.
+[36] | Bunch of crazy country cousins, just good for drinking and causing trouble. They live on a farm in the middle of nowhere, just east of here. Bloody tired of 'em, let me tell you.
+[37] | About the only thing the people in Cambria fear more than that whacked-out, inbred family is the Army. A catch-22, that leaves those hillbillies free to do whatever they please.
+[38] | Shoot 'em myself, but it's one big, happy, shotgun-toting family. And rumor has it that they have enough weapons stashed away to start their own war... Something I wouldn't put past 'em.
+[39] | Now, if you were to take a trip over there and talk some sense into them, this town would very much appreciate it. Earn you some points around here for sure.
+[40] | As you can see, I'm out of business, man. Fraggin' hillbillies came into town and took everything I had at gunpoint. Loaded my whole fraggin' inventory onto a couple of cows and headed off.
+[41] | I got nothing to sell and no money to buy.
+[42] | Finally, those Hick boys and their still-brained father have been taken care of. Made yourself a lot of friends around here. Be good for business, too. Thanks, man.

@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 030.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Encounter.
+[2]   | Time to earn our pay.
+[3]   | I've got a situation.
+[4]   | More head lice.
+[5]   | Looks like huge head lice. Though I doubt there's a treatment for it.
+[6]   | More evidence of our lice problem.
+[7]   | That sound didn't come from any of us.
+[8]   | In my opinion, that's the smell of the lice.
+[9]   | Getting bad vibes around here.
+[10]  | Can't get those giant head lice off my mind. Well, you know what I mean.
+[11]  | I don't know if I can handle these myself!
+[12]  | Is that worth picking up?
+[13]  | Worth something, maybe?
+[14]  | Ammo time.
+[15]  | Don't know if I can... can survive like this.
+[16]  | 
+[17]  | 
+[18]  | I've lost friends before in combat of one kind or another. But never a woman. You were a special woman, Meltdown. I'm going to miss you.
+[19]  | What was I doing again?
+[20]  | I've got a jammed gun here.
+[21]  | I'm being blitzed!
+[22]  | I've had clients rough me up far worse than this.
+[23]  | That kind of risk comes with the territory.
+[24]  | Possiblities are slim to none.
+[25]  | Getting blood on my uniform.
+[26]  | I'm going to start making mistakes unless I'm allowed to sleep.
+[27]  | I have to slow down a bit.
+[28]  | Target is down.
+[29]  | Scratch a head lice.
+[30]  | Static is infantile. He's a danger to this outfit.
+[31]  | Larry Roachburn should not be allowed to handle a weapon any more than a child should.
+[32]  | Nails is a renegade. Renegades are only out for themselves. They're entirely untrustworthy. He doesn't belong here.
+[33]  | I got Mike. He wasn't as tough as he liked to think.
+[34]  | Why do people have such a morbid fascination with this? It's disgusting and tragic.
+[35]  | 
+[36]  | Time to move on to something else.
+[37]  | Absolutely not.
+[38]  | Let's hope there are no more like her...though I doubt it, I have dated a few.
+[39]  | I hope that puts an end to the head lice.
+[40]  | That lout has no business among civilized men and women.
+[41]  | I don't approve of the way this outfit's being run. And I won't stand for much more of it.
+[42]  | Most of these mercenaries aren't professionals. They're stupid, brutish, and too interested in racking up a high body count.
+[43]  | They've called in their pathetic air force!
+[44]  | This equipment is substandard. Expect a substandard job.
+[45]  | Take comfort in my presence. I am capable of leading us through anything.
+[46]  | Americans think they're such hot shit! They'll probably rack up more gunfire victims in any one of their major cities than we will today.
+[47]  | Never too old to learn.
+[48]  | I doubt that stratagem will bear close scrutiny.
+[49]  | That result was entirely foreseeable.
+[50]  | Fortunately for you, Static was not a part of the original team, or I would never have agreed to join. Just keep him away from me.
+[51]  | As far as I'm concerned, Larry Roachburn is unwelcome on this team. I would have refused the assignment at the outset had I known he'd be admitted.
+[52]  | 
+[53]  | 
+[54]  | I've really come to like Meltdown. Talent is so sexy.
+[55]  | I've yet to decide whether or not this outfit meets my expectations.
+[56]  | Mike! Mike is here...working for them? We're going to have to kill Mike.
+[57]  | Bad situation! Some type of acid. I am sightless.
+[58]  | It appears to be beyond my capabilities.
+[59]  | I'm not sure about him.
+[60]  | I have confirmation of enemy forces in this sector.
+[61]  | Some of them have managed to flee. We should be prepared for a second assault just in case.
+[62]  | 
+[63]  | I cannot convey just how good it feels.
+[64]  | I think we've located the delinquent teenager.
+[65]  | We are completely prepared and confident, Miguel, and accept your welcome and the challenges that lie ahead.
+[66]  | Well, that's it. They've run out of forces in this area.
+[67]  | Apparently, the shipping department is not working toward their quality objectives, or... quantities disappeared at some point during transport.
+[68]  | Soldiers have to make some hard choices. This wasn't one of them. There were no other options.
+[69]  | Bobcat. Remain calm.
+[70]  | Before this, I was considering retirement, maybe some quiet time on the beaches of Brazil. Now I'm not quite sure. It was a pleasure.
+[71]  | It appears they've pulled out. They're most likely afraid.
+[72]  | To maintain my high quality standards, I'll be sleeping before I do any more work.
+[73]  | On duty.
+[74]  | Precisely what I was thinking.
+[75]  | With properly maintained equipment, this would not occur.
+[76]  | I must exercise prudence. A sound knowledge of explosives would be helpful here.
+[77]  | They didn't do a good job of disguising their intentions. Have to watch my step.
+[78]  | I suppose... this is the end... Help me!
+[79]  | My location is as requested.
+[80]  | 
+[81]  | Your reputation as a leader who lacks some basic skills is, unfortunately, borne out by your record. I'd need to see some improvement before I'd consider working with you.
+[82]  | I can't see signing with you at the present. Too high a percentage of your charges are never seen again.
+[83]  | Another time. I'm consulting on a new security setup in Moscow.
+[84]  | No, I'm off to draw up blueprints for a state-of-the-art vault system for the Japanese government. I'll need more advance notice next time.
+[85]  | You've found Stephen Rothman. If you leave a message for me, I can return your call.
+[86]  | Thank you for the work.
+[87]  | Any proposal involving my working on the same team as Static is unacceptable.
+[88]  | Surely you can't expect me to work with Larry Roachburn. Mercenary work requires maturity and dependability. He has neither. I can't accept.
+[89]  | I can't function alongside Nails. Aside from his obvious physical unsuitability for the task, I believe he's a renegade out for himself. You can't have us both.
+[90]  | My stint is nearly up. Shall we talk about renewal?
+[91]  | I accept the renewal.
+[92]  | I accept the contract with hopes for good things to come.
+[93]  | 
+[94]  | 
+[95]  | I'm troubled by some elements of your record, but I've developed a degree of faith in Meltdown. Based on her trust in you, I'll take the chance.
+[96]  | No, I've had enough of this treatment.
+[97]  | What I said was...
+[98]  | I charge more than you can afford to pay.
+[99]  | Thank you for the work.
+[100] | I can't see signing with you at the present. Too high a percentage of your charges are never seen again.
+[101] | Any proposal involving my working on the same team as Static is unacceptable.
+[102] | Surely you can't expect me to work with Larry Roachburn. Mercenary work requires maturity and dependability. He has neither. I can't accept.
+[103] | I can't function alongside Nails. Aside from his obvious physical unsuitability for the task, I believe he's a renegade out for himself. You can't have us both.
+[104] | 
+[105] | 
+[106] | I'm troubled by some elements of your record, but I've developed a degree of faith in Meltdown. Based on her trust in you, I'll take the chance.
+[107] | What I said was...
+[108] | I charge more than you can afford to pay.
+[109] | Stephen Rothman.
+[110] | I consider myself a security specialist, but if you review my records, you'll see that it's by no means my only area of expertise.
+[111] | You're wasting my time.
+[112] | And you are proposing a duration of?
+[113] | You're welcome to call once you have something to say. Good day.
+[114] | I'm willing to put up with Static for the moment, but I make no guarantees. Just keep him well out of my sight, and there might not be any problems.
+[115] | 
+[116] | Be aware that our current agreement is nearing completion.
+[117] | If you review my records, I am certain you'll agree that my increased capabilities more than offset the price increase for my services.

@@ -1,0 +1,33 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts_Throw.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText,szTextCensored
+# ID	字段	译文
+0	szText	Catch!
+1	szText	Here ya go!
+2	szText	Pop goes the weasel.
+3	szText	This one's for you.
+4	szText	Muahaha!
+5	szText	Catch this, swine!
+6	szText	Snack on that!
+7	szText	How 'bout some acupuncture?
+8	szText	Here's a token of my gratitude!
+9	szText	Do you like shiny things?
+10	szText	Here, keep it!
+11	szText	No returns!
+12	szText	Have more where it came from!
+13	szText	Jerk on this, you cocky shit licker!
+13	szTextCensored	Jerk on this, you cocky bastard!
+14	szText	Take this, you maggot!
+15	szText	It's Christmas! And you've been VERY naughty!
+16	szText	Choke on this!
+17	szText	Incoming!
+18	szText	Take cover!
+19	szText	Grenade!
+20	szText	Fire in the hole!
+21	szText	Somebody's gonna get hurt. It ain't gonna be me!
+22	szText	Your life is over, asshole!
+23	szText	Shit, for a moment I thought I threw a pin...
+24	szText	Someone hold my beer and watch this!
+25	szText	Special offer! Two for the price of one!
+26	szText	Special delivery!
+27	szText	Here's a free sample of our products, sir!

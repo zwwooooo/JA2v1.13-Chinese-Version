@@ -1,117 +1,125 @@
-Enemies in sector!
-Let it begin!
-I have big trouble!
-One of these ... animals!
-Did not know, that these ...animals...are so big!
-Our animal friends been here.
-I heard something.
-It stinks of these crabs here - this is not my kind of war.
-It is too quiet here.
-There is something wrong here...
-Go, leave, die!
-Here is something!
-Looks interesting.
-No ammo!
-Must have doctor...
-Dr. Laura! Your death saddens me. You were wonderful lady.
-
-
-Where...how..am lost!?
-Jam!
-They really want me bad.
-Ah! Was hard hitting there.
-Was very close.
-Only with Russian telekinesis.
-I...am losing blood.
-It is not professional with no sleep.
-Must have air.
-One must go.
-Agh, horrible.
-This Ivan make Russia look bad.
-
-This Conrad is ...nerve killer.
-Da...Mike...
-I see this before.
-
-I am ready.
-Am professional...this order not good.
-Daaa, that is better.
-Yes, Victor!
-Biiig Amateur.
-This mission...is a big mistake.
-All no good.
-Air attack!
-Equipment?...shit.
-Are beginners, not pro. Must still learn...
-
-Da, I get better.
-You not serious?
-Was mistake.
-You have called Ivan? I...niet, that was not good.
-
-Dr. Laura is strong woman. Strong...pretty too.
-
-
-I will wait a while.
-That is... Mike!
-Eyes, my eyes!
-Niet.
-Good people here.
-Enemies are here... somewhere.
-We are not finished mission.
-Interesting
-That is precision gun.
-Is that the boy we seek?
-Mission is hard here. But..we come here, we win here.
-Sector is like Siberian snow...clean.
-Something not here...aah Mafia.
-She is no good woman.
-A big cat.
-We were a good team. It is right to fight here. I like this mission.
-I think we are alone now.
-Must rest.
-I am ready again.
-Very true...me also.
-Work material must be good, dat? This is shit!
-This looks..ehh.. suspicious...can explode.
-Stop! There is something...done there on ground.
-I will not drown...
-Wait for orders.
-
-I know more commanders...now I look for a good one....not you. I...choose my boss...you understand, da?
-Too much dead men with you...not needed, this...so much dead.
-Today is Russian holiday...niet...sorry.
-I must polish my medal. You ask soon next time.
-Here Victor Kolesnikov. Speak with machine. I call you.
-My contract is...finish. Good luck for mission.
-I hear you hire Ivan...Me and him? Niet. You find somebody else...
-
-I will not work with Conrad.
-Contract is finished soon...you want Victor longer?
-Good...Very good.
-Da, accept. I will come.
-Operation is not good - but if Dr. Laura with team...Victor with team, too.
-
-
-I can choose my commandant. My last mission for you ...it is enough.
-I say...again
-I fight for money...you have not enough.
-Your problem.
-You let people be killed - not needed - I, Victor, will leave now.
-The correct answer to question is niet. Because if yes, I will soon eat Ivan's balls for breakfast.
-
-Niet, no extension. I wish you luck with Conrad. I only work with commandant who know a good team.
-OK, I will tell you why I stay... it is only because you have Dr.Laura.
-
-
-I say again...
-No money, no contract.
-Victor Kolesnikov here.
-I live to be merc.
-For what we are waiting, hah?
-For how long?
-You telephone with me - when you have shit again all together.
-Ivan and Victor in one team - is not good...like shit and glory.
-
-Our contract is soon finish...
-More money for better merc...that is the...eh, rule.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 170.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Enemies in sector!
+[2]   | Let it begin!
+[3]   | I have big trouble!
+[4]   | One of these ... animals!
+[5]   | Did not know, that these ...animals...are so big!
+[6]   | Our animal friends been here.
+[7]   | I heard something.
+[8]   | It stinks of these crabs here - this is not my kind of war.
+[9]   | It is too quiet here.
+[10]  | There is something wrong here...
+[11]  | Go, leave, die!
+[12]  | Here is something!
+[13]  | Looks interesting.
+[14]  | No ammo!
+[15]  | Must have doctor...
+[16]  | Dr. Laura! Your death saddens me. You were wonderful lady.
+[17]  | 
+[18]  | 
+[19]  | Where...how..am lost!?
+[20]  | Jam!
+[21]  | They really want me bad.
+[22]  | Ah! Was hard hitting there.
+[23]  | Was very close.
+[24]  | Only with Russian telekinesis.
+[25]  | I...am losing blood.
+[26]  | It is not professional with no sleep.
+[27]  | Must have air.
+[28]  | One must go.
+[29]  | Agh, horrible.
+[30]  | This Ivan make Russia look bad.
+[31]  | 
+[32]  | This Conrad is ...nerve killer.
+[33]  | Da...Mike...
+[34]  | I see this before.
+[35]  | 
+[36]  | I am ready.
+[37]  | Am professional...this order not good.
+[38]  | Daaa, that is better.
+[39]  | Yes, Victor!
+[40]  | Biiig Amateur.
+[41]  | This mission...is a big mistake.
+[42]  | All no good.
+[43]  | Air attack!
+[44]  | Equipment?...shit.
+[45]  | Are beginners, not pro. Must still learn...
+[46]  | 
+[47]  | Da, I get better.
+[48]  | You not serious?
+[49]  | Was mistake.
+[50]  | You have called Ivan? I...niet, that was not good.
+[51]  | 
+[52]  | Dr. Laura is strong woman. Strong...pretty too.
+[53]  | 
+[54]  | 
+[55]  | I will wait a while.
+[56]  | That is... Mike!
+[57]  | Eyes, my eyes!
+[58]  | Niet.
+[59]  | Good people here.
+[60]  | Enemies are here... somewhere.
+[61]  | We are not finished mission.
+[62]  | Interesting
+[63]  | That is precision gun.
+[64]  | Is that the boy we seek?
+[65]  | Mission is hard here. But..we come here, we win here.
+[66]  | Sector is like Siberian snow...clean.
+[67]  | Something not here...aah Mafia.
+[68]  | She is no good woman.
+[69]  | A big cat.
+[70]  | We were a good team. It is right to fight here. I like this mission.
+[71]  | I think we are alone now.
+[72]  | Must rest.
+[73]  | I am ready again.
+[74]  | Very true...me also.
+[75]  | Work material must be good, dat? This is shit!
+[76]  | This looks..ehh.. suspicious...can explode.
+[77]  | Stop! There is something...done there on ground.
+[78]  | I will not drown...
+[79]  | Wait for orders.
+[80]  | 
+[81]  | I know more commanders...now I look for a good one....not you. I...choose my boss...you understand, da?
+[82]  | Too much dead men with you...not needed, this...so much dead.
+[83]  | Today is Russian holiday...niet...sorry.
+[84]  | I must polish my medal. You ask soon next time.
+[85]  | Here Victor Kolesnikov. Speak with machine. I call you.
+[86]  | My contract is...finish. Good luck for mission.
+[87]  | I hear you hire Ivan...Me and him? Niet. You find somebody else...
+[88]  | 
+[89]  | I will not work with Conrad.
+[90]  | Contract is finished soon...you want Victor longer?
+[91]  | Good...Very good.
+[92]  | Da, accept. I will come.
+[93]  | Operation is not good - but if Dr. Laura with team...Victor with team, too.
+[94]  | 
+[95]  | 
+[96]  | I can choose my commandant. My last mission for you ...it is enough.
+[97]  | I say...again
+[98]  | I fight for money...you have not enough.
+[99]  | Your problem.
+[100] | You let people be killed - not needed - I, Victor, will leave now.
+[101] | The correct answer to question is niet. Because if yes, I will soon eat Ivan's balls for breakfast.
+[102] | 
+[103] | Niet, no extension. I wish you luck with Conrad. I only work with commandant who know a good team.
+[104] | OK, I will tell you why I stay... it is only because you have Dr.Laura.
+[105] | 
+[106] | 
+[107] | I say again...
+[108] | No money, no contract.
+[109] | Victor Kolesnikov here.
+[110] | I live to be merc.
+[111] | For what we are waiting, hah?
+[112] | For how long?
+[113] | You telephone with me - when you have shit again all together.
+[114] | Ivan and Victor in one team - is not good...like shit and glory.
+[115] | 
+[116] | Our contract is soon finish...
+[117] | More money for better merc...that is the...eh, rule.

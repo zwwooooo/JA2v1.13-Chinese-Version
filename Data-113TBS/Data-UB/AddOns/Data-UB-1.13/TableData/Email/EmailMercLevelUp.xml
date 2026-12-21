@@ -1,5 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!--
+﻿<!--
 
 This file contains the email text for each merc (that is available on the M.E.R.C website), 
 when Speck sends us the mail, when the salary of a M.E.R.C merc increases.
@@ -9,6 +8,7 @@ Subject:		The email subject
 Message:		The email message body
 
 -->
+
 <EMAIL_MERC_LEVEL_UP>
 	<EMAIL>
 		<uiIndex>0</uiIndex>

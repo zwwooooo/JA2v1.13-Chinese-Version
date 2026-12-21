@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 003.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Fightin' time.
+[2]   | All right, we're on.
+[3]   | Mayday! Mayday!
+[4]   | Another one of my relatives.
+[5]   | Jesus. Who the hell invited my mother-in-law?
+[6]   | Wonder if anybody can go one-on-one with those things and live.
+[7]   | I hear something.
+[8]   | Peeyew... I can't blame that on the dog... gotta be one of those huge pissants.
+[9]   | I've got that feelin' I always get just before all hell breaks loose.
+[10]  | Come out, come out, you big pissants, wherever you are.
+[11]  | They've got me by the short curlies!
+[12]  | What's that?
+[13]  | Over here.
+[14]  | Gun needs loadin'.
+[15]  | I don't think I'll make it in this condition.
+[16]  | You was my kind of people, Bull. I'll, uh, I'll make sure Jana and the kids are taken care of, and...I was glad to know ya, Bull.
+[17]  | You were amazing, Shadow. How'd they even see you? Learned a lot from you, man. Shoulda told you.
+[18]  | Wolf, you were better than ever, a lean, mean fightin' machine. I hate to see a man cut down in his prime.
+[19]  | Whoa. Just had a little aneurysm. Okay, what was happening?
+[20]  | Misfire. This gun needs unjammin'.
+[21]  | Runnin' into trouble here.
+[22]  | Ya won't hear me complain about a few bruises 'n' cuts 'n' broken bones.
+[23]  | That was close. I don't plan on missing.
+[24]  | Can't get a solid handle on that from here.
+[25]  | Hit a blood vessel. I think I'll be okay.
+[26]  | I'm gonna drop if I don't get some sleep.
+[27]  | Crampin' up. Gotta breathe for a minute.
+[28]  | Another one bites the dust.
+[29]  | I love how they splatter.
+[30]  | Can't believe anybody would ever hire a shifty creep like Dr. Q., let alone make me work with him.
+[31]  | 
+[32]  | 
+[33]  | Mike might've been a good merc, but he was just flesh and blood, like everyone else.
+[34]  | Man, that's GOTTA hurt. Then again, maybe not!
+[35]  | 
+[36]  | All right, done.
+[37]  | Nope, not interested.
+[38]  | Ding, dong, the bitch is DEAD!
+[39]  | Yee-haw! Give birth to that you friggin' egg sac!
+[40]  | That A-hole's startin' to get under my skin.
+[41]  | This assignment's startin' to feel like it's never gonna end.
+[42]  | What a sorry bunch of lily-livered bootlickers.
+[43]  | Aerial attack! Eyes up!
+[44]  | The equipment I've been gettin' musta come right off the boat from Taiwan.
+[45]  | 
+[46]  | I don't like those oriental types. You never know what they're thinkin'.
+[47]  | Mom woulda been proud.
+[48]  | My granny could come up with a better scheme than that.
+[49]  | Stupid is as stupid does.
+[50]  | You shoulda asked me before bringin' in that crazy Dr. Q. Now I'm pissed. I would of never have signed a contract.
+[51]  | 
+[52]  | How 'bout that Bull, eh? I love this guy!
+[53]  | Way to be, Shadow. He knows what he's doin'.
+[54]  | I knew there was somethin' I liked about Wolf.
+[55]  | Catch me later. I'm still tryin' to decide if this is my kinda outfit.
+[56]  | Damn - Mike! I didn't count on havin' to go up against him.
+[57]  | Ahh monk breath! I'm blinded!
+[58]  | It can't be done. Well, at least I can't do it.
+[59]  | There's someone with their head screwed on right.
+[60]  | We got a confirmed enemy presence.
+[61]  | We haven't dealt with all of them, yet. Nobody get careless.
+[62]  | 
+[63]  | Ha! It's all in how ya pull the trigger.
+[64]  | I'm sure that's the twerp mommy's looking for. Joey something or other.
+[65]  | Good to be part of your little tropical situation, Miguel. You just sit back, relax, and enjoy the show.
+[66]  | Well, well! That's the last of them.
+[67]  | Hm. Any chance this box came through Harlem's Lightfingers Shipping Company? It's not all here!
+[68]  | Sometimes, there just isn't any other way. Sad to say, but it's the truth. Didn't see an alternative.
+[69]  | Come to Grizzly...
+[70]  | Yeah! That's what I call combat! Mission-to-mission, side-by-side, there's no better group I've ever served with. Let me tell ya, I got enough memories to fill a lifetime. Everyone, keep in touch.
+[71]  | Hmm... Enemy's packed their bags and moved outta here.
+[72]  | I'll just take a couple of winks here. I'm no good to anyone.
+[73]  | I'm up. And I'm getting back on it.
+[74]  | Roger, me too.
+[75]  | Got another Taiwan special here.
+[76]  | Hold on. I got a feeling this is packin' a punch.
+[77]  | Hey, this area looks suspicious to me.
+[78]  | So... much water... so... little air... Can't catch my...breath.
+[79]  | I'm where I'm supposed to be.
+[80]  | 
+[81]  | Nah! From what I've heard, you and me wouldn't see eye-to-eye.
+[82]  | With your record, you'd be better off lookin' for kamikazes.
+[83]  | Sorry, I'm detailin' my '62 'stang this weekend and takin' her out for a drive up the coast. Been lookin' forward to this for weeks.
+[84]  | Well, y'see, this is the way it works - you want me, you gotta give me some advance warning.
+[85]  | Yeah, this is Steve Bornell. I can't stand these machines, so don't be surprised if I don't get your message for a while. Better to call me back when I'm here.
+[86]  | Maybe we'll do it again some time.
+[87]  | I don't work with Dr. Q., and take my advice, you shouldn't either. Word to the wise, beware of him.
+[88]  | 
+[89]  | 
+[90]  | Yeah, about this contract. It's about up. Are we renewing, or what's the deal?
+[91]  | It's always better the next time around, right? Right!
+[92]  | Excellent!
+[93]  | Hey, for a chance to be together with Bull, sign me up.
+[94]  | Hey, me and my Shadow. We're two of a kind, man. I'm in.
+[95]  | You got problems, but a chance to see the Wolf howl again...that appeals.
+[96]  | Yeah, like I'm gonna sign up for more of that. Guess again.
+[97]  | Open up your ears! I already told ya...
+[98]  | Well, ya gotta pay before I'll play. Know what I mean?
+[99]  | Whoa, that was quick. You think you know what you're doin'? More power to ya.
+[100] | With your record, you'd be better off lookin' for kamikazes.
+[101] | I don't work with Dr. Q., an' take my advice, you shouldn't either. Word to the wise, beware of him.
+[102] | 
+[103] | 
+[104] | Hey, for a chance to be together with Bull, sign me up.
+[105] | Hey, me and my Shadow. We're two of a kind, man. I'm in.
+[106] | You got some problems, but a chance to see the Wolf howl again...that appeals.
+[107] | Open up your ears! I already told ya...
+[108] | Well, ya gotta pay before I'll play. Know what I mean?
+[109] | Yeah, whaddaya want?
+[110] | You bring the brain, I'll bring the brawn, y'know...
+[111] | Talk to me! Like soon!
+[112] | How long we talkin' about here?
+[113] | Call me back when you're ready to deal, turkey.
+[114] | 
+[115] | 
+[116] | Contract's almost up. Thought you should know.
+[117] | Don't wanna shock ya, but prices are only guaranteed for the length of the contract.

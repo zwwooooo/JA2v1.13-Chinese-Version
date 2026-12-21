@@ -1,0 +1,42 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 080.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 34   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | I'm Doctor Willis. Can I help ya?
+[2]  | What seems to be the problem this time?
+[3]  | Between you and me, this war has been necessary for a long time. I wish you the best of luck.
+[4]  | I cannot tell ya how many times I've thought of retiring to a quiet family practice in some other country.
+[5]  | I appreciate it, but I cannot accept it.
+[6]  | The sooner this conflict is over the better.
+[7]  | We're in a hospital. There's no need to raise your voice. I have already decided to offer my full cooperation.
+[8]  | I've taken quite the risk to offer you treatment. It's as involved as I care to be.
+[9]  | I cannot treat my injuries... I need assistance.
+[10] | I'm sorry, but I have patients to attend to.
+[11] | Thank you.
+[12] | I'm sure we can handle another patient.
+[13] | You're going to be keeping me busy for a while. I hope things are going better for you than they appear to be.
+[14] | I'll attend to it, though I will have to charge you for my services. The money will allow me to give the people around here the medical attention they need.
+[15] | Seeing how you're fighting for the betterment of Arulco, I'll give you a bit of a break on the price.
+[16] | I wanted to let you know that we all appreciate what you're doing. And just to show you what I mean, I'm only asking you to cover the cost of the treatment.
+[17] | We've all decided to waive any fees for our services. This treatment is on the hospital.
+[18] | Of course, as distasteful as it is, there will be a charge for the treatment.
+[19] | Seeing how you've helped the Grahams with their son, there'll be no charge for this treatment, and I'll keep my fees to a minimum from here on in.
+[20] | Very well... I'll be right there.
+[21] | Very well, then... leave everything to me, and I'll get things fixed up right.
+[22] | Okay, leave them with me. I'll get them all back on their feet before you know it.
+[23] | Well... If you change your mind or things take a turn for the worst, you know where to find me.
+[24] | Once you get the fighting under control, maybe then, we can talk.
+[25] | I just hope I don't run out of medical supplies. It seems someone's been stealing from us. They're probably selling it on the black market.
+[26] | I'm terribly sorry, but I don't have the necessary supplies to heal anyone. We were cleaned out. Hopefully, we'll get a shipment in the next couple of days.
+[27] | I can't take medical supplies or medicine from you. You'll have to clear it with administration.
+[28] | You are demented!
+[29] | It is too dangerous right now to help you. We are being watched.
+[30] | I have to tell you, I had my doubts when you first got here. But you've proven that you're out to win this war, and the town of Cambria stands solidly behind you.
+[31] | Just thought I'd mention that I realize you're mercenaries and you're in this for money, but we need you. We need you to stay with it. You're the last hope for this country.
+[32] | Thanks. Feels a little strange to be on the receiving end.
+[33] | Of course, you'll have to pay for the treatment, now, in cash.
+[34] | I'll need all of it.

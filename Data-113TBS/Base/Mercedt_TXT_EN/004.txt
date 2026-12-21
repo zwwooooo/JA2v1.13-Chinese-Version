@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 004.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | More scoundrels!
+[2]   | We've got scoundrels skulkin' about. Let's teach them a thing or two.
+[3]   | I'm in over my head here, man!
+[4]   | Got another jabberwock in the neighborhood.
+[5]   | Holy big sister, this is the first time I ever been seein' a real live Jabberwock. They be ugly things, man!
+[6]   | Somethin' nasty been this way, man. I be thinkin' it's one of the Jabberwock, whifflin' and burblin' and things.
+[7]   | There be some odd noises I'm hearin', man. I don't like it one bit.
+[8]   | Woo-ee, man! Those Jabberwocks sure be leavin' a stink.
+[9]   | I don't like how quiet it is, I be tellin' ya. It's like bein' in the eye of a hurricane, don't ya know.
+[10]  | I'm thinkin' we don't be alone here, man. I can feel the flamin' eyes of the Jabberwocks starin' at us.
+[11]  | Back off! Do I look like a bag of Jabberwock chow?
+[12]  | Somethin' be over there, man.
+[13]  | What be dat, man?
+[14]  | I got no more bullets in my gun.
+[15]  | Can there be pain worse than this?
+[16]  | 
+[17]  | 
+[18]  | Spider, you were all right. I'm so sorry we lost you, sister. So sorry...
+[19]  | I be losin' it, man.
+[20]  | This gun's out of order, man!
+[21]  | These lowlifes aren't givin' me a chance!
+[22]  | Dat be nothing, man... I don't bruise easily.
+[23]  | My horoscope said this was my lucky day.
+[24]  | Dat be a tough one, man.
+[25]  | Now I'm bleedin' for the love of God, man.
+[26]  | I be needin' my sleep.
+[27]  | I can't catch my breath, man.
+[28]  | Hope it hurt!
+[29]  | I killed the Jabberwock!
+[30]  | I never work with Lance Fisher before. Dat guy's a coward! He shouldn't be in this business. Get rid of him or I'm leaving.
+[31]  | 
+[32]  | I tell ya, man, that racist pig Gasket is getting under my skin. I be thinkin' of liposuctionin' him out.
+[33]  | Mike succumbs to the deadly Vicki! Now who be the number one merc, I ask ya?
+[34]  | Oh, that bother me even when I see it in the movies, man.
+[35]  | Crawl spaces creep me out, man... I hate it in here.
+[36]  | I be all finished, man.
+[37]  | Ain't no way I'm doing that, man.
+[38]  | She's better now.
+[39]  | Oh, frabjous day! The main jabberwock, she be snuffed, man!
+[40]  | What a waste of a brain, man.
+[41]  | I be losin' whatever faith I had in this miserable journey, man. I'm not a happy camper.
+[42]  | Most of the mercs on this team be lewd, crude, and rude, man. If I saw them on the sidewalk, I'd be crossin' the street to avoid them.
+[43]  | There be enemy aircraft, man!
+[44]  | All this equipment might be fine for Halloween costumes, but it be doing nothing for us!
+[45]  | 
+[46]  | Why there be so many beer-swillin', testosterone-soaked slobs in this business? It's gettin' so a woman can't go into combat without bein' hassled!
+[47]  | I'm not gettin' older, I'm gettin' better!
+[48]  | I can't believe there be no better way.
+[49]  | I can't believe we even tried that!
+[50]  | It be Lance, I be sure. There be nobody else with that look of fear!
+[51]  | 
+[52]  | 
+[53]  | 
+[54]  | I'm so proud of Spider... Dat girl's got it.
+[55]  | I not be renewing anything right now. One cannot be too cautious when deciding on a contract.
+[56]  | Oh, holy smokes, man, we're up against Mike himself!
+[57]  | I no be seeing nothing, man.
+[58]  | I be blowin' my time, man.
+[59]  | Some people deserve better than to be livin' here...
+[60]  | It appears we have company in this area, man.
+[61]  | I wouldn't be gettin' too confident. We still have company.
+[62]  | Oh, man... Something so fine should come with a card.
+[63]  | 
+[64]  | That be the little dickens over there, man. I should drag him home by his nose.
+[65]  | She be removing nothin'! You hang tight, and let us do our work.
+[66]  | Yeah, man! That be the last of them.
+[67]  | Hey! Some stuff be missin' here. Someone be looking for trouble.
+[68]  | She asked for it. Did everything but say it out loud, man. This world is better off. Trust me.
+[69]  | Jungle cat!
+[70]  | Yeah man! We lined 'em up, and we took 'em down. I been at this a long time, and I never met people as good as you. You keep a line open. We be talking again, soon.
+[71]  | They be outta here like a '57 Chevy, man. Afraid of us, they be!
+[72]  | <yawn> I be needing some sleep. Can't do a good job running on empty.
+[73]  | Ya. I be awake now, and back to work.
+[74]  | Same here.
+[75]  | This be workin' about as well as a Chevy motor in a Ford. Not at all!
+[76]  | Relax... I think this be trapped.
+[77]  | Hmm... I don't be liking the looks of that.
+[78]  | The water... it's moving... fast. I be tiring...
+[79]  | I be standing where ya wanted me, man.
+[80]  | 
+[81]  | No thanks, man. If I be takin' a job with the likes of you, I'll never respect myself again!
+[82]  | No thanks, man. Around here, they call you the Merc Motel...'cuz Mercs check in, but they don't check out!
+[83]  | Sorry man, I be havin' my annual Midnight Madness Sale at the shop.
+[84]  | I'm sorry man, I've been looking forward to the Car Show all year. Tell me you need me as early as you can and I be tryin' to help you out.
+[85]  | This is Vicki Waters. I be either on assignment or at the shop. So, leave me your vitals, and I be getting back to you as soon as I can.
+[86]  | Thanks, man. It wasn't so bad. I don't know why someone started that rumor about you.
+[87]  | When I worked for you, you were hiring weenies like that guy Lance, and last I heard, he's still there.
+[88]  | 
+[89]  | Sorry, man. I can't in good conscience be signin' with ya. Gasket is such a racist. I can't lay down my life for someone who'd just as soon like to kill me himself.
+[90]  | Say, man, my contract is almost up. Would you be wantin' to renew it?
+[91]  | Thanks man, I'll keep doing my best for you.
+[92]  | Thanks man, I'll show you how a real merc performs.
+[93]  | 
+[94]  | 
+[95]  | Well, I be tellin' ya, I've had better offers, but there's something about Spider that I be wanting to be workin' with her. I'll take the job, man.
+[96]  | No thanks, man. I don't think you know what you're doing out there. Maybe you should be pushin' pencils behind a big desk instead.
+[97]  | Did ya hear me, man? I was saying...
+[98]  | I hope you be havin' some extra money stashed away somewhere, 'cuz you don't have enough left in the bank.
+[99]  | I'll be on my way then. But I tell you, you are making a serious mistake. Mercs of my stripe are not easy to come by.
+[100] | No thanks, man. Around here, they call you the Merc Motel...'cuz Mercs check in, but they don't check out!
+[101] | I never worked with Lance Fisher before. That guy's a coward! He shouldn't be in this business! Get rid of him or I'm leaving.
+[102] | 
+[103] | Sorry, man, I can't in good conscience be signin' with ya. Gasket is such a racist. I can't lay down my life for someone who'd just as soon like to kill me himself.
+[104] | 
+[105] | 
+[106] | Well, I be tellin' ya, I've had better offers, but there's something about Spider that I be wanting to be workin' with her. I'll take the job, man.
+[107] | Did ya hear me, man? I was saying...
+[108] | I hope you be havin' some extra money stashed away somewhere, 'cuz you don't have enough left in the bank.
+[109] | Vicki Waters. Who I be speaking with?
+[110] | You're not holding up your end of the conversation, man.
+[111] | Come on, man, spit it out.
+[112] | What kind of an arrangement did you have in mind?
+[113] | You can always call me back when you have a clearer idea of what you want, but in the meantime, please don't waste my time.
+[114] | I never worked with Lance Fisher before. That guy's a coward! He shouldn't be in this business!
+[115] | 
+[116] | Be lettin' you know, I be headin' off soon, man.
+[117] | I be movin' up in the ranks, man. And my price be movin' with me.

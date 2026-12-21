@@ -1,0 +1,28 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 063.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 20   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Me name is Hamous.
+[2]  | Is good to see amigo.
+[3]  | Me like country. It make me think of home.
+[4]  | You got something in your teeth. Like meat or something.
+[5]  | Me no want dis.
+[6]  | Me miss Metavira. Me miss Mister Jack sometime.
+[7]  | Me no do nothing. You mad for nothing.
+[8]  | No. Me no want to work with YOU.
+[9]  | Me hurt... bad.
+[10] | Me must go.
+[11] | Blood stop. Thank you.
+[12] | Naughty person...
+[13] | It be long time. Me want to do it again. We can use truck. No more hurting feet. Me ask for only small cost.
+[14] | Me make big travels. See world in truck me borrow from stranger. No save enough money to buy one. Me have much fun. Meet people.
+[15] | Is funny that I see mercenary men here, yes? It bring back much good memory. I miss some of dese men very much.
+[16] | Okay, me ready now.
+[17] | Me sorry. For little while me visit Arulco. Maybe you change mind.
+[18] | You owe me money. When you pay?
+[19] | Me no have money. Thank you.
+[20] | Talk after naughty men die..

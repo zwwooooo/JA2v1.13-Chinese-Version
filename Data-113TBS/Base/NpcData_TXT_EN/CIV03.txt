@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV03.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | The spiders are gonna get me!
+[2]  | Ya gotta help us. I'm really scared of those bugs.
+[3]  | They're scary. Real scary... Those big spiders are bigger than me.
+[4]  | A big spider ate my mommy.
+[5]  | I have bad dreams of bad bugs.
+[6]  | Are ya gonna kill the spiders?
+[7]  | I'm scared. Ya gotta do something about those things, soldier.
+[8]  | My dad says there are no such thing as monsters.
+[9]  | Don't let them eat us...please.
+[10] | The bugs ate my auntie. And she was real big.
+[11] | I don't want to die. Ya gotta do something.
+[12] | I hear the bugs have really big teeth.
+[13] | Are you gonna kill...kill them bugs for us?
+[14] | The spiders make me stay awake.
+[15] | They're big! Real Big!

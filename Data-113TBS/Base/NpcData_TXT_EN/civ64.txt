@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: civ64.edt
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Who are you?
+[2]  | How did you get in here?
+[3]  | Haven't seen you here before...
+[4]  | We need to reduce the recoil by at least 7 percent!
+[5]  | How about using calipers?
+[6]  | I have an idea. How about we.. eh... what was I about to say?
+[7]  | Another day for science!
+[8]  | Are you from the engineering department?
+[9]  | I've heard there's a rebellion brewing.
+[10] | I hope I don't get drawn into this mess.
+[11] | Have you seen Dr. Kairns?
+[12] | Dr. Kairns is in soo much trouble right now.
+[13] | Hmm. Where did I put the Nitrogen?
+[14] | New Idea, need to write this down!
+[15] | quote 15

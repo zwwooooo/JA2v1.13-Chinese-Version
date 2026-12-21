@@ -1,0 +1,28 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 068.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 20   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | I am Igmus Palkov..
+[2]  | Call me Iggy.
+[3]  | My nightmares confirm the things I have seen. Ah, I no can talk about it.
+[4]  | I had always thought that I, Igmus Palkov, would become a great admiral in Mother Russia. I do not know what happened.
+[5]  | No. Is of no importance to me.
+[6]  | I see women here carry guns. Women should carry baby. Is pitiful what this war has done.
+[7]  | Who do think you talk to? You must pay for this!
+[8]  | I am not sure.
+[9]  | Need help... urgently.
+[10] | It is not befitting a soldier to make idle conversation. So I go now.
+[11] | You are kind.
+[12] | Is now time for YOU to die!
+[13] | I am mercenary, too. I take job with man named Mike. I did know nothing of this Queen Deidranna and her sick ways. I am not happy with job. I wish I was back in Mother Russia.
+[14] | I am good shot and very good at almost everything. I will take pleasure in fighting for the good side. We will kill those traitors to the peoples.
+[15] | I make you good price. I work for Arulco Army for $2,000. Everyday I get this. But I not expect this much from you.
+[16] | Good. We kill traitors together.
+[17] | You have my money. You are a thief!
+[18] | This is too bad. I will leave Arulco. I will not be a problem.
+[19] | I happy not to fight you. I do not want money.
+[20] | You should have paid me, you infidel!

@@ -1,86 +1,96 @@
-194:TRANSFORMATIONS_LIST/TRANSFORM[0]/szMenuRowText:撕开
-194:TRANSFORMATIONS_LIST/TRANSFORM[0]/szTooltipText:将这件T恤撕成2片破布。
-195:TRANSFORMATIONS_LIST/TRANSFORM[1]/szMenuRowText:撕开
-195:TRANSFORMATIONS_LIST/TRANSFORM[1]/szTooltipText:将这件T恤撕成2片破布。
-296:TRANSFORMATIONS_LIST/TRANSFORM[2]/szMenuRowText:撕开
-296:TRANSFORMATIONS_LIST/TRANSFORM[2]/szTooltipText:将这件T恤撕成2片破布。
-950:TRANSFORMATIONS_LIST/TRANSFORM[3]/szMenuRowText:打开
-950:TRANSFORMATIONS_LIST/TRANSFORM[3]/szTooltipText:打开电筒。
-1015:TRANSFORMATIONS_LIST/TRANSFORM[4]/szMenuRowText:建造模式
-1015:TRANSFORMATIONS_LIST/TRANSFORM[4]/szTooltipText:做好建造准备。
-1528:TRANSFORMATIONS_LIST/TRANSFORM[5]/szMenuRowText:拆除拌线
-1528:TRANSFORMATIONS_LIST/TRANSFORM[5]/szTooltipText:将爆炸物上的绊线拆下来。
-1529:TRANSFORMATIONS_LIST/TRANSFORM[6]/szMenuRowText:拆除拌线
-1529:TRANSFORMATIONS_LIST/TRANSFORM[6]/szTooltipText:将爆炸物上的绊线拆下来。
-1530:TRANSFORMATIONS_LIST/TRANSFORM[7]/szMenuRowText:拆除拌线
-1530:TRANSFORMATIONS_LIST/TRANSFORM[7]/szTooltipText:将爆炸物上的绊线拆下来。
-1531:TRANSFORMATIONS_LIST/TRANSFORM[8]/szMenuRowText:拆除拌线
-1531:TRANSFORMATIONS_LIST/TRANSFORM[8]/szTooltipText:将爆炸物上的绊线拆下来。
-1532:TRANSFORMATIONS_LIST/TRANSFORM[9]/szMenuRowText:拆除拌线
-1532:TRANSFORMATIONS_LIST/TRANSFORM[9]/szTooltipText:将爆炸物上的绊线拆下来。
-1533:TRANSFORMATIONS_LIST/TRANSFORM[10]/szMenuRowText:拆除拌线
-1533:TRANSFORMATIONS_LIST/TRANSFORM[10]/szTooltipText:将爆炸物上的绊线拆下来。
-1534:TRANSFORMATIONS_LIST/TRANSFORM[11]/szMenuRowText:拆除拌线
-1534:TRANSFORMATIONS_LIST/TRANSFORM[11]/szTooltipText:将爆炸物上的绊线拆下来。
-1543:TRANSFORMATIONS_LIST/TRANSFORM[12]/szMenuRowText:武器模式
-1543:TRANSFORMATIONS_LIST/TRANSFORM[12]/szTooltipText:转换成武器攻击模式。
-1591:TRANSFORMATIONS_LIST/TRANSFORM[13]/szMenuRowText:转换绊线
-1591:TRANSFORMATIONS_LIST/TRANSFORM[13]/szTooltipText:转换绊线类型。
-1592:TRANSFORMATIONS_LIST/TRANSFORM[14]/szMenuRowText:转换绊线
-1592:TRANSFORMATIONS_LIST/TRANSFORM[14]/szTooltipText:转换绊线类型。
-1593:TRANSFORMATIONS_LIST/TRANSFORM[15]/szMenuRowText:转换绊线
-1593:TRANSFORMATIONS_LIST/TRANSFORM[15]/szTooltipText:转换绊线类型。
-1594:TRANSFORMATIONS_LIST/TRANSFORM[16]/szMenuRowText:转换绊线
-1594:TRANSFORMATIONS_LIST/TRANSFORM[16]/szTooltipText:转换绊线类型。
-1595:TRANSFORMATIONS_LIST/TRANSFORM[17]/szMenuRowText:转换绊线
-1595:TRANSFORMATIONS_LIST/TRANSFORM[17]/szTooltipText:转换绊线类型。
-1596:TRANSFORMATIONS_LIST/TRANSFORM[18]/szMenuRowText:转换绊线
-1596:TRANSFORMATIONS_LIST/TRANSFORM[18]/szTooltipText:转换绊线类型。
-1597:TRANSFORMATIONS_LIST/TRANSFORM[19]/szMenuRowText:转换绊线
-1597:TRANSFORMATIONS_LIST/TRANSFORM[19]/szTooltipText:转换绊线类型。
-1598:TRANSFORMATIONS_LIST/TRANSFORM[20]/szMenuRowText:转换绊线
-1598:TRANSFORMATIONS_LIST/TRANSFORM[20]/szTooltipText:转换绊线类型。
-1599:TRANSFORMATIONS_LIST/TRANSFORM[21]/szMenuRowText:转换绊线
-1599:TRANSFORMATIONS_LIST/TRANSFORM[21]/szTooltipText:转换绊线类型。
-1600:TRANSFORMATIONS_LIST/TRANSFORM[22]/szMenuRowText:转换绊线
-1600:TRANSFORMATIONS_LIST/TRANSFORM[22]/szTooltipText:转换绊线类型。
-1601:TRANSFORMATIONS_LIST/TRANSFORM[23]/szMenuRowText:转换绊线
-1601:TRANSFORMATIONS_LIST/TRANSFORM[23]/szTooltipText:转换绊线类型。
-1602:TRANSFORMATIONS_LIST/TRANSFORM[24]/szMenuRowText:转换绊线
-1602:TRANSFORMATIONS_LIST/TRANSFORM[24]/szTooltipText:转换绊线类型。
-1603:TRANSFORMATIONS_LIST/TRANSFORM[25]/szMenuRowText:转换绊线
-1603:TRANSFORMATIONS_LIST/TRANSFORM[25]/szTooltipText:转换绊线类型。
-1604:TRANSFORMATIONS_LIST/TRANSFORM[26]/szMenuRowText:转换绊线
-1604:TRANSFORMATIONS_LIST/TRANSFORM[26]/szTooltipText:转换绊线类型。
-1605:TRANSFORMATIONS_LIST/TRANSFORM[27]/szMenuRowText:转换绊线
-1605:TRANSFORMATIONS_LIST/TRANSFORM[27]/szTooltipText:转换绊线类型。
-1635:TRANSFORMATIONS_LIST/TRANSFORM[28]/szMenuRowText:关闭
-1635:TRANSFORMATIONS_LIST/TRANSFORM[28]/szTooltipText:关闭电筒。
-1636:TRANSFORMATIONS_LIST/TRANSFORM[29]/szMenuRowText:打开
-1636:TRANSFORMATIONS_LIST/TRANSFORM[29]/szTooltipText:打开电筒。
-1637:TRANSFORMATIONS_LIST/TRANSFORM[30]/szMenuRowText:关闭
-1637:TRANSFORMATIONS_LIST/TRANSFORM[30]/szTooltipText:关闭电筒。
-1722:TRANSFORMATIONS_LIST/TRANSFORM[31]/szMenuRowText:切割
-1722:TRANSFORMATIONS_LIST/TRANSFORM[31]/szTooltipText:分成2个小型的。
-1723:TRANSFORMATIONS_LIST/TRANSFORM[32]/szMenuRowText:切割
-1723:TRANSFORMATIONS_LIST/TRANSFORM[32]/szTooltipText:分成2个中型的。
-1723:TRANSFORMATIONS_LIST/TRANSFORM[33]/szMenuRowText:切割
-1723:TRANSFORMATIONS_LIST/TRANSFORM[33]/szTooltipText:分成1个中型的和2个小型的。
-1723:TRANSFORMATIONS_LIST/TRANSFORM[34]/szMenuRowText:切割
-1723:TRANSFORMATIONS_LIST/TRANSFORM[34]/szTooltipText:分成4个小型的。
-1008:TRANSFORMATIONS_LIST/TRANSFORM[35]/szMenuRowText:折叠枪托
-1008:TRANSFORMATIONS_LIST/TRANSFORM[35]/szTooltipText:折叠枪托。
-1745:TRANSFORMATIONS_LIST/TRANSFORM[36]/szMenuRowText:展开枪托
-1745:TRANSFORMATIONS_LIST/TRANSFORM[36]/szTooltipText:展开枪托。
-1746:TRANSFORMATIONS_LIST/TRANSFORM[37]/szMenuRowText:折叠枪托
-1746:TRANSFORMATIONS_LIST/TRANSFORM[37]/szTooltipText:折叠枪托。
-1747:TRANSFORMATIONS_LIST/TRANSFORM[38]/szMenuRowText:展开枪托
-1747:TRANSFORMATIONS_LIST/TRANSFORM[38]/szTooltipText:展开枪托。
-1009:TRANSFORMATIONS_LIST/TRANSFORM[39]/szMenuRowText:缩回枪托
-1009:TRANSFORMATIONS_LIST/TRANSFORM[39]/szTooltipText:缩回枪托。
-1748:TRANSFORMATIONS_LIST/TRANSFORM[40]/szMenuRowText:拉伸枪托
-1748:TRANSFORMATIONS_LIST/TRANSFORM[40]/szTooltipText:拉伸枪托。
-1749:TRANSFORMATIONS_LIST/TRANSFORM[41]/szMenuRowText:缩回枪托
-1749:TRANSFORMATIONS_LIST/TRANSFORM[41]/szTooltipText:缩回枪托。
-1750:TRANSFORMATIONS_LIST/TRANSFORM[42]/szMenuRowText:拉伸枪托
-1750:TRANSFORMATIONS_LIST/TRANSFORM[42]/szTooltipText:拉伸枪托。
+# JA2v113XmlTools TXT v1
+# 文件: Items/Item_Transformations.xml
+# 规则: 标识=usItem 条目=TRANSFORMATIONS_LIST/TRANSFORM 字段=szMenuRowText,szTooltipText
+# ID	字段	译文
+194	szMenuRowText	撕开
+194	szTooltipText	将这件T恤撕成2片破布。
+195	szMenuRowText	撕开
+195	szTooltipText	将这件T恤撕成2片破布。
+296	szMenuRowText	撕开
+296	szTooltipText	将这件T恤撕成2片破布。
+950	szMenuRowText	打开
+950	szTooltipText	打开电筒。
+1015	szMenuRowText	建造模式
+1015	szTooltipText	做好建造准备。
+1528	szMenuRowText	拆除拌线
+1528	szTooltipText	将爆炸物上的绊线拆下来。
+1529	szMenuRowText	拆除拌线
+1529	szTooltipText	将爆炸物上的绊线拆下来。
+1530	szMenuRowText	拆除拌线
+1530	szTooltipText	将爆炸物上的绊线拆下来。
+1531	szMenuRowText	拆除拌线
+1531	szTooltipText	将爆炸物上的绊线拆下来。
+1532	szMenuRowText	拆除拌线
+1532	szTooltipText	将爆炸物上的绊线拆下来。
+1533	szMenuRowText	拆除拌线
+1533	szTooltipText	将爆炸物上的绊线拆下来。
+1534	szMenuRowText	拆除拌线
+1534	szTooltipText	将爆炸物上的绊线拆下来。
+1543	szMenuRowText	武器模式
+1543	szTooltipText	转换成武器攻击模式。
+1584	szMenuRowText	阔剑地雷变换
+1584	szTooltipText	可接受配件且可堆叠。
+1585	szMenuRowText	阔剑地雷变换
+1585	szTooltipText	可接受配件且可堆叠。
+1586	szMenuRowText	阔剑地雷变换
+1586	szTooltipText	可接受配件且可堆叠。
+1587	szMenuRowText	阔剑地雷变换
+1587	szTooltipText	可接受配件且可堆叠。
+1588	szMenuRowText	阔剑地雷变换
+1588	szTooltipText	可接受配件且可堆叠。
+1589	szMenuRowText	阔剑地雷变换
+1589	szTooltipText	可接受配件且可堆叠。
+1590	szMenuRowText	阔剑地雷变换
+1590	szTooltipText	可接受配件且可堆叠。
+1591	szMenuRowText	转换绊线
+1591	szTooltipText	转换绊线类型。
+1592	szMenuRowText	转换绊线
+1592	szTooltipText	转换绊线类型。
+1593	szMenuRowText	转换绊线
+1593	szTooltipText	转换绊线类型。
+1594	szMenuRowText	转换绊线
+1594	szTooltipText	转换绊线类型。
+1595	szMenuRowText	转换绊线
+1595	szTooltipText	转换绊线类型。
+1596	szMenuRowText	转换绊线
+1596	szTooltipText	转换绊线类型。
+1597	szMenuRowText	转换绊线
+1597	szTooltipText	转换绊线类型。
+1598	szMenuRowText	转换绊线
+1598	szTooltipText	转换绊线类型。
+1599	szMenuRowText	转换绊线
+1599	szTooltipText	转换绊线类型。
+1600	szMenuRowText	转换绊线
+1600	szTooltipText	转换绊线类型。
+1601	szMenuRowText	转换绊线
+1601	szTooltipText	转换绊线类型。
+1602	szMenuRowText	转换绊线
+1602	szTooltipText	转换绊线类型。
+1603	szMenuRowText	转换绊线
+1603	szTooltipText	转换绊线类型。
+1604	szMenuRowText	转换绊线
+1604	szTooltipText	转换绊线类型。
+1605	szMenuRowText	转换绊线
+1605	szTooltipText	转换绊线类型。
+1635	szMenuRowText	关闭
+1635	szTooltipText	关闭电筒。
+1636	szMenuRowText	打开
+1636	szTooltipText	打开电筒。
+1637	szMenuRowText	关闭
+1637	szTooltipText	关闭电筒。
+1008	szMenuRowText	折叠枪托
+1008	szTooltipText	折叠枪托。
+1745	szMenuRowText	展开枪托
+1745	szTooltipText	展开枪托。
+1746	szMenuRowText	折叠枪托
+1746	szTooltipText	折叠枪托。
+1747	szMenuRowText	展开枪托
+1747	szTooltipText	展开枪托。
+1009	szMenuRowText	缩回枪托
+1009	szTooltipText	缩回枪托。
+1748	szMenuRowText	拉伸枪托
+1748	szTooltipText	拉伸枪托。
+1749	szMenuRowText	缩回枪托
+1749	szTooltipText	缩回枪托。
+1750	szMenuRowText	拉伸枪托
+1750	szTooltipText	拉伸枪托。

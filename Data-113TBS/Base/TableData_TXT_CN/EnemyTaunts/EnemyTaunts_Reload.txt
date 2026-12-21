@@ -1,0 +1,9 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts_Reload.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText,szTextCensored
+# ID	字段	译文
+0	szText	掩护我，我在装弹！
+1	szText	我没子弹了，重新装填！
+2	szText	需要装弹！
+3	szText	装弹！
+4	szText	需要给我的杀人机器上新电池了！

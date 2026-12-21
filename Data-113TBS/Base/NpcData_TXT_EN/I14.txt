@@ -1,0 +1,13 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: I14.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 5   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1] | You will find many mines in Arulco. But I think the one in San Mona is empty now.
+[2] | There are many Bloodcats here. You must be careful. They are the most savage of cats.
+[3] | I do not know if the rumor about a secret prison is true, but if you care about the people of Arulco, you must look into it.
+[4] | 
+[5] | 

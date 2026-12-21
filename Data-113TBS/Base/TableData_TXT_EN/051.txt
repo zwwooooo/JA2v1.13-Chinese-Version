@@ -1,0 +1,123 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 051.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 115   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Bad guys.
+[2]   | Time for the enemy to say its prayers!
+[3]   | They got me up against the wall!
+[4]   | We gotta purple people eater here!
+[5]   | Geez Louise! It's an honest-to-God...ugly something or other.
+[6]   | This leads me to think we just missed a nasty scrape with a purple people eater.
+[7]   | Yo, I heard something.
+[8]   | Geez, that stinks. Those purple people eaters must be eating too many raw vegetarians.
+[9]   | Something funny's going on here. I don't like it.
+[10]  | Wish I'd brought my Saint Ian medal...the patron saint of protection from the purple people eaters.
+[11]  | Okay, these assholes aren't funny anymore!
+[12]  | Hmm, what's this?
+[13]  | Something's lying there.
+[14]  | Need to reload!
+[15]  | I've been hit...feels like a sucking chest wound, a concussion and a vasectomy all at the same time.
+[16]  | 
+[17]  | 
+[18]  | 
+[19]  | Sorry, my mind is somewhere else. What was that again?
+[20]  | Got a gun jam here.
+[21]  | They're trying to pound me to a pulp!
+[22]  | Well...this trip isn't anything like it sounded in the brochure.
+[23]  | Wonder how many lives I've got left after that.
+[24]  | Don't think I can make that one.
+[25]  | Geez, sorry. I'm getting blood all over the place.
+[26]  | I'm going to drop unless I get some sleep immediately.
+[27]  | Gimme a minute.
+[28]  | Nighty-night!
+[29]  | Cleanup in aisle 2!
+[30]  | 
+[31]  | 
+[32]  | 
+[33]  | 
+[34]  | Geez...talk about losing face...
+[35]  | 
+[36]  | I'm finished here.
+[37]  | I respectfully refuse, sir.
+[38]  | Hey-hey, all right! Nothing like seeing a job from beginning to end.
+[39]  | Alright! Tell me what I've won! Sports car? Gift certificate? Or do I just get to make a really huge omelete.
+[40]  | I dunno if I've ever met a bigger jackass.
+[41]  | This whole deal is really starting to get on my nerves.
+[42]  | Most of these guys'll never make it to MENSA, but they're good enough in a fight.
+[43]  | We got some unwanted aerial attention!
+[44]  | This stuff we've got is useless. We'd be better off throwing snowballs.
+[45]  | 
+[46]  | 
+[47]  | I'm not your average mercenary.
+[48]  | Sounds like something an armchair general would come up with, not a seasoned field commander.
+[49]  | Anyone who didn't see that coming, raise your hand.
+[50]  | 
+[51]  | 
+[52]  | 
+[53]  | 
+[54]  | 
+[55]  | 
+[56]  | Countryside looks a little too damn quiet for my liking. I say we find this Miguel dude and hunker down.
+[57]  | My eyeballs are waterin'! All I can make out are painful shadows.
+[58]  | This is futile.
+[59]  | My kind of guy.
+[60]  | Enemies have been detected in this area.
+[61]  | Keep in mind, we didn't get them all.
+[62]  | 
+[63]  | The puff of smoke, the thud of the body... Man, there's nothing like it.
+[64]  | Isn't that the kid we're supposed to be keeping an eye out for?
+[65]  | Well, she better say her prayers, Miguel, cause she's got another thing coming. Like a bullet to the head. Good to be on board with ya.
+[66]  | Yeah! We're good! Once someone notifies their next of kin, we can move on to the next sector.
+[67]  | Whoever stole our stuff outta here, I'll be using this box as their coffin, if ya get my drift.
+[68]  | Stand up and let me do it again! Man, she had that coming... I hate being jerked around like that!
+[69]  | Puddy-cat! I'm sure I see a puddy-cat!
+[70]  | You're the best damn commander this side of the tracks. I know it. I was here from day one right until ground zero. Fine job.
+[71]  | They musta realized the writing was on the wall. They left us the place.
+[72]  | Resting my eyes for a bit. I'll get on it shortly.
+[73]  | Back on the clock.
+[74]  | I second that.
+[75]  | This dollar-store thing is whacked. It's useless.
+[76]  | Hold tight! This thing's rigged to blow.
+[77]  | Keep your feet in the dotted lines, man. Straying could be dangerous.
+[78]  | Need to... find something that floats... Or I'm... gonna die...
+[79]  | Got where I needed to be. What's on the agenda?
+[80]  | 
+[81]  | 
+[82]  | 
+[83]  | 
+[84]  | 
+[85]  | 
+[86]  | 
+[87]  | 
+[88]  | 
+[89]  | 
+[90]  | 
+[91]  | 
+[92]  | 
+[93]  | 
+[94]  | 
+[95]  | 
+[96]  | 
+[97]  | 
+[98]  | 
+[99]  | 
+[100] | 
+[101] | 
+[102] | 
+[103] | 
+[104] | 
+[105] | 
+[106] | 
+[107] | 
+[108] | 
+[109] | 
+[110] | 
+[111] | 
+[112] | 
+[113] | 
+[114] | 
+[115] | 

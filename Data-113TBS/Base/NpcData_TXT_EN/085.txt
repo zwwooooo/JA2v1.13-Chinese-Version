@@ -1,0 +1,27 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 085.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 19   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | You come here often?
+[2]  | What's up?
+[3]  | I've got to get a satellite dish so I can pull in the all-girl channel.
+[4]  | You don't want to buy any of the products in this place. I've gotten some really bad rashes.
+[5]  | What do ya want me to do with that?
+[6]  | You like my earrings? I got twelve of them. And I still got an ear left to fill.
+[7]  | Take a pill, soldier boy!
+[8]  | You gotta be kidding! I don't like guns. They're just phallic symbols for you coward macho types.
+[9]  | I'm in pain... serious pain... but there's a hint of pleasure to it.
+[10] | Don't you got somewhere else to be?
+[11] | I won't do nuthin' for it. That, you can be sure of.
+[12] | You never have nuthin' Hans! Your For Woman By Woman section is next to empty. You got the same three films...all starring Twin Peakes. She's been dead for more than five years, Hans!
+[13] | What about ordering some new stuff, huh... Like Titanik, or Bad Jill Humping, or As Sore as it Gets...
+[14] | Yeah, yeah, yeah, you're just lucky you're the only Adult store in this backwoods country.
+[15] | Woah! PANTSUIT LORETTA 6: THE MEN ARE AWAY. I haven't seen this one. Thanks!
+[16] | Well, that's it, Hans. I'm tired of your poor selection. I'm leaving, and I'm not coming back until you get some new stock.
+[17] | Get out of here!
+[18] | If I had a gun, you'd be dead, you weeny bastard!
+[19] | Wanna wait until it calms down around here?

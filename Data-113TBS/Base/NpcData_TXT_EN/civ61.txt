@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: civ61.edt
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | The gloves are off now.
+[2]  | We told you to piss off. This is your fault.
+[3]  | Just die already!
+[4]  | Mess with us, and this is what you get!
+[5]  | You're dead!
+[6]  | i'll kill you for free!
+[7]  | You have the right to die and remain silent!
+[8]  | I knew this job sounded too easy.
+[9]  | Waste them!
+[10] | Die!
+[11] | Keep your nose out of our business!
+[12] | Actually, it is personally now.
+[13] | It's not you, it's me. I don't like you!
+[14] | You just had to be a wiseguy, eh?
+[15] | quote 15

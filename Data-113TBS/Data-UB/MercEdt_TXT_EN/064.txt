@@ -1,117 +1,128 @@
-Rustlers!
-I eagle-eye vermin, partner.
-It be stampede, partner.
-
-
-
-Hear rustling, partner. Could be rustlers.
-
-Cock your six shooters. This Wild East situation.
-
-
-Oh! Something of interest.
-That belong to me now.
-More lead!
-I bleed like roadkill, partner.
-Ahhhhh, Foxy! What happened?
-Just when I happy to see Larry still alive after all these years, he go and die.
-
-Is most confusing, partner.
-Six shooter not working properly!
-They will feel my horns.
-One star! Great cast. Weak script. Very poor direction.
-Ha! Could not hit side of a cow barn.
-This no movie, partner. I cannot make shot.
-I winged, partner
-Plum tuckered, partner. Oh, need shut-eye.
-I getting hogtied.
-Dead desperado.
-
-
-
-
-
-Great special effects!
-I no like small places, partner. I need wide-open range.
-I take care of chore.
-Uh, not in contract.
-
-
-That one a big stinker, partner.
-This not fun like I remember.
-I have big problem with posse, partner.
-Galloping Clydesdale! They make attack from air!
-Movie props in better condition than my stuff.
-
-What woman doing with gun? Maybe cleaning it?
-Ha! I still got it.
-You no thinkin' straight, partner.
-That was very, very funny, partner.
-
-
-You still got it, Foxy! And you look marvelous.
-Larry number one!
-
-
-
-Feel like campfire in my eye. Hate darkness! Must see soon!
-It like milking Bull. Utterly useless. Oh... I write that down in notebook.
-Oh... I talk a lot with Madame Fung. Give me six string guitar, six shooter and six pack, and she be mine in less than six minutes.
-There be rustlers in these parts, partner.
-Be careful! They play hide and seek with us.
-
-Take that John Wayne!
-
-Most unexpected, partner.
-We run Dodge city now!
-
-
-Coyote!
-It was good to be back in saddle again. I be ready to hit range with you anytime, partner. I send you free movie passes for whole family entertainment.
-They headed for hills, partner.
-
-
-Same here, partner.
-What wrong with this thing?
-It big Kabooie waiting to happen, partner.
-I do not like the look of ground. I do not like it one bit.
-
-I here, partner.
-Computer should be working now, partner. Remember, if anyone is looking for me, I not here. No time for fan E-mail.
-
-
-
-Must find way to open door and go underground like prairie dog.
-You not leaving me here, partner. I am CLOSET-phobic.
-
-
-This town make great location for next film project; Cow on Hot Tin Roof.
-
-Posse get caught in fan. We ride on, partner, with small posse.
-Sound like earthquake. I think everyone out of bunks now, partner.
-Posse make it through terrifying turbine of trouble without loss of life.
-Oh, she very nice woman when you get her out of store.
-In the wide-open days, partner, we'd take this rustler out back and tie to bull. Then, castrate bull. Or do way of old friend Reuban; tie bull to rustler, then castrate rustler.
-You go to grave, barn-dog!
-He seem like honest Abe.
-
-You travel world, colonel. Maybe you see me in motion picture, Saving Partner Ryan. I play part of Deputy Ryan. It filmed entirely on location in Wyoming. Maybe not... Welcome to posse.
-
-Nobody worries... I top shape! Work out everyday. Only hearing not good. Too much noise from six shooters.
-Ohhhhh! Very nice... Never see one of these entire life.
-Whoaaaaaaa, partner! This fan, job for stuntman double!
-Commander Morris step out. He not expected to return.
-Let me see poster, partner.
-What a climatic closing. Ha ha! Big explosion! Much dust. They use cannons no more! We put end to that!
-
-It classic weapon. Make excellent movie prop.
-
-Oh... Too bad I forget camera. Make excellent footage for Asia's Funniest Home Video. Now... Where did I leave that camera?
-Most unfortunate. Idiot rustler blow up everything. Nothing to pick up, but pieces!
-Most unfortunate... Without wirecutters, we must break it off. It make noise, partner. Alert rustlers to our whereabouts.
-Never see door so strong. It door like Fort Knox, partner.
-I hear something, partner. Sound like buffalo stampede or big door moving. We should check it out.
-What make terrible noise?
-Fan is shutdown for maintenance. It time to ride into danger!
-It explain positioning for firecrackers. Control panel offers great opportunity. I think I can send cracker on destination of choosing. This be ultimate twist to ironic plot - using threat to destroy threat.
-But must determine trail for escape. Shall ride into elevator, and gallop to safety.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 064.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 120   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Rustlers!
+[2]   | I eagle-eye vermin, partner.
+[3]   | It be stampede, partner.
+[4]   | 
+[5]   | 
+[6]   | 
+[7]   | Hear rustling, partner. Could be rustlers.
+[8]   | 
+[9]   | Cock your six shooters. This Wild East situation.
+[10]  | 
+[11]  | 
+[12]  | Oh! Something of interest.
+[13]  | That belong to me now.
+[14]  | More lead!
+[15]  | I bleed like roadkill, partner.
+[16]  | Ahhhhh, Foxy! What happened?
+[17]  | Just when I happy to see Larry still alive after all these years, he go and die.
+[18]  | 
+[19]  | Is most confusing, partner.
+[20]  | Six shooter not working properly!
+[21]  | They will feel my horns.
+[22]  | One star! Great cast. Weak script. Very poor direction.
+[23]  | Ha! Could not hit side of a cow barn.
+[24]  | This no movie, partner. I cannot make shot.
+[25]  | I winged, partner
+[26]  | Plum tuckered, partner. Oh, need shut-eye.
+[27]  | I getting hogtied.
+[28]  | Dead desperado.
+[29]  | 
+[30]  | 
+[31]  | 
+[32]  | 
+[33]  | 
+[34]  | Great special effects!
+[35]  | I no like small places, partner. I need wide-open range.
+[36]  | I take care of chore.
+[37]  | Uh, not in contract.
+[38]  | 
+[39]  | 
+[40]  | That one a big stinker, partner.
+[41]  | This not fun like I remember.
+[42]  | I have big problem with posse, partner.
+[43]  | Galloping Clydesdale! They make attack from air!
+[44]  | Movie props in better condition than my stuff.
+[45]  | 
+[46]  | What woman doing with gun? Maybe cleaning it?
+[47]  | Ha! I still got it.
+[48]  | You no thinkin' straight, partner.
+[49]  | That was very, very funny, partner.
+[50]  | 
+[51]  | 
+[52]  | You still got it, Foxy! And you look marvelous.
+[53]  | Larry number one!
+[54]  | 
+[55]  | 
+[56]  | 
+[57]  | Feel like campfire in my eye. Hate darkness! Must see soon!
+[58]  | It like milking Bull. Utterly useless. Oh... I write that down in notebook.
+[59]  | Oh... I talk a lot with Madame Fung. Give me six string guitar, six shooter and six pack, and she be mine in less than six minutes.
+[60]  | There be rustlers in these parts, partner.
+[61]  | Be careful! They play hide and seek with us.
+[62]  | 
+[63]  | Take that John Wayne!
+[64]  | 
+[65]  | Most unexpected, partner.
+[66]  | We run Dodge city now!
+[67]  | 
+[68]  | 
+[69]  | Coyote!
+[70]  | It was good to be back in saddle again. I be ready to hit range with you anytime, partner. I send you free movie passes for whole family entertainment.
+[71]  | They headed for hills, partner.
+[72]  | 
+[73]  | 
+[74]  | Same here, partner.
+[75]  | What wrong with this thing?
+[76]  | It big Kabooie waiting to happen, partner.
+[77]  | I do not like the look of ground. I do not like it one bit.
+[78]  | 
+[79]  | I here, partner.
+[80]  | Computer should be working now, partner. Remember, if anyone is looking for me, I not here. No time for fan E-mail.
+[81]  | 
+[82]  | 
+[83]  | 
+[84]  | Must find way to open door and go underground like prairie dog.
+[85]  | You not leaving me here, partner. I am CLOSET-phobic.
+[86]  | 
+[87]  | 
+[88]  | This town make great location for next film project; Cow on Hot Tin Roof.
+[89]  | 
+[90]  | Posse get caught in fan. We ride on, partner, with small posse.
+[91]  | Sound like earthquake. I think everyone out of bunks now, partner.
+[92]  | Posse make it through terrifying turbine of trouble without loss of life.
+[93]  | Oh, she very nice woman when you get her out of store.
+[94]  | In the wide-open days, partner, we'd take this rustler out back and tie to bull. Then, castrate bull. Or do way of old friend Reuban; tie bull to rustler, then castrate rustler.
+[95]  | You go to grave, barn-dog!
+[96]  | He seem like honest Abe.
+[97]  | 
+[98]  | You travel world, colonel. Maybe you see me in motion picture, Saving Partner Ryan. I play part of Deputy Ryan. It filmed entirely on location in Wyoming. Maybe not... Welcome to posse.
+[99]  | 
+[100] | Nobody worries... I top shape! Work out everyday. Only hearing not good. Too much noise from six shooters.
+[101] | Ohhhhh! Very nice... Never see one of these entire life.
+[102] | Whoaaaaaaa, partner! This fan, job for stuntman double!
+[103] | Commander Morris step out. He not expected to return.
+[104] | Let me see poster, partner.
+[105] | What a climatic closing. Ha ha! Big explosion! Much dust. They use cannons no more! We put end to that!
+[106] | 
+[107] | It classic weapon. Make excellent movie prop.
+[108] | 
+[109] | Oh... Too bad I forget camera. Make excellent footage for Asia's Funniest Home Video. Now... Where did I leave that camera?
+[110] | Most unfortunate. Idiot rustler blow up everything. Nothing to pick up, but pieces!
+[111] | Most unfortunate... Without wirecutters, we must break it off. It make noise, partner. Alert rustlers to our whereabouts.
+[112] | Never see door so strong. It door like Fort Knox, partner.
+[113] | I hear something, partner. Sound like buffalo stampede or big door moving. We should check it out.
+[114] | What make terrible noise?
+[115] | Fan is shutdown for maintenance. It time to ride into danger!
+[116] | It explain positioning for firecrackers. Control panel offers great opportunity. I think I can send cracker on destination of choosing. This be ultimate twist to ironic plot - using threat to destroy threat.
+[117] | But must determine trail for escape. Shall ride into elevator, and gallop to safety.
+[118] | 
+[119] | 
+[120] | 

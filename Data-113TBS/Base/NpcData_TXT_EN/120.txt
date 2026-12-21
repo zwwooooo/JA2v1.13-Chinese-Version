@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 120.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Figured you'd be showin' sooner or later.
+[2]  | Back away, soldier.
+[3]  | You're playing with your life, soldier.
+[4]  | Your time will come.
+[5]  | I don't accept bribes.
+[6]  | You're not getting the hint, are ya?
+[7]  | Why don't you go play in some crossfire, kid. I'm not the least bit scared of ya.
+[8]  | You must be joking.
+[9]  | Call a medic!
+[10] | Enjoy your life while it lasts, soldier!
+[11] | All right. Now, buzz off.
+[12] | Prepare to die!
+[13] | Do not allow yourself to believe you're anywhere close to winning this war, soldier. Deidranna has Meduna fortified enough to stop an army. Any army!
+[14] | And while you're wasting your time mingling amongst the peasants, she's building new weapons in Orta. Weapons like you've never seen, soldier.
+[15] | I don't want your money, soldier.

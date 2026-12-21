@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 006.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Enemy agent.
+[2]   | Let's show them what we are made of!
+[3]   | I'm up to my neck in hot water!
+[4]   | Look, another cuddly creature!
+[5]   | Aww, isn't he cuddly? I wonder if they can be domesticated. Probably not.
+[6]   | Ach, the delightful little monsters were frolicking here.
+[7]   | I'm hearing weird noises, ja.
+[8]   | I think those adorable little creatures were doing their business here. The aroma is very rich.
+[9]   | Things are too quiet here. I believe nothing is as it seems.
+[10]  | We should take pains to avoid the cuddly creatures until we have the proper equipment: a leash and muzzle. And maybe something for them to chew on.
+[11]  | I love their natural aggression, but I am having trouble getting them under control!
+[12]  | Should take a closer look.
+[13]  | Finders keepers.
+[14]  | My gun is without bullets.
+[15]  | Get medical attention or put me out of my misery, but don't leave me here to suffer with these wounds!
+[16]  | But... Ivan was my mentor! He taught me the ins and outs of the mercenary life. He taught me how to kill with grace and endurance.
+[17]  | 
+[18]  | Buns, watching you kill was like watching a beautiful dance of death. Had you lived, I would have made you the happiest mercenary on earth.
+[19]  | I was enjoying my thoughts and...now I am without any.
+[20]  | This traitorous gun didn't fire as requested.
+[21]  | They're going ballistic on me!
+[22]  | Ho hum. I give that a three on the skirmish scale.
+[23]  | Nothing is as reaffirming as a close one.
+[24]  | Who do I look like, Siegfried and Roy?
+[25]  | No cause for alarm! However, parts of me are bleeding.
+[26]  | I must sleep. And I will not take nein for an answer.
+[27]  | At this pace, I will lose consciousness.
+[28]  | That... is a dead enemy.
+[29]  | My small part to control the pet population.
+[30]  | 
+[31]  | 
+[32]  | 
+[33]  | Since Mike was the top merc, and I killed Mike, does this not make me the new top Merc? I believe so!
+[34]  | What a spectacular way to die.
+[35]  | 
+[36]  | My task is done.
+[37]  | Nein. I cannot accept that order.
+[38]  | My mother would be so proud of me!
+[39]  | I have never doomed a race to extinction before! Lynx told me it was a special thrill.
+[40]  | That lummox is not even fit to polish my brass.
+[41]  | I have endured assassins, wild animals, and an entire Barry Manilow album, but I am losing patience with this C.O. of ours!
+[42]  | These are not the most disreputable, unsavory people I have ever worked with. I did do three semesters of law school.
+[43]  | Red alert! Aerial bombardment!
+[44]  | Tell me this equipment is meant merely as a test of my ability to operate under adverse conditions.
+[45]  | The worst is behind us.
+[46]  | I am glad I am not a female mercenary. They are not treated very well.
+[47]  | There's always room to grow.
+[48]  | There must be another approach.
+[49]  | Perhaps you can learn something from this.
+[50]  | 
+[51]  | 
+[52]  | Ivan is the master. It is an honor to work with him.
+[53]  | 
+[54]  | Buns is an excellent warrior...and a stunning woman!
+[55]  | Right now, I'm uncertain as to the appeal of our arrangement.
+[56]  | I see Mike... working on the other side? This puts a not-so-amusing light on the situation.
+[57]  | Shoot! I have been blinded.
+[58]  | I really should find something else to do.
+[59]  | Imagine calling this country home.
+[60]  | There are enemies in the vicinity.
+[61]  | We failed to locate all of them. I would not go crazy.
+[62]  | I am elated. It should be gift wrapped.
+[63]  | 
+[64]  | I have spotted the kid. If Joey's mother so desires, I'll happily wallop his buttocks.
+[65]  | It is our duty to rid this country of her presence. You will find us eager and ready to help you.
+[66]  | Ja! The enemies are dead.
+[67]  | I am suspicious of this shipment. I believe we have been cheated.
+[68]  | I won't be losing any sleep over it.
+[69]  | Good pussy, ja...
+[70]  | I am most proud to call myself a teammate. The leadership, excitement and adventure were all that I could ask for. I will be sad for this parting.
+[71]  | Ja, the enemies have left the sector. The wimps.
+[72]  | I will sleep now and work even harder when I wake.
+[73]  | Exactly what I needed. Back to the task at hand!
+[74]  | Ja, me too.
+[75]  | Broken! My patience is being tested.
+[76]  | Halt! Got a trap here.
+[77]  | Hmm. The ground looks unnatural.
+[78]  | Help! Drown... ing... ja....
+[79]  | Ja, I am here now.
+[80]  | 
+[81]  | Not you! I don't like listening to gossip, but there appears to be a consensus that you are not really much of a commander.
+[82]  | Not with you! You go through good soldiers as if they were a dime a dozen. I consider your proposition an unacceptable risk.
+[83]  | I cannot. I'm getting my pilot's license. You may congratulate me.
+[84]  | I cannot, I need to be in divorce court. Had you given me more notice I could have got a continuance or made whatever arrangements were necessary.
+[85]  | Ja, das ist Grunty, Helmut Grunther. I will return your call, but you must leave a message. Now.
+[86]  | Very well. It has been a delight to work for you.
+[87]  | 
+[88]  | 
+[89]  | 
+[90]  | It is fast approaching the end of our contract. I assume you wish to renew, ja?
+[91]  | You have chosen wisely.
+[92]  | Super.
+[93]  | I would gladly eat nails to work wherever Ivan is working. So, I am delighted to join. Please do not tell Nails what I just said or interpret any untoward.
+[94]  | 
+[95]  | I have a certain attraction to Buns Sonderguard. I think it is the endearing way she cocks her head to the side just before she blows a hole in an enemy's gut. Since she's with you, I am with you, too.
+[96]  | Nein, nothing to take personally, but I find your style irritating and amateurish. I don't think I'll ever work for you again.
+[97]  | Achtung! I told you...
+[98]  | You should have brought cash. Because I don't come cheap, and I don't take American Express.
+[99]  | You reveal your bad judgment. Very well, goodbye.
+[100] | Not with you! You go through good soldiers as if they were a dime a dozen. I consider your proposition an unacceptable risk.
+[101] | 
+[102] | 
+[103] | 
+[104] | I would gladly eat nails to work wherever Ivan is working. So, I am delighted to join. And please do not tell Nails what I just said or interpret any untoward.
+[105] | 
+[106] | I have a certain attraction to Buns Sonderguard. I think it is the endearing way she cocks her head to the side just before she blows a hole in an enemy's gut. Since she's with you, I am with you, too.
+[107] | Achtung! I told you...
+[108] | You should have brought cash. Because I don't come cheap, and I don't take American Express.
+[109] | Ja, das ist Grunty.
+[110] | I'm sure you're aware of my record with A.I.M. If not, you should review it immediately.
+[111] | Make it shnappy!
+[112] | How long do you wish to engage my services?
+[113] | Life is too short to sit around. Goodbye.
+[114] | 
+[115] | 
+[116] | Ja, ist almost time for us to part company. My engagement is nearly over.
+[117] | I am now worth a bit more with my experience, ja?

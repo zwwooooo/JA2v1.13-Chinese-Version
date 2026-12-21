@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <CIV_GROUP_NAMES>
   <NAME>
 	<uiIndex>0</uiIndex>
@@ -17,91 +17,91 @@
  <NAME>
 	<uiIndex>2</uiIndex>
 	<Enabled>1</Enabled>
-    <szGroup>KingPin黑帮</szGroup>
+    <szGroup>KingPin</szGroup>
 	<AddToBattle>1</AddToBattle>
 	<Loyalty>0</Loyalty>
   </NAME>
   <NAME>
 	<uiIndex>3</uiIndex>
 	<Enabled>1</Enabled>
-    <szGroup>Sanmona武装力量</szGroup>
+    <szGroup>Sanmona Arms</szGroup>
 	<AddToBattle>0</AddToBattle>
 	<Loyalty>0</Loyalty>
   </NAME>
   <NAME>
 	<uiIndex>4</uiIndex>
 	<Enabled>0</Enabled>
-    <szGroup>赞助人</szGroup>
+    <szGroup>Angels</szGroup>
 	<AddToBattle>0</AddToBattle>
 	<Loyalty>1</Loyalty>
   </NAME>
   <NAME>
 	<uiIndex>5</uiIndex>
 	<Enabled>0</Enabled>
-    <szGroup>乞丐</szGroup>
+    <szGroup>Beggars</szGroup>
 	<AddToBattle>0</AddToBattle>
 	<Loyalty>1</Loyalty>
   </NAME>
   <NAME>
 	<uiIndex>6</uiIndex>
 	<Enabled>0</Enabled>
-    <szGroup>观光客</szGroup>
+    <szGroup>Tourists</szGroup>
 	<AddToBattle>0</AddToBattle>
 	<Loyalty>1</Loyalty>
   </NAME>
   <NAME>
 	<uiIndex>7</uiIndex>
 	<Enabled>1</Enabled>
-    <szGroup>Alma民兵</szGroup>
+    <szGroup>Alma Militia</szGroup>
 	<AddToBattle>0</AddToBattle>
 	<Loyalty>0</Loyalty>
   </NAME>
   <NAME>
 	<uiIndex>8</uiIndex>
 	<Enabled>0</Enabled>
-    <szGroup>医生</szGroup>
+    <szGroup>Doctors</szGroup>
 	<AddToBattle>0</AddToBattle>
 	<Loyalty>1</Loyalty>
   </NAME>
   <NAME>
 	<uiIndex>9</uiIndex>
 	<Enabled>0</Enabled>
-    <szGroup>夫妻</szGroup>
+    <szGroup>Couple1</szGroup>
 	<AddToBattle>0</AddToBattle>
 	<Loyalty>1</Loyalty>
   </NAME>
   <NAME>
 	<uiIndex>10</uiIndex>
 	<Enabled>1</Enabled>
-    <szGroup>乡下人</szGroup>
+    <szGroup>Hicks</szGroup>
 	<AddToBattle>1</AddToBattle>
 	<Loyalty>0</Loyalty>
   </NAME>
   <NAME>
 	<uiIndex>11</uiIndex>
 	<Enabled>0</Enabled>
-    <szGroup>典狱官</szGroup>
+    <szGroup>Warden</szGroup>
 	<AddToBattle>0</AddToBattle>
 	<Loyalty>0</Loyalty>
   </NAME>
   <NAME>
 	<uiIndex>12</uiIndex>
 	<Enabled>0</Enabled>
-    <szGroup>废品回收站</szGroup>
+    <szGroup>Junkyard</szGroup>
 	<AddToBattle>0</AddToBattle>
 	<Loyalty>1</Loyalty>
   </NAME>
   <NAME>
 	<uiIndex>13</uiIndex>
 	<Enabled>1</Enabled>
-    <szGroup>工厂设施</szGroup>
+    <szGroup>Factory Kids</szGroup>
 	<AddToBattle>0</AddToBattle>
 	<Loyalty>1</Loyalty>
   </NAME>
   <NAME>
 	<uiIndex>14</uiIndex>
 	<Enabled>0</Enabled>
-    <szGroup>女王</szGroup>
+    <szGroup>Queens</szGroup>
 	<AddToBattle>0</AddToBattle>
 	<Loyalty>1</Loyalty>
   </NAME>
@@ -144,7 +144,7 @@
 	 <!-- This is the group assassins use, thus the name -->
 		<uiIndex>20</uiIndex>
 		<Enabled>0</Enabled>
-		<szGroup>民兵</szGroup>
+		<szGroup>Militia</szGroup>
 		<AddToBattle>0</AddToBattle>
 		<Loyalty>0</Loyalty>
 	</NAME>
@@ -152,7 +152,7 @@
     <!-- Prisoners of war the player keeps in his prison -->
 		<uiIndex>21</uiIndex>
 		<Enabled>1</Enabled>
-		<szGroup>俘虏</szGroup>
+		<szGroup>Prisoner</szGroup>
 		<AddToBattle>0</AddToBattle>
 		<Loyalty>0</Loyalty>
 	</NAME>

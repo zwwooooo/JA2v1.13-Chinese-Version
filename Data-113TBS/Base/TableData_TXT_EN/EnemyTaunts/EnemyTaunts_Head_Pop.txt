@@ -1,0 +1,20 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts_Head_Pop.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText,szTextCensored
+# ID	字段	译文
+0	szText	OK, I think it's pretty safe to assume he's dead.
+1	szText	OK, I think it's pretty safe to assume she's dead.
+2	szText	I think I'll skip lunch today.
+3	szText	Hahaha! Fucking awesome!
+3	szTextCensored	Hahaha! Freaking awesome!
+4	szText	Fuck yeah! I love this job!
+4	szTextCensored	Hell yeah! I love this job!
+5	szText	It's OK, you weren't using it anyway.
+6	szText	Boom, head shot!
+7	szText	Wow!
+8	szText	Mind blown!
+9	szText	I wasn't even trying.
+10	szText	Did somebody take a picture?
+11	szText	Pop goes the zit!
+12	szText	Somebody call an ambulance!
+13	szText	Does this mean I can read minds now?

@@ -1,0 +1,30 @@
+# JA2v113XmlTools TXT v1
+# 文件: Items/AttachmentSlots.xml
+# 规则: 标识=uiSlotIndex 条目=ATTACHMENTSLOTLIST/ATTACHMENTSLOT 字段=szSlotName
+# ID	字段	译文
+0	szSlotName	Don't touch me
+1	szSlotName	Default slot 1
+2	szSlotName	Default slot 2
+3	szSlotName	Default slot 3
+4	szSlotName	Default slot 4
+5	szSlotName	Barrel Attachments
+6	szSlotName	Laser Attachments
+7	szSlotName	Sight Attachments
+8	szSlotName	Scope Attachments
+9	szSlotName	Stock Attachments
+10	szSlotName	Ammo Attachments
+11	szSlotName	Internal Attachments
+12	szSlotName	External Attachments 1
+13	szSlotName	Underbarrel Attachments
+14	szSlotName	Rifle Grenade
+15	szSlotName	Rocket Launcher Slot
+16	szSlotName	Rifle Grenade
+17	szSlotName	Rifle Grenade
+18	szSlotName	Rifle Grenade
+19	szSlotName	Rifle Grenade
+20	szSlotName	Rifle Grenade
+21	szSlotName	Rifle Grenade
+22	szSlotName	Rocket Launcher Slot
+23	szSlotName	Rocket Launcher Slot
+24	szSlotName	Rocket Launcher Slot
+25	szSlotName	Rocket Launcher Slot

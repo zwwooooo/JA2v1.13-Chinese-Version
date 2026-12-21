@@ -1,0 +1,31 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 095.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 23   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Well... who have we here?
+[2]  | Look who the cat dragged in.
+[3]  | So uh, you're a soldier...
+[4]  | The country is beautiful this time of year, don't you think?
+[5]  | Well... thank you, but I'm already spoken for. I can't be taking gifts from just anyone.
+[6]  | My...aren't we the hurried one.
+[7]  | If you're trying to excite me with your forcefulness, it's working.
+[8]  | Me? A mercenary? Oh, I don't think so... I am an artiste.
+[9]  | Oh... ah... ah... the PAIN!
+[10] | I'm so sorry, but you'll have to come back another time.
+[11] | I'll be sure to put this in my tip jar.
+[12] | Look at those muscles... I bet you work out... Everything looks so tight.
+[13] | So many big burly men... And it's not even my birthday.
+[14] | I hope you're not here to get an eagle on your shoulder. Simply everybody wants the eagle. Boring, boring, boring...they're so passe.
+[15] | The moment I saw you, I saw wild peacock. A vibrant multi-colored peacock spreading its feathers of manhood across your...right buttock. Dancing euphoric, yet sitting determined, declaring its presence.
+[16] | It won't hurt a bit... I promise.
+[17] | I won't be doing tattoos forever, you know. No, my big burly man, Kyle Lemmons will one day be the proprietor of his own leather boutique... with custom embroidery done by you know who... Kyle Lemmons - artiste.
+[18] | That's why I am renting this place from Mr. Klaus. I've had my left eye on that leather shop in town, but there's just no convincing that cute little Angel to sell. Oh, maybe one day...my dreams will come true.
+[19] | Oh, my...oh, my...stop my panting heart! The deed to Angel's leather shop. Can it be? Why, yes... of course I'll buy it from you. I'll give you everything I have for it.
+[20] | Here you go... ten thousand dollars. Oh, I can't believe this! I will never, ever, forget you. You made my dreams come true. You sweetheart, you.
+[21] | I don't mean to be pushy... but I'll have to close the shop soon. I have to rush off home to feed my pussycats.
+[22] | You raving lunatic, you. You...you bully!
+[23] | Oh! Oh! Oh my! What? Talk now? Are you crazy?

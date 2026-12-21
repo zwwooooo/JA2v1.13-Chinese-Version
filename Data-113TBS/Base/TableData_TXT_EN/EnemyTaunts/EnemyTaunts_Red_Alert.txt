@@ -1,0 +1,36 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts_Red_Alert.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText,szTextCensored
+# ID	字段	译文
+0	szText	They're here!
+1	szText	Now the fun can start!
+2	szText	I've waited a looong time for this.
+3	szText	Sucker with the lowest body count buys drinks!
+4	szText	They have no idea what they are in for...
+5	szText	Everyone get ready!
+6	szText	Killing time!
+7	szText	I call dibs on any rocket launchers we loot from their corpses!
+8	szText	Finally! Some carnage!
+9	szText	Oh, I can't wait to get my hands on them!
+10	szText	Finally, my training will pay off.
+11	szText	Everybody, wake up!
+12	szText	Time to earn my paycheck...
+13	szText	Now I'll be able to prove myself.
+14	szText	We have the tactical advantage!
+15	szText	Maybe I'll get a medal!
+16	szText	We're under attack!
+17	szText	Oh, ain't that just great?
+18	szText	Can't guy get a nap around here?
+19	szText	Enemy attack. That's something new.
+20	szText	Yay. 'Cause nobody saw that coming.
+21	szText	I'm totally gonna desert as soon as we start losing.
+22	szText	Thanks for turning my shitty day into a complete disaster, assholes!
+23	szText	Take positions!
+24	szText	I hoped this would never happen...
+25	szText	Fire at will!
+26	szText	It was bound to happen eventually.
+27	szText	Alert! Alert!
+28	szText	Intruders!
+29	szText	We've got company!
+30	szText	Enemy detected!
+31	szText	Enemy over here!

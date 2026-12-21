@@ -1,0 +1,123 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 048.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 115   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Spotted the enemy.
+[2]   | Enemy force now in sight.
+[3]   | Okay, time to take the gloves off.
+[4]   | Reporting visual confirmation of a large nauseating creature.
+[5]   | God almighty, look at that. Now activating involuntary gag reflex.
+[6]   | Evidence of a creature attack. Possible evisceration.
+[7]   | Detecting a suspicious sound in the vicinity.
+[8]   | <sniff> Nasal passages are registering a highly offensive odor, likely due to the presence of a creature.
+[9]   | This is a high-anxiety area. I'll attempt to compensate for decreased control of excretory functions.
+[10]  | No creatures in sight...but I can't shake this feeling.
+[11]  | These creatures from the depths of hell are starting to annoy me.
+[12]  | Check that out.
+[13]  | Something there.
+[14]  | My firearm requires ammunition.
+[15]  | These wounds are badly in need of dressing... and I want some aspirin.
+[16]  | Wolf was a good man and a competent soldier who died in the line of duty, as he would have wanted. Too bad there's not enough left of him to bury. Okay, that's enough.
+[17]  | Len was a fine warrior. I learned a lot from him, and it was an honor to serve in his company. All right, enough sentimentality.
+[18]  | 
+[19]  | I'm experiencing a temporary lapse of...of...something.
+[20]  | My gun is jammed. Requires immediate attention.
+[21]  | Enemy bearing down.
+[22]  | My wounds are minor. There should be no permanent damage.
+[23]  | That was close. But close doesn't count.
+[24]  | Tough bead to draw from here.
+[25]  | The flow of blood from this wound should be staunched.
+[26]  | I can't go on without rest. I apologize for my weakness.
+[27]  | Overtaxing... respiratory system. Must take a breather.
+[28]  | Enemy, dead.
+[29]  | Creature, exterminated.
+[30]  | 
+[31]  | 
+[32]  | 
+[33]  | 
+[34]  | I WILL suppress my nausea.
+[35]  | 
+[36]  | Assignment completed. Awaiting orders.
+[37]  | No sir.
+[38]  | Female target, obliterated.
+[39]  | The queen mother destroyed, mission accomplished. Ready to move out, sir!
+[40]  | It's not my place to say what I really think of that low-down scum-bucket.
+[41]  | I only have myself to blame for joining this miserable excuse for a team.
+[42]  | How did I manage to find myself on this busload of section eights?
+[43]  | Aerial attack! Take cover, NOW!
+[44]  | I don't appreciate being outfitted with factory seconds and poorly maintained equipment.
+[45]  | You can call me an ass, but I'm totally committed, sir. Anything you need, you ask.
+[46]  | 
+[47]  | There's always room for improvement.
+[48]  | That course of action would be foolish.
+[49]  | That was a lapse of leadership, sir.
+[50]  | 
+[51]  | 
+[52]  | Yet another example of Wolf's fine work.
+[53]  | Len should be mercenary of the year.
+[54]  | 
+[55]  | I've learned that you haven't kept current with your payments. I tend not to have a forgiving nature when putting my life on the line. Therefore, I'm tendering my resignation effective immediately.
+[56]  | 
+[57]  | Bad news! I've lost visuals.
+[58]  | This is embarrassing, sir, but I'm unable to do it.
+[59]  | An upstanding citizen.
+[60]  | I have ascertained an enemy presence, sir.
+[61]  | Enemies remain alive, sir, though they have proved difficult to locate.
+[62]  | 
+[63]  | It was nothing.
+[64]  | It's that disrespectful teenager, sir. In my opinion, the boy suffers from absent father syndrome. Nothing a good strapping wouldn't cure, sir.
+[65]  | Sir. An honorable discharge, I am assuming.
+[66]  | Enemy presence eliminated, sir.
+[67]  | There is a higher volume of air in this box than I expected. I believe something is missing.
+[68]  | I choose to offer no opinion on killing that useless flab of flesh, other than I believe it was fully justified, sir.
+[69]  | Highly aggressive feline!
+[70]  | Every job worth doing is worth doing well, and we did it very well. It has been my pleasure and honor to serve you, sir, and as such, I should hope that you will consider me for future assignments.
+[71]  | The enemies have retreated, sir.
+[72]  | I must rest to maintain optimum performance level. I will sleep now.
+[73]  | Awake and back to maximum efficiency.
+[74]  | Copy that.
+[75]  | Poor equipment gives poor results. This is not pleasant.
+[76]  | Halt! Booby trap detected.
+[77]  | Caution! Chance to severely hurt ourselves over there, sir.
+[78]  | Water deeper than anticipated, sir, and causing substantial buoyancy problems.
+[79]  | Destination achieved, sir.
+[80]  | 
+[81]  | 
+[82]  | 
+[83]  | 
+[84]  | 
+[85]  | 
+[86]  | 
+[87]  | 
+[88]  | 
+[89]  | 
+[90]  | 
+[91]  | 
+[92]  | 
+[93]  | 
+[94]  | 
+[95]  | 
+[96]  | 
+[97]  | 
+[98]  | 
+[99]  | 
+[100] | 
+[101] | 
+[102] | 
+[103] | 
+[104] | 
+[105] | 
+[106] | 
+[107] | 
+[108] | 
+[109] | 
+[110] | 
+[111] | 
+[112] | 
+[113] | 
+[114] | 
+[115] | 

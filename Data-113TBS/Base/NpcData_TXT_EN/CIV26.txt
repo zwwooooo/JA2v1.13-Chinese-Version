@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV26.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | My death shall curse you.
+[2]  | My friends will deal with you.
+[3]  | I am just one of many.
+[4]  | Enjoy it now! But I will wait for you in Hell.
+[5]  | Kill me. Or do you lack the guts.
+[6]  | It was luck.
+[7]  | Your time will come, too.
+[8]  | I do not fear you or death.
+[9]  | God will judge you for this.
+[10] | Others will take care of you.
+[11] | Kill me, so I don't have to look at your ugly face anymore.
+[12] | We will meet again. You can be sure.
+[13] | You coward.
+[14] | You will be next.
+[15] | If I could spit, it would hit your face.

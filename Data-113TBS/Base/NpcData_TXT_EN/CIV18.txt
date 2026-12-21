@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV18.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Remember to stay out of trouble.
+[2]  | Hope you're having good time.
+[3]  | You should pop into one of the bars for a cold one. Do ya good.
+[4]  | There's a lot of ways to spend money in this town. All of them fun.
+[5]  | Remember... Ya step out line, this town can turn real quick.
+[6]  | Town's like an amusement park for big people.
+[7]  | Lighten up, you're on vacation.
+[8]  | Ya should be smiling by now.
+[9]  | Did ya check out the Club. Use to have some good bouts there.
+[10] | Hope body armor ain't the only protection ya brought.
+[11] | War or no war...life's always good in San Mona.
+[12] | San Mona is like Vegas without cops.
+[13] | Ya stay here long enough, ya forget about your troubles.
+[14] | I love it here. Got all anyone could want.
+[15] | Ya look like ya could use a drink.

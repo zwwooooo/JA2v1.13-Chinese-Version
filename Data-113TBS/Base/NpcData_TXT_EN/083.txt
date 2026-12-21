@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 083.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Hi there.
+[2]  | Out and about again, eh?
+[3]  | Hardware store's got duty-free kitchen utensils. There's something good about this place anyway.
+[4]  | Nosy assholes here. Guy says, "So, you're American?" and I says, "No, Scottish. Raised in Canada. I lost my accent, eh?" Like it's his business.
+[5]  | I got no use for it.
+[6]  | People been leaving left and right. I kinda like it. Gives the place more room.
+[7]  | Look, I haven't got any problem with you.
+[8]  | I'm Canadian. We're just peacekeepers, eh?
+[9]  | I... need... a... doctor.
+[10] | Well, it's been real, eh?
+[11] | Thanks, eh? Feeling better, eh.
+[12] | Number's up, sucker.
+[13] | Thanks, eh? I was running a little low.
+[14] | I'm gonna chop you up in little pieces, man!
+[15] | I don't want to be a target, eh? You quiet things down first.

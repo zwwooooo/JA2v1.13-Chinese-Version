@@ -1,117 +1,125 @@
-The punk's got me sighted.
-Got a tuned up twerp here junior.
-These punks are all over the place.
-The punk's got me sighted.
-Now I've met them all.
-That's it, get the old guy to do the dirty work.
-I'm sure I heard something.
-We've come too far.
-That's it, get the old guy to do the dirty work.
-Can't let nothing stand in our way junior.
-These punks are all over the place.
-I'm sure I saw something around here.
-Look junior.
-I need bullets now junior!
-My life's flashing before my eyes junior and it's flashing quickly...
-Pops McGillicutty is dead? God. We've fought a lot of battles together. I'm sure he would've wanted to go out this way.
-
-
-Where was I going again?
-This is suicidal! My gun won't fire!
-The punk's trying to take me down!
-That's it junior. I'm retiring.
-Thank my lucky stars.
-I haven't got a line of fire junior.
-I've felt better.
-If I don't get my adrenalin going soon junior I'm gonna fall into a slumber.
-I'm getting kinda old for this.
-Good riddance punk.
-Good riddance punk.
-I've always wanted to do this junior. I'm gonna make that cocky whippersnapper Garry Roachburn suffer!
-
-
-Did Biff teach you everything you know junior?
-When we get a chance junior I'll need some dressing.
-
-There. Now I'm ready.
-I don't want to do this junior.
-This isn't gonna cost me anything is it missy?
-I was doing this kind of thing before you were born junior.
-You haven't shaken my skepticism yet junior.
-The way your luck's running junior it's no longer good for my reputation to be on your team.
-I can't tell you how much I miss the old days junior. There was only fifteen of us working for A.I.M. and we always had work.
-It's hard to believe you're still alive.
-I believe O'Brian ows you a kiss junior.
-You civilians... fiddling with things for no reason. I don't need this. You've got to give the team a chance junior.
-Basically I take care of myself. I eat right, avoid seaport women.
-I've got a full squad's worth of experience under my hood junior.
-Ok junior, I'll look the other way this time.
-Have you been drinking junior?
-It looks like that mouthy twerp Roachburn.
-
-You can't do that to Pops junior and expect to get away with it.
-
-
-Another job came in junior. I think of taking the one that offers the best signing bous.
-Let the old guy give you some advice here junior. Hide! Hide real well!
-We ain't got a chance now junior.
-Rookie mistake.
-Smart negotiating there junior.
-Greenhorn alert! Greenhorn alert!
-Can't let nothing stand in our way junior.
-I'll take care of her.
-
-Look junior.
-Junior, you've got too many new guys joining up, and too many old guys getting their walking papers. In my age I don't need the crap.
-We finished off that gang of punks junior.
-I don't understand what went wrong.
-I was willing to listen junior but you blew it.
-I've met them all.
-We've got the job done junior!
-We definitely came out on top.
-
-
-I've heard plenty.
-This thing's as old as I am. I can't get it to work.
-It's triggered junior. Triggered to take an arm.
-I wouldn't be surprised if those punks planted something around here.
-My age is catching up with me junior. I can't stay afloat!
-That's it junior.
-
-Not today. I've got to live a long time junior and I attribute it to my cautiousness.
-No son. I've met them all, but I ain't never heard of any quite as deadly as yourself.
-No junior. You might recall I was there. I left in protest.
-It's a heck of a coincidence junior but everyone is offering the same amount.
-Feels good doesn't it junior? ... Where was I going again?
-It's highly disrespectful junior. I'll be removing you from the list of potentials.
-I can't work for you as long as that cocky whippersnapper Garry Roachburn is on your team.
-
-
-We should keep the time in mind junior.
-I'm not feeling quite as uptight as I was junior. I guess I could stay for a little while longer.
-You've got a new merc junior.
-It's always a pleasure to work with pops junior. Simply because he's there I'll make the trip.
-
-
-No junior. With your luck it's hard to believe you're still alive.
-Just like I already told you...
-Looks like you have cash flow problems junior.
-It was a pleasant experience junior. We'll be seing you.
-I've seen them all and I ain't never seen any quite as deadly as yourself junior. I'm getting my tail out of here while it's still intact.
-If that cocky little snitch Garry Roachburn had been on your team before I joined son I never would've. Now unload him or I'm leaving.
-
-
-I'm looking forward to working for you junior. It's always a pleasure to work with pops.
-
-
-Just like I already told you...
-Looks like you have cash flow problems junior.
-I'm looking forward to working for you junior.
-I've got a full squad's worth of experience under my hood junior.
-Come on junior...
-I think we can work something out junior. Just give me some time.
-Sorry junior, but I'm gonna have to go with the highest.
-I'm gonna make that cocky whippersnapper Garry Roachburn suffer!
-
-There won't be none of that wailing and dealing crap this time around junior.
-Look junior, the cash is gonna help finance my retirement.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 250.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | The punk's got me sighted.
+[2]   | Got a tuned up twerp here junior.
+[3]   | These punks are all over the place.
+[4]   | The punk's got me sighted.
+[5]   | Now I've met them all.
+[6]   | That's it, get the old guy to do the dirty work.
+[7]   | I'm sure I heard something.
+[8]   | We've come too far.
+[9]   | That's it, get the old guy to do the dirty work.
+[10]  | Can't let nothing stand in our way junior.
+[11]  | These punks are all over the place.
+[12]  | I'm sure I saw something around here.
+[13]  | Look junior.
+[14]  | I need bullets now junior!
+[15]  | My life's flashing before my eyes junior and it's flashing quickly...
+[16]  | Pops McGillicutty is dead? God. We've fought a lot of battles together. I'm sure he would've wanted to go out this way.
+[17]  | 
+[18]  | 
+[19]  | Where was I going again?
+[20]  | This is suicidal! My gun won't fire!
+[21]  | The punk's trying to take me down!
+[22]  | That's it junior. I'm retiring.
+[23]  | Thank my lucky stars.
+[24]  | I haven't got a line of fire junior.
+[25]  | I've felt better.
+[26]  | If I don't get my adrenalin going soon junior I'm gonna fall into a slumber.
+[27]  | I'm getting kinda old for this.
+[28]  | Good riddance punk.
+[29]  | Good riddance punk.
+[30]  | I've always wanted to do this junior. I'm gonna make that cocky whippersnapper Garry Roachburn suffer!
+[31]  | 
+[32]  | 
+[33]  | Did Biff teach you everything you know junior?
+[34]  | When we get a chance junior I'll need some dressing.
+[35]  | 
+[36]  | There. Now I'm ready.
+[37]  | I don't want to do this junior.
+[38]  | This isn't gonna cost me anything is it missy?
+[39]  | I was doing this kind of thing before you were born junior.
+[40]  | You haven't shaken my skepticism yet junior.
+[41]  | The way your luck's running junior it's no longer good for my reputation to be on your team.
+[42]  | I can't tell you how much I miss the old days junior. There was only fifteen of us working for A.I.M. and we always had work.
+[43]  | It's hard to believe you're still alive.
+[44]  | I believe O'Brian ows you a kiss junior.
+[45]  | You civilians... fiddling with things for no reason. I don't need this. You've got to give the team a chance junior.
+[46]  | Basically I take care of myself. I eat right, avoid seaport women.
+[47]  | I've got a full squad's worth of experience under my hood junior.
+[48]  | Ok junior, I'll look the other way this time.
+[49]  | Have you been drinking junior?
+[50]  | It looks like that mouthy twerp Roachburn.
+[51]  | 
+[52]  | You can't do that to Pops junior and expect to get away with it.
+[53]  | 
+[54]  | 
+[55]  | Another job came in junior. I think of taking the one that offers the best signing bous.
+[56]  | Let the old guy give you some advice here junior. Hide! Hide real well!
+[57]  | We ain't got a chance now junior.
+[58]  | Rookie mistake.
+[59]  | Smart negotiating there junior.
+[60]  | Greenhorn alert! Greenhorn alert!
+[61]  | Can't let nothing stand in our way junior.
+[62]  | I'll take care of her.
+[63]  | 
+[64]  | Look junior.
+[65]  | Junior, you've got too many new guys joining up, and too many old guys getting their walking papers. In my age I don't need the crap.
+[66]  | We finished off that gang of punks junior.
+[67]  | I don't understand what went wrong.
+[68]  | I was willing to listen junior but you blew it.
+[69]  | I've met them all.
+[70]  | We've got the job done junior!
+[71]  | We definitely came out on top.
+[72]  | 
+[73]  | 
+[74]  | I've heard plenty.
+[75]  | This thing's as old as I am. I can't get it to work.
+[76]  | It's triggered junior. Triggered to take an arm.
+[77]  | I wouldn't be surprised if those punks planted something around here.
+[78]  | My age is catching up with me junior. I can't stay afloat!
+[79]  | That's it junior.
+[80]  | 
+[81]  | Not today. I've got to live a long time junior and I attribute it to my cautiousness.
+[82]  | No son. I've met them all, but I ain't never heard of any quite as deadly as yourself.
+[83]  | No junior. You might recall I was there. I left in protest.
+[84]  | It's a heck of a coincidence junior but everyone is offering the same amount.
+[85]  | Feels good doesn't it junior? ... Where was I going again?
+[86]  | It's highly disrespectful junior. I'll be removing you from the list of potentials.
+[87]  | I can't work for you as long as that cocky whippersnapper Garry Roachburn is on your team.
+[88]  | 
+[89]  | 
+[90]  | We should keep the time in mind junior.
+[91]  | I'm not feeling quite as uptight as I was junior. I guess I could stay for a little while longer.
+[92]  | You've got a new merc junior.
+[93]  | It's always a pleasure to work with pops junior. Simply because he's there I'll make the trip.
+[94]  | 
+[95]  | 
+[96]  | No junior. With your luck it's hard to believe you're still alive.
+[97]  | Just like I already told you...
+[98]  | Looks like you have cash flow problems junior.
+[99]  | It was a pleasant experience junior. We'll be seing you.
+[100] | I've seen them all and I ain't never seen any quite as deadly as yourself junior. I'm getting my tail out of here while it's still intact.
+[101] | If that cocky little snitch Garry Roachburn had been on your team before I joined son I never would've. Now unload him or I'm leaving.
+[102] | 
+[103] | 
+[104] | I'm looking forward to working for you junior. It's always a pleasure to work with pops.
+[105] | 
+[106] | 
+[107] | Just like I already told you...
+[108] | Looks like you have cash flow problems junior.
+[109] | I'm looking forward to working for you junior.
+[110] | I've got a full squad's worth of experience under my hood junior.
+[111] | Come on junior...
+[112] | I think we can work something out junior. Just give me some time.
+[113] | Sorry junior, but I'm gonna have to go with the highest.
+[114] | I'm gonna make that cocky whippersnapper Garry Roachburn suffer!
+[115] | 
+[116] | There won't be none of that wailing and dealing crap this time around junior.
+[117] | Look junior, the cash is gonna help finance my retirement.

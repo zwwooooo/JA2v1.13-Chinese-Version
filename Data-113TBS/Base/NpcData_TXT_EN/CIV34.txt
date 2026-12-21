@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV34.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Thank you for saving us.
+[2]  | Now... I can go home and be with my family.
+[3]  | I am scared no more. You have saved us.
+[4]  | I make clothing no more!
+[5]  | We are free!
+[6]  | We no longer have to work here!
+[7]  | My mother is going to be very happy.
+[8]  | We can go home!
+[9]  | I wish I was old enough to kill her myself.
+[10] | We work here no more.
+[11] | Thank you for freeing us.
+[12] | I can help my parents now!
+[13] | I can't wait to tell my father!
+[14] | I hated Doreen!
+[15] | We can go play!

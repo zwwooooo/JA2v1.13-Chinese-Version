@@ -6,7 +6,7 @@
 		<ubTotalStaffLimit>2</ubTotalStaffLimit>
 		<ASSIGNMENT>
 			<ubAssignmentType>DOCTOR</ubAssignmentType>
-			<szTooltipText>Perform life-saving surgery on your wounded men, using state-of-the-art equipment. Increases the DOCTOR's efficiency.</szTooltipText>
+			<szTooltipText>用更好的设备给你的伤兵做手术，提高医疗效果。</szTooltipText>
 			<ubStaffLimit>2</ubStaffLimit>
 			<usPerformance>200</usPerformance>
 			<usKitDegrade>40</usKitDegrade>
@@ -19,12 +19,12 @@
 
 	<FACILITYTYPE>
 		<ubIndex>2</ubIndex>
-		<szFacilityName>医院</szFacilityName>
-		<szFacilityShortName>医院</szFacilityShortName>
+		<szFacilityName>小破酒吧</szFacilityName>
+		<szFacilityShortName>酒吧</szFacilityShortName>
 		<ubTotalStaffLimit>5</ubTotalStaffLimit>
 		<ASSIGNMENT>
 			<ubAssignmentType>REST</ubAssignmentType>
-			<szTooltipText>Have a drink at the local bar! Increases loyalty in this town, for a price and a chance to get drunk.</szTooltipText>
+			<szTooltipText>在当地的酒吧灌一把！用你花的钱和灌倒的人来增加城镇的支持度。</szTooltipText>
 			<ubStaffLimit>4</ubStaffLimit>
 			<usPerformance>150</usPerformance>
 			<sCostPerHour>15</sCostPerHour>
@@ -53,7 +53,7 @@
 		</ASSIGNMENT>
 		<ASSIGNMENT>
 			<ubAssignmentType>GATHER_RUMOURS</ubAssignmentType>
-			<szTooltipText>Have a drink at the... Yeah, you wish! Just buy people a round and immediately report any info they may spill.</szTooltipText>
+			<szTooltipText>在哪个地方喝一杯好呢。对，跟你猜的一样！去给那些人买酒，报告他们泄密的情报。</szTooltipText>
 			<ubStaffLimit>1</ubStaffLimit>
 			<usPerformance>150</usPerformance>
 			<sCostPerHour>15</sCostPerHour>
@@ -79,12 +79,12 @@
 
 	<FACILITYTYPE>
 		<ubIndex>3</ubIndex>
-		<szFacilityName>医院</szFacilityName>
-		<szFacilityShortName>医院</szFacilityShortName>
+		<szFacilityName>监狱区</szFacilityName>
+		<szFacilityShortName>监狱</szFacilityShortName>
 		<ubTotalStaffLimit>8</ubTotalStaffLimit>
 		<ASSIGNMENT>
 			<ubAssignmentType>INTERROGATE_PRISONERS</ubAssignmentType>
-			<szTooltipText>Your mercs can interrogate prisoners of war here. Prisoners might join your cause or give you helpful information.</szTooltipText>
+			<szTooltipText>你的佣兵可以在这审问战俘。囚犯可能加入你们，也可能给你些有用的信息。</szTooltipText>
 			<ubStaffLimit>4</ubStaffLimit>
 			<usPerformance>120</usPerformance>
 			<usPrisonBaseLimit>60</usPrisonBaseLimit>
@@ -93,7 +93,7 @@
 		</ASSIGNMENT>
 		<ASSIGNMENT>
 			<ubAssignmentType>PRISON_SNITCH</ubAssignmentType>
-			<szTooltipText>Masquerade as a prisoner and gain their trust to easily gather information and prevent mutiny attempts.</szTooltipText>
+			<szTooltipText>伪装成囚犯的一员，获取他们的信任来收集情报，并防止暴动袭击。</szTooltipText>
 			<ubStaffLimit>4</ubStaffLimit>
 			<usPerformance>120</usPerformance>
 			<CONDITIONS>
@@ -103,13 +103,13 @@
 
 	<FACILITYTYPE>
 		<ubIndex>4</ubIndex>
-		<szFacilityName>医院</szFacilityName>
-		<szFacilityShortName>医院</szFacilityShortName>
+		<szFacilityName>小型机场</szFacilityName>
+		<szFacilityShortName>机场</szFacilityShortName>
 		<ubTotalStaffLimit>4</ubTotalStaffLimit>
 		<pmcentrypoint>1</pmcentrypoint>
 		<ASSIGNMENT>
 			<ubAssignmentType>PRACTICE_STRENGTH</ubAssignmentType>
-			<szTooltipText>Spend some time loading and unloading aircraft. Increases the efficiency of STRENGTH practice.</szTooltipText>
+			<szTooltipText>去机场搬运货物来锻炼力量。</szTooltipText>
 			<ubStaffLimit>4</ubStaffLimit>
 			<usPerformance>130</usPerformance>
 		</ASSIGNMENT>
@@ -117,12 +117,12 @@
 
 	<FACILITYTYPE>
 		<ubIndex>5</ubIndex>
-		<szFacilityName>医院</szFacilityName>
-		<szFacilityShortName>医院</szFacilityShortName>
+		<szFacilityName>兵工厂</szFacilityName>
+		<szFacilityShortName>工厂</szFacilityShortName>
 		<ubTotalStaffLimit>2</ubTotalStaffLimit>
 		<ASSIGNMENT>
 			<ubAssignmentType>REPAIR_ITEMS</ubAssignmentType>
-			<szTooltipText>The machinery here can manufacture all sorts of replacements parts, which will increase your efficiency at repair, assuming you know how to use the complex machinery here.</szTooltipText>
+			<szTooltipText>这里的设备能生产各种零件，更方便你修理物品。当然你首先得懂得怎么用这些设备。</szTooltipText>
 			<ubStaffLimit>2</ubStaffLimit>
 			<usPerformance>200</usPerformance>
 			<usKitDegrade>30</usKitDegrade>
@@ -184,12 +184,12 @@
 
 	<FACILITYTYPE>
 		<ubIndex>6</ubIndex>
-		<szFacilityName>医院</szFacilityName>
-		<szFacilityShortName>医院</szFacilityShortName>
+		<szFacilityName>军营</szFacilityName>
+		<szFacilityShortName>军营</szFacilityShortName>
 		<ubTotalStaffLimit>10</ubTotalStaffLimit>
 		<ASSIGNMENT>
 			<ubAssignmentType>REST</ubAssignmentType>
-			<szTooltipText>There are plenty of beds here. It's a bit basic, but certainly better than resting outside!</szTooltipText>
+			<szTooltipText>这里有很多床铺，虽然有点简陋，不过总比天当房地当床好！</szTooltipText>
 			<ubStaffLimit>10</ubStaffLimit>
 			<usPerformance>110</usPerformance>
 			<usSleep>120</usSleep>
@@ -198,12 +198,12 @@
 
 	<FACILITYTYPE>
 		<ubIndex>7</ubIndex>
-		<szFacilityName>医院</szFacilityName>
-		<szFacilityShortName>医院</szFacilityShortName>
+		<szFacilityName>军事指挥中心</szFacilityName>
+		<szFacilityShortName>指挥所</szFacilityShortName>
 		<ubTotalStaffLimit>2</ubTotalStaffLimit>
 		<ASSIGNMENT>
 			<ubAssignmentType>STAFF</ubAssignmentType>
-			<szTooltipText>The war room here has all sorts of digital equipment, designed for maintaining a good grasp on the strategic situation across the country. This will help you coordinate your defenses and collecting information about enemy movements in the wilderness.</szTooltipText>
+			<szTooltipText>这个指挥所里有各种电子设备，用来监控各种战术战略信息，能帮助你有效的进行防御，获取野外敌人信息。</szTooltipText>
 			<ubStaffLimit>1</ubStaffLimit>
 			<fCountEnemiesInWild>1</fCountEnemiesInWild>
 			<CONDITIONS>
@@ -213,7 +213,7 @@
 		</ASSIGNMENT>
 		<ASSIGNMENT>
 			<ubAssignmentType>SPREAD_PROPAGANDA_GLOBAL</ubAssignmentType>
-			<szTooltipText>Take control of local information channels and control the flow of news in the entire region.</szTooltipText>
+			<szTooltipText>控制当地的信息渠道，掌控全部区域新闻的流通。</szTooltipText>
 			<ubStaffLimit>1</ubStaffLimit>
 			<CONDITIONS>
 				<ubMinimumWisdom>60</ubMinimumWisdom>
@@ -223,7 +223,7 @@
 		</ASSIGNMENT>
 		<ASSIGNMENT>
 			<ubAssignmentType>STRATEGIC_MILITIA_MOVEMENT</ubAssignmentType>
-			<szTooltipText>This military installation has a war room that allows you to move your militia in the strategic screen.</szTooltipText>
+			<szTooltipText>这个军事设施设有一个指挥室，可以用'W'、'S'、'A'、'D'键控制你的民兵在战略界面上移动。</szTooltipText>
 			<ubStaffLimit>2</ubStaffLimit>
 			<CONDITIONS>
 				<ubMinimumWisdom>70</ubMinimumWisdom>
@@ -235,12 +235,12 @@
 
 	<FACILITYTYPE>
 		<ubIndex>8</ubIndex>
-		<szFacilityName>医院</szFacilityName>
-		<szFacilityShortName>医院</szFacilityShortName>
+		<szFacilityName>射击靶场</szFacilityName>
+		<szFacilityShortName>靶场</szFacilityShortName>
 		<ubTotalStaffLimit>5</ubTotalStaffLimit>
 		<ASSIGNMENT>
 			<ubAssignmentType>PRACTICE_MARKSMANSHIP</ubAssignmentType>
-			<szTooltipText>Why not spend some time practicing your aim? The dummy targets are practically begging for it. It sure as hell beats taking pot-shots at rocks out in the wilderness.</szTooltipText>
+			<szTooltipText>为啥不花点时间来练习枪法？那些愚木的靶子在渴求被射。这肯定比在荒郊野地里射石头有趣得多。</szTooltipText>
 			<ubStaffLimit>5</ubStaffLimit>
 			<usPerformance>130</usPerformance>
 		</ASSIGNMENT>
@@ -248,12 +248,12 @@
 
 	<FACILITYTYPE>
 		<ubIndex>9</ubIndex>
-		<szFacilityName>医院</szFacilityName>
-		<szFacilityShortName>医院</szFacilityShortName>
+		<szFacilityName>A.C.A派出所</szFacilityName>
+		<szFacilityShortName>A.C.A</szFacilityShortName>
 		<ubTotalStaffLimit>2</ubTotalStaffLimit>
 		<ASSIGNMENT>
 			<ubAssignmentType>STAFF</ubAssignmentType>
-			<szTooltipText>The locals here may be willing to scout out the surrounding area for you. You can collect the information gleaned from them to get a better idea about enemy activity in this region.</szTooltipText>
+			<szTooltipText>当地人可能会愿意帮你侦察周边地区的动向。你可以通过他们收集更多更详细的有关这附近区域敌方的情报。</szTooltipText>
 			<ubStaffLimit>1</ubStaffLimit>
 			<fDetectEnemiesDynamic>1</fDetectEnemiesDynamic>
 			<ubDetectEnemiesImmediate>2</ubDetectEnemiesImmediate>
@@ -265,7 +265,7 @@
 		</ASSIGNMENT>
 		<ASSIGNMENT>
 			<ubAssignmentType>SPREAD_PROPAGANDA</ubAssignmentType>
-			<szTooltipText>Turn this small local office into a well-oiled propaganda machine, suppressing any bad news that reaches town and showing our actions in the best possible light.</szTooltipText>
+			<szTooltipText>将这个本地的小办事处纳入疯狂运作的宣传机器中，隔离任何传播到小镇的负面消息，并且在最好的一面展示我们的行为。</szTooltipText>
 			<ubStaffLimit>1</ubStaffLimit>
 			<CONDITIONS>
 				<ubMinimumWisdom>60</ubMinimumWisdom>
@@ -278,19 +278,19 @@
 
 	<FACILITYTYPE>
 		<ubIndex>10</ubIndex>
-		<szFacilityName>医院</szFacilityName>
-		<szFacilityShortName>医院</szFacilityShortName>
+		<szFacilityName>SAM导弹基地</szFacilityName>
+		<szFacilityShortName>SAM基地</szFacilityShortName>
 		<ubMilitiaTrainersAllowed>2</ubMilitiaTrainersAllowed>
 	</FACILITYTYPE>
 
 	<FACILITYTYPE>
 		<ubIndex>11</ubIndex>
-		<szFacilityName>医院</szFacilityName>
-		<szFacilityShortName>医院</szFacilityShortName>
+		<szFacilityName>矿场</szFacilityName>
+		<szFacilityShortName>矿场</szFacilityShortName>
 		<ubTotalStaffLimit>4</ubTotalStaffLimit>	
 		<ASSIGNMENT>
 			<ubAssignmentType>PRACTICE_EXPLOSIVES</ubAssignmentType>
-			<szTooltipText>Anyone who knows how to set explosives will be welcome in a mine. Increases efficiency of EXPLOSIVES training.</szTooltipText>
+			<szTooltipText>矿场总是欢迎那些懂得爆破的人。这里可以更高的效率练习爆破。</szTooltipText>
 			<ubStaffLimit>4</ubStaffLimit>
 			<usPerformance>150</usPerformance>
 			<CONDITIONS>
@@ -302,12 +302,12 @@
 
 	<FACILITYTYPE>
 		<ubIndex>12</ubIndex>
-		<szFacilityName>医院</szFacilityName>
-		<szFacilityShortName>医院</szFacilityShortName>
+		<szFacilityName>小教堂</szFacilityName>
+		<szFacilityShortName>教堂</szFacilityShortName>
 		<ubTotalStaffLimit>1</ubTotalStaffLimit>	
 		<ASSIGNMENT>
 			<ubAssignmentType>REST</ubAssignmentType>
-			<szTooltipText>A solemn hour of prayer and devotion in a quiet little church can help raise anyone's spirit. It might also convince the locals that you respect their way of life.</szTooltipText>
+			<szTooltipText>花点时间来祈祷可以提高大家的士气。这也在向当地人表达你尊重他们的生活方式。</szTooltipText>
 			<ubStaffLimit>1</ubStaffLimit>
 			<usPerformance>110</usPerformance>
 			<CONDITIONS>
@@ -327,12 +327,12 @@
 
 	<FACILITYTYPE>
 		<ubIndex>13</ubIndex>
-		<szFacilityName>医院</szFacilityName>
-		<szFacilityShortName>医院</szFacilityShortName>
+		<szFacilityName>拳击俱乐部</szFacilityName>
+		<szFacilityShortName>俱乐部</szFacilityShortName>
 		<ubTotalStaffLimit>2</ubTotalStaffLimit>	
 		<ASSIGNMENT>
 			<ubAssignmentType>PRACTICE_HEALTH</ubAssignmentType>
-			<szTooltipText>There's plenty of gymnastic equipment here, just waiting to be used. This is a great way to get a balanced work-out that might improve your shape considerably. Increases the efficiency of HEALTH training.</szTooltipText>
+			<szTooltipText>大量的健身器材在等着你去使用，想保持好身材一定要坚持锻炼。这里可以更高效的提高生命值。</szTooltipText>
 			<ubStaffLimit>2</ubStaffLimit>
 			<usPerformance>200</usPerformance>
 			<CONDITIONS>
@@ -345,15 +345,15 @@
 
 	<FACILITYTYPE>
 		<ubIndex>14</ubIndex>
-		<szFacilityName>医院</szFacilityName>
-		<szFacilityShortName>医院</szFacilityShortName>
+		<szFacilityName>国家博物馆</szFacilityName>
+		<szFacilityShortName>博物馆</szFacilityShortName>
 		<ubTotalStaffLimit>0</ubTotalStaffLimit>
 	</FACILITYTYPE>
 
 	<FACILITYTYPE>
 		<ubIndex>15</ubIndex>
-		<szFacilityName>医院</szFacilityName>
-		<szFacilityShortName>医院</szFacilityShortName>
+		<szFacilityName>实验室</szFacilityName>
+		<szFacilityShortName>实验室</szFacilityShortName>
 		<ubTotalStaffLimit>0</ubTotalStaffLimit>
 		<PRODUCTIONLINE>
 			<!-- Rocket Rifle -->
@@ -402,12 +402,12 @@
 
 	<FACILITYTYPE>
 		<ubIndex>16</ubIndex>
-		<szFacilityName>医院</szFacilityName>
-		<szFacilityShortName>医院</szFacilityShortName>
+		<szFacilityName>垃圾场</szFacilityName>
+		<szFacilityShortName>垃圾场</szFacilityShortName>
 		<ubTotalStaffLimit>6</ubTotalStaffLimit>
 		<ASSIGNMENT>
 			<ubAssignmentType>REPAIR_ITEMS</ubAssignmentType>
-			<szTooltipText>This place is practically littered with spare parts for anything you might imagine. This will certainly make any repair-work considerably easier.</szTooltipText>
+			<szTooltipText>这里到处丢弃着废弃的零件，别人手里的垃圾也许是你手中的宝贝？可以提高修理的效率。</szTooltipText>
 			<ubStaffLimit>6</ubStaffLimit>
 			<usPerformance>120</usPerformance>
 			<usFatigue>120</usFatigue>
@@ -415,7 +415,7 @@
 		</ASSIGNMENT>
 		<ASSIGNMENT>
 			<ubAssignmentType>REPAIR_VEHICLE</ubAssignmentType>
-			<szTooltipText>This place is practically littered with spare parts for anything you might imagine. This will certainly make any repair-work considerably easier.</szTooltipText>
+			<szTooltipText>垃圾也能派上大用场，说不定能找到些小玩意来修补你的爱车。可以以高修理汽车的效率。</szTooltipText>
 			<ubStaffLimit>2</ubStaffLimit>
 			<usPerformance>110</usPerformance>
 			<usFatigue>120</usFatigue>
@@ -423,7 +423,7 @@
 		</ASSIGNMENT>
 		<ASSIGNMENT>
 			<ubAssignmentType>REPAIR_ROBOT</ubAssignmentType>
-			<szTooltipText>This place is practically littered with spare parts for anything you might imagine. This will certainly make any repair-work considerably easier.</szTooltipText>
+			<szTooltipText>用垃圾来造机器人也许不太容易，但是这里比其它地方更容易找到些东西来修理它。可以提高修理机器人的效率。</szTooltipText>
 			<ubStaffLimit>1</ubStaffLimit>
 			<usPerformance>175</usPerformance>
 			<usFatigue>120</usFatigue>
@@ -433,12 +433,12 @@
 
 	<FACILITYTYPE>
 		<ubIndex>17</ubIndex>
-		<szFacilityName>医院</szFacilityName>
-		<szFacilityShortName>医院</szFacilityShortName>
+		<szFacilityName>度假海滩</szFacilityName>
+		<szFacilityShortName>海滩</szFacilityShortName>
 		<ubTotalStaffLimit>32</ubTotalStaffLimit>
 		<ASSIGNMENT>
 			<ubAssignmentType>REST</ubAssignmentType>
-			<szTooltipText>Sun, sand, surf. This sure as hell beats sleeping in a trench.</szTooltipText>
+			<szTooltipText>阳光、沙滩、冲浪，暂时忘记一下战争的硝烟来享受一下生活吧！</szTooltipText>
 			<ubStaffLimit>32</ubStaffLimit>
 			<sCostPerHour>15</sCostPerHour>
 			<usPerformance>160</usPerformance>
@@ -453,19 +453,19 @@
 
 	<FACILITYTYPE>
 		<ubIndex>18</ubIndex>
-		<szFacilityName>医院</szFacilityName>
-		<szFacilityShortName>医院</szFacilityShortName>
+		<szFacilityName>军用训练场遗迹</szFacilityName>
+		<szFacilityShortName>遗迹</szFacilityShortName>
 		<ubMilitiaTrainersAllowed>2</ubMilitiaTrainersAllowed>
 	</FACILITYTYPE>
 	
 	<FACILITYTYPE> 
 		<ubIndex>19</ubIndex>  
-		<szFacilityName>医院</szFacilityName>  
-		<szFacilityShortName>医院</szFacilityShortName>  
+		<szFacilityName>战地医院</szFacilityName>  
+		<szFacilityShortName>战地医院</szFacilityShortName>  
 		<ubTotalStaffLimit>2</ubTotalStaffLimit>  
 		<ASSIGNMENT> 
 			<ubAssignmentType>DOCTOR</ubAssignmentType>  
-			<szTooltipText>Perform urgent life-saving treatment on your wounded men in field conditions. Increases the DOCTOR's efficiency.</szTooltipText>  
+			<szTooltipText>在战地对伤员进行抢救。提高医疗效果。</szTooltipText>  
 			<ubStaffLimit>2</ubStaffLimit>  
 			<usPerformance>150</usPerformance>  
 			<usKitDegrade>40</usKitDegrade>  
@@ -478,12 +478,12 @@
 	
 	<FACILITYTYPE>
 		<ubIndex>20</ubIndex>
-		<szFacilityName>医院</szFacilityName>
-		<szFacilityShortName>医院</szFacilityShortName>
+		<szFacilityName>军营酒吧</szFacilityName>
+		<szFacilityShortName>酒吧</szFacilityShortName>
 		<ubTotalStaffLimit>10</ubTotalStaffLimit>
 		<ASSIGNMENT>
 			<ubAssignmentType>FACILITY_EAT</ubAssignmentType>
-			<szTooltipText>By taking over the army's barracks, you've also taken over the cantina inside. Your mercs can eat here.</szTooltipText>
+			<szTooltipText>占领了敌军军营的同时，你也占领了他们的酒吧。你的佣兵们可以进去大吃大喝一番了。</szTooltipText>
 			<ubStaffLimit>10</ubStaffLimit>
 			<sCostPerHour>10</sCostPerHour>
 			<sCantinaFoodModifier>500</sCantinaFoodModifier>
@@ -504,12 +504,12 @@
 	
 	<FACILITYTYPE>
 		<ubIndex>21</ubIndex>
-		<szFacilityName>医院</szFacilityName>
-		<szFacilityShortName>医院</szFacilityShortName>
+		<szFacilityName>军事监狱</szFacilityName>
+		<szFacilityShortName>监狱</szFacilityShortName>
 		<ubTotalStaffLimit>3</ubTotalStaffLimit>
 		<ASSIGNMENT>
 			<ubAssignmentType>INTERROGATE_PRISONERS</ubAssignmentType>
-			<szTooltipText>Your mercs can interrogate prisoners of war here. Prisoners might join your cause, or give you helpful information.</szTooltipText>
+			<szTooltipText>你的佣兵可以在这审问战俘。囚犯可能加入你们，也可能给你些有用的信息。</szTooltipText>
 			<ubStaffLimit>3</ubStaffLimit>
 			<usPerformance>100</usPerformance>
 			<usPrisonBaseLimit>20</usPrisonBaseLimit>
@@ -518,7 +518,7 @@
 		</ASSIGNMENT>
 		<ASSIGNMENT>
 			<ubAssignmentType>PRISON_SNITCH</ubAssignmentType>
-			<szTooltipText>Masquerade as a prisoner and gain their trust to easily gather information and prevent mutiny attempts.</szTooltipText>
+			<szTooltipText>伪装成囚犯的一员，获取他们的信任来收集情报，并防止暴动袭击。</szTooltipText>
 			<ubStaffLimit>3</ubStaffLimit>
 			<usPerformance>90</usPerformance>
 			<CONDITIONS>
@@ -528,12 +528,12 @@
 	
 	<FACILITYTYPE>
 		<ubIndex>22</ubIndex>
-		<szFacilityName>医院</szFacilityName>
-		<szFacilityShortName>医院</szFacilityShortName>
+		<szFacilityName>城镇监狱</szFacilityName>
+		<szFacilityShortName>监狱</szFacilityShortName>
 		<ubTotalStaffLimit>2</ubTotalStaffLimit>
 		<ASSIGNMENT>
 			<ubAssignmentType>INTERROGATE_PRISONERS</ubAssignmentType>
-			<szTooltipText>Your mercs can interrogate prisoners of war here. Prisoners might join your cause, or give you helpful information.</szTooltipText>
+			<szTooltipText>你的佣兵可以在这审问战俘。囚犯可能加入你们，也可能给你些有用的信息。</szTooltipText>
 			<ubStaffLimit>1</ubStaffLimit>
 			<usPerformance>90</usPerformance>
 			<usPrisonBaseLimit>5</usPrisonBaseLimit>
@@ -542,7 +542,7 @@
 		</ASSIGNMENT>
 		<ASSIGNMENT>
 			<ubAssignmentType>PRISON_SNITCH</ubAssignmentType>
-			<szTooltipText>Masquerade as a prisoner and gain their trust to easily gather information and prevent mutiny attempts.</szTooltipText>
+			<szTooltipText>伪装成囚犯的一员，获取他们的信任来收集情报，并防止暴动袭击。</szTooltipText>
 			<ubStaffLimit>1</ubStaffLimit>
 			<usPerformance>70</usPerformance>
 			<CONDITIONS>
@@ -552,8 +552,8 @@
 	
 	<FACILITYTYPE>
 		<ubIndex>23</ubIndex>
-		<szFacilityName>医院</szFacilityName>
-		<szFacilityShortName>医院</szFacilityShortName>
+		<szFacilityName>T恤工厂</szFacilityName>
+		<szFacilityShortName>工厂</szFacilityShortName>
 		<ubTotalStaffLimit>0</ubTotalStaffLimit>
 		<PRODUCTIONLINE>
 			<!-- create string -->
@@ -600,19 +600,30 @@
 			<usItemToCreate>195</usItemToCreate>
 			<sMinutesRequired>120</sMinutesRequired>
 			<sGridNo_Creation>12759</sGridNo_Creation>
-			<sHourlyCost>7</sHourlyCost>			
+			<sHourlyCost>7</sHourlyCost>
 			<usOptional_LoyaltyRequired>15</usOptional_LoyaltyRequired>
 			<usOptional_ItemUsedUp>311</usOptional_ItemUsedUp>
 			<usOptional_ItemUsedUp>1022</usOptional_ItemUsedUp>
 			<usOptional_ItemUsedUp>1022</usOptional_ItemUsedUp>
 		</PRODUCTIONLINE>
 		<PRODUCTIONLINE>
-			<!-- create green T-Shirt from string + rag (2x) -->
-			<usItemToCreate>1609</usItemToCreate>
+			<!-- create White Shirt (Civ Disguise) from string + rag (2x) -->
+			<usItemToCreate>1612</usItemToCreate>
 			<sMinutesRequired>120</sMinutesRequired>
 			<sGridNo_Creation>12917</sGridNo_Creation>
-			<sHourlyCost>7</sHourlyCost>			
-			<usOptional_LoyaltyRequired>15</usOptional_LoyaltyRequired>
+			<sHourlyCost>20</sHourlyCost>
+			<usOptional_LoyaltyRequired>40</usOptional_LoyaltyRequired>
+			<usOptional_ItemUsedUp>311</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>1022</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>1022</usOptional_ItemUsedUp>
+		</PRODUCTIONLINE>
+		<PRODUCTIONLINE>
+			<!-- create Blue Jeans (Civ Disguise) from string + rag (2x) -->
+			<usItemToCreate>1619</usItemToCreate>
+			<sMinutesRequired>120</sMinutesRequired>
+			<sGridNo_Creation>12917</sGridNo_Creation>
+			<sHourlyCost>20</sHourlyCost>
+			<usOptional_LoyaltyRequired>40</usOptional_LoyaltyRequired>
 			<usOptional_ItemUsedUp>311</usOptional_ItemUsedUp>
 			<usOptional_ItemUsedUp>1022</usOptional_ItemUsedUp>
 			<usOptional_ItemUsedUp>1022</usOptional_ItemUsedUp>
@@ -621,42 +632,124 @@
 			<!-- we have to build an upgrade before we can create uniforms -->
 			<szProductionName>Upgrade</szProductionName>
 			<sMinutesRequired>181</sMinutesRequired>
-			<sHourlyCost>100</sHourlyCost>			
-			<usOptional_LoyaltyRequired>15</usOptional_LoyaltyRequired>
+			<sHourlyCost>100</sHourlyCost>
+			<usOptional_LoyaltyRequired>80</usOptional_LoyaltyRequired>
 		</PRODUCTIONLINE>
 		<PRODUCTIONLINE>
-			<!-- create Field uniform from string (3x) + rag (3x) -->
+			<!-- create Woodland Boonie Hat from string (2x) + rag (2x) + WL camo kit -->
+			<szAdditionalRequirementTips> - Uniform requires upgrade</szAdditionalRequirementTips>
+			<usItemToCreate>285</usItemToCreate>
+			<sMinutesRequired>200</sMinutesRequired>
+			<sGridNo_Creation>11316</sGridNo_Creation>
+			<sHourlyCost>25</sHourlyCost>
+			<usOptional_LoyaltyRequired>80</usOptional_LoyaltyRequired>
+			<usOptional_ItemUsedUp>311</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>311</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>1022</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>1022</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>205</usOptional_ItemUsedUp>
+		</PRODUCTIONLINE>
+		<PRODUCTIONLINE>
+			<!-- create Woodland BDU Jacket from string (3x) + rag (3x) + WL camo kit -->
 			<szAdditionalRequirementTips> - Uniform requires upgrade</szAdditionalRequirementTips>
 			<usItemToCreate>284</usItemToCreate>
 			<sMinutesRequired>300</sMinutesRequired>
 			<sGridNo_Creation>11316</sGridNo_Creation>
-			<sHourlyCost>25</sHourlyCost>			
-			<usOptional_LoyaltyRequired>30</usOptional_LoyaltyRequired>
+			<sHourlyCost>25</sHourlyCost>
+			<usOptional_LoyaltyRequired>80</usOptional_LoyaltyRequired>
 			<usOptional_ItemUsedUp>311</usOptional_ItemUsedUp>
 			<usOptional_ItemUsedUp>311</usOptional_ItemUsedUp>
 			<usOptional_ItemUsedUp>311</usOptional_ItemUsedUp>
 			<usOptional_ItemUsedUp>1022</usOptional_ItemUsedUp>
 			<usOptional_ItemUsedUp>1022</usOptional_ItemUsedUp>
 			<usOptional_ItemUsedUp>1022</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>205</usOptional_ItemUsedUp>
 		</PRODUCTIONLINE>
 		<PRODUCTIONLINE>
-			<!-- create Field uniform from green T-Shirt, string (2x) + rag -->
-			<usItemToCreate>284</usItemToCreate>
-			<sMinutesRequired>180</sMinutesRequired>
+			<!-- create Woodland BDU Pants from string (3x) + rag (3x) + WL camo kit -->
+			<szAdditionalRequirementTips> - Uniform requires upgrade</szAdditionalRequirementTips>
+			<usItemToCreate>1766</usItemToCreate>
+			<sMinutesRequired>300</sMinutesRequired>
 			<sGridNo_Creation>11316</sGridNo_Creation>
-			<sHourlyCost>37</sHourlyCost>			
-			<usOptional_LoyaltyRequired>30</usOptional_LoyaltyRequired>
+			<sHourlyCost>25</sHourlyCost>
+			<usOptional_LoyaltyRequired>80</usOptional_LoyaltyRequired>
+			<usOptional_ItemUsedUp>311</usOptional_ItemUsedUp>
 			<usOptional_ItemUsedUp>311</usOptional_ItemUsedUp>
 			<usOptional_ItemUsedUp>311</usOptional_ItemUsedUp>
 			<usOptional_ItemUsedUp>1022</usOptional_ItemUsedUp>
-			<usOptional_ItemUsedUp>1609</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>1022</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>1022</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>205</usOptional_ItemUsedUp>
+		</PRODUCTIONLINE>
+		<PRODUCTIONLINE>
+			<!-- create Desert BDU Jacket from string (3x) + rag (3x) + Desert camo kit -->
+			<szAdditionalRequirementTips> - Uniform requires upgrade</szAdditionalRequirementTips>
+			<usItemToCreate>1769</usItemToCreate>
+			<sMinutesRequired>300</sMinutesRequired>
+			<sGridNo_Creation>11316</sGridNo_Creation>
+			<sHourlyCost>25</sHourlyCost>
+			<usOptional_LoyaltyRequired>80</usOptional_LoyaltyRequired>
+			<usOptional_ItemUsedUp>311</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>311</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>311</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>1022</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>1022</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>1022</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>1028</usOptional_ItemUsedUp>
+		</PRODUCTIONLINE>
+		<PRODUCTIONLINE>
+			<!-- create Desert BDU Pants from string (3x) + rag (3x) + Desert camo kit -->
+			<usItemToCreate>1767</usItemToCreate>
+			<sMinutesRequired>300</sMinutesRequired>
+			<sGridNo_Creation>11316</sGridNo_Creation>
+			<sHourlyCost>25</sHourlyCost>
+			<usOptional_LoyaltyRequired>80</usOptional_LoyaltyRequired>
+			<usOptional_ItemUsedUp>311</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>311</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>311</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>1022</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>1022</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>1022</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>1028</usOptional_ItemUsedUp>
+		</PRODUCTIONLINE>
+		<PRODUCTIONLINE>
+			<!-- create Urban BDU Jacket from string (3x) + rag (3x) + Urban camo kit -->
+			<szAdditionalRequirementTips> - Uniform requires upgrade</szAdditionalRequirementTips>
+			<usItemToCreate>1770</usItemToCreate>
+			<sMinutesRequired>300</sMinutesRequired>
+			<sGridNo_Creation>11316</sGridNo_Creation>
+			<sHourlyCost>25</sHourlyCost>
+			<usOptional_LoyaltyRequired>80</usOptional_LoyaltyRequired>
+			<usOptional_ItemUsedUp>311</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>311</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>311</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>1022</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>1022</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>1022</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>1027</usOptional_ItemUsedUp>
+		</PRODUCTIONLINE>
+		<PRODUCTIONLINE>
+			<!-- create Urban BDU Pants from string (3x) + rag (3x) + Urban camo kit -->
+			<szAdditionalRequirementTips> - Uniform requires upgrade</szAdditionalRequirementTips>
+			<usItemToCreate>1768</usItemToCreate>
+			<sMinutesRequired>300</sMinutesRequired>
+			<sGridNo_Creation>11316</sGridNo_Creation>
+			<sHourlyCost>25</sHourlyCost>
+			<usOptional_LoyaltyRequired>80</usOptional_LoyaltyRequired>
+			<usOptional_ItemUsedUp>311</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>311</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>311</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>1022</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>1022</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>1022</usOptional_ItemUsedUp>
+			<usOptional_ItemUsedUp>1027</usOptional_ItemUsedUp>
 		</PRODUCTIONLINE>
 	</FACILITYTYPE>
-	
+
 	<FACILITYTYPE>
 		<ubIndex>24</ubIndex>
-		<szFacilityName>医院</szFacilityName>
-		<szFacilityShortName>医院</szFacilityShortName>
+		<szFacilityName>乡下人农场</szFacilityName>
+		<szFacilityShortName>农场</szFacilityShortName>
 		<ubTotalStaffLimit>0</ubTotalStaffLimit>
 		<PRODUCTIONLINE>
 			<!-- cow meat -->
@@ -691,12 +784,12 @@
 	
 	<FACILITYTYPE>
 		<ubIndex>25</ubIndex>
-		<szFacilityName>医院</szFacilityName>
-		<szFacilityShortName>医院</szFacilityShortName>
+		<szFacilityName>炸弹车间</szFacilityName>
+		<szFacilityShortName>车间</szFacilityShortName>
 		<ubTotalStaffLimit>2</ubTotalStaffLimit>
 		<ASSIGNMENT>
 			<ubAssignmentType>PRACTICE_EXPLOSIVES</ubAssignmentType>
-			<szTooltipText>This well-equipped workshop has the tools you need to create some makeshift bombs. Very dangerous, but it just might be worth it.</szTooltipText>
+			<szTooltipText>这个装备精良的车间拥有制造炸弹所需的工具。非常危险，但这是值得的。</szTooltipText>
 			<ubStaffLimit>2</ubStaffLimit>
 			<usPerformance>150</usPerformance>
 			<CONDITIONS>

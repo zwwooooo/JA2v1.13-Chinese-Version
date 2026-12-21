@@ -147,84 +147,126 @@
 <!-- Nationality & HatedNationality -->
 
 <!-- (-1) No Nation (only used for HatedNationality) -->
-<!--  AMERICAN = 0,		// take that, Murica! Sirtech knew you have no value :-)
-      ARAB = 1,
-      AUSTRALIAN = 2,
-      BRITISH = 3,
-      CANADIAN = 4,
-      CUBAN = 5,
-      DANISH = 6,
-      FRENCH = 7,
-      RUSSIAN = 8,
-      NIGERIAN = 9,		// this was simply not defined in original data (I did not find any country), but we can't have any holes in here, so just invented soemthing
-      SWISS = 10,
-      JAMAICAN = 11,
-      POLISH = 12,
-      CHINESE = 13,
-      IRISH = 14,
-      SOUTH_AFRICAN = 15,
-      HUNGARIAN = 16,
-      SCOTTISH = 17,
-      ARULCAN = 18,
-      GERMAN = 19,
-      AFRICAN = 20,
-      ITALIAN = 21,
-      DUTCH = 22,
-      ROMANIAN = 23,
-      METAVIRAN = 24,
+<!-- 	// old Sirtech values
+	AMERICAN = 0,		// take that, Murica! Sirtech knew you have no value :-)
+	ARAB = 1,          
+	AUSTRALIAN = 2,
+	BRITISH = 3,
+	CANADIAN = 4,
+	CUBAN 5,
+	DANISH = 6,
+	FRENCH = 7,
+	RUSSIAN = 8,       
+	TRACONIAN = 9,	   changed 9 from nigerian (moved down) to traconian (UB takes place in Tracona)
+	SWISS = 10,
+	JAMAICAN = 11,
+	POLISH = 12,
+	CHINESE = 13,
+	IRISH = 14,
+	SOUTH_AFRICAN = 15,
+	HUNGARIAN = 16,
+	SCOTTISH = 17,
+	ARULCAN = 18,
+	GERMAN = 19,
+	AFRICAN = 20,   
+	ITALIAN = 21,
+	DUTCH = 22,
+	ROMANIAN = 23,
+	METAVIRAN = 24,
 
-      // new values, because why not
-      GREEK,		// 25
-      ESTONIAN,
-      VENEZUELAN ,
-      JAPANESE,
-      TURKISH,
-      INDIAN,		// 30
-      MEXICAN,
-      NORWEGIAN,
-      SPANISH,
-      BRASILIAN,
-      FINNISH,	// 35
-      IRANIAN,
-      ISRAELI,
-      BULGARIAN,
-      SWEDISH,
-      IRAQI,		// 40
-      SYRIAN,
-      BELGIAN,
-      PORTOGUESE,
-	  BELARUSIAN_NAT,
-	  SERBIAN_NAT,	// 45
-	  PAISTANI_NAT,	  
-	  ALBANIAN_NAT,
-	  ARGENTINIAN_NAT,
-	  ARMENIAN_NAT,
-	  AZERBAIJANI_NAT, // 50
-	  BOLIVIAN_NAT,
-	  CHILEAN_NAT,
-	  CIRCASSIAN_NAT,
-	  COLUMBIAN_NAT,
-	  EGYPTIAN_NAT, // 55
-	  ETHIOPIAN_NAT,
-	  GEORGIAN_NAT,
-	  JORDANIAN_NAT,
-	  KAZAKHSTANI_NAT,
-	  KENYAN_NAT, // 60
-	  KOREAN_NAT,
-	  KYRGYZSTANI_NAT,
-	  MONGOLIAN_NAT,
-	  PALESTINIAN_NAT,
-	  PANAMANIAN_NAT, // 65
-	  RHODESIAN_NAT,
-	  SALVADORAN_NAT,
-	  SAUDI_NAT,
-	  SOMALI_NAT,
-	  THAI_NAT, // 70
-	  UKRAINIAN_NAT,
-	  UZBEKISTANI_NAT,
-	  WELSH_NAT,
-	  YAZIDI_NAT,
-	  ZIMBABWEAN_NAT, // 75 -->
+	// new values, because why not
+	// more:
+	// added a few more and removed some, hoping to achieve a decent amount from every inhabited continent (plus one, in the 90's, relatively well-known fictional one)
+	// 0-24 original ja2 nationalities (except 9, see there)
+	// sorted non-original ones in (english) alphabetic order for some more ease of use during IMP creation
+	AFGHAN,       // 25 
+	ALBANIAN,
+	ARGENTINIAN,
+	ARMENIAN,
+	AZERBAIJANI,
+	BANGLADESHI,  // 30
+	BELARUSIAN,
+	BELGIAN,     
+	BENINESE,
+	BOLIVIAN,
+	BOSNIAN,      // 35
+	BRASILIAN,
+	BULGARIAN,
+	CAMBODIAN,
+	CHADIAN,
+	CHILEAN,      // 40
+	COLUMBIAN,
+	CONGOLESE,
+	CROATIAN,
+	ECUADORIAN,
+	EGYPTIAN,     // 45 
+	ENGLISH,    
+	ERITREAN,
+	ESTONIAN,
+	ETHIOPIAN,
+	FILIPINO,     // 50
+	FINNISH,  
+	GEORGIAN,
+	GREEK,
+	GUATEMALAN,
+	HAITIAN,      // 55
+	HONDURAN, 
+	INDIAN,
+	INDONESIAN,
+	IRANIAN,
+	IRAQI,        // 60
+	ISLANDIC, 
+	ISRAELI,
+	JAPANESE,
+	JORDANIAN,
+	KAZAKHSTANI,  // 65
+	KOREAN,    
+	KYRGYZSTANI,
+	LAOTIAN,
+	LATVIAN,
+	LEBANESE,     // 70
+	LITHUANIAN, 
+	LYBIAN,
+	MACEDONIAN,
+	MALAYSIAN,
+	MEXICAN,      // 75
+	MONGOLIAN,
+	MOROCCAN,
+	MOZAMBICAN,
+	MYANMA,
+	NAMIBIAN,     // 80
+	NICARAGUAN,
+	NIGERIAN,      
+	NIGERIEN,     
+	NORWEGIAN,
+	PAKISTANI,    // 85
+	PANAMANIAN,
+	PORTOGUESE,
+	RWANDANESE,
+	SALVADORAN,
+	SAUDI,        // 90
+	SERBIAN,
+	SLOVAKIAN,
+	SLOVENIAN,
+	SOMALI,
+	SPANISH,      // 95
+	SUDANESE,
+	SWEDISH,
+	SYRIAN,
+	THAI,
+	TOGOLESE,     // 100
+	TUNISIAN,
+	TURKISH,
+	UGANDAN,
+	UKRAINIAN,
+	URUGUAYAN,    // 105
+	UZBEKISTANI,
+	VENEZUELAN,
+	VIETNAMESE,
+	WELSH,
+	YEMENI,       // 110
+	ZAMUNDAN,     // Zamunda 
+	ZIMBABWEAN, -->
 
 <MERCPROFILES>
 	<PROFILE>
@@ -1635,7 +1677,7 @@
 	<PROFILE>
 		<uiIndex>13</uiIndex>
 		<Type>1</Type>
-		<zName>Fidel Dahan</zName>
+		<zName>Fidel Dahan </zName>
 		<zNickname>Fidel</zNickname>
 		<ubFaceIndex>13</ubFaceIndex>
 		<usVoiceIndex>13</usVoiceIndex>
@@ -2822,7 +2864,7 @@
 	<PROFILE>
 		<uiIndex>24</uiIndex>
 		<Type>1</Type>
-		<zName>Ron "Raider" Higgens</zName>
+		<zName>Ron "Raider" Higgens </zName>
 		<zNickname>Raider</zNickname>
 		<ubFaceIndex>24</ubFaceIndex>
 		<usVoiceIndex>24</usVoiceIndex>
@@ -3038,7 +3080,7 @@
 	<PROFILE>
 		<uiIndex>26</uiIndex>
 		<Type>1</Type>
-		<zName>Kirk "Static" Stevenson</zName>
+		<zName>Kirk "Static" Stevenson </zName>
 		<zNickname>Static</zNickname>
 		<ubFaceIndex>26</ubFaceIndex>
 		<usVoiceIndex>26</usVoiceIndex>
@@ -3794,7 +3836,7 @@
 	<PROFILE>
 		<uiIndex>33</uiIndex>
 		<Type>1</Type>
-		<zName>Dr. Q. Huaong</zName>
+		<zName>Dr Q. Huaong</zName>
 		<zNickname>Dr. Q</zNickname>
 		<ubFaceIndex>33</ubFaceIndex>
 		<usVoiceIndex>33</usVoiceIndex>
@@ -6385,7 +6427,7 @@
 	<PROFILE>
 		<uiIndex>57</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
+		<zName>Miguel Cordona</zName>
 		<zNickname>PGmale4</zNickname>
 		<ubFaceIndex>57</ubFaceIndex>
 		<usVoiceIndex>57</usVoiceIndex>
@@ -6585,7 +6627,7 @@
 		<ubCivilianGroup>0</ubCivilianGroup>
 		<bTown>0</bTown>
 		<bTownAttachment>0</bTownAttachment>
-		<usBackground>58</usBackground>
+		<usBackground>165</usBackground>
 		<GrowthModifierLife>0</GrowthModifierLife>
 		<GrowthModifierStrength>0</GrowthModifierStrength>
 		<GrowthModifierAgility>0</GrowthModifierAgility>
@@ -6692,7 +6734,7 @@
 		<ubCivilianGroup>0</ubCivilianGroup>
 		<bTown>0</bTown>
 		<bTownAttachment>0</bTownAttachment>
-		<usBackground>59</usBackground>
+		<usBackground>166</usBackground>
 		<GrowthModifierLife>0</GrowthModifierLife>
 		<GrowthModifierStrength>0</GrowthModifierStrength>
 		<GrowthModifierAgility>0</GrowthModifierAgility>
@@ -6800,7 +6842,7 @@
 		<ubCivilianGroup>0</ubCivilianGroup>
 		<bTown>0</bTown>
 		<bTownAttachment>70</bTownAttachment>
-		<usBackground>60</usBackground>
+		<usBackground>229</usBackground>
 		<GrowthModifierLife>0</GrowthModifierLife>
 		<GrowthModifierStrength>0</GrowthModifierStrength>
 		<GrowthModifierAgility>0</GrowthModifierAgility>
@@ -7204,7 +7246,7 @@
 		<bLearnToHate>255</bLearnToHate>
 		<bLearnToHateTime>0</bLearnToHateTime>
 		<bRace>0</bRace>
-		<bNationality>0</bNationality>
+		<bNationality>63</bNationality>
 		<bAppearance>0</bAppearance>
 		<bAppearanceCareLevel>0</bAppearanceCareLevel>
 		<bRefinement>0</bRefinement>
@@ -7897,7 +7939,7 @@
 		<uiIndex>71</uiIndex>
 		<Type>5</Type>
 		<zName>Combat Jeep</zName>
-		<zNickname>C. Jeep</zNickname>
+		<zNickname>RPC71</zNickname>
 		<ubFaceIndex>71</ubFaceIndex>
 		<usVoiceIndex>71</usVoiceIndex>
 		<usEyesX>0</usEyesX>
@@ -10488,7 +10530,7 @@
 	<PROFILE>
 		<uiIndex>95</uiIndex>
 		<Type>4</Type>
-		<zName>Kyle Lemmons</zName>
+		<zName>Kyle  Lemmons</zName>
 		<zNickname>Kyle</zNickname>
 		<ubFaceIndex>95</ubFaceIndex>
 		<usVoiceIndex>95</usVoiceIndex>
@@ -11460,7 +11502,7 @@
 	<PROFILE>
 		<uiIndex>104</uiIndex>
 		<Type>4</Type>
-		<zName>Gary "Gabby" Mulnick</zName>
+		<zName>Gary "Gabby" Mulnick  </zName>
 		<zNickname>Gabby</zNickname>
 		<ubFaceIndex>104</ubFaceIndex>
 		<usVoiceIndex>104</usVoiceIndex>
@@ -11892,7 +11934,7 @@
 	<PROFILE>
 		<uiIndex>108</uiIndex>
 		<Type>4</Type>
-		<zName>Yanni Nomigotta</zName>
+		<zName>Yanni Nomigotta </zName>
 		<zNickname>Yanni</zNickname>
 		<ubFaceIndex>108</ubFaceIndex>
 		<usVoiceIndex>108</usVoiceIndex>
@@ -17076,7 +17118,7 @@
 	<PROFILE>
 		<uiIndex>156</uiIndex>
 		<Type>4</Type>
-		<zName>Oswald Johnston</zName>
+		<zName>Oswald  Johnston</zName>
 		<zNickname>Oswald</zNickname>
 		<ubFaceIndex>156</ubFaceIndex>
 		<usVoiceIndex>156</usVoiceIndex>
@@ -17185,7 +17227,7 @@
 		<uiIndex>157</uiIndex>
 		<Type>4</Type>
 		<zName>Calvin Barkmore</zName>
-		<zNickname>Calvin</zNickname>
+		<zNickname>Calvin </zNickname>
 		<ubFaceIndex>157</ubFaceIndex>
 		<usVoiceIndex>157</usVoiceIndex>
 		<usEyesX>29</usEyesX>
@@ -17832,8 +17874,8 @@
 	<PROFILE>
 		<uiIndex>163</uiIndex>
 		<Type>5</Type>
-		<zName>直升机</zName>
-		<zNickname>直升机</zNickname>
+		<zName>Heli</zName>
+		<zNickname>Heli</zNickname>
 		<ubFaceIndex>163</ubFaceIndex>
 		<usVoiceIndex>163</usVoiceIndex>
 		<usEyesX>0</usEyesX>
@@ -17940,8 +17982,8 @@
 	<PROFILE>
 		<uiIndex>164</uiIndex>
 		<Type>5</Type>
-		<zName>坦克</zName>
-		<zNickname>坦克</zNickname>
+		<zName>Tank</zName>
+		<zNickname>Tank</zNickname>
 		<ubFaceIndex>164</ubFaceIndex>
 		<usVoiceIndex>164</usVoiceIndex>
 		<usEyesX>0</usEyesX>
@@ -18328,7 +18370,7 @@
 		<bLearnToHate>255</bLearnToHate>
 		<bLearnToHateTime>0</bLearnToHateTime>
 		<bRace>2</bRace>
-		<bNationality>28</bNationality>
+		<bNationality>62</bNationality>
 		<bAppearance>0</bAppearance>
 		<bAppearanceCareLevel>0</bAppearanceCareLevel>
 		<bRefinement>0</bRefinement>
@@ -18760,7 +18802,7 @@
 		<bLearnToHate>12</bLearnToHate>
 		<bLearnToHateTime>20</bLearnToHateTime>
 		<bRace>0</bRace>
-		<bNationality>26</bNationality>
+		<bNationality>48</bNationality>
 		<bAppearance>0</bAppearance>
 		<bAppearanceCareLevel>0</bAppearanceCareLevel>
 		<bRefinement>0</bRefinement>
@@ -18868,7 +18910,7 @@
 		<bLearnToHate>2</bLearnToHate>
 		<bLearnToHateTime>6</bLearnToHateTime>
 		<bRace>0</bRace>
-		<bNationality>26</bNationality>
+		<bNationality>48</bNationality>
 		<bAppearance>0</bAppearance>
 		<bAppearanceCareLevel>0</bAppearanceCareLevel>
 		<bRefinement>0</bRefinement>
@@ -19084,7 +19126,7 @@
 		<bLearnToHate>44</bLearnToHate>
 		<bLearnToHateTime>70</bLearnToHateTime>
 		<bRace>0</bRace>
-		<bNationality>42</bNationality>
+		<bNationality>174</bNationality>
 		<bAppearance>0</bAppearance>
 		<bAppearanceCareLevel>0</bAppearanceCareLevel>
 		<bRefinement>0</bRefinement>
@@ -19452,7 +19494,7 @@
 	<PROFILE>
 		<uiIndex>178</uiIndex>
 		<Type>2</Type>
-		<zName>Gregory "Spooky" Block</zName>
+		<zName>Gregory Block</zName>
 		<zNickname>Spooky</zNickname>
 		<ubFaceIndex>178</ubFaceIndex>
 		<usVoiceIndex>178</usVoiceIndex>
@@ -26837,7 +26879,7 @@
 		<bLearnToHate>255</bLearnToHate>
 		<bLearnToHateTime>0</bLearnToHateTime>
 		<bRace>4</bRace>
-		<bNationality>27</bNationality>
+		<bNationality>107</bNationality>
 		<bAppearance>0</bAppearance>
 		<bAppearanceCareLevel>0</bAppearanceCareLevel>
 		<bRefinement>0</bRefinement>

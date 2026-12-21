@@ -1,0 +1,9 @@
+# JA2v113XmlTools TXT v1
+# 文件: Map/FacilityTypes.xml
+# 规则: 标识=ubIndex 条目=FACILITYTYPES/FACILITYTYPE 字段=szFacilityName,szFacilityShortName,szTooltipText
+# ID	字段	译文
+1	szFacilityName	军用训练场地遗迹
+1	szFacilityShortName	遗迹
+2	szFacilityName	Small Sleazy Bar
+2	szFacilityShortName	Bar
+2	ASSIGNMENT[0]/szTooltipText	

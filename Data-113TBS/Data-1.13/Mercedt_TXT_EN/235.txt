@@ -1,117 +1,125 @@
-Have an enemy sighted!
-I have a pigeon here! Seems like easy pickings.
-This is gonna be wild!
-I have a pigeon here! Seems like easy pickings.
-I have a pigeon here! Seems like easy pickings.
-Caught a break!
-I wish I could figure this out.
-Caught a break!
-I don't trust it! Not for a minute!
-I don't trust it! Not for a minute!
-This is gonna be wild!
-I found something over here.
-I found something over here.
-I need shells... And don't be cheap with them!
-MEDIC!
-
-
-
-
-Damn! My gun won't fire!
-I'm bored...
-What's the chance that it isn't hurts?
-Somebody's gonna pay for that.
-I'm not cut out for this sort of crap!
-Need stitching...
-A shot of water would help.
-Give me a break...
-There's another notch on my gun.
-There's another notch on my gun.
-You're going express to the big loony farm in the sky , Skitzy.
-
-
-I've killed people for less! Much less!
-
-
-You can depend on me.
-The next time you do that, you'd better show more commitment!
-We're running this place now!
-There's another notch on my gun.
-
-I'm bored! Bored out of my flippin' mind.
-I plan on being the last person you see in your short miserable life!
-Make the necessary arrangements!
-Give me a break... This thing's defective!
-
-
-Well... 
-Give me a break... Do you have any idea what you're doing?
-Give me a break... Do you have any idea what you're doing?
-How special! I found the mental illness poster boy!
-
-
-
-
-We're getting tight on time.
-This is gonna be wild!
-
-In a minute... I ain't finished yet!
-
-I'm going to suck every last ounce of blood out of you.
-They won't be bothering us anymore.
-
-I've killed people for less! Much less!
-
-
-This sector is OURS!
-
-I've killed people for less! Much less!
-This is gonna be wild!
-I hate to see it come to an end!
-This sector is OURS!
-Give me a break...
-Give me a break!
-You can brag about this one!
-Give me a break... This thing's defective!
-We're steppin' on shaky ground...
-We're steppin' on shaky ground...
-Can't... catch my breath! Unable to swim... Anymore!
-We got what we came for!
-
-I was on your team. I got bored... The place had about as much action as a morgue without bodies.
-I'm outta here! What a disappointment! I could have put at least a dozen more notches on my gun on any other assignment!
-I'm outta here! What a disappointment! I could have put at least a dozen more notches on my gun on any other assignment!
-I was on your team. I got bored... The place had about as much action as a morgue without bodies.
-Give me a break... I'm on vacation!
-Must be a couple of big ones going down, everbody's getting work. I want to see what else comes my way before I say yes.
-Skitz Bonner is fried, I gotta do something about him. It's time to clean the gene pool...
-
-
-Give me a break! Ya paid through the nose!
-Let's do it, big spender!
-Ya... I'll sign on!
-
-
-
-I'm outta here... There ain't nowhere around here to spend this kind of money!
-I thought I was clear when I said...
-Give me a break... Is daddy gonna mail you the money?
-If you'd remember how I left, you'd know I wasn't coming back!
-I'm not ready to get back into the grind just yet!
-Skitz Bonner is fried, I gotta do something about him. It's time to clean the gene pool...
-
-
-
-
-
-I thought I was clear when I said...
-Give me a break... Is daddy gonna mail you the money?
-Shooting clay pigeons was all right, but shooting people is a whole lot more fun. I think it's the screaming...
-I give you my word... I don't let too many of them get away.
-Give me a break... Do you have any idea what you're doing?
-I've got more than just your offer to think about. The deal clincher is going to be the amount of signing money you're offering.
-
-
-
-Thanks for the offer, but I won't be taking it.
-Your offer has been matched. You'll have to do better if you're still looking to hire me.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 235.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Have an enemy sighted!
+[2]   | I have a pigeon here! Seems like easy pickings.
+[3]   | This is gonna be wild!
+[4]   | I have a pigeon here! Seems like easy pickings.
+[5]   | I have a pigeon here! Seems like easy pickings.
+[6]   | Caught a break!
+[7]   | I wish I could figure this out.
+[8]   | Caught a break!
+[9]   | I don't trust it! Not for a minute!
+[10]  | I don't trust it! Not for a minute!
+[11]  | This is gonna be wild!
+[12]  | I found something over here.
+[13]  | I found something over here.
+[14]  | I need shells... And don't be cheap with them!
+[15]  | MEDIC!
+[16]  | 
+[17]  | 
+[18]  | 
+[19]  | 
+[20]  | Damn! My gun won't fire!
+[21]  | I'm bored...
+[22]  | What's the chance that it isn't hurts?
+[23]  | Somebody's gonna pay for that.
+[24]  | I'm not cut out for this sort of crap!
+[25]  | Need stitching...
+[26]  | A shot of water would help.
+[27]  | Give me a break...
+[28]  | There's another notch on my gun.
+[29]  | There's another notch on my gun.
+[30]  | You're going express to the big loony farm in the sky , Skitzy.
+[31]  | 
+[32]  | 
+[33]  | I've killed people for less! Much less!
+[34]  | 
+[35]  | 
+[36]  | You can depend on me.
+[37]  | The next time you do that, you'd better show more commitment!
+[38]  | We're running this place now!
+[39]  | There's another notch on my gun.
+[40]  | 
+[41]  | I'm bored! Bored out of my flippin' mind.
+[42]  | I plan on being the last person you see in your short miserable life!
+[43]  | Make the necessary arrangements!
+[44]  | Give me a break... This thing's defective!
+[45]  | 
+[46]  | 
+[47]  | Well... 
+[48]  | Give me a break... Do you have any idea what you're doing?
+[49]  | Give me a break... Do you have any idea what you're doing?
+[50]  | How special! I found the mental illness poster boy!
+[51]  | 
+[52]  | 
+[53]  | 
+[54]  | 
+[55]  | We're getting tight on time.
+[56]  | This is gonna be wild!
+[57]  | 
+[58]  | In a minute... I ain't finished yet!
+[59]  | 
+[60]  | I'm going to suck every last ounce of blood out of you.
+[61]  | They won't be bothering us anymore.
+[62]  | 
+[63]  | I've killed people for less! Much less!
+[64]  | 
+[65]  | 
+[66]  | This sector is OURS!
+[67]  | 
+[68]  | I've killed people for less! Much less!
+[69]  | This is gonna be wild!
+[70]  | I hate to see it come to an end!
+[71]  | This sector is OURS!
+[72]  | Give me a break...
+[73]  | Give me a break!
+[74]  | You can brag about this one!
+[75]  | Give me a break... This thing's defective!
+[76]  | We're steppin' on shaky ground...
+[77]  | We're steppin' on shaky ground...
+[78]  | Can't... catch my breath! Unable to swim... Anymore!
+[79]  | We got what we came for!
+[80]  | 
+[81]  | I was on your team. I got bored... The place had about as much action as a morgue without bodies.
+[82]  | I'm outta here! What a disappointment! I could have put at least a dozen more notches on my gun on any other assignment!
+[83]  | I'm outta here! What a disappointment! I could have put at least a dozen more notches on my gun on any other assignment!
+[84]  | I was on your team. I got bored... The place had about as much action as a morgue without bodies.
+[85]  | Give me a break... I'm on vacation!
+[86]  | Must be a couple of big ones going down, everbody's getting work. I want to see what else comes my way before I say yes.
+[87]  | Skitz Bonner is fried, I gotta do something about him. It's time to clean the gene pool...
+[88]  | 
+[89]  | 
+[90]  | Give me a break! Ya paid through the nose!
+[91]  | Let's do it, big spender!
+[92]  | Ya... I'll sign on!
+[93]  | 
+[94]  | 
+[95]  | 
+[96]  | I'm outta here... There ain't nowhere around here to spend this kind of money!
+[97]  | I thought I was clear when I said...
+[98]  | Give me a break... Is daddy gonna mail you the money?
+[99]  | If you'd remember how I left, you'd know I wasn't coming back!
+[100] | I'm not ready to get back into the grind just yet!
+[101] | Skitz Bonner is fried, I gotta do something about him. It's time to clean the gene pool...
+[102] | 
+[103] | 
+[104] | 
+[105] | 
+[106] | 
+[107] | I thought I was clear when I said...
+[108] | Give me a break... Is daddy gonna mail you the money?
+[109] | Shooting clay pigeons was all right, but shooting people is a whole lot more fun. I think it's the screaming...
+[110] | I give you my word... I don't let too many of them get away.
+[111] | Give me a break... Do you have any idea what you're doing?
+[112] | I've got more than just your offer to think about. The deal clincher is going to be the amount of signing money you're offering.
+[113] | 
+[114] | 
+[115] | 
+[116] | Thanks for the offer, but I won't be taking it.
+[117] | Your offer has been matched. You'll have to do better if you're still looking to hire me.

@@ -1,0 +1,17 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: FLOWERCARD.EDT
+# 格式: 13 (flowers cards text (BINARYDATA\FLOWERCARD.EDT))
+# 行宽: 400   行数: 9   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1] | ³ Roses are red, ³ ³ Violets are blue. ³ ³ I know I'm sweet, ³ ³ What happened to you? ³
+[2] | ³ Thinking of you ³ ³ makes me want to vomit. ³
+[3] | ³ Love conquers all things; let us, too, surrender to love. ³ ³ -Virgil ³
+[4] | ³ I've got you deep in the heart of me. ³ ³ - Cole Porter, ³
+[5] | ³ Thanks for making last night so special. ³ ³ I'll never forget you. ³
+[6] | ³ Happy Birthday! ³ ³ In the spirit of the occasion, I won't kill you - for now. ³
+[7] | ³ May your death be slow, bloody and painful. ³ ³ And may I be there to watch it. ³
+[8] | ³ Even though many miles separate us, you're in my heart and my dreams. ³
+[9] | ³ A little under the weather? ³ ³ So sad to hear that your illness isn't lethal. ³

@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 024.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Sighting.
+[2]   | Here we go. Time to lock and load.
+[3]   | I have a serious situation here!
+[4]   | Shrimp!
+[5]   | Good lord! Talk about your jumbo shrimp!
+[6]   | Those shrimp have been here.
+[7]   | Someone or something just made a noise.
+[8]   | <sniff> I'd recognize that smell anywhere: really old shrimp.
+[9]   | I don't like this. It's the calm before the storm.
+[10]  | Something tells me there's shrimp on the menu.
+[11]  | Who the hell ordered the shrimp?
+[12]  | Is that something valuable?
+[13]  | Might be usable.
+[14]  | Gun's out of ammo.
+[15]  | I'm down for the count.
+[16]  | Charlene... I'm so sorry, baby. I'm so sorry... don't think her insurance covered acts of war.
+[17]  | 
+[18]  | 
+[19]  | What was I doin'?
+[20]  | Gun jam!
+[21]  | Feels like I'm being ganged-up on!
+[22]  | Ooh, that stings.
+[23]  | Woah, thought my number was up.
+[24]  | Can't recommend it, not without magic bullets.
+[25]  | I'm bleeding.
+[26]  | Doubt I can take another step 'til I get some sleep.
+[27]  | I'm winded.
+[28]  | Snuffed one.
+[29]  | That shrimp's sliced and diced.
+[30]  | 
+[31]  | 
+[32]  | Frank Hennessy's cruisin' for a bruisin' if he doesn't learn to keep his hands to his own damn self.
+[33]  | The invincible Mike wasn't so invincible after all!
+[34]  | When I see something like that, I begin to think L.A. wasn't all that bad.
+[35]  | 
+[36]  | I'm available.
+[37]  | I ain't taking those kind of orders.
+[38]  | She was beggin' for it.
+[39]  | Hasta la vista, Momma.
+[40]  | That pig's got the brains of a soap dish.
+[41]  | Jackass doesn't have the brains to put me in charge. It can only go downhill from here.
+[42]  | It's like they picked out every screwed-up merc in the business, and then added me so they'd have a token competent guy.
+[43]  | Fighters overhead!
+[44]  | We should give this stinkin' equipment to the enemy. Then we'd have the advantage.
+[45]  | Everyone on this squad has SOMEthing to learn. But they're not paying enough attention to me.
+[46]  | 
+[47]  | I use every opportunity to learn.
+[48]  | That plan's got a hole you could drive a truck through.
+[49]  | I would never have concocted such an ill-conceived plan.
+[50]  | 
+[51]  | 
+[52]  | Raven's the best. I'd rather have her in my court than anyone else.
+[53]  | 
+[54]  | 
+[55]  | Whaddaya say we put that off 'til we see how things shake out?
+[56]  | Holy cow, it's Mike! I hadn't counted on this!
+[57]  | Vision's impaired! Eyes are hurtin' bad.
+[58]  | Nobody on the planet can do this!
+[59]  | The people here are a lot easier going than in L.A.
+[60]  | The sector has felons.
+[61]  | Be cautious! We have unfinished business lurking in this sector.
+[62]  | 
+[63]  | Superior craftsmanship always gives my weapon the final word.
+[64]  | Looks like the kid we're supposed to be watching out for.
+[65]  | The situation calls for extreme measures, and we're the extreme answer, Miguel. Good to be on board.
+[66]  | Every felon on this block has been dealt with. We can move out.
+[67]  | If the guy who rifled through this was here, I'd shoot his kneecaps out. Stuff's missing.
+[68]  | She had it coming. Pretty much hung out a sign: Shoot me. The kids will be better off for it.
+[69]  | Serious cat sighted.
+[70]  | Solid leadership makes a solid team. A solid team can get through anything. We just proved it.
+[71]  | Whadda surprise. They ran for the hills. We can breathe easy for a bit.
+[72]  | I'm feeling incompetent. I'll take a quick nap and get back on the job.
+[73]  | Picking up where I left off.
+[74]  | Make that another.
+[75]  | Poor craftsmanship in action. Buy American, that's what I always say.
+[76]  | We'll need a plan to deal with this. It's hot!
+[77]  | Easy. Looks like somebody has rearranged the ground cover.
+[78]  | Wish I had my... my floaters.
+[79]  | I'm at the scene. Need a plan.
+[80]  | 
+[81]  | I insist on strong, competent leadership. I'm not confident that I'd get that with you.
+[82]  | You leave too many bodies behind. I'm not going to be one of them.
+[83]  | Would if I could, but I can't. I've got a bowling tournament coming up.
+[84]  | Can't. I'm running a training session for the National Guard. Next time, don't wait 'til the last minute.
+[85]  | This is Ron Higgens. I'll be out of the office all day today, but if you leave a message at the end of this recording, I'll be happy to return your call.
+[86]  | I guess we're done here. Best of luck to you in the future.
+[87]  | 
+[88]  | 
+[89]  | Can't help you. I've had some personal disagreements with Hitman. Until we've got it settled, I'd just as soon not put my life in his hands.
+[90]  | I'm up for renewal. Wanna work out an extension?
+[91]  | Great. Glad to know it's working out.
+[92]  | Excellent. I'll be there as soon as possible.
+[93]  | Raven and I complement each other perfectly. Where she goes, I'll gladly go as well.
+[94]  | 
+[95]  | 
+[96]  | After that last stint, I wouldn't work with you again for ten times the money.
+[97]  | I'll repeat it in English. I said...
+[98]  | The spirit's willing, but your wallet is weak.
+[99]  | I won't try to change your mind, but I think the problem is probably with YOU, not with ME.
+[100] | You leave too many bodies behind. I'm not going to be one of them.
+[101] | 
+[102] | 
+[103] | Can't help you. I've had some personal disagreements with Hitman. Until we've got it settled, I'd just as soon not put my life in his hands.
+[104] | Raven and I complement each other perfectly. Where she goes, I'll gladly go as well.
+[105] | 
+[106] | 
+[107] | I'll repeat it in English. I said...
+[108] | The spirit's willing, but your wallet is weak.
+[109] | Y'ello.
+[110] | I prefer to work with Raven whenever possible. Just so you know.
+[111] | What are we waitin' for?
+[112] | Daily? Longer? What're we talking about?
+[113] | Just call me whenever you get it together. I've got things to do.
+[114] | 
+[115] | 
+[116] | Just wanted to mention that this contract ends soon.
+[117] | My improved abilities have given me the opportunity to increase my fees. I'm certain that I merit it.

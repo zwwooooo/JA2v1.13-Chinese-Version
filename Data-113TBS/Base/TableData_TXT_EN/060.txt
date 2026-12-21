@@ -1,0 +1,88 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 060.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 80   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | See them.
+[2]  | It is enemy. We must attack.
+[3]  | Good. We will all die together.
+[4]  | Land squid!
+[5]  | I hear of this creature called squid. It looks like what I remember.
+[6]  | The land squid have visited.
+[7]  | Who make that noise?
+[8]  | <sniff> It smell of land squid. It do not bathe.
+[9]  | Must be ready. Trouble coming.
+[10] | Land squid come here, I think.
+[11] | Land squid everywhere!
+[12] | Here.
+[13] | There.
+[14] | No bullets.
+[15] | I drown in blood... my blood.
+[16] | Miguel die? I have no leader.
+[17] | Carlos was brave soldier.
+[18] | 
+[19] | I forget what I do.
+[20] | Bullet sticks.
+[21] | I trapped.
+[22] | What happen? Where I be?
+[23] | Not time, I guess.
+[24] | I no see it good.
+[25] | I have cut. Deep cut.
+[26] | Must sleep. Eyes close.
+[27] | Must stop.
+[28] | Goodbye.
+[29] | Fried squid.
+[30] | 
+[31] | 
+[32] | I no like Stephen. He make me nervous.
+[33] | 
+[34] | Most colorful.
+[35] | I forget. I forget, again.
+[36] | Okay, I ready.
+[37] | No! I no want.
+[38] | Is great day for Arulco. I am hero!
+[39] | I kill egg machine. I am hero!
+[40] | Stupid, stupid, stupid.
+[41] | I miss my sister. I am not happy here.
+[42] | I do not like this person.
+[43] | Planes!
+[44] | I get garbage. All the time, garbage.
+[45] | 
+[46] | 
+[47] | I make proud.
+[48] | Why not?
+[49] | I do not know what happen.
+[50] | 
+[51] | 
+[52] | Miguel is best.
+[53] | Carlos is good soldier.
+[54] | 
+[55] | 
+[56] | 
+[57] | Fire in eye! No see!
+[58] | Not easy. I cannot do.
+[59] | I like this person.
+[60] | Soldiers be here.
+[61] | Must watch out. All soldiers are not dead.
+[62] | I keep this for me...
+[63] | 
+[64] | Are we not looking for that boy, Joe?
+[65] | I go back to Omerta. Be guard again.
+[66] | Ha! Ha! All enemies be dead here.
+[67] | I no think everything be here.
+[68] | I no like her. People here no like her. I am hero now.
+[69] | Ohhh.... Bloodcat!
+[70] | You are good leader. I follow you anywhere. Guard any door you want... Thank you, you make my country safe again.
+[71] | It is quiet. Enemy gone away now.
+[72] | I sleep now and tell you when I no sleep.
+[73] | It work time now.
+[74] | Me too.
+[75] | I get this, it break. It no work.
+[76] | Ohhh... there is danger.
+[77] | No go there. It be bad place.
+[78] | I... drown... tired too... much.
+[79] | I there. What I do?
+[80] | 

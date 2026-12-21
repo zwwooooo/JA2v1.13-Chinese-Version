@@ -1,0 +1,15 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts_Miss.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText,szTextCensored
+# ID	字段	译文
+0	szText	操！
+1	szText	混蛋！
+1	szTextCensored	混蛋！
+2	szText	我勒个去！
+3	szText	别逼我过去！
+4	szText	畜生！
+5	szText	草泥马。
+6	szText	你是想给我留点面子吗？
+7	szText	在靶场感觉很简单啊...
+8	szText	这只是热身！
+9	szText	我只是随便试试。

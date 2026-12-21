@@ -1,0 +1,259 @@
+# JA2v113XmlTools TXT v1
+# 文件: MercOpinions25.xml
+# 规则: 标识=uiIndex 条目=MERCOPINIONS/OPINION 字段=zNickname
+# ID	字段	译文
+0	zNickname	Barry
+1	zNickname	Blood
+2	zNickname	Lynx
+3	zNickname	Grizzly
+4	zNickname	Vicki
+5	zNickname	Trevor
+6	zNickname	Grunty
+7	zNickname	Ivan
+8	zNickname	Steroid
+9	zNickname	Igor
+10	zNickname	Shadow
+11	zNickname	Red
+12	zNickname	Reaper
+13	zNickname	Fidel
+14	zNickname	Fox
+15	zNickname	Sidney
+16	zNickname	Gus
+17	zNickname	Buns
+18	zNickname	Ice
+19	zNickname	Spider
+20	zNickname	Cliff
+21	zNickname	Bull
+22	zNickname	Hitman
+23	zNickname	Buzz
+24	zNickname	Raider
+25	zNickname	Raven
+26	zNickname	Static
+27	zNickname	Len
+28	zNickname	Danny
+29	zNickname	Magic
+30	zNickname	Stephen
+31	zNickname	Scully
+32	zNickname	Malice
+33	zNickname	Dr. Q
+34	zNickname	Nails
+35	zNickname	Thor
+36	zNickname	Scope
+37	zNickname	Wolf
+38	zNickname	MD
+39	zNickname	Meltdown
+40	zNickname	Biff
+41	zNickname	Haywire
+42	zNickname	Gasket
+43	zNickname	Razor
+44	zNickname	Flo
+45	zNickname	Gumpy
+46	zNickname	Larry
+47	zNickname	Larry
+48	zNickname	Cougar
+49	zNickname	Numb
+50	zNickname	Bubba
+51	zNickname	PGmale1
+52	zNickname	PGmale2 
+53	zNickname	PGmale3
+54	zNickname	PGLady1
+55	zNickname	PGLady2
+56	zNickname	PGLady3
+57	zNickname	PGmale4
+58	zNickname	Gaston
+59	zNickname	Stogie
+60	zNickname	Manuel
+61	zNickname	Biggins
+62	zNickname	John
+63	zNickname	Robot
+64	zNickname	Tex
+65	zNickname	Terry
+66	zNickname	Dynamo
+67	zNickname	Shank
+68	zNickname	Iggy
+69	zNickname	Vince
+70	zNickname	Conrad
+71	zNickname	RPC71
+72	zNickname	Maddog
+73	zNickname	Betty
+74	zNickname	Raul
+75	zNickname	Morris
+76	zNickname	Jerry
+77	zNickname	Rudy
+78	zNickname	Carmen
+79	zNickname	Joe
+80	zNickname	Steve
+81	zNickname	Rat
+82	zNickname	Annie
+83	zNickname	Chris
+84	zNickname	Bob
+85	zNickname	Brenda
+86	zNickname	Kingpin
+87	zNickname	Darren
+88	zNickname	Maria
+89	zNickname	Angel
+90	zNickname	Joey
+91	zNickname	Tony
+92	zNickname	Frank
+93	zNickname	Spike
+94	zNickname	Damon
+95	zNickname	Kyle
+96	zNickname	Micky
+97	zNickname	Skyrider
+98	zNickname	Pablo
+99	zNickname	Sal
+100	zNickname	Father
+101	zNickname	Fatima
+102	zNickname	Warden
+103	zNickname	Gordon
+104	zNickname	Gabby
+105	zNickname	Ernest
+106	zNickname	Fred
+107	zNickname	Madame
+108	zNickname	Yanni
+109	zNickname	Martha
+110	zNickname	Joe
+111	zNickname	Jasmin
+112	zNickname	Charlie
+113	zNickname	Jake
+114	zNickname	Pacos
+115	zNickname	Dave
+116	zNickname	Skipper
+117	zNickname	Hans
+118	zNickname	John
+119	zNickname	Mary
+120	zNickname	General
+121	zNickname	Sergeant
+122	zNickname	Armand
+123	zNickname	Lora
+124	zNickname	Franz
+125	zNickname	Howard
+126	zNickname	Sam
+127	zNickname	Eldin
+128	zNickname	Arnie
+129	zNickname	Tina
+130	zNickname	Fredo
+131	zNickname	Walter
+132	zNickname	Jenny
+133	zNickname	Billy
+134	zNickname	Brewster
+135	zNickname	Elliot
+136	zNickname	Derek
+137	zNickname	Oliver
+138	zNickname	Waldo
+139	zNickname	Doreen
+140	zNickname	Jim
+141	zNickname	Jack
+142	zNickname	Olaf
+143	zNickname	Ray
+144	zNickname	Olga
+145	zNickname	Tyrone
+146	zNickname	MadLab
+147	zNickname	Keith
+148	zNickname	Matt
+149	zNickname	Mike
+150	zNickname	Daryl
+151	zNickname	Herve
+152	zNickname	Peter
+153	zNickname	Alberto
+154	zNickname	Carlo
+155	zNickname	Manny
+156	zNickname	Oswald
+157	zNickname	Calvin 
+158	zNickname	Carl
+159	zNickname	Speck...
+160	zNickname	Hummer
+161	zNickname	El Dorado
+162	zNickname	Truck
+163	zNickname	
+164	zNickname	
+165	zNickname	
+166	zNickname	
+167	zNickname	
+168	zNickname	
+169	zNickname	
+170	zNickname	
+171	zNickname	
+172	zNickname	
+173	zNickname	
+174	zNickname	
+175	zNickname	
+176	zNickname	
+177	zNickname	
+178	zNickname	
+179	zNickname	
+180	zNickname	
+181	zNickname	
+182	zNickname	
+183	zNickname	
+184	zNickname	
+185	zNickname	
+186	zNickname	
+187	zNickname	
+188	zNickname	
+189	zNickname	
+190	zNickname	
+191	zNickname	
+192	zNickname	
+193	zNickname	
+194	zNickname	
+195	zNickname	
+196	zNickname	
+197	zNickname	
+198	zNickname	
+199	zNickname	
+200	zNickname	
+201	zNickname	
+202	zNickname	
+203	zNickname	
+204	zNickname	
+205	zNickname	
+206	zNickname	
+207	zNickname	
+208	zNickname	
+209	zNickname	
+210	zNickname	
+211	zNickname	
+212	zNickname	
+213	zNickname	
+214	zNickname	
+215	zNickname	
+216	zNickname	
+217	zNickname	
+218	zNickname	
+219	zNickname	
+220	zNickname	
+221	zNickname	
+222	zNickname	
+223	zNickname	
+224	zNickname	
+225	zNickname	
+226	zNickname	
+227	zNickname	
+228	zNickname	
+229	zNickname	
+230	zNickname	
+231	zNickname	
+232	zNickname	
+233	zNickname	
+234	zNickname	
+235	zNickname	
+236	zNickname	
+237	zNickname	
+238	zNickname	
+239	zNickname	
+240	zNickname	
+241	zNickname	
+242	zNickname	
+243	zNickname	
+244	zNickname	
+245	zNickname	
+246	zNickname	
+247	zNickname	
+248	zNickname	
+249	zNickname	
+250	zNickname	
+251	zNickname	
+252	zNickname	
+253	zNickname	
+254	zNickname	

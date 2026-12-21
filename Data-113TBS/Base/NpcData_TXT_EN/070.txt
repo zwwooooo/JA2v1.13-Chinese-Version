@@ -1,0 +1,28 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 070.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 20   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Lt. Conrad Gillett. Please, don't ask for autograph.
+[2]  | You like to be seen with me, hmm?
+[3]  | A plan. A clear, concise plan. It is backbone of good operation.
+[4]  | I have been instructor at every military academy worthy of mention in the eastern hemisphere.
+[5]  | That is not good enough for me.
+[6]  | Good training is the strength of a unit. Without preparation, the men, they fall apart. This is why I am best in charge.
+[7]  | Remain calm. I am in charge here. There is no need for excitement from you.
+[8]  | No. My skills exceed your expectations.
+[9]  | Urgent! Doctor!
+[10] | Hmm. This conversation no longer interests me. Shooting you interests me.
+[11] | A product of good training, I see.
+[12] | Remain calm... while I shoot you.
+[13] | You are lucky to meet me. Your timing is most fortunate. My contract with the Army of Arulco has just expired, and I am in search of employment.
+[14] | My credentials are much too numerous to mention, but you have no doubt heard of me. I am not only the best freelance military instructor available, but I remain very current and ready for active duty.
+[15] | You will look back on this day as being your wisest. The job you offer is of interest to me. However, the talents of man like Lt. Conrad Gillet are not without price.
+[16] | Okay... I am already in country. I will make you one time special price. Do not expect me to go lower. And you must not tell anyone I work for such low price.
+[17] | Very good. You now have someone capable of leading and training team.
+[18] | You have not heard of me I guess. This is most unfortunate. I shall leave country in search of others worthy of my services. Have a good one.
+[19] | I will consider it fees for my consultion. You are welcome.
+[20] | It is you. You have money you owe me? This is all we have to talk about.

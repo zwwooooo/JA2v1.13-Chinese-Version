@@ -1,4 +1,0 @@
-0:MINERALS/TYPE[0]/sNameType:Mine
-0:MINERALS/TYPE[0]/sMineral:Silver
-1:MINERALS/TYPE[1]/sNameType:Mine
-1:MINERALS/TYPE[1]/sMineral:Gold

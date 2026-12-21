@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <!--
 		DO NOT CREATE NEW ENTRIES! INSTEAD MODIFY THE DIFFICULTY LEVEL YOU WANT TO PLAY ON!
 		There is still hardcoded stuff that will make use of the old 4 difficulty levels.
@@ -466,7 +466,7 @@
 		<CounterAttackGroupSize>24</CounterAttackGroupSize>
 		<PercentElitesBonus>50</PercentElitesBonus>
 		<UnlimitedPoolOfTroops>1</UnlimitedPoolOfTroops>
-		<QueensInitialPoolOfTroops>8000</QueensInitialPoolOfTroops>&gt;
+		<QueensInitialPoolOfTroops>8000</QueensInitialPoolOfTroops>>
 		<QueenPoolMaxSizePerDifficultyLevel>8000</QueenPoolMaxSizePerDifficultyLevel>
 		<QueenPoolIncrementDaysPerDifficultyLevel>0</QueenPoolIncrementDaysPerDifficultyLevel>
 		<QueenPoolBaseIncrementSizePerDifficultyLevel>240</QueenPoolBaseIncrementSizePerDifficultyLevel>

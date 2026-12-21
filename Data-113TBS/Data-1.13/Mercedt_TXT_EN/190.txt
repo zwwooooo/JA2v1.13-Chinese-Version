@@ -1,79 +1,87 @@
-Seem one!
-I got a bad guy here. It's looking pretty easy to waste him.
-Bad guys closin' in!
-Seem one!
-What? I may be a mercenary, but I ain't crazy!
-This place has kinda lost its charm, you know what I mean?
-Watch out.
-I smell victory. We got a real crack at winning this!
-Watch out! I don't like the look of things around here.
-They must have heard us coming!
-Got bad guys, occupying my time!
-I see something here.
-I see something here.
-Outta ammo!
-I'm dying... I need a doctor, quick!
-
-
-
-I'm not sure of myself.
-My gun won't fire!
-I'm being shot at!
-I'm burned.
-Lucky me.
-It will be tough.
-I think I'm bleeding.
-I'm burned.
-Aaah!
-Batter up!
-Batter up!
-
-
-
-I figure you got screwed in the draft!
-Good God!
-I feel just like I'm sitting on the bench again.
-Success!
-I don't think so.
-We did it!
-I'm still having flashbacks! Sends a chill down my spine every time I remember it.
-You just can't trust that guy. He'll take you any chance he gets!
-You're not even trying to look good! You're an embarassment!
-You change your team more often than I change my socks.
-Good God!
-I can't seem to get this thing working!
-Major League team wants to give me another look! I just wish it wasn't the Cubs.
-Yeah, I always wear a jock, it's a professional habit.
-I'm sure you'll be happy with my potential. Everybody says I got a lot of potential.
-We're gonna have to forfeit this mission.
-We struck out!
-
-
-
-
-
-You got money problems. You might wanna see if Reuban's available.
-He's not messing around!
-Taking fire! Taking fire!
-I knew I wasn't the right guy to ask.
-You like baseball? You catch the game last night?
-When do we get to see your Major League stuff?!
-If you're planning to use our overconfidence against us - we're prime!
-
-This is the best thing that's happened to me in a long time!
-You're outta here!
-Don't worry. It's not a problem. I get sent down all the time.
-That team's outta the game!
-I kinda wish my agent was here.
-We cleaned up this area pretty good!
-Seem one!
-We're the champions!
-If they were all this easy, I'd give up baseball!
-I'll let you know.
-Were you guys planning on leaving me behind?
-I thought I told you.
-I can't seem to get this thing working!
-I don't wanna touch it. It gives me the creeps.
-Watch out! I don't like the looks of the ground!
-I can't stay afloat much longer... No breath left...
-I hope we didn't box ourselves in.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 190.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 79   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Seem one!
+[2]  | I got a bad guy here. It's looking pretty easy to waste him.
+[3]  | Bad guys closin' in!
+[4]  | Seem one!
+[5]  | What? I may be a mercenary, but I ain't crazy!
+[6]  | This place has kinda lost its charm, you know what I mean?
+[7]  | Watch out.
+[8]  | I smell victory. We got a real crack at winning this!
+[9]  | Watch out! I don't like the look of things around here.
+[10] | They must have heard us coming!
+[11] | Got bad guys, occupying my time!
+[12] | I see something here.
+[13] | I see something here.
+[14] | Outta ammo!
+[15] | I'm dying... I need a doctor, quick!
+[16] | 
+[17] | 
+[18] | 
+[19] | I'm not sure of myself.
+[20] | My gun won't fire!
+[21] | I'm being shot at!
+[22] | I'm burned.
+[23] | Lucky me.
+[24] | It will be tough.
+[25] | I think I'm bleeding.
+[26] | I'm burned.
+[27] | Aaah!
+[28] | Batter up!
+[29] | Batter up!
+[30] | 
+[31] | 
+[32] | 
+[33] | I figure you got screwed in the draft!
+[34] | Good God!
+[35] | I feel just like I'm sitting on the bench again.
+[36] | Success!
+[37] | I don't think so.
+[38] | We did it!
+[39] | I'm still having flashbacks! Sends a chill down my spine every time I remember it.
+[40] | You just can't trust that guy. He'll take you any chance he gets!
+[41] | You're not even trying to look good! You're an embarassment!
+[42] | You change your team more often than I change my socks.
+[43] | Good God!
+[44] | I can't seem to get this thing working!
+[45] | Major League team wants to give me another look! I just wish it wasn't the Cubs.
+[46] | Yeah, I always wear a jock, it's a professional habit.
+[47] | I'm sure you'll be happy with my potential. Everybody says I got a lot of potential.
+[48] | We're gonna have to forfeit this mission.
+[49] | We struck out!
+[50] | 
+[51] | 
+[52] | 
+[53] | 
+[54] | 
+[55] | You got money problems. You might wanna see if Reuban's available.
+[56] | He's not messing around!
+[57] | Taking fire! Taking fire!
+[58] | I knew I wasn't the right guy to ask.
+[59] | You like baseball? You catch the game last night?
+[60] | When do we get to see your Major League stuff?!
+[61] | If you're planning to use our overconfidence against us - we're prime!
+[62] | 
+[63] | This is the best thing that's happened to me in a long time!
+[64] | You're outta here!
+[65] | Don't worry. It's not a problem. I get sent down all the time.
+[66] | That team's outta the game!
+[67] | I kinda wish my agent was here.
+[68] | We cleaned up this area pretty good!
+[69] | Seem one!
+[70] | We're the champions!
+[71] | If they were all this easy, I'd give up baseball!
+[72] | I'll let you know.
+[73] | Were you guys planning on leaving me behind?
+[74] | I thought I told you.
+[75] | I can't seem to get this thing working!
+[76] | I don't wanna touch it. It gives me the creeps.
+[77] | Watch out! I don't like the looks of the ground!
+[78] | I can't stay afloat much longer... No breath left...
+[79] | I hope we didn't box ourselves in.

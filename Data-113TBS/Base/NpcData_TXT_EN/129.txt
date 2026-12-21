@@ -1,0 +1,43 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 129.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 35   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Uh! Well-la hello! Goodness, you scare me! Not expect someone to come in looking like that! Whoo... I am okay. I no like soldiers...
+[2]  | So you come again. Welcome.
+[3]  | I like sewing. It gives me time to think.
+[4]  | I tell you, dis war, it tear Arulco apart. I don't know how much more de people can take. Is good to see people like you make difference.
+[5]  | No, I no need anything, but thank you.
+[6]  | No time for conversation. Let us get to business. Someday, we will return to de peaceful Arulco that I loved as a child.
+[7]  | You yell at a me. Why you yell?
+[8]  | Is too dangerous for me. Soldiers scare me.
+[9]  | Could you... please... get doctor.
+[10] | I get back to work now.
+[11] | Maybe there is something you would like me to do? I can't just take your money.
+[12] | Is something you need sewn? Let me see what you have.
+[13] | Take your time. There is no hurry.
+[14] | I give very fast service.
+[15] | 
+[16] | You like me to take a look at that?
+[17] | Let me see how much work dey need.
+[18] | I am only able to sew.
+[19] | No. There is no need to fix dis.
+[20] | Well-la! Dis will take some work. I will have to charge you a bit more.
+[21] | Oh yes, I can fix dis. I give you good price, too.
+[22] | You don't have enough here, love.
+[23] | Thank you. Is perfect.
+[24] | Thank you. Here be de extra money...
+[25] | It's been my pleasure. You come back and see me tomorrow. I try and have ready for you den.
+[26] | Well, when you think what you want, you tell me.
+[27] | Something you forget?
+[28] | Well-la! Well-la! I can only do so much with two hands! I work on dis, and then you give me more when you come back.
+[29] | Oh! Never trust soldier!
+[30] | Oh, I'm sorry. Is busy here. You come back later, and I try to get your stuff ready. Okay? Thank you.
+[31] | What? I no can talk now! I fear for my life.
+[32] | I sorry, but I cannot help you. I fear what will happen to business if I do. I hope you understand.
+[33] | You will free us. I know dis. And I thank you.
+[34] | Well-la! Long day! Is finally time for me leave. Heh. We closed now.
+[35] | Thank you.

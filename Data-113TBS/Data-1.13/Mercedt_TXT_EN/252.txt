@@ -1,79 +1,87 @@
-Watch out! A bad person!
-This stranger does not see me.
-There's baddies!
-It is unbelievable.
-I really don't wanna touch you.
-Everyone makes mistakes.
-Something really weird is going on!
-Something really weird is going on!
-I'm gonna look for a safer place.
-Oh, don't believe everything you read in the newspaper.
-Staying alive is awfully hard around here!
-I see something.
-I see something.
-More bullets, please!
-Say... goodbye to all the kids for me... I'm not gonna make it.
-
-
-
-I'm lost without instructions.
-My gun won't fire!
-I don't want to become... extinct.
-I've been bopped.
-Somebody's trying to hurt me!
-I don't think I can make it.
-I've been hurt!
-I'm really pooped...
-That hurts.
-Sorry...
-Sorry...
-
-
-
-No more mister nice Dyno for you!
-Oh no! Not again!
-I'm having a bad day.
-We're all tied up, boys and girls! We're gonna have to do it again.
-I'm stopping this, before I lose more self-esteem.
-You deserve to be punished!
-It was alright! But I still want my old job back.
-I should stick up for myself more often.
-Maybe I can find a job as a team mascot...
-I hear the Pirates are looking for a new mascot.
-I'm gonna look for a safer place.
-I think it's broken.
-I can't believe those idiots replaced me with a woman! Those kids were lying. Kids do lie, you know. Especially that short, little, fat kid.
-Those idiot producers are going to change their mind, and hire me back! I just know it! My replacement won't be able to have the job.
-I'd say my greatest asset is my trustworthiness... I hope that's helpful.
-I'm too scared to get fired again.
-We'll never be able to do the job now.
-
-
-
-
-
-You need help with your counting! You do not have enough money.
-You're a one bad apple!
-That hurts.
-I thought I could make it.
-I'll have to get back in touch with you.
-Be alert! Remember the rules of safety, when walking through this area.
-This is fun! I just love hide-and-go-seek!
-
-Bigger numbers!
-I think you should go stand in the corner, young man.
-Well, ok. I have to expect getting fired sooner or later.
-Wow! That wasn't too bad.
-I think he made a lot of money of us.
-A woman! I was replaced by a woman, wasn't I?
-Here goes!
-It is unbelievable! I went from nothing to all these people looking to hire me. Well, you have to know it's gonna cost you more.
-If it was always as peaceful as this - I wouldn't mind this job.
-
-
-For sure.
-I think it's broken.
-We should be real careful getting this, we don't want anything to go wrong.
-Remember the rules of safety.
-I'm drowning!
-I'm lost without instructions.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 252.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 79   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Watch out! A bad person!
+[2]  | This stranger does not see me.
+[3]  | There's baddies!
+[4]  | It is unbelievable.
+[5]  | I really don't wanna touch you.
+[6]  | Everyone makes mistakes.
+[7]  | Something really weird is going on!
+[8]  | Something really weird is going on!
+[9]  | I'm gonna look for a safer place.
+[10] | Oh, don't believe everything you read in the newspaper.
+[11] | Staying alive is awfully hard around here!
+[12] | I see something.
+[13] | I see something.
+[14] | More bullets, please!
+[15] | Say... goodbye to all the kids for me... I'm not gonna make it.
+[16] | 
+[17] | 
+[18] | 
+[19] | I'm lost without instructions.
+[20] | My gun won't fire!
+[21] | I don't want to become... extinct.
+[22] | I've been bopped.
+[23] | Somebody's trying to hurt me!
+[24] | I don't think I can make it.
+[25] | I've been hurt!
+[26] | I'm really pooped...
+[27] | That hurts.
+[28] | Sorry...
+[29] | Sorry...
+[30] | 
+[31] | 
+[32] | 
+[33] | No more mister nice Dyno for you!
+[34] | Oh no! Not again!
+[35] | I'm having a bad day.
+[36] | We're all tied up, boys and girls! We're gonna have to do it again.
+[37] | I'm stopping this, before I lose more self-esteem.
+[38] | You deserve to be punished!
+[39] | It was alright! But I still want my old job back.
+[40] | I should stick up for myself more often.
+[41] | Maybe I can find a job as a team mascot...
+[42] | I hear the Pirates are looking for a new mascot.
+[43] | I'm gonna look for a safer place.
+[44] | I think it's broken.
+[45] | I can't believe those idiots replaced me with a woman! Those kids were lying. Kids do lie, you know. Especially that short, little, fat kid.
+[46] | Those idiot producers are going to change their mind, and hire me back! I just know it! My replacement won't be able to have the job.
+[47] | I'd say my greatest asset is my trustworthiness... I hope that's helpful.
+[48] | I'm too scared to get fired again.
+[49] | We'll never be able to do the job now.
+[50] | 
+[51] | 
+[52] | 
+[53] | 
+[54] | 
+[55] | You need help with your counting! You do not have enough money.
+[56] | You're a one bad apple!
+[57] | That hurts.
+[58] | I thought I could make it.
+[59] | I'll have to get back in touch with you.
+[60] | Be alert! Remember the rules of safety, when walking through this area.
+[61] | This is fun! I just love hide-and-go-seek!
+[62] | 
+[63] | Bigger numbers!
+[64] | I think you should go stand in the corner, young man.
+[65] | Well, ok. I have to expect getting fired sooner or later.
+[66] | Wow! That wasn't too bad.
+[67] | I think he made a lot of money of us.
+[68] | A woman! I was replaced by a woman, wasn't I?
+[69] | Here goes!
+[70] | It is unbelievable! I went from nothing to all these people looking to hire me. Well, you have to know it's gonna cost you more.
+[71] | If it was always as peaceful as this - I wouldn't mind this job.
+[72] | 
+[73] | 
+[74] | For sure.
+[75] | I think it's broken.
+[76] | We should be real careful getting this, we don't want anything to go wrong.
+[77] | Remember the rules of safety.
+[78] | I'm drowning!
+[79] | I'm lost without instructions.

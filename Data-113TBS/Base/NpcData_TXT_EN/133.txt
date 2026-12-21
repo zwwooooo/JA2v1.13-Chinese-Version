@@ -1,0 +1,20 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 133.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 12   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | They call me Billy.
+[2]  | What ya want?
+[3]  | Madame Layla is like a mom to me.
+[4]  | Billy like to sit once in awhile, but I'm not allowed.
+[5]  | My pockets are full.
+[6]  | I don't know nuthin' about the girls. Billy not allowed to touch dem.
+[7]  | You're gonna make me mad, and I'm not allowed to get mad unless Madame Layla tells me to.
+[8]  | Madame Layla says, I have to stand right here and pay attention.
+[9]  | Oh, I got a big boo-boo.
+[10] | Billy can't talk to you right now.
+[11] | Madame Layla says I'm not allowed to touch the money.
+[12] | You're gonna get it!

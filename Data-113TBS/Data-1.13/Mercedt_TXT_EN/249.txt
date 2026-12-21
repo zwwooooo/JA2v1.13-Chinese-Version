@@ -1,79 +1,87 @@
-Enemy present.
-I made contact with the enemy.
-I'm in a middle of the shootout!
-Enemy present.
-I couldn't believe my eyes!
-Body's been here for a while.
-They don't call me "Ears" for nothing, you know.
-I find the whole thing rather repulsive.
-I can't recall an assignement ever being this quiet.
-This area looks like trouble.
-I've flushed a couple out!
-I can see something.
-I can see something.
-What a time to be outta ammo!
-The pain... is unbearable... I need something... something for the pain.
-
-
-
-Can't seem to find my way.
-My weapon won't fire properly!
-I'm coming under fire!
-I'm exhausted. I've to stop for a second.
-Someone just shot at me!
-I haven't got much to shoot at.
-I have a wound that needs attention!
-It's getting late.
-Can't seem to find my way.
-Better you than me.
-Better you than me.
-
-
-
-It might be time to consider trade school! Or perhaps a degree in the arts!
-Ah, should've been more careful.
-
-We got the job done after all!
-Hey! Wait a minute!
-We've done it!
-You have to love these piece of cake assignments.
-I got nothing more to say to you.
-Once was more than enough. Don't call me. Ever.
-You just bought yourself one motivated mercenary.
-I'm coming under fire!
-I can't do anything with that piece of scrap.
-I have a date. And god knows I haven't got one of those in a long time.
-You may want to think twice about hiring Buzz Garneau. I hear she's with child. Seems... Lynx knocked her up.
-Listen... I'm the best mole for the money.
-I don't think we're gonna be able to get the job done.
-You'd better get your act together.
-
-
-
-
-
-You can't cover my cost.
-I was hoping to see you again.
-My eyes!
-This is embarrasing!
-It looks like we're dating steady.
-I'm ready anytime you are.
-That's quite a bag of losers you put together there, Commander Coward!
-
-You're out of luck.
-Lonely, eh? Tell me about it.
-Perhaps if you gave me another chance, I could do better.
-That's the last of that crew.
-Made quite a profit off of us.
-It's a shame.
-Enemy present.
-I was glad to be a part of it.
-This sector should be under our control now.
-Hang on a second.
-Now...
-Since you didn't hear me, I'll say it again.
-I can't do anything with that piece of scrap.
-Looks like a booby trap.
-Ground looks like it's been camouflaged.
-I'm exhausted. I can't find... strength to... stay afloat.
-I've got it.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 249.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 79   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Enemy present.
+[2]  | I made contact with the enemy.
+[3]  | I'm in a middle of the shootout!
+[4]  | Enemy present.
+[5]  | I couldn't believe my eyes!
+[6]  | Body's been here for a while.
+[7]  | They don't call me "Ears" for nothing, you know.
+[8]  | I find the whole thing rather repulsive.
+[9]  | I can't recall an assignement ever being this quiet.
+[10] | This area looks like trouble.
+[11] | I've flushed a couple out!
+[12] | I can see something.
+[13] | I can see something.
+[14] | What a time to be outta ammo!
+[15] | The pain... is unbearable... I need something... something for the pain.
+[16] | 
+[17] | 
+[18] | 
+[19] | Can't seem to find my way.
+[20] | My weapon won't fire properly!
+[21] | I'm coming under fire!
+[22] | I'm exhausted. I've to stop for a second.
+[23] | Someone just shot at me!
+[24] | I haven't got much to shoot at.
+[25] | I have a wound that needs attention!
+[26] | It's getting late.
+[27] | Can't seem to find my way.
+[28] | Better you than me.
+[29] | Better you than me.
+[30] | 
+[31] | 
+[32] | 
+[33] | It might be time to consider trade school! Or perhaps a degree in the arts!
+[34] | Ah, should've been more careful.
+[35] | 
+[36] | We got the job done after all!
+[37] | Hey! Wait a minute!
+[38] | We've done it!
+[39] | You have to love these piece of cake assignments.
+[40] | I got nothing more to say to you.
+[41] | Once was more than enough. Don't call me. Ever.
+[42] | You just bought yourself one motivated mercenary.
+[43] | I'm coming under fire!
+[44] | I can't do anything with that piece of scrap.
+[45] | I have a date. And god knows I haven't got one of those in a long time.
+[46] | You may want to think twice about hiring Buzz Garneau. I hear she's with child. Seems... Lynx knocked her up.
+[47] | Listen... I'm the best mole for the money.
+[48] | I don't think we're gonna be able to get the job done.
+[49] | You'd better get your act together.
+[50] | 
+[51] | 
+[52] | 
+[53] | 
+[54] | 
+[55] | You can't cover my cost.
+[56] | I was hoping to see you again.
+[57] | My eyes!
+[58] | This is embarrasing!
+[59] | It looks like we're dating steady.
+[60] | I'm ready anytime you are.
+[61] | That's quite a bag of losers you put together there, Commander Coward!
+[62] | 
+[63] | You're out of luck.
+[64] | Lonely, eh? Tell me about it.
+[65] | Perhaps if you gave me another chance, I could do better.
+[66] | That's the last of that crew.
+[67] | Made quite a profit off of us.
+[68] | It's a shame.
+[69] | Enemy present.
+[70] | I was glad to be a part of it.
+[71] | This sector should be under our control now.
+[72] | Hang on a second.
+[73] | Now...
+[74] | Since you didn't hear me, I'll say it again.
+[75] | I can't do anything with that piece of scrap.
+[76] | Looks like a booby trap.
+[77] | Ground looks like it's been camouflaged.
+[78] | I'm exhausted. I can't find... strength to... stay afloat.
+[79] | I've got it.

@@ -1,0 +1,123 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 055.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 115   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Enemy in view.
+[2]   | We've got trouble.
+[3]   | I'm overloaded here!
+[4]   | We got one of those whatchamacallits.
+[5]   | Holy Mother of...what the hell do you call that?
+[6]   | Those giant thingamabobs must've come this way.
+[7]   | I don't know what I just heard, but I don't like it.
+[8]   | Ecch...smells rotten, like one of those big whatever-they-ares.
+[9]   | I don't like how quiet it is.
+[10]  | Sure hope we don't bump into a big whozeewhatsis.
+[11]  | These things aren't playing fair!
+[12]  | What's that?
+[13]  | There seems to be something over there.
+[14]  | An empty weapon is never good.
+[15]  | Hope I don't look as bad as I feel.
+[16]  | 
+[17]  | 
+[18]  | 
+[19]  | I got distracted. Give it to me again.
+[20]  | This gun's jammed.
+[21]  | I'm in the hotseat here!
+[22]  | Was that supposed to hurt?
+[23]  | Suddenly I feel really glad to be alive.
+[24]  | I'm not very confident about that shot.
+[25]  | Permission to stop bleeding, somebody?
+[26]  | I'm about to fall asleep on my feet.
+[27]  | Need to breathe.
+[28]  | Another down.
+[29]  | Killed one.
+[30]  | 
+[31]  | 
+[32]  | 
+[33]  | 
+[34]  | I hate to look at that kind of thing.
+[35]  | 
+[36]  | I'm finished my task.
+[37]  | I can't comply with that order.
+[38]  | All right, go home, there's nothing to see here.
+[39]  | I've got to believe that thing was here for a reason...but damned if I know what that could've been.
+[40]  | Hate to say it, but what a loser.
+[41]  | I don't feel like I'm doing any good here. And being here isn't doing me much good either.
+[42]  | I get the feeling that everybody on this team is only out for themselves.
+[43]  | Enemy planes approaching.
+[44]  | Everything I've got either needs repair or replacement. This is no way to wage a battle.
+[45]  | 
+[46]  | 
+[47]  | Improvement. Feels good.
+[48]  | I believe we need a better approach.
+[49]  | I'm hardly surprised that didn't go as intended.
+[50]  | 
+[51]  | 
+[52]  | 
+[53]  | 
+[54]  | 
+[55]  | 
+[56]  | That chopper pilot's a madman. He made me nauseous. Oh, well... It's off to find Miguel.
+[57]  | Ow, got me in the eyes. Ah, they're on fire!
+[58]  | Surely, there's something else I could be doing.
+[59]  | Wish I met her under other circumstances.
+[60]  | There are enemies in proximity.
+[61]  | There's at least one of them isn't accounted for. Could be waiting for the right moment to surprise us.
+[62]  | Here's something to perk up my day.
+[63]  | 
+[64]  | Isn't that Joey Graham over there?
+[65]  | Not with us here, she won't. Count on it.
+[66]  | One for our side! All enemies are down.
+[67]  | It appears there's been a theft here. Stuff's missing.
+[68]  | Forgive me for being cold and calculating, but that woman was a complete zero in any book. They'll probably throw us a parade.
+[69]  | Cougar!
+[70]  | My first mission ever, and I'm proud to say that you got me through it. Well done, from beginning to end.
+[71]  | They musta slipped out. No enemy presence in the sector.
+[72]  | I'll grab a few z's and get back on the job.
+[73]  | Rested and returning to work.
+[74]  | I was just going to say that.
+[75]  | Maintenance could have prevented this. Now, it's nothing but dead weight.
+[76]  | This's got "deadly" written all over it.
+[77]  | Watch out. I'd keep my toes off of that.
+[78]  | Need a... line here! I'm... drowning! Anyone...
+[79]  | Safe arrival. I'm prepared for the next assignment.
+[80]  | 
+[81]  | 
+[82]  | 
+[83]  | 
+[84]  | 
+[85]  | 
+[86]  | 
+[87]  | 
+[88]  | 
+[89]  | 
+[90]  | 
+[91]  | 
+[92]  | 
+[93]  | 
+[94]  | 
+[95]  | 
+[96]  | 
+[97]  | 
+[98]  | 
+[99]  | 
+[100] | 
+[101] | 
+[102] | 
+[103] | 
+[104] | 
+[105] | 
+[106] | 
+[107] | 
+[108] | 
+[109] | 
+[110] | 
+[111] | 
+[112] | 
+[113] | 
+[114] | 
+[115] | 

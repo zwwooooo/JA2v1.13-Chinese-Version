@@ -1,0 +1,16 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts_Bleeding.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText,szTextCensored
+# ID	字段	译文
+0	szText	I'm leaking!
+1	szText	I'm bleeding!
+2	szText	Everyone, throw whatever you're doing and help me!
+3	szText	Mmmm... blood.
+4	szText	I need medical attention!
+5	szText	I'm spilling blood!
+6	szText	Hey! It DOES taste like iron!
+7	szText	Oh, I'm getting light-headed!
+8	szText	Does it count toward my Honorary Donor card?
+9	szText	I'm bleeding... It was supposed to be them, not me!
+10	szText	Gonna need some sewing!
+11	szText	Oh no... my precious fluids!

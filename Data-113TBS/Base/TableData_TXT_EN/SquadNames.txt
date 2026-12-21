@@ -1,0 +1,45 @@
+# JA2v113XmlTools TXT v1
+# 文件: SquadNames.xml
+# 规则: 标识=uiIndex 条目=SQUAD_NAMES/SQUADNAME 字段=Squad
+# ID	字段	译文
+0	Squad	Alpha
+1	Squad	Bravo
+2	Squad	Charlie
+3	Squad	Delta
+4	Squad	Echo
+5	Squad	Foxtrot
+6	Squad	Golf
+7	Squad	Hotel
+8	Squad	India
+9	Squad	Juliet
+10	Squad	Kilo
+11	Squad	Lima
+12	Squad	Mike
+13	Squad	November
+14	Squad	Oscar
+15	Squad	Papa
+16	Squad	Quebec
+17	Squad	Romeo
+18	Squad	Sierra
+19	Squad	Tango
+20	Squad	Uniform
+21	Squad	Victor
+22	Squad	Whiskey
+23	Squad	X-Ray
+24	Squad	Yankee
+25	Squad	Zulu
+26	Squad	Beta
+27	Squad	Gamma
+28	Squad	Delta
+29	Squad	Epsilon
+30	Squad	Zeta
+31	Squad	Eta
+32	Squad	Theta
+33	Squad	Iota
+34	Squad	Kappa
+35	Squad	Lambda
+36	Squad	My
+37	Squad	Ny
+38	Squad	Xi
+39	Squad	Omicron
+40	Squad	Pi

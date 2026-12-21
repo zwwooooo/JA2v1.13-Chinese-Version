@@ -1,79 +1,87 @@
-Let's get 'em guys!
-Got trouble over here.
-Uuu... this fight could be tough.
-Think I caught something.
-This place, it give me the creeps.
-Hmm. I shouldn't take this a sign of things to come, should I?
-Better look this way.
-Okay everyone, stick by me.
-Oh, this is going to be a long day.
-We ought to pay more attention.
-Where are all these things coming from?
-Found something.
-Hey. Look at that stuff.
-Hand me some ammo guys.
-Don't let me die...
-
-
-
-What did you say?
-ugh! argh! This is getting nasty!
-I'm really torn up here guys.
-I can't move.
-Whoah! Nearly got me.
-I can't reach it!
-This hurts. I need some help!
-*yawn* I could use a break.
-Not feeling so hot...
-Why do I always pick the winners, huh?
-I've got a knack for it.
-
-
-
-Not every day you get that notch on your belt.
-I... I don't know h-how I feel about this.
-It's not safe for me.
-This will hit the spot.
-You're kidding, right?
-Why that no good... argh!
-This fight will be the mother of them all.
-Don't believe a word of it.
-How did we end up here? I'm not comfortable here at all. Now look, you get me out of here now!
-You guys are good!
-Careful when you aim that!
-Look. I'm sure we can share the load, right?
-Yeah. I've made some foolish choices when I was young. But, i can't take it back.
-
-I had a feeling I was getting better.
-Um, no thanks. Maybe one the men would be interested?
-No way!
-
-
-
-
-
-
-Well. Thank goodness that's behind me. Feel like myself again.
-Hey! I'm blinded!
-Oh! I'm sorry.
-I can't wait!
-Looks like a challange.
-I need a target.
-Let's keep this. This is great.
-Good thing we have our hands on this.
-Can you see who that is?
-Don't worry about it. When it comes to situations like that I have a sign on my head that says: 'Pick me!'.
-We dit it!
-What's this? Hey! Oh my goodness! What a forgery!
-Maybe use that passion you have for something good!?
-Guys?
-It's a long story. I got a bit more than I bargained for.
-No chance they can get us from here.
-
-
-Hey, me too.
-Hey, what's this thing do?
-Careful. There's a trap here.
-Hey... what's hiding here?
-mph! mmh! mmmpf!!!
-Well, that's it then.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 300.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 79   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Let's get 'em guys!
+[2]  | Got trouble over here.
+[3]  | Uuu... this fight could be tough.
+[4]  | Think I caught something.
+[5]  | This place, it give me the creeps.
+[6]  | Hmm. I shouldn't take this a sign of things to come, should I?
+[7]  | Better look this way.
+[8]  | Okay everyone, stick by me.
+[9]  | Oh, this is going to be a long day.
+[10] | We ought to pay more attention.
+[11] | Where are all these things coming from?
+[12] | Found something.
+[13] | Hey. Look at that stuff.
+[14] | Hand me some ammo guys.
+[15] | Don't let me die...
+[16] | 
+[17] | 
+[18] | 
+[19] | What did you say?
+[20] | ugh! argh! This is getting nasty!
+[21] | I'm really torn up here guys.
+[22] | I can't move.
+[23] | Whoah! Nearly got me.
+[24] | I can't reach it!
+[25] | This hurts. I need some help!
+[26] | *yawn* I could use a break.
+[27] | Not feeling so hot...
+[28] | Why do I always pick the winners, huh?
+[29] | I've got a knack for it.
+[30] | 
+[31] | 
+[32] | 
+[33] | Not every day you get that notch on your belt.
+[34] | I... I don't know h-how I feel about this.
+[35] | It's not safe for me.
+[36] | This will hit the spot.
+[37] | You're kidding, right?
+[38] | Why that no good... argh!
+[39] | This fight will be the mother of them all.
+[40] | Don't believe a word of it.
+[41] | How did we end up here? I'm not comfortable here at all. Now look, you get me out of here now!
+[42] | You guys are good!
+[43] | Careful when you aim that!
+[44] | Look. I'm sure we can share the load, right?
+[45] | Yeah. I've made some foolish choices when I was young. But, i can't take it back.
+[46] | 
+[47] | I had a feeling I was getting better.
+[48] | Um, no thanks. Maybe one the men would be interested?
+[49] | No way!
+[50] | 
+[51] | 
+[52] | 
+[53] | 
+[54] | 
+[55] | 
+[56] | Well. Thank goodness that's behind me. Feel like myself again.
+[57] | Hey! I'm blinded!
+[58] | Oh! I'm sorry.
+[59] | I can't wait!
+[60] | Looks like a challange.
+[61] | I need a target.
+[62] | Let's keep this. This is great.
+[63] | Good thing we have our hands on this.
+[64] | Can you see who that is?
+[65] | Don't worry about it. When it comes to situations like that I have a sign on my head that says: 'Pick me!'.
+[66] | We dit it!
+[67] | What's this? Hey! Oh my goodness! What a forgery!
+[68] | Maybe use that passion you have for something good!?
+[69] | Guys?
+[70] | It's a long story. I got a bit more than I bargained for.
+[71] | No chance they can get us from here.
+[72] | 
+[73] | 
+[74] | Hey, me too.
+[75] | Hey, what's this thing do?
+[76] | Careful. There's a trap here.
+[77] | Hey... what's hiding here?
+[78] | mph! mmh! mmmpf!!!
+[79] | Well, that's it then.

@@ -1,117 +1,125 @@
-Scumball sighted!
-Got an easy kill over here!
-I got a problem over here!
-Scumball sighted!
-Scumball sighted!
-Got it over here!
-I ain't gonna be sneaking...
-Got it over here!
-Everybody better keep their eyes to the ground!
-I know about the crabs...
-I got a problem over here!
-There's something here worth checking out.
-There's something here worth checking out.
-I need more ammo now!
-I'm hurting real bad! I need someone with the guts to shoot me...
-Whoever killed my buddy, Boss, is gonna have to deal with me!
-
-
-
-My piece is jammed!
-Some idiot took a shot at me!
-It ain't looking good!
-I never even broke a sweat!
-I could scare 'em, but I can't hit 'em!
-Need a Band-Aid.
-Break time!
-You'd have to be a bloody camel to survive out here...
-You're a dead man!
-You're a dead man!
-Gettin' to put a couple holes into Bob Adams is a dream come true!
-
-
-Say your prayers, skippy!
-I love watchin' 'em getting burned.
-I hate this!
-You gotta love it!
-This is totally out of my control!
-Say your prayers, skippy!
-Say your prayers, skippy!
-
-My kill rate's taking a beating here.
-Better call your mom and tell her you won't be home for supper!
-Prepare to become one with the earth!
-I'm getting tired of working with this junk!
-I'm not done yet!
-
-Jackpot!
-That wouldn't be smart.
-That wouldn't be smart.
-Well... Well... If it isn't the hotshot pilot himself!
-
-Jackpot, Boss!!!
-
-
-I've done far worse for less money...
-Get out of my face!
-I botched it!
-I still can't make it!
-
-This scumball's gonna get it.
-Everyone had better keep their eyes wide-open around here!
-
-Say your prayers, Skippy!
-
-You should be feeling good right about now!
-I can't smell them anymore! They probably all went home to their mothers!
-
-Say your prayers, skippy!
-Get out of my face!
-We did what we had to!
-They're outta here!
-Break time!
-You came up short!
-Ain't no way!
-I'm getting tired of working with this junk!
-It's rigged to blow.
-It's rigged to blow.
-This is embarrassing! I can't believe... I'm going to dro..wn!
-I haven't got the patience.
-
-I can't work for you! Everyone in this profession is laughing at ya!
-Working for you is dragging down my kill rate. I gotta find something with more potential.
-It ain't gonna happen! I've already worked for ya! I wasn't impressed!
-I can't work for you! Everyone in this profession is laughing at ya!
-I'm getting plenty of calls. I'll have to give you a shout back.
-You're deadbeat. Declare bankcrupcy and find yourself a job you can do.
-I hear that airbag, Bob Adams, is on your team... I'll go, just so I can let the air out of him.
-
-
-Time's a ticking!
-We've saved ourselfs a few bucks.
-You're the lucky winner.
-Boss is on your team? Well... That makes a difference! I'll go, but I'll be keeping an eye on you!
-
-
-Nothing panned out... I'm thrilled to be working for you.
-I hate repeating myself, but...
-You gonna rob a bank, Skippy?
-I'm clearing out! We've become a joke!
-I won't be going back! When I worked for you, my kill rate took a beating... Try Biff!
-If you don't get rid of that airbag, Bob Adams, I'll get rid of him myself!
-
-
-Boss and I started out together in this business. Hell... we've even shared tool kits!
-
-
-I hate repeating myself, but...
-You gonna rob a bank, Skippy?
-My talent speaks for itself.
-Whatcha looking at?
-Whatcha waitin' for?
-We're going into overtime and I've got big pockets!
-Patience was never my strong point! Get out of my face!
-Boss Hatchet told me to avoid you like the plague. He says you're on a power trip, and you're full of yourself!
-
-Today's out! I don't owe you any explanations!
-I got more offers than I know what to do with! All right, the one who puts the most cash in my pocket gets me.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 243.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Scumball sighted!
+[2]   | Got an easy kill over here!
+[3]   | I got a problem over here!
+[4]   | Scumball sighted!
+[5]   | Scumball sighted!
+[6]   | Got it over here!
+[7]   | I ain't gonna be sneaking...
+[8]   | Got it over here!
+[9]   | Everybody better keep their eyes to the ground!
+[10]  | I know about the crabs...
+[11]  | I got a problem over here!
+[12]  | There's something here worth checking out.
+[13]  | There's something here worth checking out.
+[14]  | I need more ammo now!
+[15]  | I'm hurting real bad! I need someone with the guts to shoot me...
+[16]  | Whoever killed my buddy, Boss, is gonna have to deal with me!
+[17]  | 
+[18]  | 
+[19]  | 
+[20]  | My piece is jammed!
+[21]  | Some idiot took a shot at me!
+[22]  | It ain't looking good!
+[23]  | I never even broke a sweat!
+[24]  | I could scare 'em, but I can't hit 'em!
+[25]  | Need a Band-Aid.
+[26]  | Break time!
+[27]  | You'd have to be a bloody camel to survive out here...
+[28]  | You're a dead man!
+[29]  | You're a dead man!
+[30]  | Gettin' to put a couple holes into Bob Adams is a dream come true!
+[31]  | 
+[32]  | 
+[33]  | Say your prayers, skippy!
+[34]  | I love watchin' 'em getting burned.
+[35]  | I hate this!
+[36]  | You gotta love it!
+[37]  | This is totally out of my control!
+[38]  | Say your prayers, skippy!
+[39]  | Say your prayers, skippy!
+[40]  | 
+[41]  | My kill rate's taking a beating here.
+[42]  | Better call your mom and tell her you won't be home for supper!
+[43]  | Prepare to become one with the earth!
+[44]  | I'm getting tired of working with this junk!
+[45]  | I'm not done yet!
+[46]  | 
+[47]  | Jackpot!
+[48]  | That wouldn't be smart.
+[49]  | That wouldn't be smart.
+[50]  | Well... Well... If it isn't the hotshot pilot himself!
+[51]  | 
+[52]  | Jackpot, Boss!!!
+[53]  | 
+[54]  | 
+[55]  | I've done far worse for less money...
+[56]  | Get out of my face!
+[57]  | I botched it!
+[58]  | I still can't make it!
+[59]  | 
+[60]  | This scumball's gonna get it.
+[61]  | Everyone had better keep their eyes wide-open around here!
+[62]  | 
+[63]  | Say your prayers, Skippy!
+[64]  | 
+[65]  | You should be feeling good right about now!
+[66]  | I can't smell them anymore! They probably all went home to their mothers!
+[67]  | 
+[68]  | Say your prayers, skippy!
+[69]  | Get out of my face!
+[70]  | We did what we had to!
+[71]  | They're outta here!
+[72]  | Break time!
+[73]  | You came up short!
+[74]  | Ain't no way!
+[75]  | I'm getting tired of working with this junk!
+[76]  | It's rigged to blow.
+[77]  | It's rigged to blow.
+[78]  | This is embarrassing! I can't believe... I'm going to dro..wn!
+[79]  | I haven't got the patience.
+[80]  | 
+[81]  | I can't work for you! Everyone in this profession is laughing at ya!
+[82]  | Working for you is dragging down my kill rate. I gotta find something with more potential.
+[83]  | It ain't gonna happen! I've already worked for ya! I wasn't impressed!
+[84]  | I can't work for you! Everyone in this profession is laughing at ya!
+[85]  | I'm getting plenty of calls. I'll have to give you a shout back.
+[86]  | You're deadbeat. Declare bankcrupcy and find yourself a job you can do.
+[87]  | I hear that airbag, Bob Adams, is on your team... I'll go, just so I can let the air out of him.
+[88]  | 
+[89]  | 
+[90]  | Time's a ticking!
+[91]  | We've saved ourselfs a few bucks.
+[92]  | You're the lucky winner.
+[93]  | Boss is on your team? Well... That makes a difference! I'll go, but I'll be keeping an eye on you!
+[94]  | 
+[95]  | 
+[96]  | Nothing panned out... I'm thrilled to be working for you.
+[97]  | I hate repeating myself, but...
+[98]  | You gonna rob a bank, Skippy?
+[99]  | I'm clearing out! We've become a joke!
+[100] | I won't be going back! When I worked for you, my kill rate took a beating... Try Biff!
+[101] | If you don't get rid of that airbag, Bob Adams, I'll get rid of him myself!
+[102] | 
+[103] | 
+[104] | Boss and I started out together in this business. Hell... we've even shared tool kits!
+[105] | 
+[106] | 
+[107] | I hate repeating myself, but...
+[108] | You gonna rob a bank, Skippy?
+[109] | My talent speaks for itself.
+[110] | Whatcha looking at?
+[111] | Whatcha waitin' for?
+[112] | We're going into overtime and I've got big pockets!
+[113] | Patience was never my strong point! Get out of my face!
+[114] | Boss Hatchet told me to avoid you like the plague. He says you're on a power trip, and you're full of yourself!
+[115] | 
+[116] | Today's out! I don't owe you any explanations!
+[117] | I got more offers than I know what to do with! All right, the one who puts the most cash in my pocket gets me.

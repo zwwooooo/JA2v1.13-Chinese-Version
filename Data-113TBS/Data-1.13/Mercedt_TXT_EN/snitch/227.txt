@@ -1,9 +1,17 @@
-Nobody followed you? God, I wish I was feeling better. Alright, here's the latest.
-$MERCNICK$ spends a lot of time talking about how working for you is too dangerous.
-$MERCNICK$ won't put up with you much longer.
-$MERCNICK$ is pretty concerned.
-$MERCNICK$ spends a lot of time talking about $MERCNICK2$.
-$MERCNICK$ is giving you until tomorrow to prove you're still in control.
-$MERCNICK$ isn't giving you too much time to pull off a victory.
-$MERCNICK$ won't put up with you stiffing people much longer.
-$MERCNICK$ is beginning to think you don't show enough loyalty.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: snitch/227.edt
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 9   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1] | Nobody followed you? God, I wish I was feeling better. Alright, here's the latest.
+[2] | $MERCNICK$ spends a lot of time talking about how working for you is too dangerous.
+[3] | $MERCNICK$ won't put up with you much longer.
+[4] | $MERCNICK$ is pretty concerned.
+[5] | $MERCNICK$ spends a lot of time talking about $MERCNICK2$.
+[6] | $MERCNICK$ is giving you until tomorrow to prove you're still in control.
+[7] | $MERCNICK$ isn't giving you too much time to pull off a victory.
+[8] | $MERCNICK$ won't put up with you stiffing people much longer.
+[9] | $MERCNICK$ is beginning to think you don't show enough loyalty.

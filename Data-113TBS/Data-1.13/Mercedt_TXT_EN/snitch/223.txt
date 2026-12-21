@@ -1,9 +1,17 @@
-You gonna keep this between you and me, right? OK...
-$MERCNICK$ is thinking about leaving, because too many mercs are dying.
-$MERCNICK$ might quit, says you're a loser.
-$MERCNICK$ is a little concerned.
-$MERCNICK$ is concerned about $MERCNICK2$.
-$MERCNICK$ is thinking about leaving.
-$MERCNICK$ thinks your planning sucks.
-$MERCNICK$ thinks too many mercs are getting stiffed.
-$MERCNICK$ is thinking about quitting, 'cause your changing team all the time.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: snitch/223.edt
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 9   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1] | You gonna keep this between you and me, right? OK...
+[2] | $MERCNICK$ is thinking about leaving, because too many mercs are dying.
+[3] | $MERCNICK$ might quit, says you're a loser.
+[4] | $MERCNICK$ is a little concerned.
+[5] | $MERCNICK$ is concerned about $MERCNICK2$.
+[6] | $MERCNICK$ is thinking about leaving.
+[7] | $MERCNICK$ thinks your planning sucks.
+[8] | $MERCNICK$ thinks too many mercs are getting stiffed.
+[9] | $MERCNICK$ is thinking about quitting, 'cause your changing team all the time.

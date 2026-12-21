@@ -1,0 +1,44 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 089.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 36   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Feel free to browse. Only the finest quality leathers are available in my shop. If I can be of any help... my name is Angel.
+[2]  | Hello...
+[3]  | It's a shame you are here only now. Two weeks ago, I had my pre-inventory clearance sale. The prices on everything were slashed drastically.
+[4]  | I have owned this store for nearly a year now.
+[5]  | I am not really set up for bartering. However, I do accept all the major credit cards.
+[6]  | It is best to keep your head low and go about your business in San Mona. It can be a very dangerous town otherwise. It costs me a fortune in fees just to operate my shop in peace.
+[7]  | Have I done something to upset you?
+[8]  | I am not really a man of war.
+[9]  | I was afraid this would happen...
+[10] | I have things to attend to. If you need me, I'll be here.
+[11] | Thank you. I am sure you'll be satisfied with your purchase. The vest is extremely durable. It will no doubt last you a lifetime.
+[12] | I have a very unique item for sale. It is something I believe might interest you. A kevlar-treated leather vest... Very fashionable, yet extremely practical. I could let it go for, say $950 dollars.
+[13] | You don't owe me any money.
+[14] | And how will you be paying for that?
+[15] | I am going to put my faith in you. You seem trustworthy, and I sense this may be my only chance... My sister, Maria, was taken from our home in Meduna just over a year ago. She is being forced to work as a prostitute.
+[16] | I moved to San Mona and opened this leather shop so I could be close to the Shady Lady brothel where she is being forced to work. She once was a very innocent and naive girl. I fear that is no longer the case.
+[17] | I beg you to rescue her, to free her from the brothel and to bring her back here to me. I will give you everything I own. I can't afford to pay you cash, but I know where you can find some.
+[18] | However, you must be careful. The Shady Lady is owned by Kingpin. If he knows it was you who spirited her away, or you engage his men in battle, he will kill us all.
+[19] | Maria! Can it be true? God bless you... It is a miracle.
+[20] | You have done exactly as I asked. I am forever grateful... I no longer have need of this leather shop. It is yours to do with as you wish. Here is the deed...
+[21] | This treated leather vest is yours as well...
+[22] | Maria has told me in the past that she knows where Mr. Klaus hides his money. It was information I would never dare make use of. You, however, may be capable of stealing from Kingpin... and getting away with it.
+[23] | He hides it deep in San Mona's abandoned mine. There must be a fortune there. I don't how well-guarded it is, since few know about it, and those that do, would never cross him.
+[24] | We must be going. Madame Layla and Kingpin will no waste any time looking for Maria.
+[25] | It is so good to see you, Maria. I am sorry for all that has happened. We will start over, somewhere safe. Were you able to get away quietly? Will they be looking for us?
+[26] | Nonetheless... We must move quickly. I have waited too long to lose you now, Maria. We shall leave the country immediately... I will help you put this behind you.
+[27] | I was afraid this would happen. We must leave immediately! I warned you about this... Mr. Klaus will hunt us down like dogs! Let's go, Maria.
+[28] | Those idiots. It is exactly what I told them not to do. We will leave immediately.
+[29] | Would it be all right if you came back tomorrow? It is already past my usual closing time.
+[30] | If you want me to help you, you will have to rescue my sister. Kill me if you must, but you will not get anything from me.
+[31] | I promised the soldiers who rescued you a reward. I will leave the deed to the shop here. Hopefully, they will find it. We must go now.
+[32] | I did not know if you were coming. You have done exactly as I have asked. We are forever grateful. I left the deed to the leather shop as a token of my appreciation.
+[33] | You are a madman!
+[34] | That's not enough. I said $950.
+[35] | That's too much. I don't have change. Do you have the exact amount?
+[36] | I don't conduct business with bullets flying.

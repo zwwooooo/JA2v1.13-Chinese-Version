@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: civ70.edt
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Who are you?
+[2]  | You have no business here!
+[3]  | Leave this area now!
+[4]  | I will file a complaint!
+[5]  | Get out!
+[6]  | I have to ask you to surrender your weapons.
+[7]  | The general will not like this.
+[8]  | Should you be here?
+[9]  | Wait. You're not from the regular army, aren't you?
+[10] | You remind me of someone.
+[11] | Where is your ID badge?
+[12] | Okay, I'm confused. Who are you?
+[13] | Do I know you?
+[14] | Okay, what is this now?
+[15] | quote 15

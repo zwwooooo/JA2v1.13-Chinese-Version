@@ -1,0 +1,30 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 116.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 22   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | I got dibs, that's all I'm saying.
+[2]  | You come 'round again, huh?
+[3]  | It's just like fishing. Ya never know what yer gonna find in the junkyard. Some days, you come up empty. Other times, I get me a prize.
+[4]  | One time, in the trunk of a Caddy, I found a bunch of old nuddie photos. Heh-heh. Sold 'em to some Mexican driving an ice cream truck.
+[5]  | Ah, no. Ain't gonna be able to find room for that.
+[6]  | Don't tell anyone this, but I'm figuring when this war lifts, well, I'll get me enough junk so's I can start my own yard.
+[7]  | Rat got your ass er something?
+[8]  | My prime has come and passed, I'm afraid.
+[9]  | Lord, my time is comin'...
+[10] | Well, I ain't getting any younger...
+[11] | Oh, that's so kind of ya.
+[12] | You rat's ass!
+[13] | Awful kind of ya.
+[14] | Place is a shootin' gallery. No time to talk now.
+[15] | Why... thank you. Here, I got something for you, too. Don't quite know exactly what it is, but maybe you can find some use for it.
+[16] | Only kidding, of course. You aren't going to find anything around here that I haven't already seen. Spend my days sifting through this dump.
+[17] | I have to keep laughing. Try to keep a smile on my face. No point in dwellin' over one's situation. I eat what I find, find what I eat. It wasn't always like that, but well, what can I do?
+[18] | Army burned down my home four years ago. Everything I had was in it, including my family. They took my whole life from me in less than five minutes.
+[19] | Got no purpose now. Just wandering around trying to survive and wondering why I bother.
+[20] | Now, if that Deidranna were to get what's coming to her, then that would be worth staying alive for.
+[21] | Good luck to ya. You're pretty darn close to finishing the job you come to do. And when you finally do meet her, I want you to put one right between the Queen's eyes, for me.
+[22] | Why not? I used to panhandle before I got into junkin'.

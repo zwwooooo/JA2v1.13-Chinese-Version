@@ -1,9 +1,17 @@
-You have to promise me noone will ever find out about this. I don't wanna cause any trouble, but...
-$MERCNICK$ keeps hinting about leaving. Says too many of us are getting killed.
-$MERCNICK$ might leave. Says you're hopeless. and haven't got a shot at winning anything.
-$MERCNICK$ says you're hopeless.
-$MERCNICK$  is complaining about $MERCNICK2$.
-$MERCNICK$ might leave tomorrow. Says you're hopeless. and haven't got a shot at winning.
-$MERCNICK$ says you could use a lot more practice.
-$MERCNICK$ is complaining about the way you don't pay people.
-$MERCNICK$ isn't happy about they way you've been handling your personnel.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: snitch/188.edt
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 9   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1] | You have to promise me noone will ever find out about this. I don't wanna cause any trouble, but...
+[2] | $MERCNICK$ keeps hinting about leaving. Says too many of us are getting killed.
+[3] | $MERCNICK$ might leave. Says you're hopeless. and haven't got a shot at winning anything.
+[4] | $MERCNICK$ says you're hopeless.
+[5] | $MERCNICK$  is complaining about $MERCNICK2$.
+[6] | $MERCNICK$ might leave tomorrow. Says you're hopeless. and haven't got a shot at winning.
+[7] | $MERCNICK$ says you could use a lot more practice.
+[8] | $MERCNICK$ is complaining about the way you don't pay people.
+[9] | $MERCNICK$ isn't happy about they way you've been handling your personnel.

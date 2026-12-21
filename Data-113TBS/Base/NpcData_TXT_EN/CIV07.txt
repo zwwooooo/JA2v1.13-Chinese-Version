@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV07.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Don't shoot me.
+[2]  | Mommy says you are very bad people.
+[3]  | I'm scared... Don't hurt me.
+[4]  | I don't like you.
+[5]  | Why don't ya leave us alone?
+[6]  | We don't want you here, army.
+[7]  | My dad says the army is gonna fix ya.
+[8]  | Nobody likes ya here.
+[9]  | Everybody hates you.
+[10] | I'm not supposed to talk to you.
+[11] | My uncle says you won't be here long.
+[12] | Why you doing this to us?
+[13] | Leave me alone.
+[14] | The Queen will get ya.
+[15] | You're in big trouble.

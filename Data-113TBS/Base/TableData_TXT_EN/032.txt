@@ -1,0 +1,151 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 032.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 143   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Dere be dem.
+[2]   | Dere be de terrible guys. We must watch our tail, en.
+[3]   | I'm in big merde, la.
+[4]   | Christ de bibitte, la.
+[5]   | I know a dancer who 'ad something dat look like dat. Well mind you dey were smaller. Bien, dey were a lot smaller den dat... You could break dem in your finger.
+[6]   | Dey crawl at night dese guys I t'ink. Dey're very hungry.
+[7]   | It was noise I hear, I t'ink.
+[8]   | Sacrement! What is dat smell in da air?
+[9]   | Je suis prete. Ready for anything.
+[10]  | Be nice to see a bibitte, en. I love killing dose t'ings.
+[11]  | I'm getting very mad, en.
+[12]  | Hey, regarde.
+[13]  | Something dere.
+[14]  | My gun, she 'ungry.
+[15]  | Ah, it's da final minute for da Malice. I want to be alone. By myself... Nobody else.
+[16]  | Ah... dis is terrible, not da Fox. Ons moins, her centerfold will remember me always.
+[17]  | Da Spider 'as passed out. Ah, I'm dat far from crying.
+[18]  | Oh, dis was a tough woman, Meltdown. But any peoples can die, en.
+[19]  | Je suis perdu, moi, la, la.
+[20]  | Maudite merde! My gun she brise.
+[21]  | I t'ink dey know where I am, en.
+[22]  | Aie-oye!
+[23]  | Dat do not scare me, en.
+[24]  | You want I shoot what?
+[25]  | Uh, just a small t'ing, la. But da blood... she no stop.
+[26]  | Uh, oh, I be counting da sheep soon, en, I hope.
+[27]  | I work too much, en. I gotta take da break, la.
+[28]  | Salut, ti'qu.
+[29]  | Suivant, next!
+[30]  | 
+[31]  | 
+[32]  | 
+[33]  | I be da super guy now, en.
+[34]  | Dat something special, en. She don't 'appen often enough.
+[35]  | 
+[36]  | C'est fini la.
+[37]  | Da desire is not dere.
+[38]  | I woulda like dat she make more noise, but, uh...what you gonna do, en?
+[39]  | Maudit bbite! Dat t'ing be out of my hair now.
+[40]  | Christ d'imbecile.
+[41]  | Dis place, dese peoples, you, everything be bugging me. I 'ate dis here!
+[42]  | Dis peoples are losing my patience, en.
+[43]  | Aye, fait attention! Don't you be trying to bomb us guys.
+[44]  | I t'ink my stuff come from da garbage can.
+[45]  | My nature...not da mean guy, you know dis, en. I just like my job. Dose people dat say I like dis job too much, bien, I kick dere ass, la en, if dey talk to my face like dat.
+[46]  | En dose British guys dere, dey turn my clock da wrong way, en.
+[47]  | Je l'ai merite ca.
+[48]  | Dat be new what you try dere, en.
+[49]  | No luck on dat one, en.
+[50]  | 
+[51]  | 
+[52]  | Dat Fox, la, she wonderful! She look good when she do dat too, en.
+[53]  | Is good Spider! Dis woman, I could marry.
+[54]  | Dis woman, Meltdown, she scare even me, en. But en, she do something to me.
+[55]  | Atteint! We talk about dis, butta...not now.
+[56]  | Dat be Mike.... da super guy. I kill him, I be da super guy, en.
+[57]  | Owe, maudite merde! Everything dark! My eye... she burn!
+[58]  | Ce la... c'est un perde de temps, ok.
+[59]  | Dat peoples not too bad, en?
+[60]  | Hey, watch tes gosses. We got da bad guys here, en.
+[61]  | Dis be like hide and search, en...but with da guns. En, don't you worry, la Malice will get dem.
+[62]  | 
+[63]  | Ahh... After dat, I need a cigarette...
+[64]  | I t'ink dat be dat wild, crazy kid dere. His mama will be happy to see him, I bet, en.
+[65]  | Oui, Michel. Don't worry your head about dat. Dat be our job dere now.
+[66]  | Da terrible guys, dey breathe no more.
+[67]  | Hey! It look like somebody got here first, en. Da box, she look, ah, moiti full.
+[68]  | Dat woman, ah, how I say dis, she need dat, la, en. Da people here dey cheer for us. Of dat, you can be sure.
+[69]  | Dat's a cat, dat.
+[70]  | Da job she be well-done, en... Another adventure under da belt of J.P. La Malice Viau. Of dat, you can be sure.
+[71]  | Da terrible guys dey hotfoot to dere maman, en. On est tout seul dans coin.
+[72]  | Je suis morts, christ. I get da sleep now.
+[73]  | I'm good now... Back on da job.
+[74]  | Double dat for me.
+[75]  | Dis thing she like my ex-wife, she don't work, christ.
+[76]  | It don't look right dis thing.
+[77]  | Check yourself! Not safe here.
+[78]  | Help me... I swallow da fish, en.
+[79]  | I got dere, en.
+[80]  | 
+[81]  | I know your ways, en. I not be taking dat job.
+[82]  | 
+[83]  | I like dat very much, butta... I got to be in da court tomorrow. It was nut'ing.
+[84]  | Mes excuses, en... but I got my plate full, la.
+[85]  | Hello dere. Single, white, French Canadian guy looking for married, Canadian, black, English girl dat, uh, oh, uh, bad message. Leave me somet'ing, I get it back to you.
+[86]  | She was a job we did dere. I wait for your call, en.
+[87]  | 
+[88]  | 
+[89]  | 
+[90]  | 'ey 'ey 'ey my buddy, la. We got to talk about 'ow long I stay on da job, en.
+[91]  | Ca fait mon affaire. I stay here.
+[92]  | I be dat man for da job, en. You see me soon.
+[93]  | To work with da Fox, I take da job with da devil, en.
+[94]  | Da Spider woman she make me forget everything bad about you. I sign on da line and wit' da pleasure.
+[95]  | Dere's something about dat Meltdown dat make me want to spend time wit' her. Da deal, she be done.
+[96]  | Forget dat! I'd rather spend da night wit' a man.
+[97]  | You listen, en. I told you...
+[98]  | Da money, she don't be dere, en. Take a hike, la.
+[99]  | Ce qui se passe la? Christ! J'ai juste arrive!
+[100] | 
+[101] | 
+[102] | 
+[103] | 
+[104] | To work wit' da Fox, I take da job with da devil, en.
+[105] | Da Spider woman she make me forget everything bad about you. I sign on da line and with da pleasure.
+[106] | Dere's something about dat Meltdown dat make me want to spend time wit' 'er. Da deal, she be done.
+[107] | You listen, en. I told you...
+[108] | Da money, she don't be dere, en. Take a hike, la.
+[109] | Allo, allo.
+[110] | Dis is quite da machine, en.
+[111] | Eh, you sleeping dere?
+[112] | How much underwear I need?
+[113] | Allo... allo... Christ, dis is a pain. Salut.
+[114] | 
+[115] | 
+[116] | I hate to tell you dis, en. But soon the paper we sign dere, she ain't worth paper. Or something like dat.
+[117] | My price she go up, en. You want a Cadillac you pay for a Cadillac.
+[118] | 
+[119] | 
+[120] | 
+[121] | 
+[122] | 
+[123] | 
+[124] | 
+[125] | 
+[126] | 
+[127] | 
+[128] | 
+[129] | 
+[130] | 
+[131] | 
+[132] | 
+[133] | 
+[134] | 
+[135] | 
+[136] | 
+[137] | 
+[138] | 
+[139] | 
+[140] | 
+[141] | 
+[142] | 
+[143] | 

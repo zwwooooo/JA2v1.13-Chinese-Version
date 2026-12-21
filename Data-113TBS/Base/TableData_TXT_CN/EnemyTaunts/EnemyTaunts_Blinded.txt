@@ -1,0 +1,15 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts_Blinded.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText,szTextCensored
+# ID	字段	译文
+0	szText	操，我的眼睛！
+0	szTextCensored	啊，我的眼睛！
+1	szText	我什么都看不见了！
+2	szText	谁把灯关了？！
+3	szText	呃，我的眼睛！
+4	szText	哦天啊，我瞎了！
+5	szText	妈的，牧师说得对！杀人确实会让人失明！
+6	szText	谁来帮帮我！我看不见了！
+7	szText	你以为我瞎了就找不到你？我可以闻到你在瑟瑟发抖！
+8	szText	我的眼睛着火了！
+9	szText	哦你好黑暗，我的老朋友。

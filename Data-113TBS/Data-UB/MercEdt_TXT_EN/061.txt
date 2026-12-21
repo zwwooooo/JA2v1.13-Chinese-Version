@@ -1,118 +1,128 @@
-Insolents.
-Very well, then... Time to dispense with formalities.
-Experiencing a tad of trouble.
-
-
-
-I heard it clear as day. Someone or something's about!
-
-Many years of jungle experience... I have, then... So I know when to anticipate a bad situation... when I anticipate a bad situation.
-
-
-There's something.
-What's that, then?
-An unloaded gun.. right, then. Ammo!
-For king and country... Bloody hurts though, then... I take this... ohhh... painful journey... towards courage and... gin would help... honor.
-
-
-
-Right, then...
-Appears to be a problem here...
-Rather determined lot, I'd say.
-Right, then... Won't happen again.
-Right, then... Heart has recommenced pumping.
-Not possible. Though it would not have been a problem in my younger years.
-It appears the enemy has gotten lucky. I will require medical attention.
-I will need to retire to slumber shortly.
-Orgh! Cramps! Not enough bran I'm afraid.
-Not much of a loss, really.
-
-
-
-
-
-Right, then... long career, but you never see enough of that, now do you?
-I don't imagine, I'll ever get used to the humidity here. Much less tolerable than the jungle, I dare say.
-Well, then... Once again I have completed my orders fully to the satisfaction of all concerned.
-Won't be doing that, then, now will I?
-
-
-Regrettably, there are all types in this man's army.
-I am beginning to question whether changing allegiance was the proper course of action.
-A rather sorry lot indeed.
-Take cover... I fear they're making a move from the safety of the air.
-I'd mostly likely be better off wearing just me knickers and carrying a letter opener rather than toting this junk here and about.
-All right, then... A rather fine day for war it is.
-As man of strong moral fiber, I do believe the woman of this outfit are due their due respect.
-Right, then... due recognition.
-Gin upped again are we?
-I can only hope that it serves a lesson for the need for sobriety in thought.
-
-
-
-
-
-
-
-Bloomin' tulips! My cataracts are on fire.
-It is futile. Futile, I dare say.
-Well, right then... Another party heard from.
-Extreme caution. There are undesirables milling about.
-I don't believe they have all been put to rest, so act accordingly.
-A rather precious find, I dare say.
-
-
-Really? I presume you have thought the matter out, then. Well... good riddance to you!
-Well, then... That was the last of them then, wasn't it?
-
-
-An Egyptian river cat!
-Well, right, then... The matter is settled. It was a blast! A most invigorating experience, it was at that...
-It appears they sought sanctuary elsewhere. Most likely caught a whiff of the tea, I believe...
-
-
-Right, then... Check me off as well...
-Not standard issue, is it, then?
-Step back, now, then... I believe this booby trap is disarmable.
-The ground is most suspicious. Extreme caution required.
-
-All right, then... Awaiting further instructions, while enjoying the respite.
-Right, then... That thingabooby appears to have given us the ability to communicate with the outside world. A rather good thing, I suppose.
-
-
-
-I believe finding a method to open the door below remains our best option. Right, then, well... At least that would be my current understanding of the situation.
-There appears to be but one exit. I believe we're stuck with each other, then...
-
-
-
-
-I'm afraid we may have sacrificed part of the team to the blades. Rather shoddy way to go, I'm afraid. Doubt even their equipment would be of value now.
-Quite a bang, I'd say. Rather exhilarating. Push the proper right out of anyone. Why I'd bet they enjoyed it for miles around. A proud moment, then.
-Right, everyone's present, then. Time to move on.
-She's quite the stickler for the do and the don'ts, I'd say. An admirable quality in a woman.
-I've seen this man before. Believe it was in Panama, when I was there enlarging the canal. A rush job, it was. Had the world's largest freighter anchored offshore waitin' on me to finish.
-Rather hard to believe that you once signed my checks. Well, very well, then, since that's no longer the case...
-Shame we can't spare the time. Would loved to have chatted with the lad about my excursion to Frobisher Bay. He might have know my guide Johnny Outboardmotor. Man could harpoon a Beluga like no other. Very well...then.
-It's a shame I didn't know anything about this Arulco affair before, you'd probably have been home for weeks, Manuel. Maybe even have had another boy by now. I was sitting around inactive for months. Shame really.
-Right, then... I expect my experience will prove to be handy, then. I cannot even begin to list my contributions to warfare, however I am quite sure all of them will be evident shortly.
-Cleveland? Gateway to the Great Lakes, I believe. Haven't had the pleasure, John. Hasn't really been much of need for my services in that part of the mid-west. Shame really. Are you sure your up to the task?
-Ah, the Pacific... fine memories, Tex. Can't say I recall any cowboys, or horses, however. Course, I was only fifteen, then, at the time. Mostly jungle, if I recall. Dense jungle, and Japs behind every blade of grass.
-
-Right, then... well you are free to vote on the matter, however I could rig us up something rather nice. No need for daredevil tactics; a loud noise, a puff of smoke, and we'd be able to drive a truck through there in no time.
-He won't be giving anyone else the task of menial guard duty, now will he? Right, then...
-No offence intended, but I should probably take a look a that note.
-Could have had a little more umppph, I dare say! Rather disappointed, but we can't be expecting perfection every time, now can we?
-
-Right, then, what have we here? A fourteen century, Native American buffalo gun, I believe. Even appears to be in an operational state.
-That was the last of those blasted Egyptian River cats. A rather aggressive lot they were.
-Inexperienced, incompetent, jackass! Let this be a lesson to all of you, explosives are a dangerous thing in the hands of the untrained.
-Indeed. The fool managed to blow up everything he was carrying as well.
-Right, then... Very few problems a well-placed charge can't solve. We'll just have to get clear and cover our ears.
-A rather remarkable door, I dare say. Reinforced to the extent that explosives may not even do the trick.
-I am absolutely certain I heard something open.
-
-That is the nuisance alarm I was referring to. Rather grating, really.
-Right then... Seen this before, I have... Part of the missiles' delivery system. There was a threat to Arulco indeed. Well... right then, the escape will be made by way of the lift over there.
-I shall reset the destination on the control panel to be the same as the point of departure. Much like I attempted during my mission into Pakistan in the late sixties. Only this time I shall get it right.
-There is a power plant here with the most annoying alarm. I had to bloody well listen to it every day all the way over at the mine. Makes this most irritating noise every time they shutdown the fan.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 061.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 120   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Insolents.
+[2]   | Very well, then... Time to dispense with formalities.
+[3]   | Experiencing a tad of trouble.
+[4]   | 
+[5]   | 
+[6]   | 
+[7]   | I heard it clear as day. Someone or something's about!
+[8]   | 
+[9]   | Many years of jungle experience... I have, then... So I know when to anticipate a bad situation... when I anticipate a bad situation.
+[10]  | 
+[11]  | 
+[12]  | There's something.
+[13]  | What's that, then?
+[14]  | An unloaded gun.. right, then. Ammo!
+[15]  | For king and country... Bloody hurts though, then... I take this... ohhh... painful journey... towards courage and... gin would help... honor.
+[16]  | 
+[17]  | 
+[18]  | 
+[19]  | Right, then...
+[20]  | Appears to be a problem here...
+[21]  | Rather determined lot, I'd say.
+[22]  | Right, then... Won't happen again.
+[23]  | Right, then... Heart has recommenced pumping.
+[24]  | Not possible. Though it would not have been a problem in my younger years.
+[25]  | It appears the enemy has gotten lucky. I will require medical attention.
+[26]  | I will need to retire to slumber shortly.
+[27]  | Orgh! Cramps! Not enough bran I'm afraid.
+[28]  | Not much of a loss, really.
+[29]  | 
+[30]  | 
+[31]  | 
+[32]  | 
+[33]  | 
+[34]  | Right, then... long career, but you never see enough of that, now do you?
+[35]  | I don't imagine, I'll ever get used to the humidity here. Much less tolerable than the jungle, I dare say.
+[36]  | Well, then... Once again I have completed my orders fully to the satisfaction of all concerned.
+[37]  | Won't be doing that, then, now will I?
+[38]  | 
+[39]  | 
+[40]  | Regrettably, there are all types in this man's army.
+[41]  | I am beginning to question whether changing allegiance was the proper course of action.
+[42]  | A rather sorry lot indeed.
+[43]  | Take cover... I fear they're making a move from the safety of the air.
+[44]  | I'd mostly likely be better off wearing just me knickers and carrying a letter opener rather than toting this junk here and about.
+[45]  | All right, then... A rather fine day for war it is.
+[46]  | As man of strong moral fiber, I do believe the woman of this outfit are due their due respect.
+[47]  | Right, then... due recognition.
+[48]  | Gin upped again are we?
+[49]  | I can only hope that it serves a lesson for the need for sobriety in thought.
+[50]  | 
+[51]  | 
+[52]  | 
+[53]  | 
+[54]  | 
+[55]  | 
+[56]  | 
+[57]  | Bloomin' tulips! My cataracts are on fire.
+[58]  | It is futile. Futile, I dare say.
+[59]  | Well, right then... Another party heard from.
+[60]  | Extreme caution. There are undesirables milling about.
+[61]  | I don't believe they have all been put to rest, so act accordingly.
+[62]  | A rather precious find, I dare say.
+[63]  | 
+[64]  | 
+[65]  | Really? I presume you have thought the matter out, then. Well... good riddance to you!
+[66]  | Well, then... That was the last of them then, wasn't it?
+[67]  | 
+[68]  | 
+[69]  | An Egyptian river cat!
+[70]  | Well, right, then... The matter is settled. It was a blast! A most invigorating experience, it was at that...
+[71]  | It appears they sought sanctuary elsewhere. Most likely caught a whiff of the tea, I believe...
+[72]  | 
+[73]  | 
+[74]  | Right, then... Check me off as well...
+[75]  | Not standard issue, is it, then?
+[76]  | Step back, now, then... I believe this booby trap is disarmable.
+[77]  | The ground is most suspicious. Extreme caution required.
+[78]  | 
+[79]  | All right, then... Awaiting further instructions, while enjoying the respite.
+[80]  | Right, then... That thingabooby appears to have given us the ability to communicate with the outside world. A rather good thing, I suppose.
+[81]  | 
+[82]  | 
+[83]  | 
+[84]  | I believe finding a method to open the door below remains our best option. Right, then, well... At least that would be my current understanding of the situation.
+[85]  | There appears to be but one exit. I believe we're stuck with each other, then...
+[86]  | 
+[87]  | 
+[88]  | 
+[89]  | 
+[90]  | I'm afraid we may have sacrificed part of the team to the blades. Rather shoddy way to go, I'm afraid. Doubt even their equipment would be of value now.
+[91]  | Quite a bang, I'd say. Rather exhilarating. Push the proper right out of anyone. Why I'd bet they enjoyed it for miles around. A proud moment, then.
+[92]  | Right, everyone's present, then. Time to move on.
+[93]  | She's quite the stickler for the do and the don'ts, I'd say. An admirable quality in a woman.
+[94]  | I've seen this man before. Believe it was in Panama, when I was there enlarging the canal. A rush job, it was. Had the world's largest freighter anchored offshore waitin' on me to finish.
+[95]  | Rather hard to believe that you once signed my checks. Well, very well, then, since that's no longer the case...
+[96]  | Shame we can't spare the time. Would loved to have chatted with the lad about my excursion to Frobisher Bay. He might have know my guide Johnny Outboardmotor. Man could harpoon a Beluga like no other. Very well...then.
+[97]  | It's a shame I didn't know anything about this Arulco affair before, you'd probably have been home for weeks, Manuel. Maybe even have had another boy by now. I was sitting around inactive for months. Shame really.
+[98]  | Right, then... I expect my experience will prove to be handy, then. I cannot even begin to list my contributions to warfare, however I am quite sure all of them will be evident shortly.
+[99]  | Cleveland? Gateway to the Great Lakes, I believe. Haven't had the pleasure, John. Hasn't really been much of need for my services in that part of the mid-west. Shame really. Are you sure your up to the task?
+[100] | Ah, the Pacific... fine memories, Tex. Can't say I recall any cowboys, or horses, however. Course, I was only fifteen, then, at the time. Mostly jungle, if I recall. Dense jungle, and Japs behind every blade of grass.
+[101] | 
+[102] | Right, then... well you are free to vote on the matter, however I could rig us up something rather nice. No need for daredevil tactics; a loud noise, a puff of smoke, and we'd be able to drive a truck through there in no time.
+[103] | He won't be giving anyone else the task of menial guard duty, now will he? Right, then...
+[104] | No offence intended, but I should probably take a look a that note.
+[105] | Could have had a little more umppph, I dare say! Rather disappointed, but we can't be expecting perfection every time, now can we?
+[106] | 
+[107] | Right, then, what have we here? A fourteen century, Native American buffalo gun, I believe. Even appears to be in an operational state.
+[108] | That was the last of those blasted Egyptian River cats. A rather aggressive lot they were.
+[109] | Inexperienced, incompetent, jackass! Let this be a lesson to all of you, explosives are a dangerous thing in the hands of the untrained.
+[110] | Indeed. The fool managed to blow up everything he was carrying as well.
+[111] | Right, then... Very few problems a well-placed charge can't solve. We'll just have to get clear and cover our ears.
+[112] | A rather remarkable door, I dare say. Reinforced to the extent that explosives may not even do the trick.
+[113] | I am absolutely certain I heard something open.
+[114] | 
+[115] | That is the nuisance alarm I was referring to. Rather grating, really.
+[116] | Right then... Seen this before, I have... Part of the missiles' delivery system. There was a threat to Arulco indeed. Well... right then, the escape will be made by way of the lift over there.
+[117] | I shall reset the destination on the control panel to be the same as the point of departure. Much like I attempted during my mission into Pakistan in the late sixties. Only this time I shall get it right.
+[118] | There is a power plant here with the most annoying alarm. I had to bloody well listen to it every day all the way over at the mine. Makes this most irritating noise every time they shutdown the fan.
+[119] | 
+[120] | 

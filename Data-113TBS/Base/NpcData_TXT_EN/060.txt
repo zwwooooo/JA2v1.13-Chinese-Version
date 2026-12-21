@@ -1,0 +1,25 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 060.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 17   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Yes...
+[2]  | Good to see you.
+[3]  | I cannot be of more help.
+[4]  | Me, I am guard. It is what I do best.
+[5]  | I do not want it.
+[6]  | I do not know.
+[7]  | Yelling will change nothing. I know nothing...
+[8]  | I stay with Miguel. He must decide.
+[9]  | I bleed... Hurts much.
+[10] | I do not have time.
+[11] | Why have you brought them here? Have you lost your mind, woman? You bring death to all of us.
+[12] | In respect of your husband, I take your word. We will go down. But if you make mistake, Fatima, you will die with them.
+[13] | I would like this. I can learn much.
+[14] | Fatima say they are here to help us. She say she have proof, Carlos.
+[15] | You will pay for your mistake with your life!
+[16] | You have impressed Miguel. He speaks highly of you.
+[17] | I like money.

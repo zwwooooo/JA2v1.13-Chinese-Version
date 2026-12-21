@@ -1,0 +1,25 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts_Notice_Enemy.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText,szTextCensored
+# ID	字段	译文
+0	szText	Fantastic.
+1	szText	'Surely they wouldn't dare to attack you.' Riiight.
+2	szText	Everybody stay calm, and we will make it through.
+3	szText	Da'ffff...!
+4	szText	Big mistake!
+5	szText	Holy crap!
+6	szText	Enemy!
+7	szText	Enemy!!!
+8	szText	There is one!
+9	szText	Intruders!
+10	szText	Holy shit!
+11	szText	I spy with my little eye!
+12	szText	I have a sighting!
+13	szText	Enemy forces!
+14	szText	Enemy detected!
+15	szText	Enemy over here!
+16	szText	Holy shit! Kill it before it breeds!
+17	szText	No offense lady, but I wouldn't touch you with a stick!
+18	szText	Look who's come to the picnic!
+19	szText	You've got to be crazy to come here!
+20	szText	Over here, you morons! 

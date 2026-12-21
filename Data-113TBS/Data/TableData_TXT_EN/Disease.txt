@@ -1,3 +1,0 @@
-0:DISEASESLIST/DISEASE/szName:Disease
-0:DISEASESLIST/DISEASE/szFatName:|D|i|s|e|a|s|e
-0:DISEASESLIST/DISEASE/szDescription:Disease wasn't a feature in vanilla, so nothing to see here.

@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 012.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | I see you.
+[2]   | Ah, now the party can start.
+[3]   | I'm fighting a losing battle here!
+[4]   | A hellspawn.
+[5]   | Look at that! Like gazing upon the face of Satan himself. Absolutely mesmerizing.
+[6]   | The hellspawn were here, perhaps feeding on souls...
+[7]   | A sound. Close by.
+[8]   | I smell sulfur and rot. Hellspawn.
+[9]   | Trouble's coming. The feeling is unmistakable.
+[10]  | I sense hellspawn. They're watching us.
+[11]  | These hounds from hell are breathing down my neck.
+[12]  | Something, right there.
+[13]  | Should check that out.
+[14]  | Can't do much with an empty gun.
+[15]  | If this is death, I'm ready. Let's get on with it.
+[16]  | What's it like, Shadow? Where are you? What does it feel like? Well, I'm coming, buddy. Wherever you are, I'll see you there.
+[17]  | 
+[18]  | Blood, you had a touch of the darkness inside of you. Coulda brought that out, man. We'da been great together. Meet you on the other side.
+[19]  | Sorry, I got distracted. Someone must've walked across my grave.
+[20]  | Jammed my gun. Terrific.
+[21]  | They might kill me, but they won't scare me.
+[22]  | I laugh in the face of death. Hahahaha!
+[23]  | Hah. Sheppard walks again.
+[24]  | I hate trick shots.
+[25]  | I'm bleeding. That's cool.
+[26]  | They term sleep as death...by which we may be literally said to die daily. I need a nap. And I need it badly.
+[27]  | I'm out of breath. Give me a moment to rejuvenate.
+[28]  | Never the thrill I was looking for.
+[29]  | Return to your master.
+[30]  | 
+[31]  | 
+[32]  | Dumb slobs like Numb who fail to understand the spirituality of death shouldn't be allowed the privilege of killing.
+[33]  | That was a glorious death. You could see in Mike's eyes that he was welcoming it.
+[34]  | What a tragic waste. You could siphon that spirit through a straw.
+[35]  | 
+[36]  | That's done. I'm in search of new direction.
+[37]  | That will require rethinking.
+[38]  | Wonderful! If anyone has the power to return from death and drag us all to the other side, it's Deidranna.
+[39]  | I saw its eyes as it died. She had her father's eyes. The eyes of Satan. I will never be the same.
+[40]  | That's someone who'll live forever, despite their need for death.
+[41]  | What are we doing here, anyway? Does any of it matter?
+[42]  | This is the sorriest team of disorganized, undisciplined, spiritless vessels I've ever had to work with.
+[43]  | They're coming at us from above!
+[44]  | This equipment's falling apart. I'd be better off with a pointed stick.
+[45]  | In this job, the only person you can afford to trust is yourself.
+[46]  | 
+[47]  | Improvement. It is the goal of life's search.
+[48]  | I have major problems with that scheme.
+[49]  | What was the point? Other than its obvious consequence.
+[50]  | 
+[51]  | 
+[52]  | 
+[53]  | 
+[54]  | 
+[55]  | No, I haven't made up my mind about you yet.
+[56]  | It's our old friend Mike. This will be interesting.
+[57]  | Hignut! If not for the aggressor's presence, this journey into darkness would be a beneficial experience.
+[58]  | This is a misuse of my energy.
+[59]  | He is a man at peace with his soul.
+[60]  | There are enemies present. An encounter is imminent.
+[61]  | We have failed to silence all the intruders. We must not become careless.
+[62]  | There is reason for me finding this, as there is a reason behind everything.
+[63]  | 
+[64]  | There. The missing child.
+[65]  | We will remove her soul. Your rebels are spirited, dark and underground. We will get along fine.
+[66]  | One with death. They are all gone.
+[67]  | Our shipment has been looted.
+[68]  | If I see her on the other side, I will kill her again.
+[69]  | Hellcat!
+[70]  | The ending. It fills me with peace. We did it, and we could do it again. Look me up if you need me.
+[71]  | They've gone elsewhere. Afraid to face their fate.
+[72]  | I need to get sleep. I will be back.
+[73]  | I am awake and fulfilling my commitments.
+[74]  | Me. Too.
+[75]  | Mangled! This crap breaks more often than bones.
+[76]  | Wait. It looks rigged...
+[77]  | Meet your maker... This place is a cemetery waiting to happen.
+[78]  | I'm... coming... home...
+[79]  | My voyage has come to an end... for this trip anyway.
+[80]  | 
+[81]  | I can't allow myself to question the skills of my C.O.... and right now, I have more questions than you have time. I'm not your man.
+[82]  | I don't mind taking risks. I do mind a leader who fails to place value on the lives of his men. I sense a death I can't accept...mine.
+[83]  | I don't have time, I'm off to Tibet.
+[84]  | You should've asked me sooner. I'm testifying at a Senate Sub-Committee Hearing about a recent assassination attempt.
+[85]  | Leave me your name and a brief message. Don't try to contact me. I'll contact you if we have something to talk about.
+[86]  | That's fine. Per our agreement, my association with you and any of your operations never took place. We are clear on that, right?
+[87]  | 
+[88]  | 
+[89]  | I'm never going back into the field with Numb. I don't know any professional who would.
+[90]  | My contract's up soon. Ball's in your court. Let me know if you want to move on an extension. I don't pressure. I don't advertise.
+[91]  | All right. I'm yours. Same conditions apply.
+[92]  | I accept the contract with the stipulation that once it has expired or terminated, all relevant paperwork is given to me to be destroyed. There is to be no evidence of this engagement.
+[93]  | I'm less than confident of my decision. But Shadow Simmons speaks well of you, so I'll risk it. You have my soul.
+[94]  | 
+[95]  | The arrangement could be more attractive. But I'm intrigued by Keith Hanson. I see potential there. On that basis, I'm accepting your offer.
+[96]  | No, I wouldn't have come to terms in the first place if I'd known how it was going to work out. I've destroyed my paperwork. Please destroy yours as per our initial agreement.
+[97]  | Focus. I said...
+[98]  | Don't ever try to deceive me. Without the money, we have nothing to talk about.
+[99]  | That's entirely your prerogative. Please ensure that your secretary disavows any knowledge of my actions. I don't want to have to kill her.
+[100] | I don't mind taking risks. But I do mind a leader who fails to place value on the lives of his men. I sense a death I can't accept... mine.
+[101] | 
+[102] | 
+[103] | I'm never going back into the field with Numb. I don't know any professional who would.
+[104] | I'm less than confident about my decision. But Shadow speaks well of you, so I'll risk it. You have my soul.
+[105] | 
+[106] | The arrangement could be more attractive. But I'm intrigued by Keith Hanson. I see potential there. On that basis, I'm accepting your offer.
+[107] | Focus. I said...
+[108] | Don't ever try to deceive me. Without the money, we have nothing to talk about.
+[109] | Hello. What do you want?
+[110] | I tell prospective clients that I believe in the three E's of killing. It should be efficient, expedient and elegant.
+[111] | Speak now.
+[112] | How long an engagement will this be?
+[113] | When you really need me, I'm sure you'll call.
+[114] | 
+[115] | 
+[116] | My engagement is drawing to a close. I shall be departing shortly in search of a new destiny.
+[117] | I derive great satisfaction in your employ, however my compensation was no longer adequate. Everything evolves.

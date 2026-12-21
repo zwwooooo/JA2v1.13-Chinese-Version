@@ -1,0 +1,76 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: RIS.EDT
+# 格式: 23 (Intelligence (BINARYDATA\RIS.EDT))
+# 行宽: 400   行数: 68   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | ³ Recon Intelligence Services ³
+[2]  | ³ "If you don't know where to find us, we don't want your business" ³
+[3]  | ² Client Name: ² Confidential ±
+[4]  | ² Client No: ² 1122 ±
+[5]  | ² Information requested: ² Arulco--geography, history, government, military, background intelligence ±
+[6]  | ² Personal Check requested on: ² Enrico Chivaldori ±
+[7]  | ² Account Status: ² Cash, prepaid in full
+[8]  | ² Arulco Facts ² ±
+[9]  | Small third world country. ±
+[10] | Varied terrain and climate. ±
+[11] | 1 major city: capital city of Meduna. ±
+[12] | 9 towns: remote and mostly rural. ±
+[13] | 2 airports: Meduna (jet aircraft capable) and Drassen (light aircraft). ±
+[14] | 2 medical facilities: Meduna and Cambria. ±
+[15] | Most of country's GDP is derived from precious metal exports, specifically gold and silver. ±
+[16] | Country has some light industry, mostly located in town of Grumm. ± ±
+[17] | ² Government ² ±
+[18] | Dictatorship under the guise of a monarchy for the past ten years. ±
+[19] | Ruler: Queen Deidranna Reitman ±
+[20] | Most government services, including education, were terminated approximately eight years ago. ±
+[21] | The country also canceled all recreational and social programs, including public health and welfare. ± ±
+[22] | ² Military ² ±
+[23] | Substantial armed forces for a country of its size. ±
+[24] | Two infantry divisions: General Army and Queen's Guard (elite forces). ±
+[25] | Queen Deidranna is Supreme Commander of the entire military. A General heads each of the forces. Due to rapid turnover, the names of the current Generals are not available. ±
+[26] | Relatively small air force. ±
+[27] | Minimal heavy and light armament. ±
+[28] | Military forces appear designed to put down internal conflict and civil unrest. However, they could pose a threat to surrounding third world nations and are currently undergoing rapid expansion. ± ±
+[29] | ² Economy ² ±
+[30] | Country is rich in natural ores. ±
+[31] | Mining operations have been ongoing for more than eleven years. ±
+[32] | Believed to have 6 gold and silver mines, 5 of which are in current operation. ±
+[33] | Rate of ore extraction and exportation has been astronomical. ±
+[34] | The imposed switch from a self-sufficient agricultural economy to one dominated by extracting and exporting natural resources has dramatically reduced the per capita income to a twentieth of what it was 15 years ago. ±
+[35] | Much of the country's wealth has been spent on importing vanity goods for the Queen. The remainder of the national budget is allocated to propping up the military with foreign expertise and equipment. ±
+[36] | The majority of the population is, in fact, destitute. ± ±
+[37] | ² History ² ±
+[38] | Arulco's previous government has been considered a unique Democratic Monarchy. Although the country was run as a kingdom, ruled by a King and Queen, free elections were held every ten years to assert their legitimacy. ±
+[39] | Only two different Arulco families have ever been considered to have the bloodlines worthy of power. The Chivaldori and Cordona families. ±
+[40] | The Chivaldori family ruled Arulco for over 120 years with the exception of the period between 1938 and 1948, when Pepe Cordona was elected king. ±
+[41] | It has been widely documented that the switch in kings was due to the population's belief that the Chivaldori family was too pacifistic to deal with a world at war. The nation believed the Cordona family had the fortitude to lead them through the turmoil. ±
+[42] | At the end of the Cordona family's first ten-year term, the world was at peace again and the reigning king lost the 1948 election, removing the Cordonas from power. ±
+[43] | The Cordona family subsequently returned to their hometown of Omerta. Feeling bitter and cheated, they began a peaceful political campaign to reinstate their family as the rulers of Arulco. ±
+[44] | Andreas Chivaldori governed Arulco from 1948 until 1988, when he decided it was time for his only child, Enrico, to take his rightful place. It has been said that the King's ill-health, the Queen's death, and the discovery of gold and silver in the countryside, all pushed Andreas to cede the throne to his well-educated son. ± ± ± ±
+[45] | The election in 1988, however, was expected to be extremely close. Enrico Chivaldori faced an extremely popular opponent by the name of Miguel Cordona. ±
+[46] | ± It has been reported, the King felt his son should take a bride. A wedding would have a strong, positive influence on the election, thus guaranteeing a Chivaldori victory. The King was confident that his son had the compassion and qualifications to ensure the wealth from the mines would be distributed fairly amongst the populace. ± ± ±
+[47] | A discreet, yet hasty, international search was carried out for a woman of the right pedigree. Deidranna Reitman of Romanian descent was chosen. ±
+[48] | R.I.S. could obtain no further information on Deidranna Reitman as all records appear to have been destroyed. A search for family members and friends, however, continues. Any further information obtained will be forwarded. ±
+[49] | Within a year of Enrico being elected King, his father, Andreas Chivaldori, was found dead in his bed. The autopsy results established poisoning as the cause of death. A significant amount of circumstantial evidence led to the arrest and imprisonment of Enrico Chivaldori for the murder of his father. ±
+[50] | On the night before Enrico's trial, four armed escorts were fire-bombed while transferring Enrico to the court house. Palace officials blamed Enrico's assassination on Miguel's rebel forces, asserting this violent act was committed to conceal their involvement in the murder of Andreas Chivaldori. ±
+[51] | ± ² Intelligence ² ±
+[52] | (Please note that the following is highly speculative information.) ±
+[53] | Unconfirmed sources claim that the four guards had been ordered to turn Enrico Chivaldori over to the Omerta rebel camp rather than deliver him to the courthouse. Queen Deidranna had been certain that Miguel Cordona would kill Enrico thus eliminating 'this enemy of Arulco' and the only remaining member of the Chivaldori family. ±
+[54] | Five severely charred bodies were found in front of the courthouse the morning of the trial, and two of them were positively identified as members of the escort team. This evidence alone prompted the conclusion that Enrico had died in the aforementioned fire-bomb attack. ±
+[55] | Nine years of rule under Queen Deidranna has left the country in shambles. It has suffered greatly under her iron fist, and there have been reports of unspeakable exploitation, cruelty, and genocide. ±
+[56] | All members of the judicial system have been executed. The rule of law has become the law of death. What is considered a crime is determined at Deidranna's whim and no matter the crime's severity, the usual punishment is death. ±
+[57] | Somewhat substantiated rumors assert that Deidranna has been researching and stockpiling weapons of mass destruction for an undetermined purpose. ±
+[58] | ± The population has been living in constant fear. They have grown accustomed to witnessing the fateful results from the slightest hint of subversive behavior. As a result, they cannot be relied upon to assist in any sort of military retaliatory action. ± ±
+[59] | ² Recent Events ² ±
+[60] | Miguel Cordona's rebel force has begun to receive outside funding to purchase the arms necessary to engage in small-scale skirmishes. ±
+[61] | Queen Deidranna canceled the election that was due to be held in 1998. Within the same decree, she declared herself ruler for life. ±
+[62] | Two months ago, Arulco's military forces attacked the Omerta rebel base. It is believed it was totally destroyed, although there have been unconfirmed reports of survivors. ± ±
+[63] | ² Personal Check ² ±
+[64] | As stated previously, Enrico Chivaldori is dead. Therefore, no current information is available. ± ± ± ± ±
+[65] | ± Here at RECON INTELLIGENCE SERVICES, we hope you are satisfied with our search results. We wish to remind you that we consider our relationship an ongoing one. If any new information becomes available, we will be more than happy to forward it to you free of charge. ±
+[66] | Should you have any other inquiries, feel free to contact us at any time. We would be pleased to extend our services to you once again. ±
+[67] | Thank you for your patronage, ±
+[68] | R.I.S. ±

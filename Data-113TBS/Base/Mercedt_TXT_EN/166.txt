@@ -1,0 +1,151 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 166.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 143   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Inconvenience.
+[2]   | The targets are here.
+[3]   | Ham-dog! I'm knee deep in it.
+[4]   | The targets are here.
+[5]   | This is gonna be more fun than I thought!
+[6]   | Jackpot! The spawning grounds. Gonna nip this right in the butt right now!
+[7]   | Catchin' noise.
+[8]   | This sucks eggs.
+[9]   | Step firmly! Got a bad feeling!
+[10]  | Step firmly! Got a bad feeling!
+[11]  | Ham-dog! I'm knee deep in it.
+[12]  | There!
+[13]  | What's that?
+[14]  | I'm dry! Need some ammo now.
+[15]  | Not good. Spraying blood like a keg.
+[16]  | Knowing Bull, he went hard.
+[17]  | Biff is dead? He was like a pet to me.
+[18]  | Gus was a good man.
+[19]  | Makes no sense...
+[20]  | Gun's jamming!
+[21]  | This ain't over.
+[22]  | Couple of drinks and I won't even remember it.
+[23]  | Losers.
+[24]  | Ain't doable. No visuals.
+[25]  | Got a low grade wound here.
+[26]  | Time to get into my bag. I'm beat...
+[27]  | Sucking... on a... lung.
+[28]  | Another one for the chaplain.
+[29]  | Reminds me of soup... I like soup.
+[30]  | Don't know what that Trevor's going on about. Couldn't give a kangaroos arse either. Just ditch him.
+[31]  | That Meltdown has gotta be the ugliest looking thing I ever saw. Got an urge to shoot it, myself.
+[32]  | 
+[33]  | 
+[34]  | He deserved to die slower, but what ya gonna do.
+[35]  | 
+[36]  | I'm finished up.
+[37]  | Hope you weren't counting on it.
+[38]  | Very nice! Looks like there's something to that big bang theory, after all. Well... That's what we came to do!
+[39]  | Very nice! Looks like there's something to that big bang theory, after all. Well... That's what we came to do!
+[40]  | Somebody's child...
+[41]  | This sucks eggs.
+[42]  | Posers. Poor imitations of fighting men that's what most of 'em are.
+[43]  | Stay alert! Bird droppings coming our way.
+[44]  | Most of my stuff should be ditched in a lake.
+[45]  | I like it when them snobs walk around with their noses way up in the air, gives me something to aim for.
+[46]  | 
+[47]  | Comes with performance.
+[48]  | Got a stupid tag hanging from it.
+[49]  | Step away. Ain't nothing to see here.
+[50]  | He keeps blabbing away in sort of kangaroo speak. Don't know, but I'm getting away from Colby. He's giving me a tumor.
+[51]  | I see that thing's face again, I swear I'm gonna die. I'm puttin' some mileage between me and Meltdown. I just can't bring up any more acid.
+[52]  | Bull knows the ropes.
+[53]  | That boy makes me piss myself.
+[54]  | There's a man with a couple of wars under his belt.
+[55]  | 
+[56]  | 
+[57]  | Eyeballs are tearing. That's never happened before.
+[58]  | Not proud to say this, but trying is useless.
+[59]  | That was entertaining.
+[60]  | We're gonna see action here.
+[61]  | They're not all bagged yet. Keep that in mind.
+[62]  | 
+[63]  | Makes me warm inside.
+[64]  | Somebody's child...
+[65]  | Now we're both happy.
+[66]  | It's looks just like they were never here.
+[67]  | Ham-dog! What the Hell happened?
+[68]  | Reminds me of the lady who ran the corner store back in my old neighborhood.
+[69]  | Got four-legged trouble.
+[70]  | I get mixed feelings when these things come to an end. Get some down time, but I can't really relax unless I got a finger tugging at a trigger. Hopefully, we'll get to do it again.
+[71]  | Someone musta yelled fire. They made for the exits.
+[72]  | 
+[73]  | 
+[74]  | Count me in, too.
+[75]  | Fraggin' piece of ham-dog this thing!
+[76]  | It ain't clean. Should be careful.
+[77]  | Don't look right around here.
+[78]  | 
+[79]  | I'm standing by. Want to change that?
+[80]  | Computer's back in business. Can't wait to fire up a couple of my... favorite sites.
+[81]  | Ham-dog! What the Hell happened?
+[82]  | Yeah... And you'll be lucky if I let you live.
+[83]  | We showed up like the fourth of July. We should be making tracks.
+[84]  | We ain't going anywhere up here. Gotta figure a way to open that freakin' door downstairs.
+[85]  | Yeah... right! There's only one way out and we're going together.
+[86]  | Had I known we were landing in the Arctic, I would have worn my long underwear. Ham-dog! I'm freezing!
+[87]  | Jackpot! The spawning grounds. Gonna nip this right in the butt right now!
+[88]  | Grew up in a town pretty much like this...
+[89]  | Well, there's a good sign, my pants are filling out again. Amazing what a little bit of sun'll do.
+[90]  | Looks like we didn't all make it! Oh, well...
+[91]  | We made a lot of noise, but that's the way I like it. Gives 'em time to think about what's coming.
+[92]  | Looks like we didn't lose anyone to the blades.
+[93]  | Reminds me of the lady who ran the corner store back in my old neighborhood.
+[94]  | Got a loud bark for a little dog.
+[95]  | This is gonna be more fun than I thought!
+[96]  | Kid seems up-front. I trust him.
+[97]  | I never made it to Arulco, Manuel, but I'll do my best to see ya get back there.
+[98]  | Keep in check there, Colonel. Sometimes the less said the better.
+[99]  | Something tells me I'm gonna enjoy having you around, Kulba.
+[100] | Just remember this ain't the movies, Cowboy!
+[101] | Ham-dog! A new weapon to check out.
+[102] | Ya know, if that buzzsaw starts up when we're in there, we're history.
+[103] | He deserved to die slower, but what ya gonna do.
+[104] | Gimme that paper!
+[105] | Very nice! Looks like there's something to that big bang theory, after all. Well... That's what we came to do!
+[106] | Looks like we didn't nip them in the butt after all. Whole country must know we're here!
+[107] | Hummm. An eighteen century hand mortar with ammo. Haven't since one of those in over a month.
+[108] | That's the last of 'em. What makes me think the hag's gonna be selling rugs in a month from now?
+[109] | Thought I'd seen everything. Guess explosives weren't his speciality.
+[110] | Only downside is raging Raul destroyed everything he was carrying, too.
+[111] | Wirecutters would have been nice. Now, we gotta give this thing a good boot and let everyone know we're coming.
+[112] | Look at the door. Ya gotta know someone doesn't want us in there.
+[113] | I heard a loud noise coming from downstairs.
+[114] | What's the deal with that alarm. Did we trigger something?
+[115] | That's our cue. Fan is shutdown.
+[116] | It's a list of launch coordinates for the missiles. Gives me an idea... I say, I fire off one of these suckers myself. Never had the pleasure before.
+[117] | Shot it straight up and bring her straight back down. I'll program the coordinates for this place into control panel and scoot out by the elevator. Sounds like a plan to me.
+[118] | 
+[119] | 
+[120] | 
+[121] | 
+[122] | 
+[123] | 
+[124] | 
+[125] | 
+[126] | 
+[127] | 
+[128] | 
+[129] | 
+[130] | 
+[131] | 
+[132] | 
+[133] | 
+[134] | 
+[135] | 
+[136] | 
+[137] | 
+[138] | 
+[139] | 
+[140] | 
+[141] | 
+[142] | 
+[143] | 

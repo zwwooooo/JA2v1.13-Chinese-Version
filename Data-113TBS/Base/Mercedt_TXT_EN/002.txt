@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 002.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | More undesirables.
+[2]   | OK, time to stroll through the valley of death.
+[3]   | This'd be the perfect time for some luck!
+[4]   | We got a termite problem again.
+[5]   | What the hell? I swear it's a huge termite. How many chances do you get to bag one of these?
+[6]   | Call me paranoid, but this looks to me like the work of termites. Those big termites.
+[7]   | I heard something strange.
+[8]   | Man, you could get high off the stink from those things. Nobody light any matches!
+[9]   | The bad vibes around here are off the chart.
+[10]  | Maybe I'll get lucky and get to terminate a termite.
+[11]  | Up to my eyeballs in infestation here!
+[12]  | What's that stuff?
+[13]  | There's something there.
+[14]  | Gotta load up.
+[15]  | I'm not dead yet...but I think I'm pushin' my luck.
+[16]  | Darn, Iceman. They'll enjoy your company in heaven... or wherever. Keep the faith, man. We'll try to do the same down here.
+[17]  | 
+[18]  | 
+[19]  | Sorry, talk to me...
+[20]  | Got my gun jammed somehow.
+[21]  | Gotta move out of here!
+[22]  | I don't sweat the small stuff...
+[23]  | Life's never boring.
+[24]  | Even for me, that's a challenge.
+[25]  | I got a nasty little bleeder here...s'gonna need stitches.
+[26]  | I'm sorry. I gotta turn in. Gettin' sleepy.
+[27]  | Whoa... hold on. I'm winded.
+[28]  | Neutralized!
+[29]  | Dead end for that bug!
+[30]  | I don't give a damn if it IS politically incorrect, Buzz is a slut... and a liar, a flirt and a vindictive bitch... and that's the objective truth. It ain't just my opinion.
+[31]  | 
+[32]  | 
+[33]  | Man, I hated doing that.
+[34]  | I used to make sick jokes about that kinda thing, but man, I've seen one too many friends die that way. Not funny any more.
+[35]  | 
+[36]  | Okay, that's it for this job. Anything else?
+[37]  | I have a problem with that at the moment.
+[38]  | I try not to get emotionally involved in my kills, but...hey...that felt pretty damn good.
+[39]  | Another species blown to extinction. Yeah!
+[40]  | What a pile of human garbage.
+[41]  | What's a guy like me doin' in a place like this anyway? What a crock.
+[42]  | This is a job. Ya gotta treat it like one. Most of these losers think this is some kinda exciting adventure.
+[43]  | Air attack!
+[44]  | The stuff I get is no help at all. Gimme a blowgun and a plywood shield. That'd be an improvement.
+[45]  | Maybe I'll get outta here alive. Maybe I'll win the lottery. I figure the chances are about equal.
+[46]  | I know it's unpopular now, but women should be kept barefoot and pregnant. Just wait, people'll come around to thinkin' that way again.
+[47]  | You never stop learning.
+[48]  | You're the boss. Though I question how that happened.
+[49]  | You didn't think that was gonna work, did ya?
+[50]  | Hey. I didn't think you were gonna put Buzz on the team. I'd be outta here in a second if I didn't have a reputation to uphold. Just keep her away from me.
+[51]  | 
+[52]  | See that? Ice knows what's what.
+[53]  | 
+[54]  | 
+[55]  | I'm gonna wait awhile. I don't want to be hasty.
+[56]  | Aww, shoot. It's Mike. I don't wanna have to neutralize Mike.
+[57]  | Crap! I'm blind as a bat!
+[58]  | This isn't doing anything for my self-esteem. Time to move on.
+[59]  | I pity that guy.
+[60]  | An enemy encounter is next to guaranteed. It's only a question of finding them.
+[61]  | If they only gave me a hint as to where they are, I'd finish them off.
+[62]  | 
+[63]  | Good God! There's no better rush!
+[64]  | There's that kid! We should grab the twerp and parcel him back to mommy.
+[65]  | I'm ready for 'em, Miguel. You got yourself the best here. They don't call me 'Lynx' for nothing.
+[66]  | Take that! They're all finished now.
+[67]  | Hmmmm... This all we ordered?
+[68]  | Some people just don't know how to talk to people with guns...
+[69]  | This could be trouble!
+[70]  | No better rush! Wo-oh, don't get this kind of satisfaction very often in this business. It was a long haul, lotta work, but I'd do it again in a heartbeat.
+[71]  | Think they backed off. Wisely, I might add.
+[72]  | I'm going to fall on my face. Taking a rest, and I'll be fine.
+[73]  | Needed that. I'll get back to what I was doing.
+[74]  | Count me in on that.
+[75]  | Something's wrong with this piece of crap.
+[76]  | Hmm. I don't like the looks of this...
+[77]  | Hold off. Place doesn't look right.
+[78]  | I'm... struggling... can't... fight the current.
+[79]  | All right. I'm here.
+[80]  | 
+[81]  | Oh, no, not from what I've heard about you so far. You got a ways to go before getting me involved.
+[82]  | Hey, I'm happy to take a reasonable amount of risk, but signing a contract with you is like signing my own death warrant.
+[83]  | I'm doin' the Big Brother thing. Sorry, just doin' my part, y'know?
+[84]  | Sorry, It's my week with the volunteer fire department. Look, I can usually fudge around with the schedule, but only with enough advance notice, y'know?
+[85]  | This is Rudy Roberts. They call me Lynx. Maybe you know of me. Either way, just leave me a message, and I'll get back to ya.
+[86]  | It's been an experience. See ya another time.
+[87]  | No. I'm not signin' up to work with Buzz. She'll stab you in the back the moment your back is turned. Trust me on this. She's nothing but trouble. Done nothing but bad mouth me.
+[88]  | 
+[89]  | 
+[90]  | Hey, it's been a slice, but I'm just about at the end of my contract. You want to extend it? I'll make myself available.
+[91]  | Okay, I'll stick around.
+[92]  | Okay, I'm all yours.
+[93]  | Well, it ain't a perfect setup by any means, but since it's a chance to work with Ice, I'll take the job.
+[94]  | 
+[95]  | 
+[96]  | Naah, I'm not into it. Not the way I need to be, heart and soul, y'know? Sorry.
+[97]  | Ahem. I said...
+[98]  | Uhh...you know the arrangement, cash on the barrelhead, and I'm not seein' it.
+[99]  | Already? Well, I'm a little surprised, but hey, it's your army. You gotta do what you gotta do.
+[100] | Hey, I'm happy to take a reasonable amount of risk, but signing a contract with you is like signing my own death warrant.
+[101] | No. I'm not signin' up to work with Buzz. She'll stab you in the back the moment your back is turned. Trust me on this. She's nothing but trouble. Done nothing but bad mouth me.
+[102] | 
+[103] | 
+[104] | Well, it ain't a perfect setup by any means, but since it's a chance to work with Ice, I'll take the job.
+[105] | 
+[106] | 
+[107] | Ahem. I said...
+[108] | Uhh...you know the arrangement, cash on the barrelhead, and I'm not seein' it.
+[109] | Yup, Lynx here, what's up?
+[110] | I don't like to do the reference thing, but hey, ask anyone around here about me. I'm pretty consistent.
+[111] | I'm not gettin' any younger.
+[112] | How long a contract did ya want me to consider?
+[113] | Look, when you know what you want, call me, okay?
+[114] | 
+[115] | 
+[116] | Just to let you know, I'm headed home soon.
+[117] | I had to raise the rates a bit. More experienced, you know? Still more than worth it, though. Shouldn't scare you.

@@ -1,117 +1,125 @@
-Got the upper hand on one here, boy.
-I've located an enemy here, boy!
-The place is crawling with 'em, boy!
-Got the upper hand on one here, boy.
-Got the upper hand on one here, boy.
-Bad news, boy...
-This is not a good sign.
-Bad news, boy...
-It's like a cemetery around here.
-Bad news, boy...
-The place is crawling with 'em, boy!
-I found something here.
-I found something here.
-I'm out of slugs!
-I've been hit bad, boy! You'd be better just to leave me...
-They may have killed the Corporal, boy, but they're going to have deal with the Major!
-
-
-
-Gun's jammed up pretty good!
-Taking enemy fire, boy!
-I need help, boy!
-Not even close.
-I can't get a fix on the target, boy!
-I got a bleeder, boy!
-I slipped up, boy!
-What's the water situation like?
-We can kiss those boys goodbye!
-Boy did we kick butt!
-Listen up, boy! It's that kink, Doctor Bernie Gloveless, or it's me! But one of us ain't stayin'!
-
-
-Gonna bag this fool, boy!
-Ohh yeah!
-
-We have come through with flying colors, boy!
-I still can't make it, boy!
-We have come through with flying colors, boy!
-Boy did we kick butt!
-
-I'm not happy one bit, boy! So long old friend!
-What are you? Bored?
-Okay... So ya got lucky, boy!
-We gonna have to repair this thing boy! It don't work
-Can't handle it, doughboy?
-
-You can hold your head up high, boy!
-We're sorry, boy... We didn't know the guns were loaded.
-Just tell me where you want it, boy!
-It's that sicko Gloveless, boy!
-
-Ohh Yeah!
-
-
-Listen up, boy, and listen up close. Spike Scallion's got your name and face and a damn good memory. You and I aren't finished!
-I'm gonna get that son-of-a-bitch!
-I'm takin' lead, boy!
-I must be having a bad day! Normally, I can do this stuff with my hands tied.
-
-One step at a time here, boys... The place looks like a flippin' excavation site!
-We can kiss those boys goodbye!
-
-Boy did we kick butt!
-
-It's getting about time to close things down, boy.
-Mission accomplished, boy. Sector all clear!
-
-Boy did we kick butt!
-Got the upper hand on one here, boy.
-Start chilling the champagne, boy! All's we have left to do is get it to the base!
-Mission accomplished, boy. Sector all clear!
-I slipped up, boy!
-How ya doing, boy?
-Give me that again, boy!
-It's stuck on there real good, boy.
-It's packing a punch, boy! I can probably deactivate it.
-Take it one step at a time here, boys... Looks to me like they might have something planned or planted.
-I can't stay above water much longer, boy!
-Now it's your turn, boy!
-
-So, take a hike, boy! I can find other work!
-You're pitiful, boy! I'm leaving, and with any luck most people will forget I was ever part of it.
-You got a death wish, boy!
-You gotta be kidding, boy! You gave me my walking papers before I even fired my gun.
-I got a couple of hot leads! Gonna have to see if they come in before I make any guarantees, boy.
-If you manage to borrow the cash, boy, you come back and see me!
-You're gonna have to get rid of that Doctor Bernie Gloveless, boy. I know him better than I care to remember.
-
-
-You might want to keep in mind...that finding work ain't really a problem for me, boy.
-Nothing happening, boy! I'm accepting your offer!
-You were the most serious of the lot, boy! You got me!
-I was just yakking with Len... Let's go kick butt!
-
-
-I got a couple of people offering me the same money, boy. Why not show everybody this time around that you really mean business.
-Like I said to ya...
-Got a few offers on tap, boy. I'm looking for some extra cash from my new boss!
-That'll do fine boy! We've got a deal!
-You're pitiful, boy! I'm leaving, and with any luck most people will forget I was ever part of it.
-Oh, yeah. No more lining up to get examined by Bernie!
-
-
-I got some serious problems with the way you're running things, boy! But I haven't seen Len in a while, so I won't pass on the chance.
-
-
-Like I said to ya...
-Let me clear the fog І for ya here... boy! A mercenary is a soldier who works for money! І We got to know for sure we're gettin' paid before we take an assignment!
-Spike Scallion is the name! Filling people with holes is my game, boy!
-You guys trying to go somewhere without me?
-How ya doing, boy?
-It's good to hear from ya!. But, you'll have to show me what you're made of, boy, if I'm going to think about working for you!
-It's gettin' about time to close things down, boy.
-
-
-Listen boy, I've never had this done to me before! And I can promise you it ain't never going to happen again.
-That takes care of everything, boy!
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 233.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Got the upper hand on one here, boy.
+[2]   | I've located an enemy here, boy!
+[3]   | The place is crawling with 'em, boy!
+[4]   | Got the upper hand on one here, boy.
+[5]   | Got the upper hand on one here, boy.
+[6]   | Bad news, boy...
+[7]   | This is not a good sign.
+[8]   | Bad news, boy...
+[9]   | It's like a cemetery around here.
+[10]  | Bad news, boy...
+[11]  | The place is crawling with 'em, boy!
+[12]  | I found something here.
+[13]  | I found something here.
+[14]  | I'm out of slugs!
+[15]  | I've been hit bad, boy! You'd be better just to leave me...
+[16]  | They may have killed the Corporal, boy, but they're going to have deal with the Major!
+[17]  | 
+[18]  | 
+[19]  | 
+[20]  | Gun's jammed up pretty good!
+[21]  | Taking enemy fire, boy!
+[22]  | I need help, boy!
+[23]  | Not even close.
+[24]  | I can't get a fix on the target, boy!
+[25]  | I got a bleeder, boy!
+[26]  | I slipped up, boy!
+[27]  | What's the water situation like?
+[28]  | We can kiss those boys goodbye!
+[29]  | Boy did we kick butt!
+[30]  | Listen up, boy! It's that kink, Doctor Bernie Gloveless, or it's me! But one of us ain't stayin'!
+[31]  | 
+[32]  | 
+[33]  | Gonna bag this fool, boy!
+[34]  | Ohh yeah!
+[35]  | 
+[36]  | We have come through with flying colors, boy!
+[37]  | I still can't make it, boy!
+[38]  | We have come through with flying colors, boy!
+[39]  | Boy did we kick butt!
+[40]  | 
+[41]  | I'm not happy one bit, boy! So long old friend!
+[42]  | What are you? Bored?
+[43]  | Okay... So ya got lucky, boy!
+[44]  | We gonna have to repair this thing boy! It don't work
+[45]  | Can't handle it, doughboy?
+[46]  | 
+[47]  | You can hold your head up high, boy!
+[48]  | We're sorry, boy... We didn't know the guns were loaded.
+[49]  | Just tell me where you want it, boy!
+[50]  | It's that sicko Gloveless, boy!
+[51]  | 
+[52]  | Ohh Yeah!
+[53]  | 
+[54]  | 
+[55]  | Listen up, boy, and listen up close. Spike Scallion's got your name and face and a damn good memory. You and I aren't finished!
+[56]  | I'm gonna get that son-of-a-bitch!
+[57]  | I'm takin' lead, boy!
+[58]  | I must be having a bad day! Normally, I can do this stuff with my hands tied.
+[59]  | 
+[60]  | One step at a time here, boys... The place looks like a flippin' excavation site!
+[61]  | We can kiss those boys goodbye!
+[62]  | 
+[63]  | Boy did we kick butt!
+[64]  | 
+[65]  | It's getting about time to close things down, boy.
+[66]  | Mission accomplished, boy. Sector all clear!
+[67]  | 
+[68]  | Boy did we kick butt!
+[69]  | Got the upper hand on one here, boy.
+[70]  | Start chilling the champagne, boy! All's we have left to do is get it to the base!
+[71]  | Mission accomplished, boy. Sector all clear!
+[72]  | I slipped up, boy!
+[73]  | How ya doing, boy?
+[74]  | Give me that again, boy!
+[75]  | It's stuck on there real good, boy.
+[76]  | It's packing a punch, boy! I can probably deactivate it.
+[77]  | Take it one step at a time here, boys... Looks to me like they might have something planned or planted.
+[78]  | I can't stay above water much longer, boy!
+[79]  | Now it's your turn, boy!
+[80]  | 
+[81]  | So, take a hike, boy! I can find other work!
+[82]  | You're pitiful, boy! I'm leaving, and with any luck most people will forget I was ever part of it.
+[83]  | You got a death wish, boy!
+[84]  | You gotta be kidding, boy! You gave me my walking papers before I even fired my gun.
+[85]  | I got a couple of hot leads! Gonna have to see if they come in before I make any guarantees, boy.
+[86]  | If you manage to borrow the cash, boy, you come back and see me!
+[87]  | You're gonna have to get rid of that Doctor Bernie Gloveless, boy. I know him better than I care to remember.
+[88]  | 
+[89]  | 
+[90]  | You might want to keep in mind...that finding work ain't really a problem for me, boy.
+[91]  | Nothing happening, boy! I'm accepting your offer!
+[92]  | You were the most serious of the lot, boy! You got me!
+[93]  | I was just yakking with Len... Let's go kick butt!
+[94]  | 
+[95]  | 
+[96]  | I got a couple of people offering me the same money, boy. Why not show everybody this time around that you really mean business.
+[97]  | Like I said to ya...
+[98]  | Got a few offers on tap, boy. I'm looking for some extra cash from my new boss!
+[99]  | That'll do fine boy! We've got a deal!
+[100] | You're pitiful, boy! I'm leaving, and with any luck most people will forget I was ever part of it.
+[101] | Oh, yeah. No more lining up to get examined by Bernie!
+[102] | 
+[103] | 
+[104] | I got some serious problems with the way you're running things, boy! But I haven't seen Len in a while, so I won't pass on the chance.
+[105] | 
+[106] | 
+[107] | Like I said to ya...
+[108] | Let me clear the fog І for ya here... boy! A mercenary is a soldier who works for money! І We got to know for sure we're gettin' paid before we take an assignment!
+[109] | Spike Scallion is the name! Filling people with holes is my game, boy!
+[110] | You guys trying to go somewhere without me?
+[111] | How ya doing, boy?
+[112] | It's good to hear from ya!. But, you'll have to show me what you're made of, boy, if I'm going to think about working for you!
+[113] | It's gettin' about time to close things down, boy.
+[114] | 
+[115] | 
+[116] | Listen boy, I've never had this done to me before! And I can promise you it ain't never going to happen again.
+[117] | That takes care of everything, boy!

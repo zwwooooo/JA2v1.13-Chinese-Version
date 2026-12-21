@@ -1,0 +1,46 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 096.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 38   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Micky O'Brien's the name! Pleasure to meet ya!
+[2]  | Aye, me favorite soldier!
+[3]  | You ask me, there's not a problem that can't be cured by some fine Irish whiskey!
+[4]  | Ye be comin' across any sea turtle eggs, ye be sure to let me know. There be a good market for those. Be right up there with the charmers from a black bear.
+[5]  | Aye, no, there's nothin' I be needin'.
+[6]  | Aye, too many Brits down here, I be telling ya. They drink up what's better left for a proper Irishman!
+[7]  | Aye! No doubt yer not aware of me glowing reputation. You don't be lookin' to get on me bad side.
+[8]  | Aye, it's not really me line a work.
+[9]  | Aye, could ya stitch a wounded friend?
+[10] | Aye, so that's that then.
+[11] | Aye. Ya did owe me a couple of dollars, didn't ya?
+[12] | Ya got something for me.
+[13] | Got me reputation to think of. You won't get a better dollar anywhere else.
+[14] | Aye, did ya forget where ya placed her?
+[15] | 
+[16] | Aye, would that be everything then?
+[17] | Let me have a look at what ya got here.
+[18] | Aye, can't do. I only be dealin' in animals and their parts now.
+[19] | Aye, no value to me.
+[20] | Aye... I can't give you good dollar fer it. Only be able to make a couple of baseball mitts at best.
+[21] | Aye, you be quite the hunter! I'll make ya a good deal for it.
+[22] | 
+[23] | Aye, perfect!
+[24] | 
+[25] | Aye! I be grateful to ya.
+[26] | Aye! Maybe ya find it and be back.
+[27] | You be forgetting something here.
+[28] | Think I got my limit for this shipment. They only give me so much room to send the stuff, ya know.
+[29] | Ya bloody fool!
+[30] | Oh, how kind of ya.
+[31] | You look a wee bit familiar. Did I not run into ya in me gun running days? Aye, a nasty business that was, just to be scrapin' together nickels and dimes here and there.
+[32] | Stumbled upon something a wee bit more lucrative. Animals and their parts. The Asians and bloody collectors pay a fortune for the rare gems of the animal kingdom. And not a bloody one of 'em is armed at that.
+[33] | I was just passing through seeing if I could bag me-self a couple of elusive Bloodcat pelts. Those felines can only be found in Arulco, ya know.
+[34] | And I also caught a rumor that there may be some type of strange creature movin' about the mines. Wish I could confirm it. Aye... If she be true, I'm bettin' there be a pretty penny in a piece of such a beast.
+[35] | Aye... If ya be finding yourself possessing anything I might be looking for, you come a callin'. I be givin' ya top-dollar for it. You can find me in one of the bars. You might even find me still in this one.
+[36] | Could I interest you in buying a poor, thirsty, brother-in-arms a drink?
+[37] | Aye. A wee somethin' to quell the nerves.
+[38] | Aye, not right now! You finish what ya started first!

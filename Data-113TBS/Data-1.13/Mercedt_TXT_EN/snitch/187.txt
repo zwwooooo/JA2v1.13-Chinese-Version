@@ -1,9 +1,17 @@
-So, you want to know what people say when you're not around? Well...
-$MERCNICK$ mentions the number of mercenaries that have bit it under your command.
-$MERCNICK$ is telling people you blow.
-$MERCNICK$ thinks you treat us bad.
-$MERCNICK$ feels rather slighted by $MERCNICK2$.
-$MERCNICK$ wants to leave tomorrow if you blow it again.
-$MERCNICK$ is talking about leaving if we blow the next sortie.
-$MERCNICK$ is telling people you don't pay your debts.
-$MERCNICK$ thinks you don't show any loyalty.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: snitch/187.edt
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 9   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1] | So, you want to know what people say when you're not around? Well...
+[2] | $MERCNICK$ mentions the number of mercenaries that have bit it under your command.
+[3] | $MERCNICK$ is telling people you blow.
+[4] | $MERCNICK$ thinks you treat us bad.
+[5] | $MERCNICK$ feels rather slighted by $MERCNICK2$.
+[6] | $MERCNICK$ wants to leave tomorrow if you blow it again.
+[7] | $MERCNICK$ is talking about leaving if we blow the next sortie.
+[8] | $MERCNICK$ is telling people you don't pay your debts.
+[9] | $MERCNICK$ thinks you don't show any loyalty.

@@ -1,0 +1,14 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyRank.xml
+# 规则: 标识=uiIndex 条目=ENEMY_RANK/RANK 字段=szRank
+# ID	字段	译文
+1	szRank	新兵[敌兵1级]
+2	szRank	列兵[敌兵2级]
+3	szRank	下士[敌兵3级]
+4	szRank	中士[敌兵4级]
+5	szRank	上士[敌兵5级]
+6	szRank	少尉[敌兵6级]
+7	szRank	中尉[敌兵7级]
+8	szRank	上尉[敌兵8级]
+9	szRank	少校[敌兵9级]
+10	szRank	上校[敌兵10级]

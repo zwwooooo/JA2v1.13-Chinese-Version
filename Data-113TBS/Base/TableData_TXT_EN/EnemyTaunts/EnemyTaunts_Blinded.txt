@@ -1,0 +1,15 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts_Blinded.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText,szTextCensored
+# ID	字段	译文
+0	szText	Fuck, my eyeballs!
+0	szTextCensored	Crap, my eyeballs!
+1	szText	I can't see shit!
+2	szText	Who turned off the lights?!
+3	szText	Oh, my eyes!
+4	szText	Oh God, I'm blind!
+5	szText	Holy shit, priest was right! It DOES make you blind!
+6	szText	Somebody help me! I can't see!
+7	szText	You think I won't get you 'cause I'm blind? I can smell your fear!
+8	szText	My eyes are on fire!
+9	szText	Hello darkness, my old friend.

@@ -1,0 +1,24 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 072.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 16   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | My name is Maddog. I heard about you.
+[2]  | Hmm. I'm surprised. Nobody ever comes back.
+[3]  | The Queen is a moron. She needs to die.
+[4]  | My dad put me in charge of wrecking stuff. That's my job. Vice-President of wrecking stuff.
+[5]  | Nah, I no want anything useful.
+[6]  | I have this fantasy. First, I put the Queen in the trunk of a car. Then, I crush the car. I have other fantasies, but I can't tell you them.
+[7]  | Heh heh heh. Careful. You're EXCITING me.
+[8]  | No. I don't see myself working with you.
+[9]  | Blood! He he... Lots of blood.
+[10] | I got nothing else to say.
+[11] | Hey! No more blood.
+[12] | Come here baby!
+[13] | Yeah... It sure sounds like fun. I was thinking of killin' her myself, but a...some company might be all right. Just don't be gettin' in my way, cause I won't let anything get in my way.
+[14] | I'm as strong as an ox... And I'm good at fixin' stuff. Even better at breaking stuff. Just LOVE breakin' heads. Let's do it.
+[15] | I don't have to steal it! Hey!
+[16] | You stop fighting first. I want to be alive to talk to you. It better that way.

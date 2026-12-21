@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 031.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Squaddie.
+[2]   | Break's over!
+[3]   | Time to get tough.
+[4]   | Prehistoric ant!
+[5]   | Bloody Creepers! Reminds me of me ex-wife's lawyer.
+[6]   | They sure keep themselves busy.
+[7]   | Heard a strange noise.
+[8]   | <sniff Man-o-man! Got some prehistoric gas comin' out of 'em.
+[9]   | Should tread carefully around here.
+[10]  | Wish they'd just show their ugly heads so we could get this started.
+[11]  | If I could find their neck, I'd snap it!
+[12]  | There's something.
+[13]  | Could be of use.
+[14]  | More lead'd be good.
+[15]  | I'm passed saving. Ugh... Let me die. At least I know my ex-wives will have to find work.
+[16]  | If they can get Mike... Anyone of us could be next!
+[17]  | 
+[18]  | 
+[19]  | Feeling tuned out. What's up again?
+[20]  | My piece crapped out.
+[21]  | They got me in their sights.
+[22]  | One of these days, it's a new line of work for me.
+[23]  | Good try, cadet!
+[24]  | Hardly anything to get a fix on!
+[25]  | I'm bleedin' steady.
+[26]  | <yawn It's time to talk to the sandman.
+[27]  | Chest's... crampin'.
+[28]  | Hope it hurt!
+[29]  | Gotcha!
+[30]  | Kaboom's a menace. I don't know how many times he's nearly blown me up. I'll be sure not to miss!
+[31]  | 
+[32]  | 
+[33]  | He was my best friend.
+[34]  | Doubt I'll find an ear to collect...
+[35]  | 
+[36]  | I'm free.
+[37]  | Not bloody likely.
+[38]  | Usually, I'm attracted to a woman like that... maybe I've finally gotten over it.
+[39]  | Thank God! The next job with bugs I pass on.
+[40]  | Bet mom was a prostitute and dad stiffed her.
+[41]  | What was I thinking when I signed on?
+[42]  | I'm working with a good bunch of mates.
+[43]  | Take cover, mates.
+[44]  | The stuff I've been getting to use is decaying. It was probably poorly stored somewhere for years.
+[45]  | It's good to get away once in awhile and meet some new mates.
+[46]  | La-di-da twits can take their manners and nose-in-the-air attitude and stick it up their starched white shirt-tails.
+[47]  | I get off on it.
+[48]  | Was it a late night, mate?
+[49]  | Reality bites, doesn't it?
+[50]  | Stand back! It looks like Marty Moffat.
+[51]  | 
+[52]  | Mike's top dog!
+[53]  | 
+[54]  | 
+[55]  | Hang on to that thought, mate.
+[56]  | Ah, please... let it not be Mike.
+[57]  | Got some of the bloody bug juice right in me eyes. Now...I can't see f-all!
+[58]  | Did what I could.
+[59]  | Someone I'd split a pint with.
+[60]  | It's an unfriendly sector, mate.
+[61]  | Still got unfriendlies hidin' somewhere, mate.
+[62]  | 
+[63]  | Firepower, mate! Separates the men from the boys!
+[64]  | It's that urchin Graham. We should bag him and send him home to his mum.
+[65]  | She won't get far with that, seeing that we're here. Have confidence, Miguel. She'll be the one with the worries now.
+[66]  | Squad down! Better luck next time!
+[67]  | I don't want to point any fingers, mate, but someone's had their hand in the cookie jar.
+[68]  | She reminded me of my second wife. My fourth and fifth, too. If you get my drift, this was a right good thing we'd done here. Haven't got the time or money to put 'em all through therapy.
+[69]  | Zoo's out, mate!
+[70]  | Sure, there were ups and downs, but all in all, it was a great job. Good to be a part, mate.
+[71]  | Look at that, will ya? They put their tails in their arse and ran away.
+[72]  | I'll just get me a bit of slumber, and I'll be right better at this.
+[73]  | Catnap does the trick. I'm back at her, mate.
+[74]  | My thoughts exactly.
+[75]  | Damn. Perhaps I should have looked after this more carefully.
+[76]  | This bugger's set to blow.
+[77]  | Looks like they've laid out a welcome mat for us.
+[78]  | Don't let my body... stay in the water for...long. Don't want any of me eight kids... to see my bloated body.
+[79]  | Had a good trek, mate. What ya be looking for me to do now?
+[80]  | 
+[81]  | Word's filtered back, mate. You ain't the type of boss I'm looking for. Maybe some of the new, more desperate guys can help you out.
+[82]  | Not bloody likely. You've built up quite a collection of rotting corpses, mate. I've got eight kids to think of, and none of their moms work.
+[83]  | I can't commit to anything right now, mate. Waitin' on a call back from another war that's about to explode.
+[84]  | Sorry, mate, but while you were deciding what you wanted to do with me, I signed on for something else.
+[85]  | You've reached the home of Robert James Sullivan. If you're calling about hiring one of the best mercenaries in the business, leave a message.
+[86]  | It's quite the country, mate. Glad I could be of help.
+[87]  | Kaboom needs help tying his freakin' shoes. And you actually expect me to work with him? You must be crazier than he is!
+[88]  | 
+[89]  | 
+[90]  | Tick-tock, tick-tock... You got some decisions to make, mate. I can't hang around without a contract.
+[91]  | All right, mate. It's back to business.
+[92]  | Sure... I could use some time away from here.
+[93]  | Just so you're up to speed. If it wasn't for Mike being on your team, I wouldn't be joining.
+[94]  | 
+[95]  | 
+[96]  | Not bloody likely, mate. I'd rather have root canals done on all of me teeth.
+[97]  | No problem, mate. I said...
+[98]  | Tough luck. Would have liked to help you out, but I got to get paid, mate.
+[99]  | I was kinda hoping to spend a little more time down here, but you're in charge, mate.
+[100] | Not bloody likely. You've built up quite a collection of rotting corpses, mate. I've got eight kids to think of, and none of their moms work.
+[101] | Everything was cool until you went and hired Kaboom. I can't stay on with you as long as he's on your team. He's got soup for brains... He needs help using a fork!
+[102] | 
+[103] | 
+[104] | Just so you're up to speed. If it wasn't for Mike being on your team, I wouldn't be joining.
+[105] | 
+[106] | 
+[107] | No problem, mate. I said...
+[108] | Tough luck. Would have liked to help you out, but I got to get paid, mate.
+[109] | Robert James Sullivan is not here at the moment... oh, sorry, mate... I thought it was someone else. Scully here.
+[110] | I ask one thing, mate. Don't let my problems with women get you questioning my loyalty, because THAT you can bank on. I'm just a really... sociable guy.
+[111] | I got a bit of time, mate.
+[112] | Surely, mate, you'll want to consider the massive savings on a steady gig.
+[113] | I don't have this much time, mate. Nobody does! Gotta go.
+[114] | Allow me to give you a tip. You never want to be anywhere near Kaboom when he's cleaning his gun.
+[115] | 
+[116] | Clock's moving, mate. This gig's coming to a close.
+[117] | Ching-ching! Hey, mate, I reckon that someone with my talent deserves a bit of a raise. Not that I'll actually see any of it, mind you, not with the child support payments I've got to make.

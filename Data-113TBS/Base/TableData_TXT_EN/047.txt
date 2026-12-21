@@ -1,0 +1,123 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 047.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 115   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Grunt, man.
+[2]   | Some grunt just ruined my stroll, man.
+[3]   | Oh, man. I could use another hit...
+[4]   | Another bug, man!
+[5]   | Holy, cockroach, Batman! Hate to see the fridge they crawled out from!
+[6]   | Supreme grossness, man.
+[7]   | Did somebody say something?
+[8]   | <sniff> <sniff> Ohhh, man... I gotta eat better.
+[9]   | Things are really quiet, man.
+[10]  | Stay on roach alert, man. And I ain't talking about sifting through ashtrays.
+[11]  | Man... I miss the days when you could just stomp on 'em.
+[12]  | Check it out, man.
+[13]  | Think I see something... ahhhhh... probably not.
+[14]  | Need lead for my toy, man.
+[15]  | You think I could have one last good shot of something? Don't sound like too much to ask.
+[16]  | Ah not Static, man. Well... RIP, man. Not sure what it means, but I see it on graves all the time.
+[17]  | 
+[18]  | Steroid, oh man... you're not to be seen no more. You were one pumped up Polish prince, man. I'll give you a little something to take with you.
+[19]  | I can't remember...remember anything, man.
+[20]  | Must be made by foreigners. It won't fire, man.
+[21]  | Cool!
+[22]  | Ahhhhh... Feels like the time I got hit by a bus, man.
+[23]  | What was that, man?
+[24]  | Yeah... right, man.
+[25]  | Medical kit!
+[26]  | I spot a sofa, I'm crashing, man.
+[27]  | Whoah! I'm gettin' all light-headed, man.
+[28]  | Played out, man.
+[29]  | Smokin'!
+[30]  | Biff, you're a loser! Your head belongs in somebody's garden, man.
+[31]  | 
+[32]  | Get real, man. The chick's an accountant! Flo's got no business being here. Just 'cause the boss popped a zit over her, don't mean I gotta die!
+[33]  | I quit, man! Another day in Arulco with Florence of France, and I'd shoot her myself, man... I mean... you gotta know it's gonna happen.
+[34]  | Cool!
+[35]  | The country we're in is named... uh, what again?
+[36]  | It's my shift to sleep, isn't it man?
+[37]  | Don't think so, man.
+[38]  | There's a little bit of her in all of them, man.
+[39]  | My counselors are always going on about this inner-child crap, man. I think I just took care of it!
+[40]  | Take something, man... It'll do us all some good.
+[41]  | This place sucks, man! I liked it better in rehab... and they gave us crayons.
+[42]  | Uptight! Never seen so many tight-collared, party killers in my life. It's like freakin' tax time around here, man.
+[43]  | What kind of bird is that, man?
+[44]  | What third world country was this crap made in, man?
+[45]  | I just want to be left alone. Ya know, to do my own thing, man.
+[46]  | 
+[47]  | Feel like I'm losin' my edge.
+[48]  | Man... that's exactly what I was thinking.
+[49]  | Maybe we should take another whack at it, man?
+[50]  | I gotta get outta here, man. Biff craps his pants so often, he should be wearing a diaper. Maybe AIM will take me back. Just need some Visine and a shower, man.
+[51]  | 
+[52]  | Static's the best, man. He's got style.
+[53]  | 
+[54]  | Steroid puts out a fire like nobody else, man.
+[55]  | I'm outta here, man. I'll let your accountant tell ya why.
+[56]  | 
+[57]  | Whoah! Real cool! Always wanted to try being blind, man.
+[58]  | This is some kinda bad joke, man.
+[59]  | Yeah, right...
+[60]  | Watch your back! We're in gruntland, man.
+[61]  | Probably hiding somewhere praying we'll go away, man.
+[62]  | This is too cool, man!
+[63]  | 
+[64]  | That kid looks like the runaway. Bet he's on drugs... I'll check his pockets.
+[65]  | Whatever, man. I wanted to take some time off to see what grows down here anyway.
+[66]  | They're all dead, man. Or really, really sick...
+[67]  | Ah, man, I think the Customs guys got into this box.
+[68]  | I knew people like her in rehab, except they couldn't be fixed quite as quickly, man.
+[69]  | What a trip, man!
+[70]  | Said I couldn't do it, man! But I did. Heh, I feel good. Sorta like I could do anything... maybe even get sober.  Nah, who am I foolin'? Take it a day at a time, man.
+[71]  | The grunts put it in reverse, man. Didn't leave no forwarding address.
+[72]  | I'm crashing, man.
+[73]  | Hello, my name is Larry... Uh. Where am I? Oh, yeah. I'm up and back to work, sir.
+[74]  | Ditto, man.
+[75]  | Man, this thing's had the bird.
+[76]  | Man... careful, Larry. It's got too many parts.
+[77]  | Call me a skeptic, man, but watch where ya put your feet.
+[78]  | I ain't floating, man! Help me!
+[79]  | That's another trip over, man!
+[80]  | 
+[81]  | 
+[82]  | 
+[83]  | 
+[84]  | 
+[85]  | 
+[86]  | 
+[87]  | 
+[88]  | 
+[89]  | 
+[90]  | 
+[91]  | 
+[92]  | 
+[93]  | 
+[94]  | 
+[95]  | 
+[96]  | 
+[97]  | 
+[98]  | 
+[99]  | 
+[100] | 
+[101] | 
+[102] | 
+[103] | 
+[104] | 
+[105] | 
+[106] | 
+[107] | 
+[108] | 
+[109] | 
+[110] | 
+[111] | 
+[112] | 
+[113] | 
+[114] | 
+[115] | 

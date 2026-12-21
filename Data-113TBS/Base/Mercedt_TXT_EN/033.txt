@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 033.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Opposition.
+[2]   | A lion is now in our path.
+[3]   | They are relentless in their pursuit!
+[4]   | Scutter bug is here.
+[5]   | If I were superstitious, I might well see these fearsome scuttering insects as omens of doom. But they are no more or less portentous than man himself.
+[6]   | Signs of the scuttering beasts.
+[7]   | Something stirs just beyond.
+[8]   | Eugh. The scutter bugs have cast their sickly scent here.
+[9]   | Trouble whispers on the breeze. Be prepared.
+[10]  | I pray the scutter bugs are absent. I have no wish to die like a fly in a web.
+[11]  | The scutter bugs want to devour me!
+[12]  | Something.
+[13]  | What lies there?
+[14]  | I am in search of ammunition for my weapon.
+[15]  | I cast aside the pain of my injuries.
+[16]  | 
+[17]  | 
+[18]  | Victoria Waters, you were a woman of honor and spirit. May your soul's journey be met with happiness.
+[19]  | I have forgotten my instructions.
+[20]  | This weapon has jammed.
+[21]  | Assistance! I doubt I can prevail alone!
+[22]  | The discomfort will pass.
+[23]  | I shall not fear death when it finally greets me.
+[24]  | A highly doubtful shot.
+[25]  | I must not continue to lose blood.
+[26]  | The need for sleep must not be denied.
+[27]  | I must recover my breath.
+[28]  | That enemy breathes no more.
+[29]  | The bug's soul is at peace.
+[30]  | 
+[31]  | 
+[32]  | 
+[33]  | Mike has now passed on... his soul of betrayal has found peace at last.
+[34]  | That is a spirit that will never rest.
+[35]  | 
+[36]  | I need guidance.
+[37]  | That, I will not do.
+[38]  | In death, as in life, the harridan's spirit shrieked for release.
+[39]  | I'm honored to be the instrument of the scutter queen's death.
+[40]  | Such a fool.
+[41]  | My valor is wasted here.
+[42]  | I cannot but laugh at this army of clowns.
+[43]  | The enemy has taken to the air!
+[44]  | The quality of this equipment is a hindrance. It is almost worse than no equipment at all.
+[45]  | I prefer to anticipate the worst so that I am never disappointed.
+[46]  | 
+[47]  | There is no teacher greater than experience.
+[48]  | Why do you contrive to fail?
+[49]  | I humbly suggest you consult Chapter 11 of Sun Tzu.
+[50]  | 
+[51]  | 
+[52]  | 
+[53]  | 
+[54]  | I could sense Vicki's potential for greatness. It shines from within.
+[55]  | That might be a hasty decision. Let us see how events unfold.
+[56]  | Well, well, we are facing our friend Mike. This was meant to be; there are no coincidences.
+[57]  | Grave danger awaits. I cannot see what surrounds me.
+[58]  | The requirements surpass my capabilities.
+[59]  | There is something rather unique about that man.
+[60]  | This territory contains evil that must be confronted.
+[61]  | We have not rid this sphere of its evil. We must remain prepared.
+[62]  | 
+[63]  | I am forever spellbound by the frailty of life.
+[64]  | It appears to be the young Graham boy. His wild streak most likely stems from an inner confusion. With time, it too shall pass.
+[65]  | Each person is placed into another's path for a purpose, Miguel. And so ours have crossed, and now fate shall determine the outcome.
+[66]  | It is most favorable. The evil souls that inhabited this place have all been sent on their final journey.
+[67]  | The shipment is not complete. He who takes what is not his is destined to live a shorter existence. All that is left is to determine his identity.
+[68]  | The winds of karma brought back to her what she had set upon so many others. Our deed here will strengthen us, and relieve the people of a terrible burden.
+[69]  | Hunger prowls!
+[70]  | The Art of War states that a man may be successful if he follows a certain way of thinking. This gives me great joy now. For our mission, that which is now complete, the spirits are pleased. With most of us anyway.
+[71]  | The cowards flee! We are at peace momentarily.
+[72]  | A mind without sleep is without focus. I shall rest, then return to the task at hand.
+[73]  | I place into my work what slumber has provided.
+[74]  | Our minds think alike.
+[75]  | Performance is limited by the performance of our tools. I am, at this moment, useless.
+[76]  | We must examine this more closely, but with extreme caution.
+[77]  | Look there. The ground reveals the evil plan.
+[78]  | He... who dies... in water <gulb>... dies.
+[79]  | My journey has come to a successful conclusion.
+[80]  | 
+[81]  | I cannot join you. I seek a general that is wise in the ways of war.
+[82]  | I cannot accept. I believe you are reckless with the lives of your men.
+[83]  | Regretfully, I will be on retreat. I am sorry.
+[84]  | I must sorrowfully decline. I am participating in the review of a new treatment. Remember, asking for me in advance increases the possibility that I will be available.
+[85]  | Doctor Q. Huaong speaking. I regret I have missed your call. Should you wish, you may leave your message for me here, and I'll return it, or you may simply call me again at another time.
+[86]  | I'm pleased to have been of service. Perhaps we will work together again.
+[87]  | 
+[88]  | 
+[89]  | 
+[90]  | The end of our mutual agreement draws close. Do you wish to discuss an extension?
+[91]  | The renewal is agreeable to me.
+[92]  | The arrangement is mutually beneficial. I agree to the terms.
+[93]  | 
+[94]  | 
+[95]  | I question some of your decisions. Nevertheless, I will defer to the judgement of Victoria Waters, whom I have learned to trust. I agree to the arrangement.
+[96]  | Your ignorance of the art of war betrays your own men. I do not accept.
+[97]  | I repeat,...
+[98]  | I don't wish to embarrass you but there are financial considerations you have not fully taken into account.
+[99]  | I withdraw. Luck be with you and especially with your army.
+[100] | I cannot accept. I believe you are reckless with the lives of your men.
+[101] | 
+[102] | 
+[103] | 
+[104] | 
+[105] | 
+[106] | I question some of your decisions. Nevertheless, I will defer to the judgement of Victoria Waters, whom I have learned to trust. I agree to the arrangement.
+[107] | I repeat...
+[108] | I don't wish to embarrass you, but there are financial considerations you have not fully taken into account.
+[109] | Dr. Q. Huaong speaking.
+[110] | Perhaps these video phones make you self-conscious. I know they have the same effect on me.
+[111] | I cannot help you if you refuse to tell me what you want.
+[112] | I'm prepared to offer you several alternatives.
+[113] | Indecision is not becoming of a leader. Please call when you have corrected this flaw.
+[114] | 
+[115] | 
+[116] | Our agreement draws toward its end. Of this, you should be aware.
+[117] | An ancient proverb says that as a man increases in experience, so too shall his fee. I have great respect for proverbs.

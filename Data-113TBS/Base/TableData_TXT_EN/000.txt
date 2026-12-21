@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 000.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Have company!
+[2]   | Ah, trouble is here!
+[3]   | God, give me strength!
+[4]   | Another one of the nightmares is here.
+[5]   | Please, tell me I am just having nightmares.
+[6]   | Somebody was not so lucky here.
+[7]   | What was that?
+[8]   | This place has stench of the nightmares.
+[9]   | My bowels are clenching for no apparent reason.
+[10]  | This place feels full of nightmares.
+[11]  | So many nightmares! Lord, save me!
+[12]  | What is that?
+[13]  | Ah, look there!
+[14]  | Chamber of gun is empty.
+[15]  | I ask God not to let me die.
+[16]  | Red, I did not want to say goodbye to you. But at least you have died doing what you loved. That is most enviable.
+[17]  | 
+[18]  | 
+[19]  | Wait, I have...what is the expression? Cobwebs in the head?
+[20]  | This gun refuses to fire.
+[21]  | They are trying to kill me! But I am professional!
+[22]  | I hurt all over. Next time, I ask more money.
+[23]  | The Lord must have been with me.
+[24]  | I have no clear shot from here.
+[25]  | Oh...I hate the sight of my own blood.
+[26]  | I am spent now. I should rest.
+[27]  | I need to stop. My lungs are small.
+[28]  | Forgive me for taking life.
+[29]  | I enjoy killing these nightmares.
+[30]  | 
+[31]  | 
+[32]  | 
+[33]  | I have killed the great Mike! I do little dance of victory! Heyheyhey!
+[34]  | I have seen men die this way. It nauseates me.
+[35]  | I am like cat! The water...I no like to go in it.
+[36]  | All right, that is finished. I be ready.
+[37]  | I respectfully decline.
+[38]  | I dislike to take life. But this one invited death.
+[39]  | YES! I mean...killing is bad, but...YES! I am hero today!
+[40]  | Some persons it is difficult to respect.
+[41]  | This organization is phooey!
+[42]  | I have no choice but to trust these people with my life.
+[43]  | Attacking from above!
+[44]  | How can I be expected to do good work with equipment like this?
+[45]  | 
+[46]  | Women should be always treated respectfully, even in places like this.
+[47]  | Ah, there is hope for me yet.
+[48]  | I see great flaws in this plan.
+[49]  | That was easily anticipated.
+[50]  | 
+[51]  | 
+[52]  | That Red, he is some terrific, eh? And so colorful.
+[53]  | 
+[54]  | 
+[55]  | I do not want to make that commitment yet. We will see.
+[56]  | That is Mike? I do not understand how he can be such a traitor.
+[57]  | I am without vision.
+[58]  | I am having great difficulty. I am of no help.
+[59]  | He is a gentleman.
+[60]  | Enemy exists in region.
+[61]  | Forces are in hiding, but are still close.
+[62]  | 
+[63]  | Gun is dependable. I am very satisfied with gun.
+[64]  | Is that not boy, Joey Grey?
+[65]  | We are ready to undertake task at hand.
+[66]  | That is it! There is no more enemy.
+[67]  | This shipment is not complete. I am thinking of shooting gun.
+[68]  | I do not feel killing is always good. Yet, sometimes, it is necessary.
+[69]  | Budapest!
+[70]  | Hey hey! We are good! I am happy and pleasured to be a part of this success. Chances have been taken, and I have learned much.
+[71]  | The enemies have retreated from sector.
+[72]  | I do not work well without sleep. I will be just a moment.
+[73]  | I am awakened and active.
+[74]  | Include me on that.
+[75]  | This equipment is no longer in workable state.
+[76]  | Stand back. There is trap there I believe. Perhaps I get to work, no?
+[77]  | Caution. That looks highly dangerous to me.
+[78]  | Lord... <glub> why...
+[79]  | I have reached the destination now.
+[80]  | 
+[81]  | Others have warned me about you. I am not your man.
+[82]  | I love to play with bombs, but working with you is even too dangerous for me.
+[83]  | I am taking religious holiday. Perhaps another time.
+[84]  | I am giving lecture on mercury-switch timing devices. You must ask me sooner next time.
+[85]  | Hello. This is Barry's telephone response mechanism. I, Barry, am in lab at this moment. Tell me who you are, and I will respond in near future.
+[86]  | It is good I will have some time to play with new plastiques. Thank you for giving me the opportunity to have blown things up for you.
+[87]  | 
+[88]  | 
+[89]  | 
+[90]  | You'll see we have nearly reached the end of my contract. If I've pleased you, maybe we work out a new agreement, yes?
+[91]  | It is my privilege to continue our association.
+[92]  | We have reached simultaneous agreement. Count me as part of your team.
+[93]  | I am not sure about this, but Red has joined you. I like him. So, very well, I have deal.
+[94]  | 
+[95]  | 
+[96]  | No, I do not wish to continue. Perhaps I am not right for this kind of work. I find it saddening.
+[97]  | Pardon me, I said...
+[98]  | If you cannot afford to pay me, I cannot afford to work for you.
+[99]  | I would have liked more opportunity to prove myself to you. But it is as you wish. Goodbye.
+[100] | I love to play with bombs, but working with you is even too dangerous for me.
+[101] | 
+[102] | 
+[103] | 
+[104] | I am not sure about this, but Red has joined you. I like him. So, very well, I have deal.
+[105] | 
+[106] | 
+[107] | Pardon me, I said...
+[108] | If you cannot afford to pay me, I cannot afford to work for you.
+[109] | Hello. Barry Unger. What can be done for you?
+[110] | I apologize, I sometimes have trouble with the language. You call me for purpose?
+[111] | This is uncomfortable silence.
+[112] | How long you want me to work?
+[113] | Maybe we have phone problem. Try to call me back.
+[114] | 
+[115] | 
+[116] | Contract time almost come over.
+[117] | Skills improve, and so I must improve my price.

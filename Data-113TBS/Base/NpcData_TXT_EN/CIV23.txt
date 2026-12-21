@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV23.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | I more prepared for war now.
+[2]  | The more I train or fight the more confident I feel.
+[3]  | Nerves are steady now.
+[4]  | I am not as scared as I used to be.
+[5]  | I think I am ready for whatever happens.
+[6]  | I will try and make you proud.
+[7]  | I am becoming comfortable with my abilities.
+[8]  | There was a time when I doubted myself.
+[9]  | I believe I can do this. I feel ready to defend us.
+[10] | I am not professional soldier, but I am prepared.
+[11] | I will not embarrass myself or anyone.
+[12] | I feel ready.
+[13] | I have gotten better at fighting. I think.
+[14] | I lack only experience to be the best that I can be.
+[15] | Now I have methods to defend my wife and family.

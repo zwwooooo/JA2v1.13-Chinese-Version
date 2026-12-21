@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV20.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | It will be a long war, but we have learned to be patient.
+[2]  | You mustn't tell anyone of this hideout.
+[3]  | We fight together for freedom.
+[4]  | We will not be defeated.
+[5]  | This place is not comfortable, but it has kept us alive.
+[6]  | I hope together we can defeat Queen Deidranna.
+[7]  | Queen Deidranna's army is looking for us.
+[8]  | Most of our homes have been destroyed.
+[9]  | Even though we hide now, soon we will emerge to fight for our liberty.
+[10] | You must not be seen coming here or you will give us away.
+[11] | I hope we can have our revenge on Deidranna.
+[12] | You must listen to Miguel.
+[13] | Most of us have lost loved ones.
+[14] | We have faith that Miguel will lead us to victory.
+[15] | Queen Deidranna thinks she has beaten us.

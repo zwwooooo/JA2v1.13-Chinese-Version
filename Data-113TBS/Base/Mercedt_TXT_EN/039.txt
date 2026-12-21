@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 039.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Another lamb.
+[2]   | Okay, let's paint the town red... with the enemy's blood!
+[3]   | I got a foot in the grave here!
+[4]   | Mudpuppy from hell!
+[5]   | Izzat what all the fuss is about? An overgrown mudpuppy? I'll split 'em from head to toe and feed their guts to my rotweilers.
+[6]   | Looks like the mudpuppies had a picnic.
+[7]   | Who the hell made that noise?
+[8]   | <sniff> Smells like we're crawlin' up a mudpuppy's ass.
+[9]   | I gotta feelin' we're about to step into somethin' high, wide and deep. I've never felt better!
+[10]  | Mudpuppy alert. Not sure why, I just know they're comin'.
+[11]  | You motherlovin' mudpuppies. I'll see you in hell!
+[12]  | Got something here.
+[13]  | What the hell is that?
+[14]  | Goddamn gun is outta goddamn ammo.
+[15]  | Damn... I'm worm food.
+[16]  | 
+[17]  | 
+[18]  | Oh, Stephen, tough tarts, man. You weren't bad, as far as men go. Adios, amigo.
+[19]  | What the hell's wrong with me? I forgot what I was doin'.
+[20]  | Goddamn it, now my motherlovin' gun is jammed!
+[21]  | If these assholes take me down, I'm takin' them all with me!
+[22]  | I got worse than that from my old man when I was three. Gave it back to him good, too.
+[23]  | Now I'm pissed.
+[24]  | Do I look like a magician? Forget it.
+[25]  | Hey, I burst a blood vessel over here.
+[26]  | I've gotta sleep. No shit.
+[27]  | I'm outta breath.
+[28]  | Eighty-sixed.
+[29]  | Play dead, mudpuppy!
+[30]  | How does that chickenshit Biff rate this team, anyway?
+[31]  | 
+[32]  | Flo ain't fit to wipe my ass.
+[33]  | When Mike saw who he was facin', he knew the end was coming. I could see it in his eyes.
+[34]  | Wouldja look at that? Hey, when do we eat?
+[35]  | 
+[36]  | All done.
+[37]  | Bite me. Get someone else to do it.
+[38]  | Yeah, baby! She went down smooth 'n easy... speaking of which, I could use a shot of whiskey.
+[39]  | That's it? C'mon, you pussy, get up and fight! I was just warming up! HAHAHAHA!
+[40]  | What a pablum-puking buttwipe.
+[41]  | I've just about had it with this candyass operation.
+[42]  | I'm livin' with dorks, dinks, and twerps. What're ya gonna do?
+[43]  | They're bringin' in their goddamn bombers!
+[44]  | Crappy guns, crappy ammo, crappy armor... I got nothing to work with here.
+[45]  | I love my work! Killing can be a lot of fun, when you have the right attitude.
+[46]  | Too many men in this line of work. They're great for the grunt stuff, but they just don't have the stomach for the rough stuff.
+[47]  | Effin' A'!
+[48]  | That ain't gonna work! How dumb do I look?
+[49]  | What the hell else was expected?
+[50]  | With that suckass Biff around, we might as well pack it up and go home. If I'd known you were gonna let him in, I wouldn't have signed that contract.
+[51]  | 
+[52]  | 
+[53]  | 
+[54]  | Stephen is prime meat.
+[55]  | Not so fast, buster. Let's see how it goes for a while.
+[56]  | It's Mikey-boy! This's gonna be a trip!
+[57]  | As soon as I can see it again, I'm gonna kill it!
+[58]  | Give me a break! It's pointless!
+[59]  | One of the few that don't turn my stomach.
+[60]  | We got hostiles in the vicinity. Not to worry... when I see 'em, I'll kill 'em.
+[61]  | Haven't killed them all yet.
+[62]  | 
+[63]  | Moments like that make everything worthwhile!
+[64]  | If that's Joey Graham, the runaway, I say we just shoot him. We can tell his mother it was accident.
+[65]  | Well, Miguel, you're obviously serious. You're sending in the best. I like that in a man. Not much else, but I like that.
+[66]  | Goddamn! They're all dead! I'll have to deal with the disappointment.
+[67]  | It's not all here. Someone better fess up to this now, or I'm going to start shooting at random until someone does.
+[68]  | Some people just beg ya to do it.
+[69]  | Now there's a pet for me.
+[70]  | So, I hope you all learned something from this. You can fix anything with a gun. The bigger the gun, the faster things get resolved. You'd think they teach that at school. Oh, yeah, good work everyone.
+[71]  | They backed out. Obviously they knew what they were up against. Pussies.
+[72]  | I'm crashin'. I'll let ya know when I'm up.
+[73]  | Goddamn, I hate getting up. I'm back on the job!
+[74]  | Yeah, well hang on, pussy. I got the same situation here.
+[75]  | Gotta get this motherloving goddamn thing fixed.
+[76]  | There's a trap here, and I ain't biting.
+[77]  | Huh? Motherloving, son-of-a... not gonna fool me. That doesn't look right.
+[78]  | I ain't never been wet, and I don't intend to start now. Need to get my ass outta this water!
+[79]  | I'm here. What the hell am I supposed to do now?
+[80]  | 
+[81]  | I've seen your results, little boy. You can't give me what I need. You can't even keep up with me. Hire one of the wimps instead. They're more your speed.
+[82]  | No way, Jose. I know your death rate. I think you're in cahoots with the enemy.
+[83]  | Sorry, it's my weekend to take the kids. I miss this one and my goddamned ex'll get all my visitation rights yanked. Blows, doesn't it?
+[84]  | No dice, I'm moving. Man, you gotta let me know ahead of time.
+[85]  | Meltdown. If this is something I want to hear, leave me a message. Otherwise, hang up now. Fair warning.
+[86]  | It's your call. We're square. See ya.
+[87]  | Guess again, bozo. I don't work with little Biffy. He's a scared little boy who oughta be home takin' care of his mama.
+[88]  | 
+[89]  | Not a chance in hell. What do you need me for? You've got that trembling little bowl of jelly, Flo. I'm sure she'll be a huge help. If you want me, dump her.
+[90]  | My contract's almost over. You up for more, or have I scared you off yet?
+[91]  | Good enough. I'll stick.
+[92]  | All right. Deal.
+[93]  | 
+[94]  | 
+[95]  | Well... I don't know. I guess, since you've got Stephen on the team. He's kind of a prig, y'know, but he's cute enough. All right, could be a kick.
+[96]  | Renew with YOU? HAH! Do I look like a goddamned masochist?
+[97]  | Hey, numbnuts. I said...
+[98]  | I don't take checks, I don't take credit cards, and you don't have the cash. Where do think that leaves us?
+[99]  | Screw it. I don't need you. YOU need ME. You just ain't figured it out yet. You'll come crawlin' back and then we'll see what's what.
+[100] | No way, Jose. I know your death rate. I think you're in cahoots with the enemy.
+[101] | Guess again, bozo. I don't work with little Biffy. He's a scared little boy who oughta be home takin' care of his mama.
+[102] | 
+[103] | Not a chance in hell. What do you need me for? You've got that trembling little bowl of jelly, Flo. I'm sure she'll be a huge help. If you want me, dump her.
+[104] | 
+[105] | 
+[106] | Well... I don't know. I guess, since you've got Stephen on the team. He's kind of a prig, y'know, but he's cute enough. All right, could be a kick.
+[107] | Hey, numbnuts. I said...
+[108] | I don't take checks, I don't take credit cards, and you don't have the cash. Where do you think that leaves us?
+[109] | Yeah, Meltdown. This about a job?
+[110] | I still have a photo of the first person I ever killed.
+[111] | Gee, another heavy breather. You guys are so twisted.
+[112] | So what kind of deal you looking for?
+[113] | Don't call me if all you're gonna do is leer at me. Or, I'll find out where you live, and I'll kill ya.
+[114] | 
+[115] | 
+[116] | Hey Attention Span, my contract turns sour soon. Just thought you might like to know the amount of time we can enjoy each other's company is limited.
+[117] | Effin' A'! I'm feeling good! About time I get a raise! Cough it up there Bunny Balls. You know I'm worth it. And I know where you live.

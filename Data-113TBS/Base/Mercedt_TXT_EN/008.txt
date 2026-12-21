@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 008.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | More evil peoples.
+[2]   | I spy the evil peoples.
+[3]   | Goddamn it to hell!
+[4]   | Ooh, monster!
+[5]   | Jesus and Mary. I would not have thought such monsters existed.
+[6]   | A monster was here.
+[7]   | I hear noise close by.
+[8]   | Ouwah, the stench of the monsters revolts me.
+[9]   | The hairs on the back of my neck are, umm, upstanding.
+[10]  | I pray the monsters are not here.
+[11]  | Monsters to the right! Monsters to the left! Goddamn!
+[12]  | What is that?
+[13]  | There's something there.
+[14]  | Gun is empty, dammit to hell!
+[15]  | My life is, uhh, flushing before my eyes.
+[16]  | 
+[17]  | 
+[18]  | This man Grizzly was larger than life to me. God save his soul. God save all our souls. Amen.
+[19]  | I forget...what am I thinking? Damn, damn, DAMN!
+[20]  | Gun is jamming up on me. Oohw!
+[21]  | Stupid fools push me too far!
+[22]  | They hardly lay hand on me... Oh, tooth come out.
+[23]  | That make my blood sing...
+[24]  | If I miss, it is okay?
+[25]  | My skin is punctured and leaking.
+[26]  | Need sleep to keep up strength.
+[27]  | I have no breath. It will pass.
+[28]  | Another falls before me.
+[29]  | The monsters are not so tough.
+[30]  | Something stinks. Maybe is Ivan? All his people have stench of tyranny.
+[31]  | If you find me dead with a knife in my back, I tell you now it is Igor. He is treacherous.
+[32]  | 
+[33]  | Mike thought he be immortal. He did not figure on meeting a Gontarski.
+[34]  | Repulsive. But no pain, I guess.
+[35]  | 
+[36]  | My assignment has come finished. What to do now?
+[37]  | Find someone else to do that.
+[38]  | Ah, she was only a woman. Naturally I am superior.
+[39]  | I assume I get big bonus for this.
+[40]  | That is not mercenary, that is dirt beneath my feet.
+[41]  | The way this outfit is run, I do not like.
+[42]  | They make bad team. Bad decisions. It should be me in charge.
+[43]  | Trouble in the sky!
+[44]  | There is limit to what I can do with these goddamn cheap supplies.
+[45]  | When in doubt, think, "What would Gontarski do here?"
+[46]  | I think of Russia like my mother, both could die I would not care.
+[47]  | At this rate, I soon be perfect.
+[48]  | This is not idea, this is fantasy.
+[49]  | As you say... "Back to drawing board," eh?
+[50]  | You want Ivan on your team? Then you DON'T want ME. I would stay behind if I had known you would let him to join.
+[51]  | I do not work with Communist like Igor. I stick to contract, but after that, if Igor still here, I make thought to leave.
+[52]  | 
+[53]  | 
+[54]  | Hehehehe... Grizzly is not bad, eh? I knew this.
+[55]  | No no no, not yet. Have to work out together more, yes?
+[56]  | Hey hey! Mike's here! Hahaha, now we see who is better man!
+[57]  | Dammit to Hell! I do not see what is going on.
+[58]  | Dammit! Dammit! Dammit! This is not possible!
+[59]  | Now... this guy I like. He good guy.
+[60]  | Peoples of evil be here!
+[61]  | We must not forget that we have left our enemies hiding.
+[62]  | Grandma Gontarski blesses me from above with great riches.
+[63]  | 
+[64]  | Look! It is that wild kid we are looking here and there for.
+[65]  | Miguel, I am "the man." These are other people. I will make her surrender to me in many ways.
+[66]  | Ha ha ha! All evil has been lifted and separated.
+[67]  | Dammit to hell! I do not see everthing here.
+[68]  | She was bad woman, and she die for the good of all people here.
+[69]  | Oh Mary!!
+[70]  | We did all of them good! Finished and evil is dead! Goddamn! This mean more money for me, yes?
+[71]  | Evil people cower like children in retreat. They catch wind of Gontarski, no doubt.
+[72]  | My lids close. I will sleep for you and be better.
+[73]  | I have arisen. Amen.
+[74]  | Me too, yes?
+[75]  | Dammit to hell! This is broken junk!
+[76]  | Stop! A large boob trap is present.
+[77]  | Slow! There is danger on ground there.
+[78]  | Grandma... I am... engulfed by the seas...
+[79]  | I took my hike. What now?
+[80]  | 
+[81]  | I apologize. Your reputation makes me, umm, discomfortable.
+[82]  | I am not a person with, umm, death wish. Perhaps you can improve, yes? Telephone me when better.
+[83]  | I going to Chicago. Is Pulaski Day celebration. I see you other time.
+[84]  | Uhh, Pope is making first visit to hometown. You let me know more time ahead next time, eh?
+[85]  | Robert Gontarski is, umm, unavoidable right now. Tell me who you are and what you want, and maybe I put him in touch with you, maybe not.
+[86]  | I thank you for, umm, giving me the business. I see you.
+[87]  | I don't work with Ivan. His people...hmm, I have nothing good to say.
+[88]  | No, no, no, you have Igor Dolvich on team. I sooner work with Germans.
+[89]  | 
+[90]  | My contract is, umm, up yours for renewal if you like job I do for you.
+[91]  | Very good! I am yours again.
+[92]  | It is an agreement!
+[93]  | 
+[94]  | 
+[95]  | The arrangement is not ideal. But I like to work beside Mr. Bornell. All right.
+[96]  | I am tired of your ways of working. I look elsewhere now.
+[97]  | I say again...
+[98]  | Without the, mmm, money to pay, I don't work.
+[99]  | You dismiss me quickly, but you too will see. It is mistake.
+[100] | I am not a person with, umm, death wish. Perhaps you can improve, yes? Telephone me when better.
+[101] | I don't work with Ivan. His people...hmm, I have nothing good to say.
+[102] | No, no, no, you have Igor Dolvich on team. I sooner work with Germans.
+[103] | 
+[104] | 
+[105] | 
+[106] | The arrangement is not ideal. But I like to work beside Mr. Bornell. All right.
+[107] | I say again...
+[108] | Without the, umm, money to pay, I don't work.
+[109] | This is Steroid Gontarski speaking.
+[110] | If I work with your team, I whip other members into shape damn quick.
+[111] | What you waiting for me to say?
+[112] | How long you want me?
+[113] | You decide if you want me to work, then you call.
+[114] | I need job, so I say yes. But you must understand that I not like Ivan Dolvich. Please keep many trees between us.
+[115] | To be forced to work with Igor Dolvich is to me displeasing. Please make him sit in corner by himself, not by me.
+[116] | My contract is almost at, hmm, finish line.
+[117] | I have been pushed from bottom up, and so now raise my rate of benefits.

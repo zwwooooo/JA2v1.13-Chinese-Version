@@ -1,0 +1,42 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 124.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 34   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | How do? Franz Hinkle. Purveyor of the finest electronics and other goods in Arulco.
+[2]  | Ja, gut to see you again.
+[3]  | Fascinating what they're doing with wireless these days, no?
+[4]  | Something I can help you with?
+[5]  | Danke, but I have no use for that.
+[6]  | All right then. What do you need?
+[7]  | I look excitable to you, ja? I get upset, I cross wires. It's no good for anyone.
+[8]  | I don't think so. I get all the action I can handle in other ways.
+[9]  | I think... I should see a doctor.
+[10] | You come see me if you need me.
+[11] | There's something you want to buy, ja?
+[12] | Everything's right there. Let me know what interests you.
+[13] | Ja, I have quite a bit to offer, especially for Arulco, no?
+[14] | I tried one of those "Don't pay a cent event" sales, but the first five customers were shot dead before they paid a cent. It's unpredictable here. Now, I take my money at time of purchase.
+[15] | Maybe we can work out a deal for this, no?
+[16] | Something you'd like to sell, ja?
+[17] | All right, then. Just give me a minute.
+[18] | Hm. No, I am only interested in certain things, ja?
+[19] | Worth nothing! Maybe sell it to an Aussie, ja? They like junk.
+[20] | Hm. This has seen better days, ja? Cannot give you much.
+[21] | This looks good. I'll make you fine deal.
+[22] | Let's see, no, no. There's not enough here for what you want to purchase.
+[23] | Great! Business is booming. I knew it would pick up.
+[24] | Good! And here's your change.
+[25] | You keep me in mind in the future. Remember Franz Hinkle's finest electronics and other goods. Has a ring to it, ja?
+[26] | Another time, maybe.
+[27] | Leaving this here?
+[28] | No offense, but I can't buy anymore right now. I been saving for an omni-directional antenna. Maybe when business picks up, ja?
+[29] | You have more nerve than common sense!
+[30] | I feel okay now, ja.
+[31] | When the shooting stops, you come see me.
+[32] | The war goes good for you, ja? I am glad to hear this.
+[33] | Things are tough for you now, ja? Franz cannot pick sides. You try harder. Everybody's a customer.
+[34] | Well, look at the time, ja? I need to flip the sign to the "closed" side, if you know what I mean.

@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV04.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | You have taken care of the beasts. We are all grateful.
+[2]  | No sign of the creatures. I am more relaxed now.
+[3]  | Looks like ya squashed the bugs. People calling ya the exterminator.
+[4]  | Looks like those creatures are gone.
+[5]  | I no see bugs no more.
+[6]  | I think we are safe from the evil creatures now.
+[7]  | Ya musta killed all the insects. They no longer terrorize us.
+[8]  | The town is free of bugs. I think.
+[9]  | The nights are peaceful now. The creatures are gone.
+[10] | We are grateful that you have killed the beasts.
+[11] | The beasts no longer show themselves. Perhaps, they are all dead?
+[12] | Even the beasts are no match for you.
+[13] | The creatures have disappeared.
+[14] | No more insects. We are happy for this.
+[15] | The big insects are gone. We pray they do not come back.

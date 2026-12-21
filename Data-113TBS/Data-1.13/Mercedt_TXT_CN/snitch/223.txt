@@ -1,9 +1,17 @@
-OK...我们两个真的坚持要弄成这，是吗！？
-$MERCNICK$ 在考虑走人，因为他妈死了太多队友了。
-$MERCNICK$ 可能要走人了，说你是个渣渣。
-$MERCNICK$ 有点担心这。
-$MERCNICK$ 在担心 $MERCNICK2$。
-$MERCNICK$ 考虑要走人的事。
-$MERCNICK$ 觉得你的计划很垃圾。
-$MERCNICK$ 觉得很多佣兵都被耍了。
-$MERCNICK$ 正考虑走人，因为你总是换人。
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: snitch/223.edt
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 9   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1] | OK...我们两个真的坚持要弄成这，是吗！？
+[2] | $MERCNICK$ 在考虑走人，因为他妈死了太多队友了。
+[3] | $MERCNICK$ 可能要走人了，说你是个渣渣。
+[4] | $MERCNICK$ 有点担心这。
+[5] | $MERCNICK$ 在担心 $MERCNICK2$。
+[6] | $MERCNICK$ 考虑要走人的事。
+[7] | $MERCNICK$ 觉得你的计划很垃圾。
+[8] | $MERCNICK$ 觉得很多佣兵都被耍了。
+[9] | $MERCNICK$ 正考虑走人，因为你总是换人。

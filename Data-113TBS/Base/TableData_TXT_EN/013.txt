@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 013.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Got guy!
+[2]   | Waiting over. Dese guy gonna die.
+[3]   | No look good for Fidel.
+[4]   | Much excitement.
+[5]   | Dis big scary ting...be fun to kill!
+[6]   | Too bad I no dere. Dis no happen.
+[7]   | I hear bang.
+[8]   | I sniff big, scary ting. I hope.
+[9]   | Keep toes in socks, could be big trouble.
+[10]  | Where be dose illegal alien bugs hiding?
+[11]  | Dis no much fun anymore.
+[12]  | Here something.
+[13]  | What dis?
+[14]  | No bullets.
+[15]  | I suck last air.
+[16]  | Razor cannot be dead. He was artist with knife and nice guy.
+[17]  | Raffi very funny guy. It no be same now.
+[18]  | Fidel have sadness. I will miss Haywire guy. We have much funny moments.
+[19]  | I do not think good now.
+[20]  | Stupid gun no work!
+[21]  | I busy guy.
+[22]  | I get dem for dis!
+[23]  | Dis not even close.
+[24]  | No way to shoot! I throw rock, Ok?
+[25]  | It be teeny scratch. No big problem.
+[26]  | I tired. I need to dream... dream of killing.
+[27]  | It is air I need.
+[28]  | Get shovel!
+[29]  | I love killing dose tings.
+[30]  | I enjoy killing little crybaby Cutter.
+[31]  | 
+[32]  | Who dis Flo? Look like housewife. Maybe I kill her and do fun stuff with body.
+[33]  | It was nothing.
+[34]  | No need to wear hat now.
+[35]  | If I die, I come back as big black bird that pick at bodies. I go from war to war just picking at bodies... Dis be good life, no?
+[36]  | I do nothing.
+[37]  | Leave me alone!
+[38]  | I kill her! Now leave us alone, ok?
+[39]  | I kill da egg bag.
+[40]  | Dere be peoples who need bullet in head.
+[41]  | Dis job be full of much boredom.
+[42]  | Dese guys no like killing like Fidel like killing. Dey should get other job.
+[43]  | Dey use planes to kill us.
+[44]  | Dis is junk. Why Fidel get da junk?
+[45]  | You know, they never find Hurl, da cry baby, Cutter. I feed him to my dog! He make dog sick too.
+[46]  | I no like Irish guys. Dey drink too much, talk too much, and dey like green. I hate green!
+[47]  | Dis is good, no?
+[48]  | Good idea!
+[49]  | Bad idea!
+[50]  | I give Hurl Cutter reason to cry. Dis guy big baby.
+[51]  | 
+[52]  | Dis Razor guy number one.
+[53]  | Raffi make me laugh!
+[54]  | Haywire is good, no?
+[55]  | We talk later, ok?
+[56]  | I must be da one to kill Mike.
+[57]  | I have fireball in eye. If I see dis ting, I kill it!
+[58]  | I no want to do no more.
+[59]  | I no like much people, but dis people okay.
+[60]  | Da ting say dere be bad guys. I hope it right.
+[61]  | I find dese bad guys. Da chickens cannot hide from Fidel.
+[62]  | 
+[63]  | I kiss my gun.
+[64]  | It dat stupid kid. Maybe I kill him. Teach him lesson.
+[65]  | I remove her like toilet paper from roll. She be sorry she start this.
+[66]  | Ha ha! Nobody left at bad guy party.
+[67]  | Dis no right. Some tings be missing.
+[68]  | Next time she think when she talk to Fidel.
+[69]  | Ah, Fidel need coat.
+[70]  | Dis is big moment. Fidel feel water in eyes! You need Fidel, you call Fidel. I will not be busy.
+[71]  | De chickens have run away.
+[72]  | Fidel sleep now. Night-night...
+[73]  | I have nice dreams... San Fransico is lovely place.
+[74]  | Dis is same idea as Fidel.
+[75]  | Dis... is piece of garbage.
+[76]  | Bad ting! Dere is a bomb here. I get busy, no?
+[77]  | Me no like dis place.
+[78]  | I kiss Brad Pitt goodbye... It is... my wish of dying.
+[79]  | Trip finish. Where I go now?
+[80]  | 
+[81]  | I hear nothing good about you. I very busy now.
+[82]  | 
+[83]  | It not good right now. Fidel pack bags, go shoot ducks.
+[84]  | Ohhhh! I like, but I cannot do. I have contract to kill somebody in Canada. Must buy parka.
+[85]  | How dis ting work? Fidel no here now... Ok, I here NOW, but I no be here when you get message or you no get machine--You get Fidel. One ting for sure...Fidel like to kill! And Fidel like money!
+[86]  | Dis is mistake, no?
+[87]  | You see Hurl, you tell him Fidel say "Hello".
+[88]  | 
+[89]  | I will no join team with woman who should clean motel rooms. If Flo die, you call me.
+[90]  | You want I sign contract, no?
+[91]  | Dis okay.
+[92]  | You tell da bad guys Fidel be coming. You tell dem dat.
+[93]  | Razor work for you, Fidel work for you.
+[94]  | Raffi a very funny man. I like Raffi very much.
+[95]  | I make friend with Haywire. He make me laugh. I answer yes.
+[96]  | Only crazy guy stay here.
+[97]  | I say dis one more time...
+[98]  | You no have money to pay Fidel.
+[99]  | Maybe I no go! Maybe I stay here... wait for chance to shoot you.
+[100] | 
+[101] | I hear somebody complain. Must be Hurl Cutter.
+[102] | 
+[103] | I will no join team with woman who should clean motel rooms. If Flo die, you call me.
+[104] | Razor work for you, Fidel work for you.
+[105] | Raffi make me laugh. No Raffi, no Fidel!
+[106] | I make friend with Haywire. He make me laugh. I answer yes.
+[107] | I say dis one more time...
+[108] | You no have money to pay Fidel.
+[109] | Hello... Fidel is in appliance.
+[110] | Dis is taking much time.
+[111] | Fidel very busy...
+[112] | How long?
+[113] | Don't bug me no more! You waste of time.
+[114] | I go. Maybe I be lucky. I see Hurl Cutter die there.
+[115] | 
+[116] | Soon Fidel go home.
+[117] | More money, more Fidel.

@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 017.edt
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Intruders.
+[2]   | Ah, we have been joined.
+[3]   | I need backup here!
+[4]   | One of those hideous insects.
+[5]   | Tell me that's not real. Tell me I'll wake up, and it will be gone.
+[6]   | Traces of that monster insect.
+[7]   | I definitely heard something.
+[8]   | The odor here, it's most distasteful.
+[9]   | My intuition says we're looking at conflict.
+[10]  | I don't know how I know but I believe there are insectoids here.
+[11]  | If these insectoids don't kill me first, they're going to make me insane!
+[12]  | Somebody left something behind.
+[13]  | Is that valuable?
+[14]  | I have to reload my firearm.
+[15]  | I have serious open wounds!
+[16]  | 
+[17]  | 
+[18]  | You can't die, Sidney. We're two of a kind. We have so much in common, and...I wanted us to die together. Oh, Sidney...
+[19]  | I could swear that I've...wait, no, what's going on?
+[20]  | Cursed... gun... won't... fire.
+[21]  | Drawing heavy fire here!
+[22]  | If I were a man, I'd probably be crying like a baby.
+[23]  | My, that was close enough to be invigorating.
+[24]  | I don't think I can make that shot from this angle.
+[25]  | This bleeding's not going to stop on its own.
+[26]  | I'm exhausted. Time to catch a nap.
+[27]  | My chest hurts.
+[28]  | Go to sleep, creep!
+[29]  | She squashes it! God, that felt good!
+[30]  | I'm sick of Guzzman's attitude. Showing off her body like that, she's only setting women back about 50 years.
+[31]  | That Reaper is one perverted son-of-a-bitch. His mother probably breast-fed him too long.
+[32]  | What IS it about Gumpy? How can somebody so smart be such a disgusting slob? Maybe his parents were first cousins.
+[33]  | I killed Mike! Kinda makes me feel important.
+[34]  | Hahahaha... I'm sorry. It's not really funny.
+[35]  | Ever since my brother hid a spider in my bed when I was two, I've had a phobia about insects... especially large, grotesque ones.
+[36]  | Everything's taken care of.
+[37]  | Get a grunt to do that.
+[38]  | Honestly Deidranna, underneath all that make-up...you're a mess!
+[39]  | Not everybody's cut out to be a mother... bitch.
+[40]  | What lowlife scum!
+[41]  | I can't believe I'm wasting my time in this hellhole.
+[42]  | This outfit needs a better class of mercenaries, not these bottom-of-the-barrel jackal wannabes.
+[43]  | Air assault! Watch out!
+[44]  | Can't believe this chintzy equipment.
+[45]  | I really should be on a team where all the others can learn from me.
+[46]  | Mercs who're sloppy about their personal appearance are liable to be sloppy in combat.
+[47]  | Every day, in every way, I get better and better.
+[48]  | I think I could certainly come up with a better course of action.
+[49]  | Don't have to be a fortune-teller to know that THAT wasn't going to work.
+[50]  | Oh, I get the picture. You'd rather hire swimsuit models than capable mercenaries. Well, you can hire Fox if you want, but don't expect me to be happy about it.
+[51]  | That Reaper guy is dangerous. He's seriously disturbed. I wouldn't be here had I known he was coming.
+[52]  | 
+[53]  | 
+[54]  | I knew there was something I liked about Sidney. I'm a shrewd judge of character.
+[55]  | I need to wait. I'm still not sure how this is going to work out.
+[56]  | Oh, no, look, it's Mike. We're in trouble.
+[57]  | Curses! I have lost my sense of sight.
+[58]  | I'm never going to do this.
+[59]  | Somebody worth talking to.
+[60]  | We know the enemy is here. They could be planning anything.
+[61]  | I know I won't allow myself to be convinced they left the area.
+[62]  | 
+[63]  | Take care of your firearm, and it will take care of you.
+[64]  | There's that brat Joey Graham. I should pick him up by his ears.
+[65]  | No need to fret, Miguel. You may have absolute confidence in me and my abilities to help you and your rebels.
+[66]  | Good! Everyone's well-placed in the netherworld. Where they all belong!
+[67]  | Someone has removed some of our supplies. How dare they.
+[68]  | Sad. Still, I have a feeling it's for the best.
+[69]  | Nice nails!
+[70]  | Greatness in action! Brilliance at work. I am elated, excited and fulfilled by my accomplishments. It's everything I ever expected from myself. I did a good job.
+[71]  | The enemy knew what they were up against. They've retreated.
+[72]  | I'm tired. I'll sleep and be perfect again.
+[73]  | I'm off the pillow and back on the job.
+[74]  | Frankly, I'm in the same boat.
+[75]  | Just perfect! It's broken! How can I operate this way?
+[76]  | Uh-oh. The perfect trap... for an idiot.
+[77]  | Careful everyone. I'm very skeptical of that.
+[78]  | I don't go down on or for anything, and I'm not starting now! Help!
+[79]  | All right. I made it safely.
+[80]  | 
+[81]  | Frankly, I'm not encouraged by certain aspects of your command. I'm going to wait to see some improvement, before I consider working for you.
+[82]  | The morgue has been working overtime thanks to you. It is the main factor in my decision. No, thank you.
+[83]  | I'm sorry, I'm taking a refresher course in EMS techniques. I'll be available afterwards.
+[84]  | If you'd let me know sooner, I might've been able to juggle my schedule. As it stands, I'm signed on for a short stint with another paramilitary unit.
+[85]  | You've reached my video voice mail. Leave me a message. And Gumpy, if this is you, leave another message like the last one, and I'll send you a reply that explodes on impact. I'm not kidding.
+[86]  | If I can do anything else for you, just whistle. You know how to whistle, don't you?
+[87]  | You've got Fox on your team. Obviously, you're more interested in the sizzle than the steak. Call me when you're looking for something more than a pretty face.
+[88]  | You have a man on your team called Reaper. He's a seriously disturbed individual. Some other time, perhaps.
+[89]  | What do you want me for? You've got Gumpy. You're clearly willing to settle for third-rate slobs. Someday, perhaps, you'll learn that just because something's cheap doesn't make it good value.
+[90]  | My contract is about to expire. If you like, we can talk about renewing.
+[91]  | I guess I'd work with you again. All right. Let's give it another go-around.
+[92]  | You've got yourself a deal. You won't regret it.
+[93]  | 
+[94]  | 
+[95]  | Well, my mind says no, but I've got a good feeling about Sidney Nettleson. So, I'm going to say yes, and I'm not sure why.
+[96]  | This hasn't been a very positive experience for me. I think I'm underutilized and unrecognized. I'm going to have to say no.
+[97]  | Listen this time. Please...
+[98]  | Sorry, your bank had some distressing news.
+[99]  | You're serious? Okay. It's your funeral. I'm checking out.
+[100] | The morgue has been working overtime thanks to you. It is the main factor in my decision. No, thank you.
+[101] | You've got Fox on your team. Obviously, you're more interested in the sizzle than the steak. Call me when you're looking for something more than a pretty face.
+[102] | You have a man on your team called Reaper. He's a seriously disturbed individual. Some other time, perhaps.
+[103] | What do you want me for? You've got Gumpy. You're clearly willing to settle for third-rate slobs. Someday, perhaps, you'll learn that just because something's cheap doesn't make it good value.
+[104] | 
+[105] | 
+[106] | Well, my mind says no, but I've got a good feeling about Sidney Nettleson. So, I'm going to say yes, and I'm not sure why.
+[107] | Listen this time. Please...
+[108] | Sorry, your bank had some distressing news.
+[109] | This is Monica Sondergaard. Who am I speaking with?
+[110] | I think it's your turn to talk.
+[111] | You're freaking me out. What do you want?
+[112] | And what are your specific needs in regards to duration?
+[113] | I'll be happy to talk once you give me some idea of what you want.
+[114] | 
+[115] | Quite frankly, I'm disappointed to see that you've hired that sick man who goes by the name of Reaper. I'd prefer as much distance between the two of us as humanly possible. However, I will go.
+[116] | Well, my time here is almost over.
+[117] | I'm really getting quite good. My wages should reflect that.

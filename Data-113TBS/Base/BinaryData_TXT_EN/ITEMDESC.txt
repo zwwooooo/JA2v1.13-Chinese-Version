@@ -1,0 +1,1061 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: ITEMDESC.EDT
+# 格式: 20 (Items' description (BINARYDATA\ITEMDESC.EDT))
+# 行宽: 400   行数: 351   文本列: 3
+# 列: 1=Short name，2=Long Name，3=Description
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1.1]   | Nada
+[1.2]   | Nothing
+[1.3]   | JA 2 programmers are the best there are... oh.. well maybe not since this message should never come up...
+[2.1]   | Glock 17
+[2.2]   | Glock 17
+[2.3]   | Favored by most military officers, this Austrian semi-automatic pistol is considered the defacto standard side-arm worldwide.
+[3.1]   | Glock 18
+[3.2]   | Glock 18
+[3.3]   | As the fully automatic version of the Glock 17, this Austrian pistol was specifically designed for military use.
+[4.1]   | Beretta 92F
+[4.2]   | Beretta 92F
+[4.3]   | This Italian double action pistol can quickly turn any shooter into a Lethal Weapon.
+[5.1]   | Beretta 93R
+[5.2]   | Beretta 93R
+[5.3]   | The 92F's leaner and meaner cousin. This fully automatic machine pistol could be your best friend in a close range fire fight.
+[6.1]   | .38 S&W
+[6.2]   | .38 Special
+[6.3]   | Tried and true by the boys in blue. This American pistol is the most common police service revolver in the world.
+[7.1]   | Barracuda
+[7.2]   | Barracuda
+[7.3]   | The preferred weapon of Dirty Harry's little brother, this Belgian revolver has found its way into many American police holsters.
+[8.1]   | Desert Eagle
+[8.2]   | Desert Eagle
+[8.3]   | This former Israeli pistol that is about as subtle as a hand-held nuke, is now being produced in the good ol' USA.
+[9.1]   | Colt .45
+[9.2]   | Colt .45
+[9.3]   | The Almighty may have created man, but over the last century, this pistol has more than helped to keep them in line.
+[10.1]  | MP5K
+[10.2]  | H&K MP5K
+[10.3]  | This German sub-machine gun is the must-have weapon for Die Hard terrorists and two-bit South American drug lords.
+[11.1]  | MAC-10
+[11.2]  | MAC-10
+[11.3]  | The American Uzi. Born in the days of disco, this weapon has been very popular in the land of pink flamingos and snow.
+[12.1]  | Thompson
+[12.2]  | Thompson M1A1
+[12.3]  | As the successor to the Tommy Gun, this weapon became very popular on the streets of prohibition-Chicago and the beaches of Normandy.
+[13.1]  | Commando
+[13.2]  | Colt Commando
+[13.3]  | This mini version of the M-16 is a prized tool for knocking off noisy neighbors and petty dictators.
+[14.1]  | MP53
+[14.2]  | H&K MP53
+[14.3]  | Heckler and Koch's latest addition to the submachine gun family is known for its excessive muzzle climb, making its use indoors inadvisable.
+[15.1]  | AKSU-74
+[15.2]  | AKSU-74
+[15.3]  | Commonly used by the Russian Spetsnaz, the muzzle flash from this SMG's short barrel has singed many an eyebrow.
+[16.1]  | P90
+[16.2]  | FN-P90
+[16.3]  | This Belgian weapon is one of the most advanced submachine guns in the world and is highly coveted by several special forces.
+[17.1]  | Type-85
+[17.2]  | Type-85
+[17.3]  | Cheap, simple, and rugged. This motto for Chinese military designs is truly reflected in this mass-produced weapon.
+[18.1]  | SKS
+[18.2]  | SKS
+[18.3]  | This extremely common semi-automatic carbine weapon has seen action in  almost every Communist country in the world.
+[19.1]  | Dragunov
+[19.2]  | Dragunov
+[19.3]  | Reach out and touch someone the Russian Army way. This rifle has struck more than fear into the hearts of officers worldwide.
+[20.1]  | M24
+[20.2]  | M24
+[20.3]  | Call on the M-24 to deliver your 7.62mm package up to a mile away in two seconds flat. It guarantees delivery every time.
+[21.1]  | Steyr
+[21.2]  | Steyr AUG
+[21.3]  | The 'Evil Assault Rifle' poster-child for US gun control lobbyists is the futuristic looking Austrian army standard rifle.
+[22.1]  | G41
+[22.2]  | H&K G41
+[22.3]  | Harder hitting than a hangover from a night of downing German lager, this G41 will quickly become your enemy's headache.
+[23.1]  | Mini-14
+[23.2]  | Ruger Mini-14
+[23.3]  | This Sturm Ruger rifle is a 70's era mechanical copy of the W.W.II Garand. It makes an ideal gift for the Survivalist in the family.
+[24.1]  | C-7
+[24.2]  | C-7
+[24.3]  | This rifle shouts the Canuck motto, 'Anything the Yanks can do, we can do better.' This version of the M-16 is every merc's dream come true.
+[25.1]  | FA-MAS
+[25.2]  | FA-MAS
+[25.3]  | Nicknamed 'The Bugle' by French Army Troops, this bullpup rifle packs the utility of the M-16 in under two-and-a-half feet.
+[26.1]  | AK-74
+[26.2]  | AK-74
+[26.3]  | This rifle is destined to become one of Russia's greatest exports, second only to tactical nuclear warheads.
+[27.1]  | AKM
+[27.2]  | AKM
+[27.3]  | The AKM is the newest version of the infamous AK-47. This line of rifles has been used in Vietnam, Afghanistan, and many passenger jets.
+[28.1]  | M-14
+[28.2]  | M-14
+[28.3]  | The M-14 is about as All-American as apple pie and the 4th of July. Any A-Team equipped with this rifle is gunning for victory.
+[29.1]  | FN-FAL
+[29.2]  | FN-FAL
+[29.3]  | The phrase, 'Help, I've FAL-len and I can't get up,' takes on a whole new meaning when this rifle is involved.
+[30.1]  | G3A3
+[30.2]  | H&K G3A3
+[30.3]  | Made from sheet metal stampings and plastic furniture, this ugly looking rifle delivers wounds that are equally foul.
+[31.1]  | G11
+[31.2]  | H&K G11
+[31.3]  | The Porsche of assault rifles. This rifle goes from 0 to 3 rounds in under a second, and tears through Kevlar like butter.
+[32.1]  | M870
+[32.2]  | Remington M870
+[32.3]  | This pump-action shotgun is one of the most versatile weapons money can buy. It can be used for hunting, home defense, and lock picking.
+[33.1]  | SPAS-15
+[33.2]  | SPAS-15
+[33.3]  | This fearsome looking Italian semi-automatic assault shotgun has been banned in several countries.
+[34.1]  | CAWS
+[34.2]  | CAWS
+[34.3]  | This German/US experimental Close Assault Weapon System makes the concept of human skeet shooting a gory reality.
+[35.1]  | Minimi
+[35.2]  | FN Minimi
+[35.3]  | This light machine gun, also known as the C-9 and M-249, has been known to moonlight as a beefed-up assault rifle.
+[36.1]  | RPK-74
+[36.2]  | RPK-74
+[36.3]  | The latest Russian squad support weapon is this light machine gun. It brings new meaning to the concept of 'spray and pray.'
+[37.1]  | H&K 21
+[37.2]  | H&K 21
+[37.3]  | This German infantry support weapon is a (not so) light machine gun that helps you pump up while mowing down your opposition.
+[38.1]  | Knife
+[38.2]  | Combat Knife
+[38.3]  | This full-tang bowie-styled combat knife will convert you into a whirling, twirling machine of silent, subtle death.
+[39.1]  | Throw. Knife
+[39.2]  | Throwing Knife
+[39.3]  | This finely balanced steel throwing knife brings new meaning to the expression killing them softly. Or, in this case, silently.
+[40.1]  | Rock
+[40.2]  | A Rock
+[40.3]  | A rock.
+[41.1]  | M79
+[41.2]  | Grenade Launcher
+[41.3]  | If quick passage through a brick wall or a cluster of bad guys is what you need, the M79, a 40mm US grenade launcher from the Vietnam era, will terminate your troubles every time.
+[42.1]  | Mortar
+[42.2]  | Mortar
+[42.3]  | The M224 is a 60mm caliber lightweight mortar with a finned barrel, sight, M7 base plate, and a bipod. It was built to handle HE bombs.
+[43.1]  | Rock
+[43.2]  | Another Rock
+[43.3]  | A rock is what you've got in your head if you don't know what one is.
+[44.1]  | YM Claws
+[44.2]  | Young Male Creature Claws
+[44.3]  | NO DESCRIPTION NECESSARY!
+[45.1]  | YF Claws
+[45.2]  | Young Female Creature Claws
+[45.3]  | NO DESCRIPTION NECESSARY!
+[46.1]  | AM Claws
+[46.2]  | Adult Male Creature Claws
+[46.3]  | NO DESCRIPTION NECESSARY!
+[47.1]  | AF Claws
+[47.2]  | Adult Female Creature Claws
+[47.3]  | NO DESCRIPTION NECESSARY!
+[48.1]  | Queen Tentacle
+[48.2]  | Queen Tentacle
+[48.3]  | NO DESCRIPTION NECESSARY!
+[49.1]  | Queen Spit
+[49.2]  | Queen Creature Spit
+[49.3]  | NO DESCRIPTION NECESSARY!
+[50.1]  | Dusters
+[50.2]  | Knuckle Dusters
+[50.3]  | This sturdy set of brass knuckles fits most hands. They will add some power to your punch.
+[51.1]  | Talon
+[51.2]  | Underslung Grenade Launcher
+[51.3]  | The "Talon" US military grenade launcher is known to propel enemies into the waiting claws of death.
+[52.1]  | LAW
+[52.2]  | LAW
+[52.3]  | One hit from this Light Anti-Tank Weapon is better than a one way ticket to Judgement Day. No judge, no jury, and all executioner.
+[53.1]  | Bloodcat Claws
+[53.2]  | Bloodcat Claws
+[53.3]  | NO DESCRIPTION NECESSARY!
+[54.1]  | Bloodcat Bite
+[54.2]  | Bloodcat Bite
+[54.3]  | NO DESCRIPTION NECESSARY!
+[55.1]  | Machete
+[55.2]  | Machete
+[55.3]  | Slice 'em, dice 'em, cook 'em 'n' clean 'em. Whether it be man, plant, or beast, this all purpose machete will chop any main course into the finest of cuts.
+[56.1]  | Rocket Rifle
+[56.2]  | Rocket Rifle
+[56.3]  | Annihilate your opponents with the cutting edge in weapons technology.  This rocket rifle comes with its own laser scope and computer security system.
+[57.1]  | Automag
+[57.2]  | Automag III
+[57.3]  | This Automag has been modified into a monster of a pistol which fires 7.62mm NATO rifle rounds. The name "Big Bertha" has been  engraved on its sides.
+[58.1]  | Infant Spit
+[58.2]  | Infant Creature Spit
+[58.3]  | NO DESCRIPTION NECESSARY!
+[59.1]  | Young Male Spit
+[59.2]  | Young Male Spit
+[59.3]  | NO DESCRIPTION NECESSARY!
+[60.1]  | Old Male Spit
+[60.2]  | Old Male Spit
+[60.3]  | NO DESCRIPTION NECESSARY!
+[61.1]  | Cannon
+[61.2]  | Tank Cannon
+[61.3]  | NO DESCRIPTION NECESSARY!
+[62.1]  | Dart Gun
+[62.2]  | Dart Gun
+[62.3]  | A virtual mute in a riotous crowd of gunpowder-driven killing machines. Use this dart gun to get the job done without even waking up old man Death himself.
+[63.1]  | Bloody Knife
+[63.2]  | Bloody Throwing Knife
+[63.3]  | A small lightweight throwing knife with a double-edged, chrome-plated, high carbon steel blade that is covered in blood.
+[64.1]  | Flamethrower
+[64.2]  | Flamethrower
+[64.3]  | Sorry, guys, but this item didn't make it into the game!
+[65.1]  | Crowbar
+[65.2]  | Crowbar
+[65.3]  | This durable lever tool is a one-piece bar of titanium. While harder and stronger than steel, it weighs less, and won't rust.
+[66.1]  | A. R. Rifle
+[66.2]  | Auto Rocket Rifle
+[66.3]  | The bleeding edge in weapons technology, this experimental version of the rocket rifle is capable of emptying its entire clip in a single devastating burst!
+[67.1]  | 'small name'
+[67.2]  | 
+[67.3]  | NO DESCRIPTION NECESSARY!
+[68.1]  | 'small name'
+[68.2]  | 
+[68.3]  | NO DESCRIPTION NECESSARY!
+[69.1]  | 'small name'
+[69.2]  | 
+[69.3]  | NO DESCRIPTION NECESSARY!
+[70.1]  | 'small name'
+[70.2]  | 
+[70.3]  | NO DESCRIPTION NECESSARY!
+[71.1]  | 'small name'
+[71.2]  | 
+[71.3]  | NO DESCRIPTION NECESSARY!
+[72.1]  | 9mm mag
+[72.2]  | 9mm Pistol Magazine
+[72.3]  | This magazine holds 15 rounds of 9mm ball ammunition. Although small, this ammo travels at rather high velocities, making it the preferred sidearm round to many military and law enforcement personnel.
+[73.1]  | 9mm SMG mag
+[73.2]  | 9mm SMG Magazine
+[73.3]  | This sub-machine gun magazine contains 30 rounds of 9mm ammunition. As a jacketed round, it has a lesser tendency for barrel leading than its non-jacketed counterpart.
+[74.1]  | 9mm mag AP
+[74.2]  | 9mm Pistol Magazine, AP
+[74.3]  | This magazine contains 15 hardened steel rounds of 9mm ammunition. Even though this round easily cuts through light body armor, it doesn't cause as much damage as jacketed and regular hollow point versions.
+[75.1]  | 9mm SMG mag AP
+[75.2]  | 9mm SMG Magazine, AP
+[75.3]  | These 30 hardened steel rounds are the best sub-machine gun armor-defeating ammunition.
+[76.1]  | 9mm mag HP
+[76.2]  | 9mm Pistol Magazine, HP
+[76.3]  | This magazine contains 15 rounds of 9mm federal-135-grain hollow point ammo. While its armor piercing capabilities are questionable, its tendency to expand in tissue more than makes up for its weaknesses.
+[77.1]  | 9mm SMG mag HP
+[77.2]  | 9mm SMG Magazine, HP
+[77.3]  | This magazine holds 30 rounds of federal jacketed hollow point ammunition. It combines the wound characteristics of hollow point with the penetration abilities of standard ball ammunition.
+[78.1]  | .38 S-load
+[78.2]  | .38 Speed Loader
+[78.3]  | This 6-round speed loader of .38 Special ball ammunition offers average damage and penetration abilities by combining the features of both hollow point and armor piercing ammo.
+[79.1]  | .38 S-load AP
+[79.2]  | .38 Speed Loader, AP
+[79.3]  | This speed loader contains 6 rounds of .38 caliber armor piercing ammunition. While its armor piercing abilities are due to its steel construction, it tends to create smaller wounds than lead ammo.
+[80.1]  | .38 S-load HP
+[80.2]  | .38 Speed Loader, HP
+[80.3]  | Although these 6 rounds of .38 Special hollow point ammo tend to perform poorly against armor, it makes up for it by creating wider wound channels in unarmored opponents.
+[81.1]  | .45 mag
+[81.2]  | .45 Pistol Magazine
+[81.3]  | This 7-round magazine contains .45 Automatic Colt pistol ammunition. The  standard .45ACP round creates wound channels that are comparable to those generated by 9mm and .38 hollow point rounds.
+[82.1]  | .45 SMG mag
+[82.2]  | .45 SMG Magazine
+[82.3]  | The .45 standard round tip ball ammunition in this 30-round magazine offers a trade-off between the wound characteristics of hollow point and the penetration abilities of armor piercing ammo.
+[83.1]  | .45 mag AP
+[83.2]  | .45 Pistol Magazine, AP
+[83.3]  | These 7 rounds hold .45 automatic armor piercing ammunition. Although this high velocity steel ammo may defeat most light body armor, it causes less tissue damage than lead-based rounds.
+[84.1]  | .45 SMG mag AP
+[84.2]  | .45 SMG Magazine, AP
+[84.3]  | This 30-round magazine holds .45 caliber armor piercing ammunition. While this ammunition offers better penetration than either ball or hollow point ammo, it tends to do less damage.
+[85.1]  | .45 mag HP
+[85.2]  | .45 Pistol Magazine, HP
+[85.3]  | A 7-round mag of .45 ACP hollow point ammo. Its hollow point forces the round to mushroom on impact, creating a large wound channel that is wider than wounds from both standard and armor piercing variants.
+[86.1]  | .45 SMG mag HP
+[86.2]  | .45 SMG Magazine, HP
+[86.3]  | These 30 rounds of .45 hollow point ammunition expand in soft tissue on impact, causing a large of amount of bleeding and nerve trauma.
+[87.1]  | .357 S-load
+[87.2]  | .357 Speed Loader
+[87.3]  | This speed loader holds 6 rounds of .357 Magnum ammunition. As one of the most powerful handgun rounds around, it packs more of a punch than  .38, .45 or 9mm ammo.
+[88.1]  | .357 mag
+[88.2]  | .357 Magazine
+[88.3]  | This magazine holds 9 rounds of .357 Magnum standard ball ammunition. Its power leaves little question about its superiority as a combat handgun round.
+[89.1]  | .357 S-load AP
+[89.2]  | .357 Speed Loader, AP
+[89.3]  | Although these 6 rounds of .357 Magnum hardened steel ammo can punch through armor as though it were tissue paper, they don't tend to fragment on impact, resulting in inferior wounding capabilities.
+[90.1]  | .357 mag AP
+[90.2]  | .357 Magazine, AP
+[90.3]  | While these 9 rounds of steel .357 armor piercing ammunition can penetrate walls and body armor, they only create small wound channels with minimal blood loss.
+[91.1]  | .357 S-load HP
+[91.2]  | .357 Speed Loader, HP
+[91.3]  | This speed loader contains 6 rounds of .357 hollow point ammunition. Although it lacks armor piercing abilities, it more than makes up for it with its damage potential.
+[92.1]  | .357 mag HP
+[92.2]  | .357 Magazine, HP
+[92.3]  | This magazine contains 9 rounds of .357 hollow point ammunition. The hollow point allows for substantial expansion on impact, thus creating a large but shallow wound.
+[93.1]  | 5.45mm mag
+[93.2]  | 5.45mm Magazine
+[93.3]  | This 30-round magazine holds 5.45 light armor piercing anti-personnel ammo. Its metal jacketing not only improves its ability to punch through walls, but it can tear through multiple bodies as well.
+[94.1]  | 5.45mm mag HP
+[94.2]  | 5.45mm Magazine, HP
+[94.3]  | This 30-round magazine contains 5.45 jacketed hollow point ammunition. It features the combined effect of mushrooming on impact, and tumbling within its target to create enormous wound cavities.
+[95.1]  | 5.56mm mag
+[95.2]  | 5.56mm Magazine
+[95.3]  | These 30 rounds of NATO standard light armor piercing ammunition have the ability to tumble within its target to create a much larger wound than what is normally expected from a such small bullet.
+[96.1]  | 5.56mm mag HP
+[96.2]  | 5.56mm Magazine, HP
+[96.3]  | This 30-round magazine of 5.56 Remington hollow point ammo is a variation of the civilian .223 hunting round. Like the .223, it is designed to maximize nerve shock and blood loss.
+[97.1]  | 7.62mm WP 10
+[97.2]  | 7.62mm WP Magazine, 10
+[97.3]  | This 10-round magazine of 7.62 Warsaw Pact issued AP ammunition is noted for its ability to defeat almost all forms of body armor and cause significant damage to unwilling recipients.
+[98.1]  | 7.62mm WP 30
+[98.2]  | 7.62mm WP Magazine, 30
+[98.3]  | These 30 rounds of Warsaw Pact issued 7.62mm anti-personnel AP ammo tend to maintain their shape on impact. Shape retention may increase its ability to defeat light body armor but it also reduces injury severity.
+[99.1]  | 7.62mm WP 10
+[99.2]  | 7.62mm WP Magazine, 10 HP
+[99.3]  | These 10 rounds of 7.62 Warsaw Pact jacketed hollow point ammunition won't penetrate body armor as well as its armor piercing counterpart, but it makes up for it by making larger wound cavities.
+[100.1] | 7.62mm WP 30
+[100.2] | 7.62mm WP Magazine, 30 HP
+[100.3] | This magazine contains 30 rounds of 7.62 Warsaw Pact hollow point ammo. Although use of this round against light armored opponents can sway a battle in your favor, it's less effective against heavy armor.
+[101.1] | 7.62mm NATO 5
+[101.2] | 7.62mm NATO Magazine, 5
+[101.3] | These 5 loose rounds of 7.62mm NATO armor piercing ammo have the ability to defeat body armor at long ranges, making it the ideal sniping round.
+[102.1] | 7.62mm NATO 20
+[102.2] | 7.62mm NATO Magazine, 20
+[102.3] | This mag contains 20 rounds of NATO standard 7.62mm AP ammo. This round has gained favorable attention from armed forces worldwide due to its ability to penetrate a steel helmet at extreme ranges.
+[103.1] | 7.62mm NATO 5
+[103.2] | 7.62mm NATO Magazine, 5 HP
+[103.3] | What these 5 rounds of civilian .308 Winchester hunting ammunition lack in armor piercing abilities, is compensated for with their ability to cause severe injuries in unarmored opponents.
+[104.1] | 7.62mm NATO 20
+[104.2] | 7.62mm NATO Magazine, 20 HP
+[104.3] | This high capacity magazine holds 20 rounds of .308 Winchester ammunition, the civilian variant of the 7.62 NATO round. It is best suited for hunting unarmored targets.
+[105.1] | 4.7mm mag
+[105.2] | 4.7mm Magazine
+[105.3] | This 50-round magazine contains 4.7mm caseless ammunition. This round possesses wound and range capabilites that are comparable to the 5.56mm NATO round, but is 40 per cent lighter.
+[106.1] | 5.7mm mag
+[106.2] | 5.7mm Magazine
+[106.3] | This magazine contains 50 rounds of 5.7mm ammunition. This polymer pistol round performs remarkably well against both armored and unarmored opponents.
+[107.1] | 5.7mm mag HP
+[107.2] | 5.7mm Magazine, HP
+[107.3] | These 50 rounds of 5.7mm hollow point ammunition have enhanced injury inflicting capabilities over the basic 5.7 and have retained most of its armor piercing capabilities.
+[108.1] | 12 Gauge
+[108.2] | 12 Gauge Magazine
+[108.3] | This magazine contains 7 rounds of 12 gauge PolyCore slugs. Each round tears through body armor as though it were tissue paper.
+[109.1] | 12 Gauge BS
+[109.2] | 12 Gauge Magazine, Buckshot
+[109.3] | This 12 gauge magazine holds 7 rounds of "00" SSG ammunition. Favored by law enforcement personnel, it is very effective in urban firefights against unarmored opponents.
+[110.1] | CAWS mag
+[110.2] | CAWS Magazine
+[110.3] | This 10-round CAWS magazine is quite simply brimming with destruction. Each round contains a single tungsten steel composite slug capable of tearing through most forms of body armor and car engine blocks.
+[111.1] | CAWS Buckshot
+[111.2] | CAWS Magazine, Buckshot
+[111.3] | The 10 rounds of "00" sized tungsten buckshot ammunition in this mag can penetrate like armor piercing ammo and produce large wound channels like hollow point without with the limitations of either ammo.
+[112.1] | Minirockets, AP
+[112.2] | Minirockets, AP
+[112.3] | Cutting edge technology means cutting edge killing. These armor piercing rockets inflict such spectacular wounds, they would be the envy of any Hollywood special effects artist.
+[113.1] | Minirockets, HE
+[113.2] | Minirockets, HE
+[113.3] | If the Four Horsemen carried pieces, this would be their ammo of choice. These 5 highly explosive minirockets could deliver Armageddon faster than any rock from space.
+[114.1] | Minirockets, HEAP
+[114.2] | Minirockets, HEAP
+[114.3] | Blow open your opposition with high explosive armor piercing minirockets, and watch them fry.
+[115.1] | Dart
+[115.2] | Tranquilizer Dart
+[115.3] | Normally used to take down large game, this dart will put someone under before they can even say, 'feeling woozy.'
+[116.1] | 'small name'
+[116.2] | 
+[116.3] | NO DESCRIPTION NECESSARY!
+[117.1] | 'small name'
+[117.2] | 
+[117.3] | NO DESCRIPTION NECESSARY!
+[118.1] | 'small name'
+[118.2] | 
+[118.3] | NO DESCRIPTION NECESSARY!
+[119.1] | 'small name'
+[119.2] | 
+[119.3] | NO DESCRIPTION NECESSARY!
+[120.1] | 'small name'
+[120.2] | 
+[120.3] | NO DESCRIPTION NECESSARY!
+[121.1] | 'small name'
+[121.2] | 
+[121.3] | NO DESCRIPTION NECESSARY!
+[122.1] | 'small name'
+[122.2] | 
+[122.3] | NO DESCRIPTION NECESSARY!
+[123.1] | 'small name'
+[123.2] | 
+[123.3] | NO DESCRIPTION NECESSARY!
+[124.1] | 'small name'
+[124.2] | 
+[124.3] | NO DESCRIPTION NECESSARY!
+[125.1] | 'small name'
+[125.2] | 
+[125.3] | NO DESCRIPTION NECESSARY!
+[126.1] | 'small name'
+[126.2] | 
+[126.3] | NO DESCRIPTION NECESSARY!
+[127.1] | 'small name'
+[127.2] | 
+[127.3] | NO DESCRIPTION NECESSARY!
+[128.1] | 'small name'
+[128.2] | 
+[128.3] | NO DESCRIPTION NECESSARY!
+[129.1] | 'small name'
+[129.2] | 
+[129.3] | NO DESCRIPTION NECESSARY!
+[130.1] | 'small name'
+[130.2] | 
+[130.3] | NO DESCRIPTION NECESSARY!
+[131.1] | 'small name'
+[131.2] | 
+[131.3] | NO DESCRIPTION NECESSARY!
+[132.1] | Stun Grenade
+[132.2] | Stun Grenade
+[132.3] | This grenade creates a massive vacuum which deprives the surrounding impact area of oxygen as waves of air rush back into its core.
+[133.1] | Tear Gas
+[133.2] | Tear Gas Grenade
+[133.3] | This grenade releases tactical dispersion gas that reeks havoc on exposed eyes and skin.
+[134.1] | Mustard Gas
+[134.2] | Mustard Gas Grenade
+[134.3] | This grenade releases a colorless, odorless, and tasteless gas that causes intense burning and blistering of the lungs. Sufferers can die without prompt medical attention.
+[135.1] | Mini Grenade
+[135.2] | Mini Hand Grenade
+[135.3] | This small TNT loaded grenade was designed to ensure a significant throwing range and effective fragmentation. It has been proven to provide good lethal coverage.
+[136.1] | Hand Grenade
+[136.2] | Reg Hand Grenade
+[136.3] | This standard army issued fragmentation grenade is packed with TNT and has a pull-ring, pressure-released firing trigger.
+[137.1] | RDX
+[137.2] | A Jar of RDX Crystals
+[137.3] | A jar filled with RDX crystals is more powerful than TNT and easier to detonate. The only drawback of RDX is its instability; it can be set off by a moderate shock.
+[138.1] | TNT
+[138.2] | TNT
+[138.3] | Trinitrotoluene is the second oldest and most commonly used explosive known to man - the first is dynamite. These sticks of explosives are highly stable, strawboard rolled, and contain a quarter-pound charge.
+[139.1] | HMX
+[139.2] | HMX
+[139.3] | HMX is a mixture of TNT and RDX at a ratio of 50/50, by weight. Although it is not as powerful as straight RDX, it is certainly more stable.
+[140.1] | C1
+[140.2] | C1
+[140.3] | Composition C1 is a solution of RDX and a small amount of mineral oil. This combination retains the explosive power of RDX while increasing its stability.
+[141.1] | Mortar Shell
+[141.2] | Mortar Shell
+[141.3] | This HE bomb features waterproof "horseshoe" snap-off propellant increments and the M734 multi-option fuse. This fuse can be set by hand for a delayed, impact, near-surface, or proximity burst detonation.
+[142.1] | Mine
+[142.2] | Land Mine
+[142.3] | This anti-personnel mine is a fragmentation weapon that becomes activated when stepped on. It includes an anti-disturbance device to inhibit clearance, and a sensor that neutralizes the mine after a specified time.
+[143.1] | C4
+[143.2] | C4
+[143.3] | Composition C4 is a white plastic explosive that is more powerful than TNT. This plastic-covered block has a threaded-cap-well at each end. Unlike C1, its sister composition, this one's odorless.
+[144.1] | Trip Flare
+[144.2] | Trip Flare
+[144.3] | It's an illuminating mine with a tripwire attached to it. Pull pressure or cutting the tripwire will ignite the flare, letting mercenaries know of enemy whereabouts.
+[145.1] | Trip Klaxon
+[145.2] | Trip Klaxon
+[145.3] | This illuminating mine with an attached tripwire will alert mercs of nearby enemies. Pull pressure or cutting the tripwire will ignite the flare, which is followed by a loud wailing siren.
+[146.1] | Shaped Charge
+[146.2] | Shaped Charge
+[146.3] | Place this small tungsten-backed plastique explosive against any door to blow the lock right off.
+[147.1] | Break Light
+[147.2] | Chemical Break Light
+[147.3] | One time use chemical break lights are an extremely convenient and portable light source. Simply break 'n' throw to brighten your way.
+[148.1] | 40mm Grenade
+[148.2] | 40mm Grenade
+[148.3] | This fragmentation grenade when fired from the 40mm grenade launcher will ignite its encased TNT after a short delay.
+[149.1] | 40mm Tear Gas
+[149.2] | 40mm Tear Gas Grenade
+[149.3] | This rubber-like round will disperse tear gas after a short delay. These projectiles are meant to be fired from the 40mm grenade launcher.
+[150.1] | 40mm Stun
+[150.2] | 40mm Stun Grenade
+[150.3] | When fired from the 40mm grenade launcher, these projectiles create a massive vacuum that will leave your enemies gasping for air.
+[151.1] | 40mm Smoke
+[151.2] | 40mm Smoke Grenade
+[151.3] | Now they see you, now they don't. When properly employed, this 40mm smoke grenade will leave your opposition thinking they're dealing with Houdini himself.
+[152.1] | Smoke Grenade
+[152.2] | Smoke Grenade
+[152.3] | When it comes to generating cover, this hand-held phosphorus-based smoke grenade is proven to be far more effective than any magazine stuffed with bullets.
+[153.1] | Shell
+[153.2] | Tank Shell
+[153.3] | NO DESCRIPTION NECESSARY
+[154.1] | Struct Ignite
+[154.2] | Struct Ignite
+[154.3] | INTERNAL ITEM
+[155.1] | Cocktail
+[155.2] | Creature cocktail
+[155.3] | AXED
+[156.1] | Struct Exp
+[156.2] | Structure Explosion
+[156.3] | INTERNAL ITEM
+[157.1] | GB Exp
+[157.2] | Great big explosion
+[157.3] | INTERNAL ITEM
+[158.1] | Big Tear Gas
+[158.2] | Big Tear Gas
+[158.3] | INTERNAL ITEM
+[159.1] | S C Gas
+[159.2] | Small Creature Gas
+[159.3] | INTERNAL ITEM
+[160.1] | L C Gas
+[160.2] | Large Creature Gas
+[160.3] | INTERNAL ITEM
+[161.1] | 'small name'
+[161.2] | 
+[161.3] | NO DESCRIPTION NECESSARY!
+[162.1] | Flak Jacket
+[162.2] | Flak Jacket
+[162.3] | The Armorshield ultra-light flak jacket is a highly protective sleeveless vest with a neck protector and pelvic plate. Its Velcro fasteners are concealed on the sides.
+[163.1] | Flak-18 Jacket
+[163.2] | Compound 18 Flak Jacket
+[163.3] | This Armorshield ultra-light flak jacket was dipped in Compound 18 for anti-ballistic type protection. This sleeveless vest comes equipped with neck and pelvic plate protectors.
+[164.1] | C.Flak Jacket
+[164.2] | Coated Flak Jacket
+[164.3] | The Armorshield ultra-light flak jacket with neck protector and pelvic plate was coated with jelly from the queen Crepitus to improve its protectiveness.
+[165.1] | Kevlar Vest
+[165.2] | Kevlar Vest
+[165.3] | The ballistic panels on this vest are made from 28 piles of Kevlar. It wraps around your shoulders, neck and sides, and includes a stowable groin protector. The waist and chest straps are fully adjustable.
+[166.1] | Kevlar-18 Vest
+[166.2] | Compound 18 Kevlar Vest
+[166.3] | This vest's ballistic panels, made from 28 piles of Kevlar, offer even more anti-ballistic protection as they have been treated with Compound 18.
+[167.1] | C.Kevlar Vest
+[167.2] | Coated Kevlar Vest
+[167.3] | This vest's ballistic panels, made from 28 piles of Kevlar, offer even better protection since they have been treated with Crepitus royal jelly.
+[168.1] | Spectra Vest
+[168.2] | Spectra Vest
+[168.3] | This vest is made of Spectra Shield, an ultra high-performance ballistic sheet that dramatically reduces blunt trauma from multiple hits and angled shots. Its carrier pocket can hold an additional trauma plate.
+[169.1] | Spec-18 Vest
+[169.2] | Compound 18 Spectra Vest
+[169.3] | This Spectra Shield vest, made from an ultra high-performance ballistic sheet to reduce blunt trauma from multiple hits and angled shots, has been treated with Compound 18 to further improve its impenetrability.
+[170.1] | C.Spec Vest
+[170.2] | Coated Spectra Vest
+[170.3] | Made from an ultra high-performance ballistic sheet that reduces blunt trauma from multiple hits and angled shots, this Spectra Shield vest offers even more protection with its coating of queen Crepitus jelly.
+[171.1] | Kevlar Pants
+[171.2] | Kevlar Leggings
+[171.3] | The ballistic panels on these leggings are made from 28 piles of protective Kevlar. Fully adjustable waist and ankle straps were designed to maintain a snug fit.
+[172.1] | Kevlar-18 Pants
+[172.2] | Compound 18 Kevlar Leggings
+[172.3] | The ballistic panels on these leggings, made from 28 piles of Kevlar, have been treated with Compound 18 for extra anti-ballistic protection.
+[173.1] | C.Kevlar Pants
+[173.2] | Coated Kevlar Leggings
+[173.3] | Made from 28 piles of Kevlar, these leggings have been smeared with jelly from the queen Crepitus for extra protection.
+[174.1] | Spectra Pants
+[174.2] | Spectra Leggings
+[174.3] | These Spectra Shield leggings reduces blunt trauma from multiple hits and angled shots. Fully adjustable waist and ankle straps won't restrain mobility.
+[175.1] | Spec-18 Pants
+[175.2] | Compound 18 Spectra Leggings
+[175.3] | These Spectra Shield, Compound 18 treated, leggings offer even more protection against blunt trauma from multiple hits and angled shots, than standard Spectra leggings.
+[176.1] | C.Spec Pants
+[176.2] | Coated Spectra Leggings
+[176.3] | These Spectra Shield leggings, made from an ultra high-performance ballistic material for reduced trauma from multiple hits and angled shots, have been coated in queen Crepitus jelly for superior protection.
+[177.1] | Steel Helmet
+[177.2] | Steel Helmet
+[177.3] | This steel helmet provides protection from small firearms, shrapnel and other projectiles. It has a padded leather and nylon suspension, with an adjustable chin strap.
+[178.1] | Kevlar Helmet
+[178.2] | Kevlar Helmet
+[178.3] | The Personal Armor System Ground Troops Helmet is made from Kevlar, with a comfortable suspension system, sweatband and chin strap. It also extends further over the ear and neck than standard helmets.
+[179.1] | Kvlr-18 Helmet
+[179.2] | Compound 18 Kevlar Helmet
+[179.3] | Made from Kevlar, this Personal Armor System Ground Troops Helmet has been treated with Compound 18 to further enhance its defensive capabilities.
+[180.1] | C.Kvlr Helmet
+[180.2] | Coated Kevlar Helmet
+[180.3] | This Personal Armor System Ground Troops Kevlar Helmet has been covered with queen creature jelly to further protect your noggin.
+[181.1] | Spectra Helmet
+[181.2] | Spectra Helmet
+[181.3] | This light Spectra composite helmet, known for its anti-ballistic qualities,has an IR-absorbing black finish, cushioning foam, and an adjustable harness system with a leather head band and rubber chin strap.
+[182.1] | Spec-18 Helmet
+[182.2] | Compound 18 Spectra Helmet
+[182.3] | Dipped in Compound 18, this light Spectra composite helmet offers the maximum available amount of anti-ballistic protection.
+[183.1] | C.Spec Helmet
+[183.2] | Coated Spectra Helmet
+[183.3] | This light Spectra composite helmet that's covered in queen Crepitus jelly offers even more advanced anti-ballistic protection.
+[184.1] | Ceramic Plates
+[184.2] | Ceramic Plates
+[184.3] | These hard ceramic plates can be inserted into the front and back of most vests to provide extra protection by dispersing the impact from most standard ammunition loads.
+[185.1] | Infant Hide
+[185.2] | Infant Creature Hide
+[185.3] | NO DESCRIPTION NECESSARY!
+[186.1] | Kiddy Hide
+[186.2] | Young Adult Creature Hide
+[186.3] | NO DESCRIPTION NECESSARY!
+[187.1] | Adult Hide
+[187.2] | Adult Creature Hide
+[187.3] | NO DESCRIPTION NECESSARY!
+[188.1] | Queen Hide
+[188.2] | Queen Creature Hide
+[188.3] | NO DESCRIPTION NECESSARY!
+[189.1] | Leather Jacket
+[189.2] | Leather Jacket
+[189.3] | A bomber-style leather aviation jacket.
+[190.1] | Kvlr Leather
+[190.2] | Leather & Kevlar Jacket
+[190.3] | This bomber-style leather aviation jacket has been lined with Kevlar to provide a minimal amount of protection.
+[191.1] | Kvlr-18 Leather
+[191.2] | Compound 18 Leather & Kevlar Jacket
+[191.3] | This bomber-style leather aviation jacket has been lined with Kevlar and treated with compound 18 for added protection.
+[192.1] | C.Kvlr Leather
+[192.2] | Coated Leather & Kevlar Jacket
+[192.3] | This bomber-style leather aviation jacket has been lined with Kevlar and coated with queen Crepitus jelly to enhance its protectiveness.
+[193.1] | YF Hide
+[193.2] | Young Female Hide
+[193.3] | NO DESCRIPTION NECESSARY!
+[194.1] | OF Hide
+[194.2] | Old Female Hide
+[194.3] | NO DESCRIPTION NECESSARY!
+[195.1] | T-Shirt
+[195.2] | Arulco T-Shirt
+[195.3] | No tourist could ever resist one of these trendy 'I love Arulco' t-shirts. Made from 100 per cent pre-shrunk cotton, it was a popular buy before the days of Deidranna.
+[196.1] | T-Shirt
+[196.2] | Deidranna T-Shirt
+[196.3] | Show your allegiance to the queen with style. Ever since she acquired power, sporting one of these 'Deidranna rules' t-shirts at government-sponsored events has become a common practice among Arulcans.
+[197.1] | Guardian Vest
+[197.2] | Guardian Vest
+[197.3] | This high quality ballistic vest is manufactured from 36 piles of Kevlar by Guardian Armories, Inc.  It is fully adjustable and has a pocket for a ceramic armour insert.
+[198.1] | T. Guard Vest
+[198.2] | Treated Guardian Vest
+[198.3] | This high quality ballistic vest, brought to you by Guardian Armories, has been improved through treatment with Compound 18.
+[199.1] | C. Guard Vest
+[199.2] | Coated Guardian Vest
+[199.3] | This high quality Guardian Armories ballistic vest has been coated with jelly from the queen Crepitus and now provides amazing protection!
+[200.1] | 'small name'
+[200.2] | 
+[200.3] | NO DESCRIPTION NECESSARY!
+[201.1] | 'small name'
+[201.2] | 
+[201.3] | NO DESCRIPTION NECESSARY!
+[202.1] | 1st Aid Kit
+[202.2] | First Aid Kit
+[202.3] | This kit contains: antiseptic, cotton rolls, a thermometer, iodine and merthiolate vials, arm slings, safety pins, scissors, forceps, various bandages and a mini first aid manual.
+[203.1] | Med Kit
+[203.2] | Medical Kit
+[203.3] | Aside from standard first aid supplies, this kit includes: a suture set and scissors, prep pads, a scalpel, Kelly forceps, tweezers, pain killers, anesthetic, antibiotics, a pen light, and a surgical manual.
+[204.1] | Tool Kit
+[204.2] | Tool Kit
+[204.3] | This kit includes: a wide range of screwdrivers, ratchets, pliers, clamps, clasps, a hammer and a sewing kit.
+[205.1] | Locksmith Kit
+[205.2] | Locksmith Kit
+[205.3] | This top-grain cowhide leather zipped case offers expert lockpicking tools including: picks, shims, tension wrenches, warded master keys, a broken key extractor, and a palm-key press.
+[206.1] | Camo Kit
+[206.2] | Camouflage kit
+[206.3] | The Military Camo Compact includes: olive drab, olive green, tan and white cream-based facial paint, a mirror, and a manual on the proper use and care of your camo compact.
+[207.1] | Traps Kit
+[207.2] | Boobytrap Kit
+[207.3] | This kit contains everything required to build traps including: trip-wire, explosives, and triggers.
+[208.1] | Silencer
+[208.2] | Silencer
+[208.3] | The light, compact design of this silencer can be fitted easily to most handguns and sub-machine guns.
+[209.1] | Sniper Scope
+[209.2] | Sniper Scope
+[209.3] | This scope that can be attached to most rifles, significantly improves targeting with its accurate windage adjustment, range-finder precision scale, and its coated optics.
+[210.1] | Bipod
+[210.2] | Bipod
+[210.3] | The universal bipod fits most sniper and assault rifles, as well as light machine guns. Made from a die-cast aluminum, it has a coated matte finish. Its legs fold up when not in use for easy storage.
+[211.1] | Extended Ear
+[211.2] | Extended Ear
+[211.3] | The Bionic Ear Scout is a high fidelity stereo amplifier headset with dual wind-resistant microphones that amplify small sounds and filter out the very loud. Its fully adjustable head strap ensures a snug fit.
+[212.1] | Night Goggles
+[212.2] | Night Vision Goggles
+[212.3] | These night vision goggles amplify existing light to allow the user to see in all but the darkest places.  Comes equipped with two "AA" batteries, carrying case, and nylon head strap.
+[213.1] | Sun Goggles
+[213.2] | Sun Goggles
+[213.3] | These paramilitary eye protectors have triple-lenses: an anti-fog interior acetate lens, a tinted middle lens for reduced glare, and a scratch and shatter resistant exterior lens.
+[214.1] | Gas Mask
+[214.2] | Gas Mask
+[214.3] | Replicated from the Russian M-17A1, this rubber mask has cheek filters, scratch-proof lenses, adjustable head straps, and a drinking attachment.  A vinyl shoulder bag and plastic poncho are also included.
+[215.1] | Canteen
+[215.2] | Canteen
+[215.3] | This polyethylene canteen may not be reusable, refillable, or recyclable but it is extremely practical. Once its five shots of reviving water are used up, this canteen is fit for the garbage pit.
+[216.1] | Metal Detector
+[216.2] | Metal Detector
+[216.3] | This is an extremely light and powerful transistorized metal detector with aural signalization. All the user has to do is have it on his person and an alarm sounds when metal is detected.
+[217.1] | Compound 18
+[217.2] | Compound 18
+[217.3] | This quick-hardening liquid when administered to most body armor, claims to further advance the protective properties of standard anti-ballistic materials.
+[218.1] | Jelly
+[218.2] | Royal Jelly
+[218.3] | This is a blob of royal jelly from the queen Crepitus.
+[219.1] | Elixir
+[219.2] | Jar of Elixir
+[219.3] | A glass jar containing an elixir made from creature blood and Gabby's secret blend of eleven herbs and spices.
+[220.1] | Money
+[220.2] | Money
+[220.3] | Cash, coin, moolah, dough. Whatever you call it, it'll buy you stuff.
+[221.1] | Jar
+[221.2] | Glass Jar
+[221.3] | An empty glass jar is great for storing preserves, grandma's teeth, or anything else for that matter.
+[222.1] | Full Jar
+[222.2] | Jar of Blood
+[222.3] | A glass jar containing what appears to be creature blood.
+[223.1] | Energy Boost
+[223.2] | Energy Booster
+[223.3] | This hypodermic syringe is filled with a chemical stimulant that will temporarily boost your energy level. Caution: repeated use has been known to cause cardiac arrest.
+[224.1] | Detonator
+[224.2] | Detonator
+[224.3] | This firing device features a timer that can be set anywhere between five seconds and ten minutes to allow you to move to a position of safety before its attached explosive goes off.
+[225.1] | Remote Det.
+[225.2] | Remote Detonator
+[225.3] | Place this time-delayed firing device onto any explosive to allow you to blow up a target from a position of safety. The detonator won't ignite until you use a separate remote trigger device.
+[226.1] | Videotape
+[226.2] | Videotape
+[226.3] | This VHS tape entitled, 'Pant Suit Loretta 6: The Men Are Away,' is an adult XXX film. Parental and viewer discretion is advised.
+[227.1] | Deed
+[227.2] | Deed
+[227.3] | This is the deed to Angel's leather shop.
+[228.1] | Letter
+[228.2] | Letter from Enrico
+[228.3] | This is the letter Enrico gave you. Deliver it to Miguel, leader of the rebels.
+[229.1] | Diskette
+[229.2] | Computer Diskette
+[229.3] | This diskette is labelled, 'Intercept's Most Wanted.' It contains confidential information on known international terrorists. It has been copied onto the laptop computer for easy reference.
+[230.1] | Chalice
+[230.2] | Chalice of Chance
+[230.3] | Goblet of goodness, tumbler of treasures, glass of gambles. This drinking cup is a national treasure around Arulco, so don't mock it.
+[231.1] | Claws
+[231.2] | Bloodcat Claws
+[231.3] | Taken right out from under them, these razor-sharp bloodcat claws could bring you a pretty penny in the right market.
+[232.1] | Teeth
+[232.2] | Bloodcat Teeth
+[232.3] | It takes a real man to rip these babies off. Bloodcat teeth are a rare and treasured commodity in some parts of the world.
+[233.1] | Pelt
+[233.2] | Bloodcat Pelt
+[233.3] | Skinning a cat is no small feat. The price on this exotic fur won't be cheap.
+[234.1] | Switch
+[234.2] | Switch
+[234.3] | NO DESCRIPTION NECESSARY!
+[235.1] | Action Item
+[235.2] | Action Item
+[235.3] | NO DESCRIPTION NECESSARY!
+[236.1] | Regen Boost
+[236.2] | Regeneration Booster
+[236.3] | This hypodermic syringe is filled with 10cc's of a fast-acting healing drug. The warning label reads: "Do not exceed more than 4 doses per day."
+[237.1] | Syringe
+[237.2] | Syringe
+[237.3] | NO DESCRIPTION NECESSARY!
+[238.1] | Syringe
+[238.2] | Syringe
+[238.3] | NO DESCRIPTION NECESSARY!
+[239.1] | Syringe
+[239.2] | Syringe
+[239.3] | NO DESCRIPTION NECESSARY!
+[240.1] | Full Jar
+[240.2] | Jar of Human Blood
+[240.3] | A glass jar containing what appears to be human blood. What kind of sicko stores human blood anyway???
+[241.1] | Ownership
+[241.2] | Ownership
+[241.3] | If you can read this, JA2 programmers messed up! NO DESCRIPTION NECESSARY!
+[242.1] | Laser Scope
+[242.2] | Laser Scope
+[242.3] | The Universal Daylight Laser projects a highly visible red spot at a rather significant range. In a stainless steel housing, it fits onto the trigger guard of most sub-machine guns and pistols.
+[243.1] | Remote Trigger
+[243.2] | Remote Bomb Trigger
+[243.3] | Once the remote detonator has been placed onto an explosive, it won't ignite until you use this remote trigger device.
+[244.1] | Wire Cutters
+[244.2] | Wire Cutters
+[244.3] | Your average everyday handyman's wire cutters.
+[245.1] | Duckbill
+[245.2] | Duckbill
+[245.3] | This metal object, when attached to the end of a shotgun barrel, causes buckshot fired from the shotgun to spread out along a horizontal line instead of its standard circular pattern.
+[246.1] | Alcohol
+[246.2] | Bottle of Alcohol
+[246.3] | Booze, spirits, swamp root, hooch. At 80 proof, drinking this stuff will definitely lead to intoxication.
+[247.1] | UV Goggles
+[247.2] | UV Goggles
+[247.3] | These UltraVision goggles provide superior night vision by using ultra-violet light. A warning label mentions they are not suitable for spelunking.
+[248.1] | Discarded LAW
+[248.2] | Discarded LAW
+[248.3] | Having already delivered the hammer of justice upon its target, this empty LAW rocket launcher will live out the rest of its Dredd-ful existence as a glorified paper weight.
+[249.1] | Head
+[249.2] | Head
+[249.3] | One unidentified, slightly decaying, human head.
+[250.1] | Head
+[250.2] | Impostor's Head
+[250.3] | The Imposter won't be imposing on anyone anymore. You're the proud owner of his slightly decaying head.
+[251.1] | Head
+[251.2] | T-Rex's Head
+[251.3] | T-Rex may be gone like the dinosaurs, but be sure to hold on to his head for posterity.
+[252.1] | Head
+[252.2] | Slay's Head
+[252.3] | Slay's been slain and all that remains is his decomposing head.
+[253.1] | Head
+[253.2] | Druggist's Head
+[253.3] | This Druggist won't be renewing any prescriptions. His head is on your chopping block now.
+[254.1] | Head
+[254.2] | Matron's Head
+[254.3] | No one's gonna miss MOM, or her head. It's yours for the taking.
+[255.1] | Head
+[255.2] | Tiffany's Head
+[255.3] | Tiffany Eddie may not have profited from using his head but you will, now that he's dead.
+[256.1] | Wine
+[256.2] | Wine
+[256.3] | This bottle of Saw Mill Spring's finest red vino combines fermented grape juice with the flavor of wood pulp for a truly unique taste.
+[257.1] | Beer
+[257.2] | Beer
+[257.3] | At 6.9 per cent alcohol, who the hell cares where this stuff came from? This ice beer will even put a Russian under the table.
+[258.1] | Porn
+[258.2] | Porno Magazine
+[258.3] | Bustler magazine, July issue. Features an interesting pictorial by Demi Moon and various articles no one will ever read.
+[259.1] | Video Camera
+[259.2] | Video Camera
+[259.3] | This VHS camera will record and play back all your favorite memories, including embarrassing wedding moments or local magistrates in compromising positions.
+[260.1] | Robot Remote
+[260.2] | Robot Remote Control
+[260.3] | Send your robot out to do your dirty work with this trusty remote control. Let him do your bidding as you sit pretty from a point of safety.
+[261.1] | Claw
+[261.2] | Creature Claw
+[261.3] | A razor-sharp claw from one of those repugnant creatures that is thankfully dead.
+[262.1] | Flesh
+[262.2] | Creature Flesh
+[262.3] | A rotting chunk of putrified creature flesh. At least this one's dead now.
+[263.1] | Organ
+[263.2] | Unidentifiable Creature Organ
+[263.3] | Dead creature innards, just in time for lunch!
+[264.1] | Remote
+[264.2] | Remote Control
+[264.3] | This is device to control something from a distance. It only has one button on it, though.
+[265.1] | Platinum Watch
+[265.2] | Platinum Watch
+[265.3] | Tell time in style with this designer watch featuring a quartz crystal, swiss movement and 4 microns of beautiful platinum plating.
+[266.1] | Golf Clubs
+[266.2] | Golf Clubs
+[266.3] | This bag of woods and irons is a vintage set that has seen better days on the green. Although slightly beat up, you could still score under par with them.
+[267.1] | Walkman
+[267.2] | Walkman
+[267.3] | Listen to your favorite tunes wherever you go with this portable cassette player and mini-headphones. They will make any long trek a little more merry.
+[268.1] | Portable TV
+[268.2] | Portable TV
+[268.3] | You won't miss your favorite cartoon or lose track of the football scores with this portable television. Don't leave home without it!
+[269.1] | CurBal
+[269.2] | Current Balance:
+[269.3] | This is how you access your main 'bank account' where you can get your hands on cash by clicking on the different amounts followed by 'Done'. Having cash in hand is sometimes very useful.
+[270.1] | Cigars
+[270.2] | Cigars
+[270.3] | A solid box of robustos. Suitable to be clenched between your teeth in the heat of battle or for hanging around a cigar lounge with a fine glass of port.
+[271.1] | 'small name'
+[271.2] | 
+[271.3] | NO DESCRIPTION NECESSARY!
+[272.1] | Key
+[272.2] | Small key
+[272.3] | A small gold-coloured key which might fit a cabinet lock.
+[273.1] | Key
+[273.2] | Prison key
+[273.3] | A prison key made of stainless steel.
+[274.1] | Key
+[274.2] | Cheap key
+[274.3] | A simple key.  Looks like it would fit a pretty crummy lock.
+[275.1] | Key
+[275.2] | Dull key
+[275.3] | A dull-coloured key.
+[276.1] | Key
+[276.2] | Shiny key
+[276.3] | A shiny key which probably fits a more than ordinary lock.
+[277.1] | Key
+[277.2] | Padlock key
+[277.3] | A padlock key.
+[278.1] | Key
+[278.2] | Electronic Key
+[278.3] | An electronic key with a magnetic strip in place of metal teeth.
+[279.1] | Key card
+[279.2] | Key card
+[279.3] | An electronic key card.
+[280.1] | Key
+[280.2] | Key
+[280.3] | 
+[281.1] | Key
+[281.2] | Key
+[281.3] | 
+[282.1] | Key
+[282.2] | Key
+[282.3] | 
+[283.1] | Key
+[283.2] | Key
+[283.3] | 
+[284.1] | Key
+[284.2] | Key
+[284.3] | 
+[285.1] | Key
+[285.2] | Key
+[285.3] | 
+[286.1] | Key
+[286.2] | Key
+[286.3] | 
+[287.1] | Key
+[287.2] | Key
+[287.3] | 
+[288.1] | Key
+[288.2] | Key
+[288.3] | 
+[289.1] | Key
+[289.2] | Key
+[289.3] | 
+[290.1] | Key
+[290.2] | Key
+[290.3] | 
+[291.1] | Key
+[291.2] | Key
+[291.3] | 
+[292.1] | Key
+[292.2] | Key
+[292.3] | 
+[293.1] | Key
+[293.2] | Key
+[293.3] | 
+[294.1] | Key
+[294.2] | Key
+[294.3] | 
+[295.1] | Key
+[295.2] | Key
+[295.3] | 
+[296.1] | Key
+[296.2] | Key
+[296.3] | 
+[297.1] | Key
+[297.2] | Key
+[297.3] | 
+[298.1] | Key
+[298.2] | Key
+[298.3] | 
+[299.1] | Key
+[299.2] | Key
+[299.3] | 
+[300.1] | Key
+[300.2] | Key
+[300.3] | 
+[301.1] | Key
+[301.2] | Key
+[301.3] | 
+[302.1] | Key
+[302.2] | Key
+[302.3] | 
+[303.1] | Key
+[303.2] | Key
+[303.3] | 
+[304.1] | Platter
+[304.2] | Silver Platter
+[304.3] | This rather tarnished silver platter bears no inscription. It looks as though it may have been a thoughtful gift at one time.
+[305.1] | Duct Tape
+[305.2] | Duct Tape
+[305.3] | This roll of gray, 2-inch wide heavy-duty tape is great for patching holes and keeping things together.
+[306.1] | Rod
+[306.2] | Aluminum Rod
+[306.3] | This aluminum curtain rod is broken at both ends. Wonder what happened to the curtains.
+[307.1] | Spring
+[307.2] | Spring
+[307.3] | This small, heavy-duty, metal coil spring is common to many household appliances.
+[308.1] | Rod & Spring
+[308.2] | Rod & Spring
+[308.3] | Install this smart, well-crafted spring and bolt replacement in a firearm to boost its rate of fire!
+[309.1] | Steel Tube
+[309.2] | Steel Tube
+[309.3] | A basic raw piece of steel, looking for a home.
+[310.1] | Quick Glue
+[310.2] | Quick Glue
+[310.3] | Once this glue gets a grip, it doesn't let go. It will permanently stick to most substances in less than 3 minutes.
+[311.1] | Extender
+[311.2] | Gun Barrel Extender
+[311.3] | attach this nifty chunk of hardware to any gun barrel and watch your range soar.
+[312.1] | String
+[312.2] | String
+[312.3] | A 19-foot piece of typical white string.
+[313.1] | Can
+[313.2] | Soda Can
+[313.3] | This old soda can looks as though it's been kicking around for quite some time.
+[314.1] | Can w/ String
+[314.2] | Soda Can with String
+[314.3] | A piece of string attached to a soda can makes a great noise-maker when tied to a car bumper at a wedding party procession.
+[315.1] | Marbles
+[315.2] | Marbles
+[315.3] | These round, shiny, colorful, and surprisingly heavy balls of glass are usually found in young boys' pockets. They are used mostly for amusement.
+[316.1] | LameBoy
+[316.2] | LameBoy Display
+[316.3] | A Liquid Crystal Display ripped out of a small, portable, grayscale game machine.
+[317.1] | Copper Wire
+[317.2] | Copper Wire
+[317.3] | Your everyday copper wire, great for electronics.
+[318.1] | Display Unit
+[318.2] | Display Unit
+[318.3] | This contraption is essentially a LameBoy LCD rigged with copper wiring.
+[319.1] | FumblePak
+[319.2] | FumblePak
+[319.3] | This Kid-tendo Fumble Pak device vibrates a video game joystick during gameplay. Warning: it may cause the player to lose his grip.
+[320.1] | X-ray Tube
+[320.2] | X-ray Tube
+[320.3] | This is a piece of a hospital x-ray machine.
+[321.1] | Gum
+[321.2] | Pack of Gum
+[321.3] | A pack of sugurless, spearmint flavored chewing gum. Dentists recommend chewing after every meal and between brushings.
+[322.1] | X-ray Device
+[322.2] | X-ray Device
+[322.3] | This is a nifty looking, but sticky device made from various parts. It looks like it could light up and vibrate.
+[323.1] | Batteries
+[323.2] | Batteries
+[323.3] | NeverReady double 'A' batteries. This may sound like a description of some woman you know, and just like a woman, these batteries will likely conk out on you, just when you need them the most.
+[324.1] | Rubber Band
+[324.2] | Rubber Band
+[324.3] | Elasticity at its best. This rather old invention is still great for keeping a few things together.
+[325.1] | X-ray Detector
+[325.2] | X-ray Detector
+[325.3] | This homemade x-ray device looks like it will actually function, flashing a vibrating x-ray pulse and crudely displaying the results on its LCD. Batteries required.
+[326.1] | Silver
+[326.2] | Silver Nugget
+[326.3] | A nugget of pure silver, probably right out of Arulco's silver mines.
+[327.1] | Gold
+[327.2] | Gold Nugget
+[327.3] | Just like cash, only heavier. This is a shiny, impressive nugget of pure gold, compliments of Arulco's rather meager mineral mines.
+[328.1] | Gas
+[328.2] | Tank of Gas
+[328.3] | Use this tank of gas wisely. They are extremely hard to come by, here in Arulco.
+[329.1] | 'small name'
+[329.2] | 
+[329.3] | NO DESCRIPTION NECESSARY!
+[330.1] | 'small name'
+[330.2] | 
+[330.3] | NO DESCRIPTION NECESSARY!
+[331.1] | 'small name'
+[331.2] | 
+[331.3] | NO DESCRIPTION NECESSARY!
+[332.1] | 'small name'
+[332.2] | 
+[332.3] | NO DESCRIPTION NECESSARY!
+[333.1] | 'small name'
+[333.2] | 
+[333.3] | NO DESCRIPTION NECESSARY!
+[334.1] | 'small name'
+[334.2] | 
+[334.3] | NO DESCRIPTION NECESSARY!
+[335.1] | 'small name'
+[335.2] | 
+[335.3] | NO DESCRIPTION NECESSARY!
+[336.1] | 'small name'
+[336.2] | 
+[336.3] | NO DESCRIPTION NECESSARY!
+[337.1] | 'small name'
+[337.2] | 
+[337.3] | NO DESCRIPTION NECESSARY!
+[338.1] | 'small name'
+[338.2] | 
+[338.3] | NO DESCRIPTION NECESSARY!
+[339.1] | 'small name'
+[339.2] | 
+[339.3] | NO DESCRIPTION NECESSARY!
+[340.1] | 'small name'
+[340.2] | 
+[340.3] | NO DESCRIPTION NECESSARY!
+[341.1] | 'small name'
+[341.2] | 
+[341.3] | NO DESCRIPTION NECESSARY!
+[342.1] | 'small name'
+[342.2] | 
+[342.3] | NO DESCRIPTION NECESSARY!
+[343.1] | 'small name'
+[343.2] | 
+[343.3] | NO DESCRIPTION NECESSARY!
+[344.1] | 'small name'
+[344.2] | 
+[344.3] | NO DESCRIPTION NECESSARY!
+[345.1] | 'small name'
+[345.2] | 
+[345.3] | NO DESCRIPTION NECESSARY!
+[346.1] | 'small name'
+[346.2] | 
+[346.3] | NO DESCRIPTION NECESSARY!
+[347.1] | 'small name'
+[347.2] | 
+[347.3] | NO DESCRIPTION NECESSARY!
+[348.1] | 'small name'
+[348.2] | 
+[348.3] | NO DESCRIPTION NECESSARY!
+[349.1] | 'small name'
+[349.2] | 
+[349.3] | NO DESCRIPTION NECESSARY!
+[350.1] | 'small name'
+[350.2] | 
+[350.3] | NO DESCRIPTION NECESSARY!
+[351.1] | 'small name'
+[351.2] | 
+[351.3] | NO DESCRIPTION NECESSARY!

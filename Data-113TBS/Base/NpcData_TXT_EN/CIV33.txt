@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV33.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Miss Doreen is a terrible woman.
+[2]  | Please free us from this bad woman.
+[3]  | I hate being here.
+[4]  | You must help us. We are beaten here.
+[5]  | Help us! I want to go home.
+[6]  | Miss Doreen is evil.
+[7]  | We should be in a real school.
+[8]  | I hate making clothing.
+[9]  | My hands hurt very much.
+[10] | Please tell her to let us go home.
+[11] | Miss Doreen is friend of the Queen.
+[12] | We only go home late at night. We work all day long. If we don't, Miss Doreen will beat us.
+[13] | Why do we have to make these stupid caps?
+[14] | You should be careful of Miss Doreen.
+[15] | Please let us go home.

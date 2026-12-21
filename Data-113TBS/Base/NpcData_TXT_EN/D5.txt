@@ -1,0 +1,11 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: D5.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 3   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1] | Kingpin's fighting club is very exciting, but it is only open from 3:00pm to 2:00am.
+[2] | Have you tried Madame Layla's lately? I heard she got in some new talent.
+[3] | I hope there's no price on your head. There was a man here recently that said he was a bounty hunter.

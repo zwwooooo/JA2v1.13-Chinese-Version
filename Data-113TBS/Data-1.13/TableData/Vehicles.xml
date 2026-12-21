@@ -1,12 +1,44 @@
-<?xml version='1.0' encoding='utf-8'?>
+﻿<!--
+
+uiIndex:			The profile index from BinaryData\prof.dat or from TableData\MercProfiles.xml
+Name:				The name of the vehicle, which is displayed for example in tactical, when hovering the mouse over the vehicle.
+					Max.: 9 characters
+LongName:			The long display name of the vehicle which is displayed when showing the inventory or assigning merc to the vehicle.
+					Max.: 40 characters
+ShortName:			The short name of the vehicle, which is displayed when showing the vehicle inventory or in the merc assignment column in strategy view when the merc uses the vehicle.
+					Max.: 8 characters
+MvtTypes:			0 - FOOT	
+					1 - CAR	
+					2 - TRUCK
+					3 - TRACKED			
+					4 - AIR
+Neutral:			Set to 1 for vehicles that should be neutral (friendly) when encountering. Set to 0 for enemy vehicles
+VehicleEnabled: 	Set to 1 if the vehicle should be available in the game. Otherwise 0
+Pilot:				Set to -1 for all vehicles and only to the skyrider (pilot) profile id for the helicopter	
+VehicleArmourType:  uiIndex from TableData\Items.xml
+
+
+SEAT:				
+SeatIndex:			Index of the seat in the vehicle, corresponds to position on team panel when vehicle squad is selected.
+					Range: 0-9
+SeatName:			Displayed in seat select menu and on team panel in skill tool tip.
+					Max.: 40 characters
+Driver:				Passenger on this seat is a driver.
+Rotation:			Initial rotation of passenger taking this seat, relative to rotation of the vehicle (clockwise).
+					Range: 0-7
+OffsetX:			Offset of seat position inside vehicle (relative to middle grid) in X axis (assuming vehicle is turned north, higher = towards right of screen).
+OffsetY:			Offset of seat position inside vehicle (relative to middle grid) in X axis (assuming vehicle is turned north, higher = towards top of the screen).
+Compartment			Seats in different compartments cannot be swapped in combat.
+
+-->
 <VEHICLES>
 	<VEHICLE>
 		<uiIndex>0</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -27,10 +59,10 @@
 	<VEHICLE>
 		<uiIndex>1</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -42,10 +74,10 @@
 	<VEHICLE>
 		<uiIndex>2</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -57,10 +89,10 @@
 	<VEHICLE>
 		<uiIndex>3</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -72,10 +104,10 @@
 	<VEHICLE>
 		<uiIndex>4</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -87,10 +119,10 @@
 	<VEHICLE>
 		<uiIndex>5</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -102,10 +134,10 @@
 	<VEHICLE>
 		<uiIndex>6</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -117,10 +149,10 @@
 	<VEHICLE>
 		<uiIndex>7</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -132,10 +164,10 @@
 	<VEHICLE>
 		<uiIndex>8</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -147,10 +179,10 @@
 	<VEHICLE>
 		<uiIndex>9</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -162,10 +194,10 @@
 	<VEHICLE>
 		<uiIndex>10</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -177,10 +209,10 @@
 	<VEHICLE>
 		<uiIndex>11</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -192,10 +224,10 @@
 	<VEHICLE>
 		<uiIndex>12</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -207,10 +239,10 @@
 	<VEHICLE>
 		<uiIndex>13</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -222,10 +254,10 @@
 	<VEHICLE>
 		<uiIndex>14</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -237,10 +269,10 @@
 	<VEHICLE>
 		<uiIndex>15</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -252,10 +284,10 @@
 	<VEHICLE>
 		<uiIndex>16</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -267,10 +299,10 @@
 	<VEHICLE>
 		<uiIndex>17</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -282,10 +314,10 @@
 	<VEHICLE>
 		<uiIndex>18</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -297,10 +329,10 @@
 	<VEHICLE>
 		<uiIndex>19</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -312,10 +344,10 @@
 	<VEHICLE>
 		<uiIndex>20</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -327,10 +359,10 @@
 	<VEHICLE>
 		<uiIndex>21</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>	
@@ -342,10 +374,10 @@
 	<VEHICLE>
 		<uiIndex>22</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -357,10 +389,10 @@
 	<VEHICLE>
 		<uiIndex>23</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>	
@@ -372,10 +404,10 @@
 	<VEHICLE>
 		<uiIndex>24</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -387,10 +419,10 @@
 	<VEHICLE>
 		<uiIndex>25</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -402,10 +434,10 @@
 	<VEHICLE>
 		<uiIndex>26</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>	
@@ -417,10 +449,10 @@
 	<VEHICLE>
 		<uiIndex>27</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -432,10 +464,10 @@
 	<VEHICLE>
 		<uiIndex>28</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>	
@@ -447,10 +479,10 @@
 	<VEHICLE>
 		<uiIndex>29</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -462,10 +494,10 @@
 	<VEHICLE>
 		<uiIndex>30</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -477,10 +509,10 @@
 	<VEHICLE>
 		<uiIndex>31</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -492,10 +524,10 @@
 	<VEHICLE>
 		<uiIndex>32</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -507,10 +539,10 @@
 	<VEHICLE>
 		<uiIndex>33</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -522,10 +554,10 @@
 	<VEHICLE>
 		<uiIndex>34</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -537,10 +569,10 @@
 	<VEHICLE>
 		<uiIndex>35</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -552,10 +584,10 @@
 	<VEHICLE>
 		<uiIndex>36</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -567,10 +599,10 @@
 	<VEHICLE>
 		<uiIndex>37</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -582,10 +614,10 @@
 	<VEHICLE>
 		<uiIndex>38</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>	
@@ -597,10 +629,10 @@
 	<VEHICLE>
 		<uiIndex>39</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -612,10 +644,10 @@
 	<VEHICLE>
 		<uiIndex>40</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>	
@@ -627,10 +659,10 @@
 	<VEHICLE>
 		<uiIndex>41</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -642,10 +674,10 @@
 	<VEHICLE>
 		<uiIndex>42</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -657,10 +689,10 @@
 	<VEHICLE>
 		<uiIndex>43</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>	
@@ -672,10 +704,10 @@
 	<VEHICLE>
 		<uiIndex>44</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -687,10 +719,10 @@
 	<VEHICLE>
 		<uiIndex>45</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>	
@@ -702,10 +734,10 @@
 	<VEHICLE>
 		<uiIndex>46</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -717,10 +749,10 @@
 	<VEHICLE>
 		<uiIndex>47</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -732,10 +764,10 @@
 	<VEHICLE>
 		<uiIndex>48</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>	
@@ -747,10 +779,10 @@
 	<VEHICLE>
 		<uiIndex>49</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -762,10 +794,10 @@
 	<VEHICLE>
 		<uiIndex>50</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -777,10 +809,10 @@
 	<VEHICLE>
 		<uiIndex>51</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -792,10 +824,10 @@
 	<VEHICLE>
 		<uiIndex>52</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -807,10 +839,10 @@
 	<VEHICLE>
 		<uiIndex>53</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -822,10 +854,10 @@
 	<VEHICLE>
 		<uiIndex>54</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -837,10 +869,10 @@
 	<VEHICLE>
 		<uiIndex>55</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -852,10 +884,10 @@
 	<VEHICLE>
 		<uiIndex>56</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -867,10 +899,10 @@
 	<VEHICLE>
 		<uiIndex>57</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -882,10 +914,10 @@
 	<VEHICLE>
 		<uiIndex>58</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -897,10 +929,10 @@
 	<VEHICLE>
 		<uiIndex>59</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -912,10 +944,10 @@
 	<VEHICLE>
 		<uiIndex>60</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>	
@@ -927,10 +959,10 @@
 	<VEHICLE>
 		<uiIndex>61</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -942,10 +974,10 @@
 	<VEHICLE>
 		<uiIndex>62</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -957,10 +989,10 @@
 	<VEHICLE>
 		<uiIndex>63</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -972,10 +1004,10 @@
 	<VEHICLE>
 		<uiIndex>64</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>	
@@ -987,10 +1019,10 @@
 	<VEHICLE>
 		<uiIndex>65</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1002,10 +1034,10 @@
 	<VEHICLE>
 		<uiIndex>66</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1017,10 +1049,10 @@
 	<VEHICLE>
 		<uiIndex>67</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1032,10 +1064,10 @@
 	<VEHICLE>
 		<uiIndex>68</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1047,10 +1079,10 @@
 	<VEHICLE>
 		<uiIndex>69</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1062,10 +1094,10 @@
 	<VEHICLE>
 		<uiIndex>70</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1074,14 +1106,14 @@
 		<VehicleEnabled>0</VehicleEnabled>
 		<Pilot>-1</Pilot>
 	</VEHICLE>
-	
+	<!-- this record is used by all combat jeeps -->
 	<VEHICLE>
 		<uiIndex>71</uiIndex>
-		<Name>战斗吉普车</Name>	
-		<LongName>战斗吉普车</LongName>
-		<ShortName>战斗吉普车</ShortName>	
+		<Name>Combat Jeep</Name>	
+		<LongName>Combat Jeep</LongName>
+		<ShortName>Jeep</ShortName>	
 		<MvtTypes>2</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>0</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1093,10 +1125,10 @@
 	<VEHICLE>
 		<uiIndex>72</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1108,10 +1140,10 @@
 	<VEHICLE>
 		<uiIndex>73</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1123,10 +1155,10 @@
 	<VEHICLE>
 		<uiIndex>74</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1138,10 +1170,10 @@
 	<VEHICLE>
 		<uiIndex>75</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1153,10 +1185,10 @@
 	<VEHICLE>
 		<uiIndex>76</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1168,10 +1200,10 @@
 	<VEHICLE>
 		<uiIndex>77</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1183,10 +1215,10 @@
 	<VEHICLE>
 		<uiIndex>78</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1198,10 +1230,10 @@
 	<VEHICLE>
 		<uiIndex>79</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1213,10 +1245,10 @@
 	<VEHICLE>
 		<uiIndex>80</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1228,10 +1260,10 @@
 	<VEHICLE>
 		<uiIndex>81</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>	
@@ -1243,10 +1275,10 @@
 	<VEHICLE>
 		<uiIndex>82</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1258,10 +1290,10 @@
 	<VEHICLE>
 		<uiIndex>83</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1273,10 +1305,10 @@
 	<VEHICLE>
 		<uiIndex>84</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1288,10 +1320,10 @@
 	<VEHICLE>
 		<uiIndex>85</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1303,10 +1335,10 @@
 	<VEHICLE>
 		<uiIndex>86</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1318,10 +1350,10 @@
 	<VEHICLE>
 		<uiIndex>87</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1333,10 +1365,10 @@
 	<VEHICLE>
 		<uiIndex>88</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1348,10 +1380,10 @@
 	<VEHICLE>
 		<uiIndex>89</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1363,10 +1395,10 @@
 	<VEHICLE>
 		<uiIndex>90</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1378,10 +1410,10 @@
 	<VEHICLE>
 		<uiIndex>91</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1393,10 +1425,10 @@
 	<VEHICLE>
 		<uiIndex>92</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1408,10 +1440,10 @@
 	<VEHICLE>
 		<uiIndex>93</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1423,10 +1455,10 @@
 	<VEHICLE>
 		<uiIndex>94</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1438,10 +1470,10 @@
 	<VEHICLE>
 		<uiIndex>95</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1453,10 +1485,10 @@
 	<VEHICLE>
 		<uiIndex>96</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1468,10 +1500,10 @@
 	<VEHICLE>
 		<uiIndex>97</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1483,10 +1515,10 @@
 	<VEHICLE>
 		<uiIndex>98</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>	
@@ -1498,10 +1530,10 @@
 	<VEHICLE>
 		<uiIndex>99</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1513,10 +1545,10 @@
 	<VEHICLE>
 		<uiIndex>100</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -1528,10 +1560,10 @@
 	<VEHICLE>
 		<uiIndex>101</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1543,10 +1575,10 @@
 	<VEHICLE>
 		<uiIndex>102</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1558,10 +1590,10 @@
 	<VEHICLE>
 		<uiIndex>103</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1573,10 +1605,10 @@
 	<VEHICLE>
 		<uiIndex>104</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1588,10 +1620,10 @@
 	<VEHICLE>
 		<uiIndex>105</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1603,10 +1635,10 @@
 	<VEHICLE>
 		<uiIndex>106</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1618,10 +1650,10 @@
 	<VEHICLE>
 		<uiIndex>107</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1633,10 +1665,10 @@
 	<VEHICLE>
 		<uiIndex>108</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1648,10 +1680,10 @@
 	<VEHICLE>
 		<uiIndex>109</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1663,10 +1695,10 @@
 	<VEHICLE>
 		<uiIndex>110</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1678,10 +1710,10 @@
 	<VEHICLE>
 		<uiIndex>111</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1693,10 +1725,10 @@
 	<VEHICLE>
 		<uiIndex>112</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1708,10 +1740,10 @@
 	<VEHICLE>
 		<uiIndex>113</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1723,10 +1755,10 @@
 	<VEHICLE>
 		<uiIndex>114</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1738,10 +1770,10 @@
 	<VEHICLE>
 		<uiIndex>115</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1753,10 +1785,10 @@
 	<VEHICLE>
 		<uiIndex>116</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1768,10 +1800,10 @@
 	<VEHICLE>
 		<uiIndex>117</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1783,10 +1815,10 @@
 	<VEHICLE>
 		<uiIndex>118</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1798,10 +1830,10 @@
 	<VEHICLE>
 		<uiIndex>119</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1813,10 +1845,10 @@
 	<VEHICLE>
 		<uiIndex>120</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1828,10 +1860,10 @@
 	<VEHICLE>
 		<uiIndex>121</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1843,10 +1875,10 @@
 	<VEHICLE>
 		<uiIndex>122</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1858,10 +1890,10 @@
 	<VEHICLE>
 		<uiIndex>123</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1873,10 +1905,10 @@
 	<VEHICLE>
 		<uiIndex>124</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1888,10 +1920,10 @@
 	<VEHICLE>
 		<uiIndex>125</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1903,10 +1935,10 @@
 	<VEHICLE>
 		<uiIndex>126</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1918,10 +1950,10 @@
 	<VEHICLE>
 		<uiIndex>127</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1933,10 +1965,10 @@
 	<VEHICLE>
 		<uiIndex>128</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1948,10 +1980,10 @@
 	<VEHICLE>
 		<uiIndex>129</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1963,10 +1995,10 @@
 	<VEHICLE>
 		<uiIndex>130</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1978,10 +2010,10 @@
 	<VEHICLE>
 		<uiIndex>131</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -1993,10 +2025,10 @@
 	<VEHICLE>
 		<uiIndex>132</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2008,10 +2040,10 @@
 	<VEHICLE>
 		<uiIndex>133</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2023,10 +2055,10 @@
 	<VEHICLE>
 		<uiIndex>134</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2038,10 +2070,10 @@
 	<VEHICLE>
 		<uiIndex>135</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2053,10 +2085,10 @@
 	<VEHICLE>
 		<uiIndex>136</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2068,10 +2100,10 @@
 	<VEHICLE>
 		<uiIndex>137</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2083,10 +2115,10 @@
 	<VEHICLE>
 		<uiIndex>138</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2098,10 +2130,10 @@
 	<VEHICLE>
 		<uiIndex>139</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2113,10 +2145,10 @@
 	<VEHICLE>
 		<uiIndex>140</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2128,10 +2160,10 @@
 	<VEHICLE>
 		<uiIndex>141</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2143,10 +2175,10 @@
 	<VEHICLE>
 		<uiIndex>142</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2158,10 +2190,10 @@
 	<VEHICLE>
 		<uiIndex>143</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2173,10 +2205,10 @@
 	<VEHICLE>
 		<uiIndex>144</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2188,10 +2220,10 @@
 	<VEHICLE>
 		<uiIndex>145</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2203,10 +2235,10 @@
 	<VEHICLE>
 		<uiIndex>146</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2218,10 +2250,10 @@
 	<VEHICLE>
 		<uiIndex>147</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2233,10 +2265,10 @@
 	<VEHICLE>
 		<uiIndex>148</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2248,10 +2280,10 @@
 	<VEHICLE>
 		<uiIndex>149</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2263,10 +2295,10 @@
 	<VEHICLE>
 		<uiIndex>150</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2278,10 +2310,10 @@
 	<VEHICLE>
 		<uiIndex>151</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2293,10 +2325,10 @@
 	<VEHICLE>
 		<uiIndex>152</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2308,10 +2340,10 @@
 	<VEHICLE>
 		<uiIndex>153</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2323,10 +2355,10 @@
 	<VEHICLE>
 		<uiIndex>154</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2338,10 +2370,10 @@
 	<VEHICLE>
 		<uiIndex>155</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2353,10 +2385,10 @@
 	<VEHICLE>
 		<uiIndex>156</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2368,10 +2400,10 @@
 	<VEHICLE>
 		<uiIndex>157</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2383,10 +2415,10 @@
 	<VEHICLE>
 		<uiIndex>158</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2398,10 +2430,10 @@
 	<VEHICLE>
 		<uiIndex>159</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -2410,12 +2442,12 @@
 		<VehicleEnabled>0</VehicleEnabled>
 		<Pilot>-1</Pilot>
 	</VEHICLE>
-	
+	<!-- Hummer -->
 	<VEHICLE>
 		<uiIndex>160</uiIndex>
-		<Name>悍马</Name>
-		<LongName>悍马</LongName>
-		<ShortName>悍马</ShortName>
+		<Name>Hummer</Name>
+		<LongName>Hummer</LongName>
+		<ShortName>Hummer</ShortName>
 		<MvtTypes>1</MvtTypes>
 		<StiFaceIcon>INTERFACE\Hummer.sti</StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
@@ -2497,12 +2529,12 @@
 			<BlockedShots>1</BlockedShots>
 		</SEAT>
 	</VEHICLE>
-	
+	<!-- El Dorado -->
 	<VEHICLE>
 		<uiIndex>161</uiIndex>
-		<Name>凯迪拉克</Name>
-		<LongName>凯迪拉克</LongName>
-		<ShortName>凯迪拉克</ShortName>
+		<Name>Eldorado</Name>
+		<LongName>Eldorado</LongName>
+		<ShortName>Eldor.</ShortName>
 		<MvtTypes>1</MvtTypes>
 		<StiFaceIcon>INTERFACE\eldorado.sti</StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
@@ -2594,12 +2626,12 @@
 			<Compartment>1</Compartment>
 		</SEAT>
 	</VEHICLE>
-	
+	<!-- Ice cream truck -->
 	<VEHICLE>
 		<uiIndex>162</uiIndex>
-		<Name>冰淇淋车</Name>	
-		<LongName>冰淇淋车</LongName>
-		<ShortName>冰淇淋车</ShortName>		
+		<Name>Truck</Name>	
+		<LongName>Ice cream truck</LongName>
+		<ShortName>Truck</ShortName>		
 		<MvtTypes>1</MvtTypes>
 		<StiFaceIcon>INTERFACE\ice Cream Truck.sti</StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
@@ -2683,32 +2715,32 @@
 			<BlockedShots>1</BlockedShots>
 		</SEAT>
 	</VEHICLE>
-	
-	
+	<!-- Add only one helicopter -->
+	<!-- Helicopter -->
 	<VEHICLE>
 		<uiIndex>163</uiIndex>
-		<Name>直升机</Name>	
-		<LongName>直升机</LongName>
-		<ShortName>直升机</ShortName>	
+		<Name>Heli</Name>	
+		<LongName>Helicopter</LongName>
+		<ShortName>Heli</ShortName>	
 		<MvtTypes>4</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
 		<VehicleArmourType>164</VehicleArmourType>
 		<VehicleEnabled>1</VehicleEnabled>
 		<Neutral>1</Neutral>
-		
+		<!-- Pilot = Skyrider -->
 		<Pilot>97</Pilot>
 	</VEHICLE>
-	
+	<!-- this record used all enemy tanks ?? -->
 	<VEHICLE>
 		<uiIndex>164</uiIndex>
-		<Name>坦克</Name>	
-		<LongName>坦克</LongName>
-		<ShortName>坦克</ShortName>	
+		<Name>Tank</Name>	
+		<LongName>Tank</LongName>
+		<ShortName>Tank</ShortName>	
 		<MvtTypes>1</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -2720,10 +2752,10 @@
 	<VEHICLE>
 		<uiIndex>165</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />		
+		<StiFaceIcon></StiFaceIcon>		
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -2735,10 +2767,10 @@
 	<VEHICLE>
 		<uiIndex>166</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2750,10 +2782,10 @@
 	<VEHICLE>
 		<uiIndex>167</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -2765,10 +2797,10 @@
 	<VEHICLE>
 		<uiIndex>168</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2780,10 +2812,10 @@
 	<VEHICLE>
 		<uiIndex>169</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -2795,10 +2827,10 @@
 	<VEHICLE>
 		<uiIndex>170</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -2810,10 +2842,10 @@
 	<VEHICLE>
 		<uiIndex>171</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -2825,10 +2857,10 @@
 	<VEHICLE>
 		<uiIndex>172</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2840,10 +2872,10 @@
 	<VEHICLE>
 		<uiIndex>173</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2855,10 +2887,10 @@
 	<VEHICLE>
 		<uiIndex>174</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2870,10 +2902,10 @@
 	<VEHICLE>
 		<uiIndex>175</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -2885,10 +2917,10 @@
 	<VEHICLE>
 		<uiIndex>176</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>	
@@ -2900,10 +2932,10 @@
 	<VEHICLE>
 		<uiIndex>177</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -2915,10 +2947,10 @@
 	<VEHICLE>
 		<uiIndex>178</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2930,10 +2962,10 @@
 	<VEHICLE>
 		<uiIndex>179</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2945,10 +2977,10 @@
 	<VEHICLE>
 		<uiIndex>180</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2960,10 +2992,10 @@
 	<VEHICLE>
 		<uiIndex>181</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2975,10 +3007,10 @@
 	<VEHICLE>
 		<uiIndex>182</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -2990,10 +3022,10 @@
 	<VEHICLE>
 		<uiIndex>183</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3005,10 +3037,10 @@
 	<VEHICLE>
 		<uiIndex>184</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -3020,10 +3052,10 @@
 	<VEHICLE>
 		<uiIndex>185</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3035,10 +3067,10 @@
 	<VEHICLE>
 		<uiIndex>186</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3050,10 +3082,10 @@
 	<VEHICLE>
 		<uiIndex>187</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3065,10 +3097,10 @@
 	<VEHICLE>
 		<uiIndex>188</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3080,10 +3112,10 @@
 	<VEHICLE>
 		<uiIndex>189</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3095,10 +3127,10 @@
 	<VEHICLE>
 		<uiIndex>190</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3110,10 +3142,10 @@
 	<VEHICLE>
 		<uiIndex>191</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3125,10 +3157,10 @@
 	<VEHICLE>
 		<uiIndex>192</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3140,10 +3172,10 @@
 	<VEHICLE>
 		<uiIndex>193</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3155,10 +3187,10 @@
 	<VEHICLE>
 		<uiIndex>194</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3170,10 +3202,10 @@
 	<VEHICLE>
 		<uiIndex>195</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3185,10 +3217,10 @@
 	<VEHICLE>
 		<uiIndex>196</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3200,10 +3232,10 @@
 	<VEHICLE>
 		<uiIndex>197</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3215,10 +3247,10 @@
 	<VEHICLE>
 		<uiIndex>198</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -3229,9 +3261,9 @@
 	</VEHICLE>
 	<VEHICLE>
 		<uiIndex>199</uiIndex>
-		<Name>吉普车</Name>
-		<LongName>吉普车</LongName>
-		<ShortName>吉普车</ShortName>
+		<Name>Jeep</Name>
+		<LongName>Jeep</LongName>
+		<ShortName>Jeep</ShortName>
 		<MvtTypes>1</MvtTypes>
 		<StiFaceIcon>INTERFACE\Jeep.sti</StiFaceIcon>
 		<SeatingCapacities>4</SeatingCapacities>
@@ -3316,10 +3348,10 @@
 	<VEHICLE>
 		<uiIndex>200</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -3331,10 +3363,10 @@
 	<VEHICLE>
 		<uiIndex>201</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -3346,10 +3378,10 @@
 	<VEHICLE>
 		<uiIndex>202</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -3361,10 +3393,10 @@
 	<VEHICLE>
 		<uiIndex>203</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -3376,10 +3408,10 @@
 	<VEHICLE>
 		<uiIndex>204</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3391,10 +3423,10 @@
 	<VEHICLE>
 		<uiIndex>205</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3406,10 +3438,10 @@
 	<VEHICLE>
 		<uiIndex>206</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3421,10 +3453,10 @@
 	<VEHICLE>
 		<uiIndex>207</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3436,10 +3468,10 @@
 	<VEHICLE>
 		<uiIndex>208</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3451,10 +3483,10 @@
 	<VEHICLE>
 		<uiIndex>209</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3466,10 +3498,10 @@
 	<VEHICLE>
 		<uiIndex>210</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3481,10 +3513,10 @@
 	<VEHICLE>
 		<uiIndex>211</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3496,10 +3528,10 @@
 	<VEHICLE>
 		<uiIndex>212</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3511,10 +3543,10 @@
 	<VEHICLE>
 		<uiIndex>213</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3526,10 +3558,10 @@
 	<VEHICLE>
 		<uiIndex>214</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3541,10 +3573,10 @@
 	<VEHICLE>
 		<uiIndex>215</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3556,10 +3588,10 @@
 	<VEHICLE>
 		<uiIndex>216</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3571,10 +3603,10 @@
 	<VEHICLE>
 		<uiIndex>217</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3586,10 +3618,10 @@
 	<VEHICLE>
 		<uiIndex>218</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3601,10 +3633,10 @@
 	<VEHICLE>
 		<uiIndex>219</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3616,10 +3648,10 @@
 	<VEHICLE>
 		<uiIndex>220</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3631,10 +3663,10 @@
 	<VEHICLE>
 		<uiIndex>221</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3646,10 +3678,10 @@
 	<VEHICLE>
 		<uiIndex>222</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3661,10 +3693,10 @@
 	<VEHICLE>
 		<uiIndex>223</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3676,10 +3708,10 @@
 	<VEHICLE>
 		<uiIndex>224</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3691,10 +3723,10 @@
 	<VEHICLE>
 		<uiIndex>225</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3706,10 +3738,10 @@
 	<VEHICLE>
 		<uiIndex>226</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3721,10 +3753,10 @@
 	<VEHICLE>
 		<uiIndex>227</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3736,10 +3768,10 @@
 	<VEHICLE>
 		<uiIndex>228</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3751,10 +3783,10 @@
 	<VEHICLE>
 		<uiIndex>229</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3766,10 +3798,10 @@
 	<VEHICLE>
 		<uiIndex>230</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3781,10 +3813,10 @@
 	<VEHICLE>
 		<uiIndex>231</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3796,10 +3828,10 @@
 	<VEHICLE>
 		<uiIndex>232</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3811,10 +3843,10 @@
 	<VEHICLE>
 		<uiIndex>233</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3826,10 +3858,10 @@
 	<VEHICLE>
 		<uiIndex>234</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3841,10 +3873,10 @@
 	<VEHICLE>
 		<uiIndex>235</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3856,10 +3888,10 @@
 	<VEHICLE>
 		<uiIndex>236</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
@@ -3871,10 +3903,10 @@
 	<VEHICLE>
 		<uiIndex>237</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3886,10 +3918,10 @@
 	<VEHICLE>
 		<uiIndex>238</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3901,10 +3933,10 @@
 	<VEHICLE>
 		<uiIndex>239</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3916,10 +3948,10 @@
 	<VEHICLE>
 		<uiIndex>240</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3931,10 +3963,10 @@
 	<VEHICLE>
 		<uiIndex>241</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3946,10 +3978,10 @@
 	<VEHICLE>
 		<uiIndex>242</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3961,10 +3993,10 @@
 	<VEHICLE>
 		<uiIndex>243</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3976,10 +4008,10 @@
 	<VEHICLE>
 		<uiIndex>244</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -3991,10 +4023,10 @@
 	<VEHICLE>
 		<uiIndex>245</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -4006,10 +4038,10 @@
 	<VEHICLE>
 		<uiIndex>246</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -4021,10 +4053,10 @@
 	<VEHICLE>
 		<uiIndex>247</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -4036,10 +4068,10 @@
 	<VEHICLE>
 		<uiIndex>248</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -4051,10 +4083,10 @@
 	<VEHICLE>
 		<uiIndex>249</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -4066,10 +4098,10 @@
 	<VEHICLE>
 		<uiIndex>250</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -4081,10 +4113,10 @@
 	<VEHICLE>
 		<uiIndex>251</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -4096,10 +4128,10 @@
 	<VEHICLE>
 		<uiIndex>252</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -4111,10 +4143,10 @@
 	<VEHICLE>
 		<uiIndex>253</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		
@@ -4126,10 +4158,10 @@
 	<VEHICLE>
 		<uiIndex>254</uiIndex>
 		<Name>None</Name>
-		<LongName />
-		<ShortName />
+		<LongName></LongName>
+		<ShortName></ShortName>
 		<MvtTypes>0</MvtTypes>
-		<StiFaceIcon />
+		<StiFaceIcon></StiFaceIcon>
 		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>		

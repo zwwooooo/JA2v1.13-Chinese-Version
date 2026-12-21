@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV35.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Don't think you're gonna find anyone hidin' out down here.
+[2]  | Feel free to look around, ain't nobody gonna bother you.
+[3]  | Only us miners down here.
+[4]  | It's dark and cold, but at least there's no fighting.
+[5]  | We don't get too many visitors in the hole.
+[6]  | About all you'll find here is a couple of pieces of ore lying around.
+[7]  | Don't be touchin' a shovel. This here's union work.
+[8]  | Don't think there's anything down here that you're looking for.
+[9]  | Ain't no soldiers down here. Just us miners.
+[10] | You can relax. There's nobody in the mine looking for any trouble.
+[11] | You should probably talk to the head miner up top. Maybe you can convince him to help you..
+[12] | Why don't you go see the head miner on the surface? I'm sure  we'd all be willing to help you out, but he's the guy to decide.
+[13] | Maybe we can be working for YOU. Speak with the head miner back on the surface and see if you can convince him.
+[14] | Have you spoken to Matt, the head miner yet? He's up top running things. Maybe you can convince him to help you.
+[15] | There is so much gold in here - maybe we can help you. Talk to the head miner on the surface and see what happens.

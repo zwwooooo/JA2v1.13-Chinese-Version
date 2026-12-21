@@ -1,117 +1,125 @@
-I see bandito!
-You make it easy.
-Many barombress!
-I see bandito!
-This no true, no.
-This place full of bodies!
-No good...
-Stinks!
-I no like this place.
-I be ok.
-Many barombress!
-I see something.
-I want this.
-This no good. More bullet!
-I'm dying amigos... No can move...
-Hamous be nice, simple man. He no last very long in this business.
-
-
-
-My gun no shoot!
-Somebody trying to kill me.
-Need rest.
-I very lucky there.
-I no hit this.
-I have blood coming out.
-I work too much. Need rest.
-Need rest.
-Adios amigo.
-Adios amigo.
-This Smoke guy no funny. I no work with him.
-
-
-Peace, I say.
-This hurts. This hurts a lot.
-I no like this place.
-We be ready!
-It be foolish of me.
-Peace, I say.
-Peace, I say.
-This guy dreaming I think!
-This no look good for you. This begging me to go back.
-We get paid to do nothing.
-This be slapping face!
-No. I no want this.
-
-When you go to Margarita, I got cousin Juan. He fix everything best price.
-Sometimes I get this right, sometimes I don't.
-I say no.
-One more time I say no.
-It be Senior Smoke. May I get the chance to kill him?
-
-Hamous be amigo.
-
-
-I like this very much, but must wait. I must give chance to everybody.
-I no like to hurt amigo.
-I need help amigo.
-It too hard.
-Ah, Seniorita.
-You be careful no hurt self, ok?
-We no mean you harm.
-This very good.
-
-You one of those funny guys, no?
-I be ok.
-This gang of desperados be all gone!
-The price we pay this stinks!
-Peace, I say.
-I see bandito!
-We have much success!
-We do job!
-
-
-I take side with him.
-This no work no more!
-This thing dangerous.
-In dirt many holes.
-...too tired to swim...
-We go to fast for you?
-
-No thank you. I get steadier work renting umbrellas on beach.
-No good. All the stinkng bodies, I no go.
-I no go. You know we nothing.
-I must say no. I no can say why.
-Money be saying: 'You give more, I work for you.'
-This no ok. I make lots of trouble for you.
-This Smoke guy no funny. I no work with him.
-
-
-Time end soon, no?
-I tell you I work for you, I work for you.
-Yes. I want this very much.
-Hamous be new guy. I go with you. Maybe he need help.
-
-
-You no go for gold. You no make one good mission in long time. I go home!
-One more time...
-I no go. I no work for nothing.
-I go now. I be sorry.
-This place full of bodies, friend bodies! I go home!
-Smoke Peterson been here for one mission, one mission too much. He think he funny, I think he crazy. I no stay if he stays.
-
-
-I take side with Hamous.
-
-
-One more time...
-This be too small. I no work for you.
-Many people want my work, but I work for you if you give me more money now.
-Nobody want chance? I work for you.
-Give you good price.
-This be best price I make you.
-I no listen no more.
-Si. Smoke make jokes no more.
-
-And this time I no pass the listening to you make try to make deals.
-This be low.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 246.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | I see bandito!
+[2]   | You make it easy.
+[3]   | Many barombress!
+[4]   | I see bandito!
+[5]   | This no true, no.
+[6]   | This place full of bodies!
+[7]   | No good...
+[8]   | Stinks!
+[9]   | I no like this place.
+[10]  | I be ok.
+[11]  | Many barombress!
+[12]  | I see something.
+[13]  | I want this.
+[14]  | This no good. More bullet!
+[15]  | I'm dying amigos... No can move...
+[16]  | Hamous be nice, simple man. He no last very long in this business.
+[17]  | 
+[18]  | 
+[19]  | 
+[20]  | My gun no shoot!
+[21]  | Somebody trying to kill me.
+[22]  | Need rest.
+[23]  | I very lucky there.
+[24]  | I no hit this.
+[25]  | I have blood coming out.
+[26]  | I work too much. Need rest.
+[27]  | Need rest.
+[28]  | Adios amigo.
+[29]  | Adios amigo.
+[30]  | This Smoke guy no funny. I no work with him.
+[31]  | 
+[32]  | 
+[33]  | Peace, I say.
+[34]  | This hurts. This hurts a lot.
+[35]  | I no like this place.
+[36]  | We be ready!
+[37]  | It be foolish of me.
+[38]  | Peace, I say.
+[39]  | Peace, I say.
+[40]  | This guy dreaming I think!
+[41]  | This no look good for you. This begging me to go back.
+[42]  | We get paid to do nothing.
+[43]  | This be slapping face!
+[44]  | No. I no want this.
+[45]  | 
+[46]  | When you go to Margarita, I got cousin Juan. He fix everything best price.
+[47]  | Sometimes I get this right, sometimes I don't.
+[48]  | I say no.
+[49]  | One more time I say no.
+[50]  | It be Senior Smoke. May I get the chance to kill him?
+[51]  | 
+[52]  | Hamous be amigo.
+[53]  | 
+[54]  | 
+[55]  | I like this very much, but must wait. I must give chance to everybody.
+[56]  | I no like to hurt amigo.
+[57]  | I need help amigo.
+[58]  | It too hard.
+[59]  | Ah, Seniorita.
+[60]  | You be careful no hurt self, ok?
+[61]  | We no mean you harm.
+[62]  | This very good.
+[63]  | 
+[64]  | You one of those funny guys, no?
+[65]  | I be ok.
+[66]  | This gang of desperados be all gone!
+[67]  | The price we pay this stinks!
+[68]  | Peace, I say.
+[69]  | I see bandito!
+[70]  | We have much success!
+[71]  | We do job!
+[72]  | 
+[73]  | 
+[74]  | I take side with him.
+[75]  | This no work no more!
+[76]  | This thing dangerous.
+[77]  | In dirt many holes.
+[78]  | ...too tired to swim...
+[79]  | We go to fast for you?
+[80]  | 
+[81]  | No thank you. I get steadier work renting umbrellas on beach.
+[82]  | No good. All the stinkng bodies, I no go.
+[83]  | I no go. You know we nothing.
+[84]  | I must say no. I no can say why.
+[85]  | Money be saying: 'You give more, I work for you.'
+[86]  | This no ok. I make lots of trouble for you.
+[87]  | This Smoke guy no funny. I no work with him.
+[88]  | 
+[89]  | 
+[90]  | Time end soon, no?
+[91]  | I tell you I work for you, I work for you.
+[92]  | Yes. I want this very much.
+[93]  | Hamous be new guy. I go with you. Maybe he need help.
+[94]  | 
+[95]  | 
+[96]  | You no go for gold. You no make one good mission in long time. I go home!
+[97]  | One more time...
+[98]  | I no go. I no work for nothing.
+[99]  | I go now. I be sorry.
+[100] | This place full of bodies, friend bodies! I go home!
+[101] | Smoke Peterson been here for one mission, one mission too much. He think he funny, I think he crazy. I no stay if he stays.
+[102] | 
+[103] | 
+[104] | I take side with Hamous.
+[105] | 
+[106] | 
+[107] | One more time...
+[108] | This be too small. I no work for you.
+[109] | Many people want my work, but I work for you if you give me more money now.
+[110] | Nobody want chance? I work for you.
+[111] | Give you good price.
+[112] | This be best price I make you.
+[113] | I no listen no more.
+[114] | Si. Smoke make jokes no more.
+[115] | 
+[116] | And this time I no pass the listening to you make try to make deals.
+[117] | This be low.

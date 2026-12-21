@@ -1,0 +1,87 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 149.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 79   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Uncovered an enemy!
+[2]  | Located the enemy, commenced combat.
+[3]  | I'll give you a head start before I shoot you.
+[4]  | I've got a problem here.
+[5]  | Warning!
+[6]  | Naaah... an organ bank?
+[7]  | I hear something over here.
+[8]  | *sniff* They're out there...somewhere.
+[9]  | I sense some sort of bad streak is developing down here.
+[10] | Go slowly around here. They're out there...
+[11] | I've got a couple in proximity!
+[12] | Came across something over here.
+[13] | Look!
+[14] | Get me some ammo!
+[15] | Fadin' in and out... Need medical attention, now...
+[16] | Losing Scully... It's like losing a brother.
+[17] | *losing second friend*
+[18] | *losing third friend*
+[19] | There's no excuse for that...
+[20] | My firearm is jammed!
+[21] | Big mistake, gunner-boy!
+[22] | Under fire! Want to engage!
+[23] | They'll have to do better than that!
+[24] | I'm unable to sight the target.
+[25] | Need to be patched...
+[26] | *yawn* Time to call it a day!
+[27] | I have to catch my breath.
+[28] | Welcome to the club!
+[29] | Target eliminated.
+[30] | *against hated merc*
+[31] | *against hated merc*
+[32] | *against hated merc*
+[33] | It was pathetic...  Real pathetic!
+[34] | ...It's a bit irregular.
+[35] | *personality trait remark*
+[36] | Everything checks out! I'm yours!
+[37] | I'll have to decline.
+[38] | And just so there's no confusion, you're... terminated!
+[39] | Got something to say before you die?
+[40] | You're trash! And everyone knows it!
+[41] | I get the impression you're grabbing at straws. Not really sure of what you're looking for in the lines of a team!
+[42] | Whatever team I may be on has to bag missions on a consistent basis! It's an image thing, you understand?
+[43] | Warning!
+[44] | It's trash! What a slipshod operation you're running!
+[45] | What a bunch of losers! I can't operate with mercenaries I don't trust.
+[46] | *hated nationality*
+[47] | It just goes to show ya what spending that little extra can do for ya.
+[48] | Have you lost your mind?
+[49] | I could sense the outcome developing here.
+[50] | *hated merc is hired*
+[51] | *hated merc is hired*
+[52] | Scully takes to the point like no one else.
+[53] | *buddy merc 2 is victorious*
+[54] | *buddy merc 3 is victorious*
+[55] | I'm not interested... Maybe if you win the next mission, we can work something out.
+[56] | Me? Mike? The best in the business...? You're tempting fate.
+[57] | I'm unable to sight the target.
+[58] | No can do!
+[59] | He takes to the point like no one else.
+[60] | They're out there...somewhere.
+[61] | Consider this a warning! Mike's on your case. And I ain't sleeping till you're dead!
+[62] | Surprise, surprise... 
+[63] | Just like old times. I'm too good.
+[64] | Big mistake, boy!
+[65] | You waited a long time to bring your operation up to snuff so you could hire me and now you're stiffing me? Me? Mike? The best in the business!
+[66] | Platoon eliminated!
+[67] | It seems someone has been doing some digging.
+[68] | You're... eliminated!
+[69] | Target in sight.
+[70] | Another successful mission! Just like old times.
+[71] | Consider this a warning! Mike's on your case. And I ain't sleeping till you're dead!
+[72] | *yawn* Time to call it a day!
+[73] | Another day, another dollar... Or a couple of thousand for that matter!
+[74] | I'm sure I mentioned that...
+[75] | Even I can't get this damn thing to work.
+[76] | Whoever rigged it didn't do much of a job. I should be able to disable it.
+[77] | Go slowly here... It seems someone has been doing some digging.
+[78] | I can't keep my head above water any longer!
+[79] | I'm over here!

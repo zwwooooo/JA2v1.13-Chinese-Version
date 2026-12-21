@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <AMMOLIST>
 	<AMMO>
 		<uiIndex>0</uiIndex>
@@ -79,23 +79,23 @@
 	</AMMO>
 	<AMMO>
 		<uiIndex>13</uiIndex>
-		<AmmoCaliber>迫击炮弹</AmmoCaliber>
-		<BRCaliber>迫击炮弹</BRCaliber>
+		<AmmoCaliber>Monster</AmmoCaliber>
+		<BRCaliber>Monster</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>14</uiIndex>
-		<AmmoCaliber>迷你火箭弹</AmmoCaliber>
-		<BRCaliber>迷你火箭弹</BRCaliber>
+		<AmmoCaliber>Rocket</AmmoCaliber>
+		<BRCaliber>Rocket</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>15</uiIndex>
-		<AmmoCaliber>麻醉镖</AmmoCaliber>
-		<BRCaliber>麻醉镖</BRCaliber>
+		<AmmoCaliber>Dart</AmmoCaliber>
+		<BRCaliber>Dart</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>16</uiIndex>
-		<AmmoCaliber>火焰喷射器燃料</AmmoCaliber>
-		<BRCaliber>火焰喷射器燃料</BRCaliber>
+		<AmmoCaliber>flame</AmmoCaliber>
+		<BRCaliber>flame</BRCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>17</uiIndex>
@@ -148,7 +148,7 @@
 	<AMMO>
 		<uiIndex>25</uiIndex>
 		<AmmoCaliber>.338 Lapua</AmmoCaliber>
-		<BRCaliber>.338 Lapua</BRCaliber>
+		<BRCaliber>.338 LM</BRCaliber>
 		<NWSSCaliber>.338 Lapua</NWSSCaliber>
 	</AMMO>
 	<AMMO>
@@ -254,7 +254,7 @@
 	<AMMO>
 		<uiIndex>43</uiIndex>
 		<AmmoCaliber>5.56x45mm SCF</AmmoCaliber>
-		<BRCaliber>5.56x45mm SCF</BRCaliber>
+		<BRCaliber>5.56mm SCF</BRCaliber>
 		<NWSSCaliber>5.56x45mm SCF</NWSSCaliber>
 	</AMMO>
 	<AMMO>
@@ -283,20 +283,20 @@
 	</AMMO>
 	<AMMO>
 		<uiIndex>48</uiIndex>
-		<AmmoCaliber>手炮子弹</AmmoCaliber>
-		<BRCaliber>手炮子弹</BRCaliber>
+		<AmmoCaliber>Cannon Ball</AmmoCaliber>
+		<BRCaliber>Cannon Ball</BRCaliber>
 		<NWSSCaliber>Cannon Ball</NWSSCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>49</uiIndex>
-		<AmmoCaliber>胡椒粉喷雾罐</AmmoCaliber>
-		<BRCaliber>胡椒粉喷雾罐</BRCaliber>
+		<AmmoCaliber>Pepper Spray</AmmoCaliber>
+		<BRCaliber>Pepper Spray</BRCaliber>
 		<NWSSCaliber>Pepper Spray</NWSSCaliber>
 	</AMMO>
 	<AMMO>
 		<uiIndex>50</uiIndex>
-		<AmmoCaliber>阻燃剂瓶(弹)</AmmoCaliber>
-		<BRCaliber>阻燃剂瓶(弹)</BRCaliber>
+		<AmmoCaliber>Fire retardant</AmmoCaliber>
+		<BRCaliber>Fire retardant</BRCaliber>
 		<NWSSCaliber>Fire retardant</NWSSCaliber>
 	</AMMO>
 </AMMOLIST>

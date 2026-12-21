@@ -1,79 +1,87 @@
-Evil one must die!
-Be still. I see evil one!
-Ah, spirits are all around us!
-Evil one must die!
-You be troubled with strange spirits...
-Ah, spirits are all around us!
-Ah, spirits are all around us!
-It be dark.
-I feel danger.
-I feel danger.
-Ah, spirits are all around us!
-I see something...
-I see something...
-I be helpless, no bullets!
-My spirit leaves... I be dying.
-
-
-
-I need guide.
-Gun no shoot!
-Evil one shoots at me.
-Must take rest.
-Evil one shoots at me.
-I be no help.
-My spirit leaves.
-Must take rest.
-Must take rest.
-Spirit be gone.
-Spirit be gone.
-
-
-
-Spirit be gone.
-It have much power!
-Bad spirits guide you.
-I must show you way!
-Bad spirits guide you.
-No more evil.
-The evil ones be gone.
-Bad spirits guide you.
-Bad spirits guide you.
-I must show you way!
-I feel danger.
-It broken.
-Metavira have no more evil.
-We must no leave weak spirits alone!
-Travel great distance. Many moons.
-You be troubled with strange spirits...
-Bad spirits guide you.
-
-
-
-
-
-Bad spirits guide you. Must go back now.
-Evil man! Must go quickly.
-It be dark.
-I be no help.
-I must show you way!
-I feel danger.
-I need guide.
-It be late to find this.
-
-I must show you way!
-Must go back now.
-The evil ones be gone.
-It broken.
-We must no leave weak spirits alone!
-Evil one must die!
-Go home now! Mister Jack be waiting.
-The evil ones be gone.
-I be no help.
-I must show you way!
-I be no help.
-It broken.
-I feel danger.
-I feel danger.
-Great water spirit call to me!
-I must show you way!
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 198.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 79   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Evil one must die!
+[2]  | Be still. I see evil one!
+[3]  | Ah, spirits are all around us!
+[4]  | Evil one must die!
+[5]  | You be troubled with strange spirits...
+[6]  | Ah, spirits are all around us!
+[7]  | Ah, spirits are all around us!
+[8]  | It be dark.
+[9]  | I feel danger.
+[10] | I feel danger.
+[11] | Ah, spirits are all around us!
+[12] | I see something...
+[13] | I see something...
+[14] | I be helpless, no bullets!
+[15] | My spirit leaves... I be dying.
+[16] | 
+[17] | 
+[18] | 
+[19] | I need guide.
+[20] | Gun no shoot!
+[21] | Evil one shoots at me.
+[22] | Must take rest.
+[23] | Evil one shoots at me.
+[24] | I be no help.
+[25] | My spirit leaves.
+[26] | Must take rest.
+[27] | Must take rest.
+[28] | Spirit be gone.
+[29] | Spirit be gone.
+[30] | 
+[31] | 
+[32] | 
+[33] | Spirit be gone.
+[34] | It have much power!
+[35] | Bad spirits guide you.
+[36] | I must show you way!
+[37] | Bad spirits guide you.
+[38] | No more evil.
+[39] | The evil ones be gone.
+[40] | Bad spirits guide you.
+[41] | Bad spirits guide you.
+[42] | I must show you way!
+[43] | I feel danger.
+[44] | It broken.
+[45] | Metavira have no more evil.
+[46] | We must no leave weak spirits alone!
+[47] | Travel great distance. Many moons.
+[48] | You be troubled with strange spirits...
+[49] | Bad spirits guide you.
+[50] | 
+[51] | 
+[52] | 
+[53] | 
+[54] | 
+[55] | Bad spirits guide you. Must go back now.
+[56] | Evil man! Must go quickly.
+[57] | It be dark.
+[58] | I be no help.
+[59] | I must show you way!
+[60] | I feel danger.
+[61] | I need guide.
+[62] | It be late to find this.
+[63] | 
+[64] | I must show you way!
+[65] | Must go back now.
+[66] | The evil ones be gone.
+[67] | It broken.
+[68] | We must no leave weak spirits alone!
+[69] | Evil one must die!
+[70] | Go home now! Mister Jack be waiting.
+[71] | The evil ones be gone.
+[72] | I be no help.
+[73] | I must show you way!
+[74] | I be no help.
+[75] | It broken.
+[76] | I feel danger.
+[77] | I feel danger.
+[78] | Great water spirit call to me!
+[79] | I must show you way!

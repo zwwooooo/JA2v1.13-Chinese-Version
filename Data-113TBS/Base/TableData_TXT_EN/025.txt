@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 025.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Visual contact.
+[2]   | The enemy's here.
+[3]   | Our Father, who art in heaven...
+[4]   | Heads up, we got a pukazoid.
+[5]   | Are those real? God, they are! They're like something out of a B-horror movie.
+[6]   | Looks like the pukazoids had a party.
+[7]   | Heard something.
+[8]   | Ugh, maybe I should call those things Dungazoids.
+[9]   | I got a hunch we're about to step into something.
+[10]  | Every time I turn around, I expect one of those pukazoids to be waiting.
+[11]  | Call out the goddamned cavalry!
+[12]  | Is that worth checking out?
+[13]  | What's this?
+[14]  | Time for a resupply of lead.
+[15]  | I need Morphine... Demerol... something!
+[16]  | Ron, darling, we always knew this day would come. I'm glad it was you first, because... because I didn't want to leave you alone, the way I am now. Peace be with you, my love.
+[17]  | 
+[18]  | I'm sorry to have lost you, Donna. I feel like I hardly got to know you. I promise, you won't be forgotten.
+[19]  | Lost my train of thought.
+[20]  | Need to unjam this gun A.S.A.P.
+[21]  | I'm gettin' a lot of attention!
+[22]  | I better get combat pay for this. Oh, wait, I already am.
+[23]  | That sure gets the adrenaline surging.
+[24]  | I'd probably miss that one on my best day.
+[25]  | I'm losing blood.
+[26]  | I'm beat. Time to see what's playing on the ol' eyelid theatre.
+[27]  | Gotta stop... gotta breathe.
+[28]  | Problem solved.
+[29]  | That pukazoid's worm food.
+[30]  | 
+[31]  | 
+[32]  | 
+[33]  | Sorry, Mike. But you made a bad career choice.
+[34]  | I'd go easy on the details of the death when telling their mother.
+[35]  | 
+[36]  | Need something to do.
+[37]  | That's not going to happen.
+[38]  | I got you, my pretty... and your little dog, too.
+[39]  | The Queen is dead. Long live the rest of us.
+[40]  | That wiseass's breath could peel paint.
+[41]  | I wouldn't mind packing up and going home.
+[42]  | These guys are all lunatics and bottom-feeders.
+[43]  | Aerial bombardment!
+[44]  | Wonder how many box tops they sent in to get these supplies.
+[45]  | 
+[46]  | 
+[47]  | I'm getting the hang of this.
+[48]  | Is it just me, or is that utterly ridiculous?
+[49]  | Knock me over with a feather.
+[50]  | 
+[51]  | 
+[52]  | They don't get any better than Raider.
+[53]  | 
+[54]  | Way to go, Spiderwoman!
+[55]  | Too soon for me. Gotta see how things go.
+[56]  | What a weird turn of events. Mike's here.
+[57]  | Right in the eye! Good God, I'm blind.
+[58]  | I could do that forever and still get nowhere!
+[59]  | How do people live in a place like this and still keep their sanity?
+[60]  | Hostiles have been detected in the quadrant.
+[61]  | We haven't taken care of all of them. Something to keep in mind.
+[62]  | 
+[63]  | A fine weapon.
+[64]  | There he is! Grab that kid.
+[65]  | I don't think she's going to get too far with that, Miguel. We can help you out. The rules are going to be a little different now.
+[66]  | That's a wrap. We've secured the quadrant.
+[67]  | Did they think we weren't going to notice stuff missing?
+[68]  | Mommie dearest had that coming. I just didn't see any other way to do it.
+[69]  | Mother of God...
+[70]  | Good work! Yeah, I'm going to miss all this. Then again, maybe there's another gig just over the horizon. Let me know, okay?
+[71]  | Guess the hostiles ran off to regroup.
+[72]  | I'm going to commune with my pillow. Lots more productive after a few winks.
+[73]  | That did the trick. I'm working again.
+[74]  | I was just going to say that.
+[75]  | Not good. Got an equipment failure here.
+[76]  | Call in explosives. It's rigged.
+[77]  | Careful, keep your focus to the ground. Probably meant for us.
+[78]  | <glub> Help! Anyone! Help... Ron...
+[79]  | I'm here. Always loved to travel.
+[80]  | 
+[81]  | I don't think so. I've read about you and your exploits.
+[82]  | Can't sign with you. I've grown fond of breathing.
+[83]  | Sorry. Can't find a sitter for the puppies.
+[84]  | Sorry, I'm going to a gun show. Give me some notice next time.
+[85]  | Hi, this is Charlene Higgens. You can leave me a message, or if you have my pager number, you can beep me.
+[86]  | Pleasure working with you. Like to use you as a reference, if you don't mind.
+[87]  | 
+[88]  | 
+[89]  | 
+[90]  | My contract's about up for renewal. I'm interested, if you are.
+[91]  | Good. I like this arrangement.
+[92]  | Done. I'm sure it'll be fun.
+[93]  | If my husband will work for you, so will I. Let's do it.
+[94]  | 
+[95]  | Well, I'd be frankly a little disinclined if it weren't for the fact that Dr. Houston, Spider that is, is on the team. She's great. So, I'm willing.
+[96]  | I just want to put this whole experience behind me.
+[97]  | I'm sorry. I said...
+[98]  | I understand your bank account is, how do I put this politely, insufficient.
+[99]  | Que sera sera. Lucky for you, I don't take these things personally.
+[100] | Can't sign with you, I've grown fond of breathing.
+[101] | 
+[102] | 
+[103] | 
+[104] | If my husband will work for you, so will I. Let's do it.
+[105] | 
+[106] | Well, I'd be frankly a little disinclined if it weren't for the fact that Dr. Houston, Spider that is, is on the team. She's great. So, I'm willing.
+[107] | I'm sorry. I said...
+[108] | I understand your bank account is, how do I put this politely, insufficient.
+[109] | Charlene Higgens.
+[110] | I'm especially fond of night ops, if you anticipate a strong need in that area.
+[111] | Can we hurry this up? I have some calls to make.
+[112] | How long a contract do you want to arrange?
+[113] | When you know what you want, give me a call.
+[114] | 
+[115] | 
+[116] | Keep in mind that my commitment is coming to a close here.
+[117] | I'm really moving up! Figured my pay should reflect that.

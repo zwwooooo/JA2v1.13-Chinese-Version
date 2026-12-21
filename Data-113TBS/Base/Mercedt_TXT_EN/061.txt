@@ -1,0 +1,88 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 061.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 80   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Got one.
+[2]  | Time to get to work.
+[3]  | Coming outta everywhere!
+[4]  | Creeper!
+[5]  | Aye! And I thought they were bullshit...
+[6]  | Have they no mercy?
+[7]  | I'm hearing noises.
+[8]  | <sniff> Must be Brits around...
+[9]  | Feeling a slight reluctance... Could be walkin' into somethin'.
+[10] | Creepers... not gettin' me, that's all I'm saying.
+[11] | Blimy things are multiplyin'!
+[12] | It's mine.
+[13] | Saw it first.
+[14] | I need lead.
+[15] | I'm down... and ya gotta save me. You need me.
+[16] | 
+[17] | 
+[18] | Ah, Red, ya feared it would come to this. Such a short friendship, but I'll miss ya, and I appreciate ya leaving me in yer will.
+[19] | Me thinkin' whiskey. Where was I?
+[20] | Me gun's stopped up.
+[21] | Raining bullets and fire! Need a way out!
+[22] | Feels like the morn after a good fisticuffs.
+[23] | I saw it coming.
+[24] | Shoot it? I like to be able to see it.
+[25] | Need a bandaging immediately! I'm pissin' life's fluid.
+[26] | I'm dead in me shoes. Need sleep.
+[27] | I'll not tire meself further for ya.
+[28] | Yer welcome.
+[29] | Rot in creeper hell!
+[30] | 
+[31] | 
+[32] | Aye, mark me words. Buns is as prissy as they get, and I can't promise to keep me gun calm with her around. Nerves, you know?
+[33] | That's it! I can't take her and I can't shoot her. You go right ahead an' keep Buns. Hope she'll do right good by ya. I'm outta here.
+[34] | Shit! I was countin' on a new helmet!
+[35] | 
+[36] | It's done.
+[37] | Don't think so.
+[38] | Consider that your goodnight kiss, me lady.
+[39] | She be the Queen bee! What ya can't tame, ya kill!
+[40] | There be no water in that creek.
+[41] | I've had me more fun playing church bingo.
+[42] | On the market, I wouldn't be seeing 10 pounds for this team.
+[43] | Planes comin' in!
+[44] | Don't much like working with second-hand goods, ya know.
+[45] | Don't much care for company.
+[46] | 
+[47] | Expect I'd get better.
+[48] | That'd be real smart.
+[49] | A regular braintrust, that's what it was.
+[50] | 
+[51] | 
+[52] | 
+[53] | 
+[54] | That's it, Red!
+[55] | Gotta bill here for me services, ya know.
+[56] | Before you stiff me, ya might wanna consider me friends. *Heh* And yours.
+[57] | Blinded!
+[58] | Better luck finding a pot o' gold.
+[59] | Don't trust anyone.
+[60] | They're about! And they don't mean me no good.
+[61] | Don't be foolish. They're still about somewheres.
+[62] | 
+[63] | How's about that there, lad!
+[64] | There's the little leprechaun! Grab 'em.
+[65] | Whatever. Can't say as it hurts me much.
+[66] | Call in the buzzards! They're all dead.
+[67] | It ain't all here. And I didn't take it. I swear.
+[68] | Shoulda begged me for your life, Doreen! Woulda added a wee bit of drama.
+[69] | Jesus! Tomcat!
+[70] | Can't say I'm surprised. Ya had me, after all. Still, tell ya what. I'll look into gettin' ya some better stuff for the next time.
+[71] | I'm safe for a bit. They thought it out and left.
+[72] | I have a condition, so's I'll get some sleep an' work some more.
+[73] | Coulda used more sleep, but I'm working.
+[74] | Aye, I thought it first.
+[75] | Where do you get this bloody crap from? Britain?
+[76] | Blimey! Coulda got me! It's jigged!
+[77] | Look at what they done here. It be a good thing I be with ya.
+[78] | Aye! Blimey water! I'm goin' down...
+[79] | Finished me excursion. I be in position.
+[80] | 

@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 094.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | I'm Damon! Kingpin's personal bodyguard. Who the hell are you?
+[2]  | You're back.
+[3]  | Ya, whatever.
+[4]  | That's nice.
+[5]  | I don't want it.
+[6]  | Give it a rest.
+[7]  | Threaten me again, and I'll be the last person you ever threaten!
+[8]  | Already got a job.
+[9]  | Heal me up, so I can kick your ass.
+[10] | Why don't you go play your little war games somewhere else.
+[11] | I can't be bought.
+[12] | Kingpin is expecting you. You'll find him in his gaming room to your right.
+[13] | Oh, yeah?
+[14] | Suck on this, sleezeball!
+[15] | You're not expected, so you're not welcome.

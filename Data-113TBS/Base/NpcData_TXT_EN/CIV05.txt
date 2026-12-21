@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV05.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Thank you for gettin' rid of spiders.
+[2]  | I sleep good. It is because you kill all the bugs.
+[3]  | No more spiders. Thank you.
+[4]  | I no see bugs anymore.
+[5]  | You killed bugs. We are happy.
+[6]  | You number one bug killer.
+[7]  | It is much better without ugly spiders.
+[8]  | We are safe from big insects. Thank you, soldier.
+[9]  | If you no here, the bugs would eat everybody.
+[10] | I hope I never see those monsters again.
+[11] | I hate bugs. I happy they all dead.
+[12] | You scare away monsters.
+[13] | You're tough. Even monster spiders are scared of you.
+[14] | Those spiders will not come back with you here.
+[15] | No more monsters. We're okay now.

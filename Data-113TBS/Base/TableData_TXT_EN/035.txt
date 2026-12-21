@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 035.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Contact.
+[2]   | What a shame. We'll have to do some killing.
+[3]   | I have to get out of here!
+[4]   | Mutant trilobyte on the loose.
+[5]   | Mein Gott! It's like something prehistoric, something out of time, it's fascinating, and it's hideous, and I can't look away.
+[6]   | I don't think anything human could've done this... or any indigenous animal either, except perhaps those hypertrophic trilobytes.
+[7]   | I hear a noise. Can't identify it.
+[8]   | Phew, that must be the stench of the trilobytes.
+[9]   | I have a very ominous feeling about this place.
+[10]  | Let's hope we don't bump into any gigantic trilobytes.
+[11]  | How the hell do I overcome these things?
+[12]  | What have we got here?
+[13]  | Something here.
+[14]  | The chamber is empty.
+[15]  | Physician, heal thyself...quickly.
+[16]  | I learned much from you, Ice, and we are better people for having known you. In that way, you will live on. Godspeed.
+[17]  | Static, your good humor and youthful spirit helped see us through times of adversity. Those are precious gifts you have, and I will remember you always. Godspeed.
+[18]  | What an amazingly talented woman you were, Doctor Spider. Your grace under fire, your quick hands, your warmth. I can only hope to achieve that which came so easily to you. Godspeed.
+[19]  | What...what was I doing?
+[20]  | Gott im Himmel, my gun's not firing.
+[21]  | Have to find a better way to handle this!
+[22]  | Didn't even break a sweat.
+[23]  | Lucky to be alive. Good to feel that way once in a while.
+[24]  | There's hardly a shot from here.
+[25]  | This wound is too deep to stop bleeding on its own.
+[26]  | I'm so tired. Please, let me sleep.
+[27]  | Have to stop for a bit. Suffering a shortness of breath.
+[28]  | That one's kaputt.
+[29]  | Start fossilizing.
+[30]  | 
+[31]  | 
+[32]  | 
+[33]  | A shame to have to kill Mike... but he should have known better than to take the job.
+[34]  | Fragile, we are.
+[35]  | Rather not go in without my swimsuit and, I guess, I forgot to bring it.
+[36]  | What to do now...
+[37]  | I must refuse, no matter the consequence.
+[38]  | I like to think of her as permanently rehabilitated.
+[39]  | Just think. In a few hundred thousand years, she'll be petroleum!
+[40]  | Dummkopf!
+[41]  | I'd thought my spirit was unbreakable. But this misery is unbearable.
+[42]  | Mercs are not usually happy people, but this is the saddest, most neurotic team I've ever been part of.
+[43]  | They're flying in low!
+[44]  | What's the use of trying to fight when my guns and armor are so obviously inferior to that of the enemy?
+[45]  | Lighten up. We can have fun and get the job done at the same time.
+[46]  | 
+[47]  | I knew I'd gotten better!
+[48]  | This initiative sounds ill-formed and ill-timed.
+[49]  | That was an exercise in futility.
+[50]  | 
+[51]  | 
+[52]  | Ice is the kind of man I'm proud to serve with.
+[53]  | See, Static is a good soldier! And he makes me laugh.
+[54]  | This just confirms my impression of Spider. She is quite a woman.
+[55]  | Wait. Give me time to adjust and see if the chemistry works out right.
+[56]  | Ach du liebezeit! Mike is here! The schweinehund!
+[57]  | Ach du liebezeit! I am blind.
+[58]  | It is too bad, but it is too difficult for me.
+[59]  | Someone I would like to meet under different circumstances.
+[60]  | I have confirmed opposition activity in the area.
+[61]  | We must stay vigilant. Enemy forces remain in the vicinity.
+[62]  | I could make use of this...
+[63]  | 
+[64]  | That boy matches the description of the rebellious teenager we're supposed to be tracking down.
+[65]  | We accept your welcome and are eager to begin the task. Rest assured, Deidranna has indeed made a grave mistake in judgment.
+[66]  | Ja gut! Enemy defeated in this area.
+[67]  | Somebody, somewhere, has sticky fingers, and some of our stuff!
+[68]  | Even if the kids have to clean up the mess, I still say it was worth it. They will know freedom.
+[69]  | Mein Gott!
+[70]  | Next to the Berlin Wall, this is my greatest takedown! Thank you, friend.
+[71]  | The enemy has deserted the area. It is ours by default.
+[72]  | I will take my sleep now, and begin to work when I rise.
+[73]  | Yes, I am on the job.
+[74]  | You can say that again. Well, I can anyway.
+[75]  | This equipment has failed me. I am not surprised.
+[76]  | Mein Gott! This looks tricky!
+[77]  | Halt! The ground here reminds me of East Germany.
+[78]  | Mein Gott! I hate ... <gulb>... take... my gun... take.... anything...
+[79]  | Trip completed, I'm available.
+[80]  | 
+[81]  | I'll have to say no. I need a C.O. who inspires confidence, not caution.
+[82]  | Not me, no sir. I have an ex-wife and child to support, and your command tends to be deadly.
+[83]  | I haven't the time right now. I'm attending a seminar on the power of prayer in the healing process.
+[84]  | I have two marathons to run within the next week. So, while I can't take the job right now, I might be able to join you in the future. Try to let me know further ahead of time.
+[85]  | You've reached Thor, Cassandra, and Fenrus. We may be asleep or busy just now. After the tone, you can leave us a message, and we'll return the call as soon as we're able. Thank you!
+[86]  | Thank you for the opportunity. I hope we can work together again. Good luck.
+[87]  | 
+[88]  | 
+[89]  | 
+[90]  | When my contract expires a short time from now, will you want to keep me on as part of the operation?
+[91]  | I'll be glad to stay.
+[92]  | I'm looking forward to working for you.
+[93]  | Ice apparently thinks highly enough of you to be on your team. So, I think if you're good enough for him, you're good enough for me as well.
+[94]  | Static has a little more experience than I do in choosing teams. I'll trust his opinion of you and accept the assignment as he has.
+[95]  | I have a good deal to learn from Spider. I'd work with her under the worst of circumstances, and since she's with you, I suppose I'm with you, too.
+[96]  | I had thought this would be a good pairing, but I've come to realize I've made a mistake. But thank you for the opportunity.
+[97]  | Entschuldigung, I said...
+[98]  | With all due respect, sir, I can't pay the groceries with an I.O.U., and you don't have the cash to pay me.
+[99]  | I didn't realize I wasn't passing muster. But thank you for the opportunity to try anyways.
+[100] | Not me, no sir. I have an ex-wife and child to support, and your command... tends to be deadly.
+[101] | 
+[102] | 
+[103] | 
+[104] | Ice apparently thinks highly enough of you to be on your team. So, I think if you're good enough for him, you're good enough for me as well.
+[105] | Static has a little more experience than I do in choosing teams. I'll trust his opinion of you and accept the assignment as he has.
+[106] | I have a good deal to learn from Spider. I'd work with her under the worst of circumstances, and since she's with you, I suppose I'm with you, too.
+[107] | Pardon me, I said...
+[108] | With all due respect, sir, I can't pay for groceries with an I.O.U., and you don't have the cash to pay me.
+[109] | Hello, Thor Kaufman here.
+[110] | I should let you know that as a vegetarian, I don't eat the regular tinned rations, but I can often scrounge myself a meal from the local flora. So, it's not as if I'd need any special supplies.
+[111] | I need to get on with my life.
+[112] | How long do you think you can use me?
+[113] | Once you know what you need, call me. I'll be here.
+[114] | 
+[115] | 
+[116] | A short time from now, my contract will be complete.
+[117] | My performance is at peak, and I raised my fees to reflect that.

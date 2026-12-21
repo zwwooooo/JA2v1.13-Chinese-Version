@@ -1,0 +1,36 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 138.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 28   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Waldo Zimmer. Certified aeroplane mechanic. Graduated in '90 from Barlitz School of Aviation and Air Conditioner Repair.
+[2]  | Yup...
+[3]  | Feels like rain.
+[4]  | Ah-huh...
+[5]  | Nah...
+[6]  | Sure like to work on a jet engine one day.
+[7]  | I'm not scared of nuthin' no more.
+[8]  | Nah... Don't think I want to be doing that.
+[9]  | Yup... It don't look good for me.
+[10] | Wish I could talk more. Can't.
+[11] | I'm gonna take it, 'cause I haven't got paid in some time.
+[12] | Yup. That helicopter works all right, but you killed the pilot. Course, there was another fella. Can't remember his name.
+[13] | Saw him around here, oh, not a week ago, wearing big wader boots. He kinda smelt like a swamp, too.
+[14] | Think he's in some kinda trouble with the Army... He was sneaking around, making sure nobody saw him. He's probably one of them draft dodger fellas.
+[15] | Bet the Army could really use another pilot, too. You kinda created an immediate openin'.
+[16] | What's the matter with you?
+[17] | It's too dangerous to talk now.
+[18] | Why, thank you.
+[19] | Yup. Kinda think I can fix the helicopter. She's damaged pretty good though. Take some time... And parts. Plenty of parts. Come back tomorrow.
+[20] | Lost the helicopter, huh. Too bad. If it was in Drassen, I might have been able to do something for ya. I'd have access to my tools and some parts.
+[21] | Keep your money. Can't do nothing for ya.
+[22] | You ARE gonna get the job done, huh? The whole thing. Don't want ya just gettin' her mad...
+[23] | Yup. Kinda think I can fix the helicopter. Take some time... And parts.
+[24] | Yup. Kinda think I can fix the helicopter. She's damaged pretty good though. Take some time... And parts. Plenty of parts.
+[25] | Come back tomorrow.
+[26] | Come back in some time.
+[27] | Too bad.
+[28] | Yup. Job done.

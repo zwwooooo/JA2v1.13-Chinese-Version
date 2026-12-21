@@ -1,0 +1,50 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts_Kill.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText,szTextCensored
+# ID	字段	译文
+0	szText	Viva la revolution!
+1	szText	Save a place in hell for your Queen!
+2	szText	Aaand you're dead.
+3	szText	Next!
+4	szText	That's just the beginning, fuckers!
+4	szTextCensored	That's just the beginning, bastards!
+5	szText	Time to loot a corpse, I guess.
+6	szText	Nice job getting yourself killed.
+7	szText	You OK? You look kinda... dead!
+8	szText	Another one to my collection.
+9	szText	You could at least TRY to die with some dignity.
+10	szText	Pathetic.
+11	szText	Amateur.
+12	szText	Let this be a lesson for all of you!
+13	szText	You asked for it.
+14	szText	Your luck ran out.
+15	szText	Time to pay the piper!
+16	szText	Someone, go check his pulse.
+17	szText	Someone, go check her pulse.
+18	szText	Adios!
+19	szText	In the name of all male population around the globe: we're going to miss you.
+20	szText	Oh, too bad. She was kinda cute.
+21	szText	Goodnight sweet prince.
+22	szText	Diagnosis: negative!
+23	szText	It didn't have to end like this!
+24	szText	Yeah! See ya!
+25	szText	Look what you've made me do...
+26	szText	That's one way to skin a cat!
+27	szText	Struggle is the enemy, but lead is the remedy!
+28	szText	Cause of death: acute lead poisoning!
+29	szText	Everyone deserves a happy ending, except you!
+30	szText	Hahaha! Jesus, he fell funny!
+31	szText	Hahaha! Jesus, she fell funny!
+32	szText	Now I have to wash my hands!
+33	szText	Look at my shirt, how am I going to explain this to my wife?
+34	szText	Bullseye!
+35	szText	I'm the best!
+36	szText	It's all in the reflexes!
+37	szText	Neutralised!
+38	szText	Target eliminated!
+39	szText	Another one bites the dust!
+40	szText	I like to look in their eyes...
+41	szText	One down, six billion to go...
+42	szText	Close and personal. Just how I like it!
+43	szText	Looks like a bad case of... split personality!
+44	szText	Did your parents have any children that lived?

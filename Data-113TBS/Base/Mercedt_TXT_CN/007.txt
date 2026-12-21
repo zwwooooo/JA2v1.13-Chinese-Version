@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 007.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | 敌军士兵！
+[2]   | Davno pora.。发现敌人。
+[3]   | Tchjort vozmi. U menja problemy.
+[4]   | 可怕的畜生！
+[5]   | 狗屎！Eto nasekomoe vseljajet strakh v ljudjakh.！
+[6]   | 噢不。那群畜生在这里开了宴会的。
+[7]   | 呵！有动静了。
+[8]   | 啊！Ot etikh tvarei vonjajet navozom.。
+[9]   | 准备攻击。
+[10]  | 我认为有些可怕的畜生在这里。
+[11]  | Eto ochen' neprijatno!
+[12]  | 看。
+[13]  | 我对结果很好奇。
+[14]  | 该死！我的弹药用光了。
+[15]  | ЧЖРТ！医护兵！
+[16]  | Ja by hotel, chto by ti byl so mnoy seychas, Igor, mir prakhu tvoemu, tovarisch.
+[17]  | Grunty, ja uvazhal tebja, ti kompaneijskij paren'. Ja budu skuchat' po tebe, moy drug.
+[18]  | 
+[19]  | Programmiry ne uchitivali etu situaciju.
+[20]  | 该死！枪卡壳了。
+[21]  | Oni opredeljonno reshili ubit' Ivana Groznogo.
+[22]  | Ja zapinaju ego nogami.
+[23]  | 很近了！
+[24]  | 我拒绝射击。
+[25]  | 我在流血。
+[26]  | Mne nuzhno pospat'。好累啊。
+[27]  | 我呼吸困难了。
+[28]  | 再见。
+[29]  | 好耶！ja ubil etu tvar'。
+[30]  | Reubana mama tancevala na stolakh v Odesse.
+[31]  | 
+[32]  | 白痴！ja uchus' nenavidet' Bubba, a on v polnoy nenavisti i nevedenii.。
+[33]  | Mike prinadlezhal mne i ja ubil ego。Mike，你个大骗子！
+[34]  | Poetomu moy plemjannik alcogolic.
+[35]  | 
+[36]  | 完成。
+[37]  | 不！
+[38]  | 好！Ja ubil etu sooku！
+[39]  | 感谢上帝！Mamochka etih tvarei nakonec-to sdohla。
+[40]  | Ja nikogda ne rabotal s takim idiotom.
+[41]  | Eto samaya khrenovaya rabota v moyei zhisni, komandir - idiot.
+[42]  | Ja bolshe ne uvazhaju etikh ljudey.
+[43]  | 注意天上！Protivnik nastupaet s neba.
+[44]  | 危险的劣质装备。Prosto govno!
+[45]  | 
+[46]  | 
+[47]  | 我努力着。Ja mnogo rabotayu.
+[48]  | Moy komandir idiot. I mne nado pomnit' ob etom.
+[49]  | 大惊喜。Ti idiot.
+[50]  | Ja zametil etogo bezumnogo Reubana.
+[51]  | 
+[52]  | Molodec, plemjannik. 不愧是Dolvich家的Igor！
+[53]  | Grunty是个好佣兵！
+[54]  | 
+[55]  | 我需要时间，好好想想。
+[56]  | Mike！我终于有机会杀掉骗子Mike了。
+[57]  | Chjort. Nikhrena ne vizhu.
+[58]  | 做不到。
+[59]  | 国家破败，人民很善良。
+[60]  | 敌军位置确认。
+[61]  | 要小心。这儿还有敌人。
+[62]  | Esli ja promolchu, to smogu ostavit' eto sebe.
+[63]  | 
+[64]  | 那儿……坏孩子。Vot etot begliy Johnny Graham.
+[65]  | 我们会除掉她的。我是个专业杀手。I chto za glupiy accent u tebja.
+[66]  | 好！都解决了。
+[67]  | 不！装备不正常了。
+[68]  | Eta sooka zasluzhila umeret' medlenno i v mukah. 是个好东西。
+[69]  | 猫！О！Chjort vozmi.
+[70]  | Ne smotrja na tot fact, chto komandir idiot, 为你工作是我的荣幸。任务完成。
+[71]  | 敌人有休假的权利。
+[72]  | 我要睡了。
+[73]  | 继续工作。
+[74]  | Я ТОЖЕ
+[75]  | 等等。Vi chto, kupili etot khlam u staroy russkoy armii?
+[76]  | Podozhdi! 有陷阱。
+[77]  | 保持伪装。Sdes' chto-to ne tak.
+[78]  | Durak malchik! Ja... <vjpu>... Utopljus'!
+[79]  | 我到了。Interesno, o chjom dumajet komandir.
+[80]  | 
+[81]  | 不！我需要一个清醒的指挥官。Durak.
+[82]  | 不！我不想为了替屠夫卖命而送死！
+[83]  | 不，谢谢你。U menja svidanije c krasivoy devushkoy.
+[84]  | 不！Mogu, no ja ne budu etogo delat'. Ranshe nado bilo dumat'.
+[85]  | Eto Ivan Dolvich. Pozhaluista, ostavte vashe soobshenije posle goodka. Ivan Dolvich。听到“哔”声请留言。
+[86]  | 谢谢你。
+[87]  | Nyet, Reuban!
+[88]  | 
+[89]  | 不。Bubba idiot 在队伍里。我不乐意。
+[90]  | Tvoy kontract so mnoy pochti zakonchilsja. 想要我留下吗？
+[91]  | 好的，这很好。
+[92]  | 好。Nadejus', chto eto ne obernjotsja koshmarom.
+[93]  | 好的。Ti idiot, u tebja zhe Igor v komande. Igor是我的血亲，我去。
+[94]  | 好的。Grunty跟着你。Ti idiot, no ja proshaju tebe eto.
+[95]  | 
+[96]  | 不。真希望我从没遇见你。Chtob ti sdokh ot sifilisa.
+[97]  | Idiot! 我说……
+[98]  | 不！问题。钱。Dazhe ne dumay menja oblaposhit' - ubju, sooka.
+[99]  | 好的，谢谢你。Idiot, ti ne ponimaesh chto delajesh!
+[100] | 不！我不想为了替屠夫卖命而送死！
+[101] | Vigonite Reubana, i ja ostanus' v vashey komande.
+[102] | 
+[103] | 不。Bubba idiot 在队伍里。我不乐意。
+[104] | 好的。Ti idiot, u tebja zhe Igor v komande. Igor是我的血亲，我去。
+[105] | 好的。Grunty跟着你。Ti idiot, no ja proshaju tebe eto.
+[106] | 
+[107] | Idiot! 我说……
+[108] | 不！问题。钱。Dazhe ne dumay menja oblaposhit' - ubju, sooka.
+[109] | Ivan Dolvich。
+[110] | 你不会说俄语吗？啊，我真怀念在苏联和兄弟们一起作战的日子。
+[111] | Ja pereterplju. Ja ponjal odnu vesh': kogda govorish po-angliysky, dumay nad kazhdym slovom.
+[112] | 时间。多长时间？
+[113] | 我要去接更好的工作了。再见
+[114] | Ja otomshu za smert' semji Reubana.
+[115] | 
+[116] | 是时候说再见了slava bogu.
+[117] | Ivan现在要求更多的钱。

@@ -1,0 +1,13 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: B13.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 5   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1] | You do business at airport, you want to keep eye on Pablo. He is thief.
+[2] | Ya meet my nephew, Waldo, yet? He's quite the mechanic. Pretty proud of the boy. He's the only helicopter mechanic in all of Arulco.
+[3] | You'd do this town one big favor if you took care of that Doreen. She's got most of Drassen's children slaving in her sweatshop.
+[4] | 
+[5] | 

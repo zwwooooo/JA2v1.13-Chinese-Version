@@ -1,0 +1,13 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: F9.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 5   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1] | Can you believe what has happened to our university? It has been left to rot since the great days of rule by the Chivaldori family.
+[2] | We had a beautiful university here. It is closed because the Queen does not want smart people.
+[3] | Be mindful of a military outpost south of the Cambria mine. They  are always experimenting with artillery.
+[4] | 
+[5] | 

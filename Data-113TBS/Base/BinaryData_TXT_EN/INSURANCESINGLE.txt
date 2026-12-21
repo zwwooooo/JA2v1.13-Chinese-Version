@@ -1,0 +1,38 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: INSURANCESINGLE.EDT
+# 格式: 19 (Insurance website, short (BINARYDATA\INSURANCESINGLE.EDT))
+# 行宽: 80   行数: 30   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Malleus, Incus & Stapes Insurance Brokers
+[2]  | "We're listening"
+[3]  | Life Insurance Specialists:
+[4]  | Comments From Our Most Valued Clients
+[5]  | How does insurance work?
+[6]  | To enter/review an insurance contract..
+[7]  | Gus Tarballs - A.I.M.
+[8]  | Ali Hussein - Kuwaiti Bridge Builders Association
+[9]  | Lance Allotte - Bungee Jumpers of America
+[10] | Frederick Cousteau - The North American Shark Cage Testers Alliance.
+[11] | What We Can Offer You:
+[12] | Premiums:
+[13] | Renewal Premiums:
+[14] | 
+[15] | Policy Regulations:
+[16] | Submitting a Claim:
+[17] | Fraud:
+[18] | Entering / Reviewing an Insurance Contract
+[19] | Employment Contract:
+[20] | Length:
+[21] | Days remaining:
+[22] | Insurance Contract:
+[23] | Premium Cost:
+[24] | Premium Refund:
+[25] | Change Length:
+[26] | (insured)
+[27] | (not insured)
+[28] | (deceased with coverage)
+[29] | (deceased without coverage)
+[30] | (partially insured)

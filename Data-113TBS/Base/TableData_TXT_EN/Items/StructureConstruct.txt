@@ -1,0 +1,9 @@
+# JA2v113XmlTools TXT v1
+# 文件: Items/StructureConstruct.xml
+# 规则: 标识=usCreationItem 条目=STRUCTURESLIST/STRUCTURE 字段=szTileSetDisplayName
+# ID	字段	译文
+1540	szTileSetDisplayName	Sandbags
+1542	szTileSetDisplayName	Concertina wire
+1724	szTileSetDisplayName	medium debris
+1724#1	szTileSetDisplayName	large debris
+1725	szTileSetDisplayName	wooden wall large

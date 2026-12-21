@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV31.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | We're gonna die, ain't we?
+[2]  | Please stop it.
+[3]  | I'm just a kid. Protect me.
+[4]  | Whaaaaaaaaaaaa...
+[5]  | Help us.
+[6]  | Aren't ya gonna shoot 'em?
+[7]  | When are the bullets gonna stop?
+[8]  | I don't want to die, soldier.
+[9]  | Get them. Fast. I'm scared.
+[10] | Don't let me die, soldier.
+[11] | I think I had an accident.
+[12] | I'm so scared.
+[13] | I just want the shooting to stop.
+[14] | I don't want to get hurt.
+[15] | Make the fighting stop...please.

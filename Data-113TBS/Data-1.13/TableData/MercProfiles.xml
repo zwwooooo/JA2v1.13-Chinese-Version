@@ -1,7 +1,8 @@
-<?xml version='1.0' encoding='UTF-8'?>
 <!-- Max Profiles 0 - 254 -->
 <!-- uiIndex 200 - can not be profile! 				-->
+
 <!-- Type -->
+
 <!-- (0) None (not used) 							-->
 <!-- (1) AIM 										-->
 <!-- (2) MERC 										-->
@@ -9,7 +10,9 @@
 <!-- (4) NPC 										-->
 <!-- (5) Vehicle 									-->
 <!-- (6) IMP 										-->
+
 <!-- Original Attitude -->
+
 <!-- (0) Normal										-->
 <!-- (1) Friendly									-->
 <!-- (2) Loner										-->
@@ -20,7 +23,9 @@
 <!-- (7) Big Shot									-->
 <!-- (8) Asshole									-->
 <!-- (9) Coward										-->
+
 <!-- Original Skill List -->
+
 <!-- (0) None			 							-->
 <!-- (1) Lock Picking								-->
 <!-- (2) Hand-to-Hand								-->
@@ -37,7 +42,9 @@
 <!-- (13) Knifing									-->
 <!-- (14) Rooftop Sniping							-->
 <!-- (15) Camouflaged								-->
+
 <!-- STOMP Skill List -->
+
 <!-- major Skill (1)	Auto Weapons/Machinegunner 	-->
 <!-- major Skill (2)	Heavy Weapons/Bombardier 	-->
 <!-- major Skill (3)	Marksman/Sniper 			-->
@@ -48,11 +55,12 @@
 <!-- major Skill (8)	Technician/Engineer			-->
 <!-- major Skill (9)	Paramedic/Doctor			-->
 <!-- major Skill (20)	Covert Ops					-->
+
 <!-- minor Skill (10)	Ambidexterous				-->
-<!-- minor Skill (11)	Melee						-->
+<!-- minor Skill (11)	Melee						-->	
 <!-- minor Skill (12)	Throwing					-->
 <!-- minor Skill (13)	Night Ops					-->
-<!-- minor Skill (14)	Stealthy					-->
+<!-- minor Skill (14)	Stealthy					-->	
 <!-- minor Skill (15)	Athletics					-->
 <!-- minor Skill (16)	Bodybuilding				-->
 <!-- minor Skill (17)	Demolitions					-->
@@ -61,7 +69,9 @@
 <!-- minor Skill (21)	Radio Operator				-->
 <!-- minor Skill (22)	Snitch						-->
 <!-- minor Skill (23)	Survival					-->
+
 <!-- STOMP Character Traits -->
+
 <!-- (0) Neutral 									-->
 <!-- (1) Sociable 									-->
 <!-- (2) Loner										-->
@@ -76,7 +86,9 @@
 <!-- (11) Malicious									-->
 <!-- (12) Show-off									-->
 <!-- (13) Coward									-->
+
 <!-- STOMP Disabilities -->
+
 <!-- (0) None 										-->
 <!-- (1) Heat Intolerant 							-->
 <!-- (2) Nervous 									-->
@@ -90,115 +102,172 @@
 <!-- (10) Hemophiliac 								-->
 <!-- (11) Fear of Heights 							-->
 <!-- (12) Self-Harming								-->
+
 <!-- Appearance -->
+
 <!-- (0) Average -->
 <!-- (1) Ugly -->
 <!-- (2) Homely -->
 <!-- (3) Attractive -->
 <!-- (4) Babe -->
+
 <!-- Refinement -->
+
 <!-- (0) Average -->
 <!-- (1) Slob -->
 <!-- (2) Snob -->
+
 <!-- Race -->
+
 <!-- (0) White -->
 <!-- (1) Black -->
 <!-- (2) Asian -->
 <!-- (3) Eskimo -->
 <!-- (4) Hispanic -->
+
 <!-- Racism -->
+
 <!-- (0) None -->
 <!-- (1) Some -->
 <!-- (2) Very -->
+
 <!-- Sexism -->
+
 <!-- (0) Not -->
 <!-- (1) Somewhat -->
 <!-- (2) Very -->
 <!-- (3) Gentleman -->
+
 <!-- Carelevels (Appearance, Refinement, HatedNationality -->
+
 <!-- (0) None -->
 <!-- (1) Some -->
 <!-- (2) Extreme -->
-<!-- Nationality & HatedNationality -->
-<!-- (-1) No Nation (only used for HatedNationality) -->
-<!--  AMERICAN = 0,		// take that, Murica! Sirtech knew you have no value :-)
-      ARAB = 1,
-      AUSTRALIAN = 2,
-      BRITISH = 3,
-      CANADIAN = 4,
-      CUBAN = 5,
-      DANISH = 6,
-      FRENCH = 7,
-      RUSSIAN = 8,
-      NIGERIAN = 9,		// this was simply not defined in original data (I did not find any country), but we can't have any holes in here, so just invented soemthing
-      SWISS = 10,
-      JAMAICAN = 11,
-      POLISH = 12,
-      CHINESE = 13,
-      IRISH = 14,
-      SOUTH_AFRICAN = 15,
-      HUNGARIAN = 16,
-      SCOTTISH = 17,
-      ARULCAN = 18,
-      GERMAN = 19,
-      AFRICAN = 20,
-      ITALIAN = 21,
-      DUTCH = 22,
-      ROMANIAN = 23,
-      METAVIRAN = 24,
 
-      // new values, because why not
-      GREEK,		// 25
-      ESTONIAN,
-      VENEZUELAN ,
-      JAPANESE,
-      TURKISH,
-      INDIAN,		// 30
-      MEXICAN,
-      NORWEGIAN,
-      SPANISH,
-      BRASILIAN,
-      FINNISH,	// 35
-      IRANIAN,
-      ISRAELI,
-      BULGARIAN,
-      SWEDISH,
-      IRAQI,		// 40
-      SYRIAN,
-      BELGIAN,
-      PORTOGUESE,
-	  BELARUSIAN_NAT,
-	  SERBIAN_NAT,	// 45
-	  PAISTANI_NAT,	  
-	  ALBANIAN_NAT,
-	  ARGENTINIAN_NAT,
-	  ARMENIAN_NAT,
-	  AZERBAIJANI_NAT, // 50
-	  BOLIVIAN_NAT,
-	  CHILEAN_NAT,
-	  CIRCASSIAN_NAT,
-	  COLUMBIAN_NAT,
-	  EGYPTIAN_NAT, // 55
-	  ETHIOPIAN_NAT,
-	  GEORGIAN_NAT,
-	  JORDANIAN_NAT,
-	  KAZAKHSTANI_NAT,
-	  KENYAN_NAT, // 60
-	  KOREAN_NAT,
-	  KYRGYZSTANI_NAT,
-	  MONGOLIAN_NAT,
-	  PALESTINIAN_NAT,
-	  PANAMANIAN_NAT, // 65
-	  RHODESIAN_NAT,
-	  SALVADORAN_NAT,
-	  SAUDI_NAT,
-	  SOMALI_NAT,
-	  THAI_NAT, // 70
-	  UKRAINIAN_NAT,
-	  UZBEKISTANI_NAT,
-	  WELSH_NAT,
-	  YAZIDI_NAT,
-	  ZIMBABWEAN_NAT, // 75 -->
+<!-- Nationality & HatedNationality -->
+
+<!-- (-1) No Nation (only used for HatedNationality) -->
+<!-- 	// old Sirtech values
+	AMERICAN = 0,		// take that, Murica! Sirtech knew you have no value :-)
+	ARAB = 1,          
+	AUSTRALIAN = 2,
+	BRITISH = 3,
+	CANADIAN = 4,
+	CUBAN 5,
+	DANISH = 6,
+	FRENCH = 7,
+	RUSSIAN = 8,       
+	TRACONIAN = 9,	   changed 9 from nigerian (moved down) to traconian (UB takes place in Tracona)
+	SWISS = 10,
+	JAMAICAN = 11,
+	POLISH = 12,
+	CHINESE = 13,
+	IRISH = 14,
+	SOUTH_AFRICAN = 15,
+	HUNGARIAN = 16,
+	SCOTTISH = 17,
+	ARULCAN = 18,
+	GERMAN = 19,
+	AFRICAN = 20,   
+	ITALIAN = 21,
+	DUTCH = 22,
+	ROMANIAN = 23,
+	METAVIRAN = 24,
+
+	// new values, because why not
+	// more:
+	// added a few more and removed some, hoping to achieve a decent amount from every inhabited continent (plus one, in the 90's, relatively well-known fictional one)
+	// 0-24 original ja2 nationalities (except 9, see there)
+	// sorted non-original ones in (english) alphabetic order for some more ease of use during IMP creation
+	AFGHAN,       // 25 
+	ALBANIAN,
+	ARGENTINIAN,
+	ARMENIAN,
+	AZERBAIJANI,
+	BANGLADESHI,  // 30
+	BELARUSIAN,
+	BELGIAN,     
+	BENINESE,
+	BOLIVIAN,
+	BOSNIAN,      // 35
+	BRASILIAN,
+	BULGARIAN,
+	CAMBODIAN,
+	CHADIAN,
+	CHILEAN,      // 40
+	COLUMBIAN,
+	CONGOLESE,
+	CROATIAN,
+	ECUADORIAN,
+	EGYPTIAN,     // 45 
+	ENGLISH,    
+	ERITREAN,
+	ESTONIAN,
+	ETHIOPIAN,
+	FILIPINO,     // 50
+	FINNISH,  
+	GEORGIAN,
+	GREEK,
+	GUATEMALAN,
+	HAITIAN,      // 55
+	HONDURAN, 
+	INDIAN,
+	INDONESIAN,
+	IRANIAN,
+	IRAQI,        // 60
+	ISLANDIC, 
+	ISRAELI,
+	JAPANESE,
+	JORDANIAN,
+	KAZAKHSTANI,  // 65
+	KOREAN,    
+	KYRGYZSTANI,
+	LAOTIAN,
+	LATVIAN,
+	LEBANESE,     // 70
+	LITHUANIAN, 
+	LYBIAN,
+	MACEDONIAN,
+	MALAYSIAN,
+	MEXICAN,      // 75
+	MONGOLIAN,
+	MOROCCAN,
+	MOZAMBICAN,
+	MYANMA,
+	NAMIBIAN,     // 80
+	NICARAGUAN,
+	NIGERIAN,      
+	NIGERIEN,     
+	NORWEGIAN,
+	PAKISTANI,    // 85
+	PANAMANIAN,
+	PORTOGUESE,
+	RWANDANESE,
+	SALVADORAN,
+	SAUDI,        // 90
+	SERBIAN,
+	SLOVAKIAN,
+	SLOVENIAN,
+	SOMALI,
+	SPANISH,      // 95
+	SUDANESE,
+	SWEDISH,
+	SYRIAN,
+	THAI,
+	TOGOLESE,     // 100
+	TUNISIAN,
+	TURKISH,
+	UGANDAN,
+	UKRAINIAN,
+	URUGUAYAN,    // 105
+	UZBEKISTANI,
+	VENEZUELAN,
+	VIETNAMESE,
+	WELSH,
+	YEMENI,       // 110
+	ZAMUNDAN,     // Zamunda 
+	ZIMBABWEAN, -->
+
 <MERCPROFILES>
 	<PROFILE>
 		<uiIndex>0</uiIndex>
@@ -5810,7 +5879,7 @@
 		<uiIndex>52</uiIndex>
 		<Type>6</Type>
 		<zName></zName>
-		<zNickname>PGmale2</zNickname>
+		<zNickname>PGmale2 </zNickname>
 		<ubFaceIndex>52</ubFaceIndex>
 		<usVoiceIndex>52</usVoiceIndex>
 		<usEyesX>0</usEyesX>
@@ -7873,10 +7942,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>3000</uiBlinkFrequency>
 		<uiExpressionFrequency>2000</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -8249,7 +8318,7 @@
 		<bLearnToHate>255</bLearnToHate>
 		<bLearnToHateTime>0</bLearnToHateTime>
 		<bRace>0</bRace>
-		<bNationality>25</bNationality>
+		<bNationality>53</bNationality>
 		<bAppearance>0</bAppearance>
 		<bAppearanceCareLevel>0</bAppearanceCareLevel>
 		<bRefinement>0</bRefinement>
@@ -17809,10 +17878,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>3000</uiBlinkFrequency>
 		<uiExpressionFrequency>2000</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -17917,10 +17986,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>3000</uiBlinkFrequency>
 		<uiExpressionFrequency>2000</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -18293,7 +18362,7 @@
 		<bLearnToHate>255</bLearnToHate>
 		<bLearnToHateTime>0</bLearnToHateTime>
 		<bRace>2</bRace>
-		<bNationality>28</bNationality>
+		<bNationality>63</bNationality>
 		<bAppearance>0</bAppearance>
 		<bAppearanceCareLevel>0</bAppearanceCareLevel>
 		<bRefinement>0</bRefinement>
@@ -18725,7 +18794,7 @@
 		<bLearnToHate>12</bLearnToHate>
 		<bLearnToHateTime>20</bLearnToHateTime>
 		<bRace>0</bRace>
-		<bNationality>26</bNationality>
+		<bNationality>48</bNationality>
 		<bAppearance>0</bAppearance>
 		<bAppearanceCareLevel>0</bAppearanceCareLevel>
 		<bRefinement>0</bRefinement>
@@ -18833,7 +18902,7 @@
 		<bLearnToHate>2</bLearnToHate>
 		<bLearnToHateTime>6</bLearnToHateTime>
 		<bRace>0</bRace>
-		<bNationality>26</bNationality>
+		<bNationality>48</bNationality>
 		<bAppearance>0</bAppearance>
 		<bAppearanceCareLevel>0</bAppearanceCareLevel>
 		<bRefinement>0</bRefinement>
@@ -19049,7 +19118,7 @@
 		<bLearnToHate>44</bLearnToHate>
 		<bLearnToHateTime>70</bLearnToHateTime>
 		<bRace>0</bRace>
-		<bNationality>42</bNationality>
+		<bNationality>32</bNationality>
 		<bAppearance>0</bAppearance>
 		<bAppearanceCareLevel>0</bAppearanceCareLevel>
 		<bRefinement>0</bRefinement>
@@ -21801,10 +21870,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -21908,10 +21977,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -22015,10 +22084,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -22122,10 +22191,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -22229,10 +22298,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -22336,10 +22405,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -22443,10 +22512,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -22550,10 +22619,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -22657,10 +22726,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -22764,10 +22833,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -22871,10 +22940,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -22978,10 +23047,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -23085,10 +23154,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -23192,10 +23261,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -23299,10 +23368,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -23514,10 +23583,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -23621,10 +23690,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -23728,10 +23797,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -23835,10 +23904,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -26802,7 +26871,7 @@
 		<bLearnToHate>255</bLearnToHate>
 		<bLearnToHateTime>0</bLearnToHateTime>
 		<bRace>4</bRace>
-		<bNationality>27</bNationality>
+		<bNationality>107</bNationality>
 		<bAppearance>0</bAppearance>
 		<bAppearanceCareLevel>0</bAppearanceCareLevel>
 		<bRefinement>0</bRefinement>
@@ -27614,10 +27683,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>

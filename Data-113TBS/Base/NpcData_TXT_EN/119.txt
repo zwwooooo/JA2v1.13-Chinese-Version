@@ -1,0 +1,32 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 119.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 24   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Mary Kulba from Cleveland, Ohio. It's nice to make your acquaintance.
+[2]  | Remember me? Mary Kulba from Cleveland, Ohio.
+[3]  | I never thought I'd find myself in the middle of a war.
+[4]  | John's terrible when it comes to organizing vacations. I spent my honeymoon in Paris... Texas.
+[5]  | Sure... Thanks a lot, now.
+[6]  | I wanted to go to Disneyland in Orlando. It was John who insisted on going to Aruba. All because his brother went, and won't stop going on about it.
+[7]  | I'll do whatever you say.
+[8]  | Oh, John would never allow me to join.
+[9]  | Oh, my gosh... I'm bleeding John... John?
+[10] | It was nice meeting you. I hope everything works out.
+[11] | Oh, no, you keep it. You can pick up all kinds of stuff at the Mary Lynn factory in Drassen. With the exchange rate, they're practically giving the stuff away.
+[12] | Well... that's not quite true, John. Paula told us to check the tickets and make sure everything was okay. You checked them, John. I specifically remember you checking them.
+[13] | John was crazy for trusting you.
+[14] | I don't see the airport.
+[15] | The sooner I see the airport the better.
+[16] | My husband has no appreciation for history.
+[17] | I have very mixed feelings about it. At least I'll see my grandchildren again, but they'll miss John. So will I. Oh, thank you nonetheless.
+[18] | This is all the vacation money we have. But, I don't mind giving it to you in the least. Just to be safely out of this country and back into the arms of my children and grandchildren, oh it's worth every dime.
+[19] | I just want to be in Cleveland. My mind is already there.
+[20] | My husband is in pain.
+[21] | Oh my God, John... John...
+[22] | Oh, no... Oh, no...
+[23] | Oh my! How can you even think about talking right now?
+[24] | Finally. I thought you were going to leave me here forever.

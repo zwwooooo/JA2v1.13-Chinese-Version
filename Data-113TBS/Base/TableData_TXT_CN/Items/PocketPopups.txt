@@ -1,0 +1,24 @@
+# JA2v113XmlTools TXT v1
+# 文件: Items/PocketPopups.xml
+# 规则: 标识=pIndex 条目=POCKETPOPUPS/POCKET 字段=pName
+# ID	字段	译文
+1	pName	枪背带
+2	pName	刀
+6	pName	弹链包
+7	pName	冲锋枪套
+9	pName	长弹匣包
+10	pName	AR弹匣包
+11	pName	手枪枪套
+12	pName	冲锋枪弹匣包
+13	pName	枪榴弹包
+14	pName	手榴弹包
+15	pName	手枪弹匣包
+19	pName	快装器弹袋
+22	pName	大型弹链包
+4	pName	大通用包
+5	pName	杂物包
+8	pName	中型杂物包
+16	pName	小口袋
+17	pName	大口袋
+20	pName	急救包
+21	pName	针筒包

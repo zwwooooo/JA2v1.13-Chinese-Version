@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV21.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | You friend?
+[2]  | I want to play outside.
+[3]  | You like our hideout, soldier?
+[4]  | Is it sunny outside? I miss sun.
+[5]  | My daddy help dig hole.
+[6]  | You work with Miguel?
+[7]  | I don't want to stay down here.
+[8]  | You play with us, soldier?
+[9]  | Are you going to help us?.
+[10] | My daddy is dead.
+[11] | You help us, soldier?
+[12] | My house went boom.
+[13] | Miguel says we won't have to stay down here for too long.
+[14] | I'm still waiting for my mother.
+[15] | Mr. Carlos says the bad men still come.

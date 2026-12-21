@@ -1,0 +1,123 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 043.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 115   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Dead meat!
+[2]   | Thanksgiving's here... time to carve some turkeys!
+[3]   | I've got one beautiful mess here!
+[4]   | Here, kitty kitty!
+[5]   | Yeeeha. Y'ever pull a cat inside-out by its tail? Well, right there is what she looks like when yer done. Only the cat's smaller, y'know?
+[6]   | One o' them been draggin' its ass through here.
+[7]   | I heard something unfriendly-sounding.
+[8]   | Mmm, something smells good...
+[9]   | Y'know that weird feeling ya get when yer guts slide around in yer belly? I got that feelin' now. It uh, means...uh, danger.
+[10]  | Might get lucky and get to kill myself one of them ugly things.
+[11]  | Ain't never had so much fun in my life.
+[12]  | What's that there?
+[13]  | What's that?
+[14]  | Damn guns. A knife never runs out of ammo.
+[15]  | Woo-eeya, I'm finally gettin' to see my own innards. Just wish I could see them clearly.
+[16]  | Haywire! Get up, you asshole! I seen you get hurt worse than that and walk away...okay, anything for a joke, that's you.
+[17]  | 
+[18]  | Hah! Fidel, Fidel, Fidel! I bet you you were gonna get killed before me, and you did! Pay up! Where's my $200? C'mon, pay up, man! Fidel? Hey, wait a minute...you gypped me! Aw, man, I shoulda died first!
+[19]  | I was just gonna do somethin'. Damned if I can remember what.
+[20]  | My gun's jammed! This is why knives are SO much better.
+[21]  | Ooh, those turkeys're gettin' FEISTY! Gobble gobble gobble!
+[22]  | Not a scratch. Good thing I've got calluses over 90 per cent of my body.
+[23]  | Shoulda done the job. 'Cause now you're gonna die.
+[24]  | Probably miss that target from here. Maybe I should just knife 'em.
+[25]  | Hey, blood's pourin' outta me faster than I can lick it up!
+[26]  | I wanna sleep. Not the big sleep, y'know, just a small one.
+[27]  | One of these days, I'm gettin' myself a third lung.
+[28]  | Bought it!
+[29]  | Couple hundred pounds of cat food!
+[30]  | Wimpy and screeching and afraid of her own shadow. That's Flo. What a waste of skin!
+[31]  | 
+[32]  | Y'know what I'd like? To carve up Biff. He may be the boss, but he's completely useless. At least we'd have some decent food for a change.
+[33]  | Okay, that's it. I've had it. Biff's a pussy. You can't depend on anyone who doesn't enjoy killing! So what the hell good is he? I'm leavin'!
+[34]  | That's the quick way to lose 10 pounds!
+[35]  | I don't know why everybody thinks I'm psychotic! I'm NOT psychotic, I just have passion for my job!
+[36]  | Okay, all done.
+[37]  | I don't want to do that. And you don't want to try to make me.
+[38]  | How do you think she'd look stuffed and mounted?
+[39]  | Let's celebrate! I'm thinking of fillin' a few glasses with pus and makin' a toast.
+[40]  | I'm gettin' sick of that yellowbelly. Prob'ly doesn't even know how to skin a baby.
+[41]  | This ain't no fun at all.
+[42]  | What a bunch of sissy bleedin' hearts. And I don't mean that in a nice way.
+[43]  | Incoming bombers!
+[44]  | Cheap guns, dull knives, flimsy helmets... it's enough to make me stab myself.
+[45]  | Can't think of a better job--blood, lust and a steady paycheck.
+[46]  | If the Arulcans can't defend their own country, they don't DESERVE their own country. We oughta take it over and kick 'em all the hell out.
+[47]  | Ya got it, or you don't.
+[48]  | I got a sickly feelin' about this....
+[49]  | That was dumber than pancreas.
+[50]  | I've had it up to here with Flo, runnin' around shriekin' like a chicken with her head cut off every time there's trouble. You hired her, you take care of her. I'm passin' on the whole deal. Later.
+[51]  | 
+[52]  | That's Haywire. One-hundred-and-seventy pounds of raw fun. Hah!
+[53]  | 
+[54]  | Fidel knows what's what.
+[55]  | Speck tells me you're sorta behind on your payments. Now I could take it outta your skin, but I'm just gonna leave you here without me. Maybe the locals'll take care of things for me.
+[56]  | 
+[57]  | Thing pissed right in my eyes. It's damn lucky I can't see it!
+[58]  | Maybe somebody else has got the patience. 'Cause I don't!
+[59]  | Ah... I'll let him live.
+[60]  | Got enemies in the area. Good.
+[61]  | I say we hunt them down to the last man and slit his throat. I hate loose ends.
+[62]  | It's all right, I guess. Woulda liked one of 'em new, high-tech, fancy  blades though.
+[63]  | 
+[64]  | That runaway kid. You know, if I cut the main tendon in his heel, his mom will never have to look for him again.
+[65]  | Man, and I was just getting into this, too. Like, I had visions of Ginsu dancing in my head.
+[66]  | They're all done? That was quick.
+[67]  | Something's wrong here. It's like cutting up medical school leftovers. You open the body, but stuff's already missing.
+[68]  | Would anybody get offended if I took her ear?
+[69]  | Come to papa...
+[70]  | I just want to do a quick count here. Who's up for getting our asses over to a neighboring country and starting up something?
+[71]  | Ah, the pansyasses ran away to warn their friends! Good. They'll all be freakin' nervous by the time we get there.
+[72]  | Feeling zapped. Think I'll pass out for a bit.
+[73]  | I'm back, sharp and ready to hit the cutting board.
+[74]  | Include me.
+[75]  | This thing's useless.
+[76]  | We ain't the first person to handle this, and if I ain't careful, I could be the last.
+[77]  | Hey... what's up with the ground around here?
+[78]  | I'm sinking... like a freakin... rock.
+[79]  | I got to where you wanted me to go. Better be plenty of stuff to shoot at.
+[80]  | 
+[81]  | 
+[82]  | 
+[83]  | 
+[84]  | 
+[85]  | 
+[86]  | 
+[87]  | 
+[88]  | 
+[89]  | 
+[90]  | 
+[91]  | 
+[92]  | 
+[93]  | 
+[94]  | 
+[95]  | 
+[96]  | 
+[97]  | 
+[98]  | 
+[99]  | 
+[100] | 
+[101] | 
+[102] | 
+[103] | 
+[104] | 
+[105] | 
+[106] | 
+[107] | 
+[108] | 
+[109] | 
+[110] | 
+[111] | 
+[112] | 
+[113] | 
+[114] | 
+[115] | 

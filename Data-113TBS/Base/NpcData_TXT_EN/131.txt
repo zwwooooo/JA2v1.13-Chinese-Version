@@ -1,0 +1,37 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 131.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 29   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Hey, hey, hey! How did you get in here? This is a PRIVATE wildlife reserve. What I tolerate in this job! Ahh, if I get into trouble, it's going to be your ass, not mine.
+[2]  | I'd like to remind you that this is a PRIVATE reserve.
+[3]  | We HAD a nice facility here. Now Arulco is a regular United Nations... but we're not all getting along so well.
+[4]  | These working conditions, really, aren't acceptable, but I'm not going to say anything. What would they do anyway?
+[5]  | I don't want to be caught with it.
+[6]  | Nothing personal, but I gotta say if I hear another "bloody" or "right" or "cheerio," I'm going to.... I don't know, get... upset.
+[7]  | All right, all right! Calm down already. My nerves are bad enough as it is.
+[8]  | No, a battlefield is no place for me.
+[9]  | Get a... doctor.
+[10] | I should get back to work.
+[11] | That was a close one.
+[12] | You fool!
+[13] | Maybe you could settle things down first...
+[14] | We do keep certain hours here at the refuge, and you'll have to leave the premises now.
+[15] | As I mentioned, this is a PRIVATE facility. We protect the Bloodcats and research their activities. There isn't much more to tell you.
+[16] | This is both a conservatory and a research facility for the Bloodcats. Arulco's the only place they're found. Now, if you wish to know more about Bloodcats, I suggest you take it up with one personally.
+[17] | Look, do me a favor, and just pretend like you shot me or something. If the Queen finds out what I did, she'll do it herself. But, hey, she doesn't pay me enough to be honest.
+[18] | Frankly, I'm just surprised you made it in here alive.
+[19] | It feels good to let her secret out of the bag. It's a load off my chest. Honestly? I was getting sick of covering up for the bitch. Just... just don't say anything to get me caught.
+[20] | Hey! The guns, the bloodcats, the guards? What's another threat to my life, pal. Besides, why would you shoot me when I might know something, hm?
+[21] | You ever hear about random acts of kindness? Well, this might be a good time for one.
+[22] | Hey. Why thank you. It's funny about money. Always makes me feel like talking.
+[23] | But, for this, that's all you get. I FEEL like talking, but I'm not DOING it.
+[24] | What are you trying to buy, a vowel? Time to get serious.
+[25] | Wait, wait. I feel a thought coming on here.
+[26] | See, downstairs, the Queen's got something brewing. It's research all right, but it doesn't have anything to do with the Bloodcats! She's got a, well, a secret weapons plant down there. Now, I'll let you in.
+[27] | But don't you dare say word one about me and this little conversation. It never happened.
+[28] | I'll take your money, but I have to tell you, at this point, it's all charitable donations on your part.
+[29] | Hope you didn't say anything about, you know, our little arrangement.

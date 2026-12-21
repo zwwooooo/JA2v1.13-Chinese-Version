@@ -1,0 +1,123 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 050.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 115   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Wanna play?
+[2]   | Lemme at 'em... 'sgonna be like pullin' the wings off flies!
+[3]   | Bubba don't wanna play anymore!
+[4]   | Big douchebag.
+[5]   | Chilicake! What kinda big douchebag is that?
+[6]   | Lookit! Those douchebags been snacking.
+[7]   | Who made dat noise?
+[8]   | <sniff> Smells like those big douchebags <sniff>. Or Billie Jean... But I haven't seen her since high school.
+[9]   | This's a bad place. Bubba ready for action.
+[10]  | Bubba thinks there's big douchebags here. At least I hope so.
+[11]  | Go to hell, you big ugly douchebags! I hate you!
+[12]  | What's that?
+[13]  | Dibs on that.
+[14]  | No more bullets in my gun!
+[15]  | Gonna be with you now, mom! Bubba comin' home!
+[16]  | Bullll!! No, no, no, no! Get up, goddamn you, stupid idiot, get up!
+[17]  | 
+[18]  | Buzz!! Get up or else! I don't want you dead! Do you hear me? GET UP, BUZZ, RIGHT NOW! Not fair.
+[19]  | Ow, head pain! Where am I?
+[20]  | Why didn't my gun fire?
+[21]  | Bubba's gonna split your face from ear to ear!
+[22]  | They were trying to hurt Bubba.
+[23]  | Wow. Almost went home to mom.
+[24]  | Bubba thinks maybe he's going to miss.
+[25]  | This is Bubba's blood. I have Bubba's blood on me.
+[26]  | Time for bed. Bubba sleepy.
+[27]  | All out of breath. All out.
+[28]  | Bubba happy!
+[29]  | Ya-ha! Blew that douchebag!
+[30]  | 
+[31]  | 
+[32]  | 
+[33]  | 
+[34]  | Where'd the head go? Bubba wanna take it home!
+[35]  | 
+[36]  | Bubba need something to do.
+[37]  | Don't wanna.
+[38]  | I don't think she's gonna bug anybody anymore.
+[39]  | Wow! Did you see that? Bubba blew up the mamma douchebag! Bubba's a hero! Now everyone will love Bubba.
+[40]  | Filthy child. What's wrong with you, stupid idiot?
+[41]  | Bubba tired of this. I wanna go home.
+[42]  | Filthy children. I don't know why I waste my time with stupid children.
+[43]  | Airplanes!
+[44]  | These guns and things are filthy garbage. I should just throw them away.
+[45]  | Everyone's scared of Bubba. He can't help it. He's just different.
+[46]  | Stupid Arulcans! Just throw them away, filthy idiots!
+[47]  | Bubba learn, slowly.
+[48]  | Bubba thinks that's a great idea.
+[49]  | Was that stupid?
+[50]  | 
+[51]  | 
+[52]  | Yes, Bull is GOOD! And Bubba is Bull's best friend!
+[53]  | 
+[54]  | Bubba proud of Buzz. Bubba knew Buzz was A-OK!
+[55]  | I have to find work. Bubba have to eat. You don't pay. Bubba have to go. Bye bye.
+[56]  | 
+[57]  | Who put the lights off?
+[58]  | Bubba gettin' mad! Don't want to do it no more.
+[59]  | Bubba like that girl.
+[60]  | There's enemies and Bubba can't wait to see 'em.
+[61]  | Bubba can still smell 'em. They can't be far.
+[62]  | 
+[63]  | Bubba love his gun.
+[64]  | There's that filthy child. Bubba don't like filthy children.
+[65]  | Bubba did his best. Now, Bubba has to go. All right, then.
+[66]  | Woo hoo! No more bad guys!
+[67]  | No no no! Bubba thinks someone took our equ, equ... stuff!
+[68]  | Bubba happy now.
+[69]  | Alabama cooncat!
+[70]  | Golly, I never! Bubba is happy... and Bubba is sad. Sad to see y'all go. Maybe you'd like to come up for some barbeque sometime? Bubba sure would like that. See y'all again. We taught them douchebags, huh?
+[71]  | Hm. Think they all done... gone home. No one's here.
+[72]  | Bubba don't work well without shuteye. I'll get me some.
+[73]  | Bubba's awake and busy as a beaver.
+[74]  | Bubba, too!
+[75]  | No no no no! It broke!
+[76]  | Wo-ho! Bubba thinks this is trapped.
+[77]  | Whoa! Looks like the bad work of nasty children!
+[78]  | Drowning! Bub...ba... bub... bub... a
+[79]  | Okie dokey, Bubba's here.
+[80]  | 
+[81]  | 
+[82]  | 
+[83]  | 
+[84]  | 
+[85]  | 
+[86]  | 
+[87]  | 
+[88]  | 
+[89]  | 
+[90]  | 
+[91]  | 
+[92]  | 
+[93]  | 
+[94]  | 
+[95]  | 
+[96]  | 
+[97]  | 
+[98]  | 
+[99]  | 
+[100] | 
+[101] | 
+[102] | 
+[103] | 
+[104] | 
+[105] | 
+[106] | 
+[107] | 
+[108] | 
+[109] | 
+[110] | 
+[111] | 
+[112] | 
+[113] | 
+[114] | 
+[115] | 

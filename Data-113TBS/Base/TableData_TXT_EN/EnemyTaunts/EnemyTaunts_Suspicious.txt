@@ -1,0 +1,10 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts_Suspicious.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText,szTextCensored
+# ID	字段	译文
+0	szText	Attention, everyone! We've got possible contact!
+1	szText	Listen everyone, there's some weird shit going on.
+2	szText	Can someone check out these noises?
+3	szText	Possible contact! Oh, I hope it's them. I haven't killed anything in a long time.
+4	szText	Let me guess, another false alarm.
+5	szText	Can someone else check it out, please?

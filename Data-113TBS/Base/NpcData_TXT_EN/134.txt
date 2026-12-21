@@ -1,0 +1,35 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 134.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 27   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | What do you want?
+[2]  | You again.
+[3]  | Ah... Should have never married that woman. Damn baby factory. Every time I turned around she was poppin' one out.
+[4]  | Kinda like her workin' at the prison, ya know. Lets her get rid of her, uh, natural aggression. Haha, woman's got plenty of it.
+[5]  | Whatcha want me to do with that?
+[6]  | Kids been drivin' me nuts. But, hey, heh, sure beats workin' for a living.
+[7]  | You don't know my wife, do ya? Cause if ya did, ya'd know that threatening and screaming be like normal conversation for me.
+[8]  | And get my ass shot off, you gotta be kiddin'.
+[9]  | I-I'm hurtin' too much to talk.
+[10] | Ain't got time to spare right now.
+[11] | Sure, but there better be no strings attached.
+[12] | What's YOUR problem, buddy?
+[13] | Heck of a fire fight happening out there. How about you deal with that first?
+[14] | Maybe it's not what you want, but what I do that matters. Listen up. I have had it with that broad. You know my wife? She's the warden over at the prison, and I tell ya, the world's about to come down on her head.
+[15] | Now, it ain't no secret that you're gonna be a part of that. Well, I ain't gonna be here when everything hits the fan! I'll be honest, the marriage was a "put up and put out" deal for dollars. Yeah, it was fine for a while.
+[16] | Then, everytime I turn around, she's pinching another kid, and what does she care? I gotta look after them all. We have one more, man, and I am drownin' it. I'm telling ya, it's as simple as that.
+[17] | Get this! My wife? She's home for ONE SINGLE HOUR a day, for dinner. Which, I might add, I get to cook. She strolls in at 5 and bitches if it ain't on the table. Man, I am not her goddamn slave. Then, back to work she goes.
+[18] | Figured the way you're looking at me, ya kinda plan to nail her yourself. Well, don't be thinking I'm gonna stand in your way. I got a fair chunk of insurance on the broad. Why, I'll even give you the layout of the prison...
+[19] | Now, getting to her through the front entrance is like swimming through a school of piranhas, what with all the damn guards. But, in her office, she's got these tear gas switches. I tell ya, she's a sick broad.
+[20] | Anyway, the one on the left warns the guards that she's about to let loose with the juice. The one on the right sprays it out. So, no warning, no gas masks. Figure you can puzzle the rest out.
+[21] | Might find this useful. You see the path right outside our door? Well, it'll lead you right to her office. Shouldn't be hard to follow. It's got about as much movement as she does when she's on her back.
+[22] | But I'll tell ya, she has got the hearing of a hawk. I could never sneak by her in the middle of the night. Like I mentioned, she's home for dinner at 5. Kids get a strict 5 minutes of quality time each. I get 3.
+[23] | You know what? I don't feel like dancing around it anymore. You looking for my wife? Well, here's the key to her office. But watch out. That broad's like a cobra. And your timing isn't very good either.
+[24] | Buddy, you did me the biggest favor in the world, there's absolutely no need to threaten me. I adore you.
+[25] | As soon as this war is over, I think I'm gonna look into getting a pro sports franchise in Arulco. Thinking football...the Arulco Bloodcats. And free beer at every game with the purchase of a seat.
+[26] | Oh... What am I saying here? You must be part of the group who whacked  my wife, the warden. Let me shake your hand. I can't tell you how many times I thought of doing it myself. Never met a meaner broad in my life.
+[27] | Woman kept having children and making me stay home with them. Spent all of an hour a day with 'em, she did. Good riddance, I say. She won't be missed.

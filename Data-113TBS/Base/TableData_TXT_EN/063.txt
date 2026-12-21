@@ -1,0 +1,88 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 063.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 80   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Naughty man!
+[2]  | Me see dem! Me see da naughty man!
+[3]  | Me got big problems.
+[4]  | Rotten bug there.
+[5]  | Oh... that a big bug. We no have dem in Metavira.
+[6]  | Me have bad dreams now.
+[7]  | Me hear sound.
+[8]  | Smell... bad.
+[9]  | Me worry... Me no like dis.
+[10] | Me no want to see rotten bugs.
+[11] | Too much bugs. Crazy rotten bugs.
+[12] | Me find it.
+[13] | Me see something.
+[14] | Me look for bullet.
+[15] | Me sick. Sick bad.
+[16] | 
+[17] | 
+[18] | 
+[19] | Me all crazy.
+[20] | Crazy gun no working.
+[21] | Dey want kill me!
+[22] | Dat hurt, Mr. Jack.
+[23] | Uhh, me feel dat.
+[24] | Me no see nothing.
+[25] | Hmm, me see red water leave body.
+[26] | Ahh, must go to bed soon.
+[27] | Me missing air.
+[28] | Goodbye naughty man!
+[29] | Me kill de bug.
+[30] | 
+[31] | 
+[32] | 
+[33] | 
+[34] | Me no want dis to happen to me.
+[35] | 
+[36] | Me finish, bossman.
+[37] | No, bossman.
+[38] | Me kill da woman. Da bossman woman.
+[39] | Me kill bossman bug!
+[40] | Me no like dis people.
+[41] | Me miss Metavira much.
+[42] | Me miss de old guys. But me no miss Vinny.
+[43] | Air machine!
+[44] | Who buy dis?
+[45] | 
+[46] | 
+[47] | Me good.
+[48] | Okay.
+[49] | Me no know what happen?
+[50] | 
+[51] | 
+[52] | 
+[53] | 
+[54] | 
+[55] | Me no get money.
+[56] | No money, long time. Me go back to what I do before.
+[57] | Me no see.
+[58] | Me no understand.
+[59] | Me like dis people.
+[60] | Naughty men here.
+[61] | Naughty men still here.
+[62] | 
+[63] | Me like dat.
+[64] | Me, see boy.
+[65] | Okay.
+[66] | Naughty men all dead.
+[67] | Where be rest of stuff?
+[68] | Goodbye, bad woman.
+[69] | Dog!
+[70] | Me? I do what now? Me got nothin' to do...
+[71] | Naughty men go away.
+[72] | Me sleep now.
+[73] | Me work now.
+[74] | Me same.
+[75] | It no be working.
+[76] | Look funny. Maybe go boom.
+[77] | What dat?
+[78] | Tell sister... Hamous fight... like man... He die big bossman...
+[79] | Me here. Me no know what to do.
+[80] | 

@@ -1,117 +1,125 @@
-Enemy soldier present.
-I've crept into an enemy.
-Enemy soldiers!
-That's disgusting.
-It looks dangerous.
-How could this happen?
-What's the deal again?
-The atmosphere here is gloomy.
-They're telling some pretty funny stories about you around here!
-I'm not scared! You think being a mime is easy?
-Margaret!
-Caught a glimpse of something.
-Oh, look!
-Need ammunition urgently.
-It feels like I'm... I'm on my last breath...
-How could this happen? I just moved into Margaret's place. Is she really dead?
-
-
-What's the deal again?
-When I pull the trigger nothing happens!
-I'm a target!
-Take five?
-They aren't kidding!
-It will be tricky.
-This is real blood I'm spilling.
-Right now I just want to live through the day.
-Take five?
-Good show!
-Good show!
-Fox is a whore. A cheap whore with wondering eyes, who should be killed slowly with deliberate pain and plenty of suffering. I'm so excited!
-
-
-I'm sorry...
-That's disgusting.
-The atmosphere here is gloomy.
-Our goal has been accomplished.
-I won't do that.
-Good show! She's gone.
-Right now? I'm just grateful to be alive.
-It's quite apparent that you and I will never reach a compromise.
-Despite our best intentions, we will not be able to complete our goal.
-I passed around the hat far too many times in my previous career.
-Margaret!
-It's garbage.
-Margaret said it would be non-stop action. Well this place has about as much action as most of the street corners I performed on.
-I could move in right behind you and you'd never know it!
-I acquired some battle experience. Perhaps it will lead to more work. Thank you.
-I'm not convinced you know what you're doing.
-I can't see how I can stay.
-Oh look. It's that harlot Guzzman!
-
-I know Margaret comes off as a bit of a hard shell, but she's really a pussycat once you get to know her.
-
-
-I've been lucky enough to receive a number of offers. I'm soliciting a signing bonus from anyone who's interrested in employing me.
-We're reaching the final stage.
-Margaret!
-I'm not strong enough.
-Keep talking.
-Right now? I just want to live through the day.
-I'm just grateful to be alive.
-Though my knowledge is limited, we appear to have made out like bandits on the deal.
-
-Oh, look!
-You must have been hard pressed to have asked me.
-We've cancelled that troop's ticket.
-My knowledge of these type of things is limited. However, there's no mistaking the fact that you were severely ripped off.
-We were unable to reach any type of compromise.
-It looks dangerous.
-Despite some frightening moments it was really quite a thrill.
-I never imagined being a mercenary would be this easy!
-Give me a little while.
-I just want to live through the day.
-Keep talking.
-It's garbage.
-It looks dangerous.
-I don't know much about booby traps, but those bumps in the ground sure look weird.
-I can't go much longer! I'm going under!
-I just got there.
-
-I'm pretty new at this. I wouldn't be comfortable not knowing who I was going to be working with on any given day.
-It's not possible. Working for you seems too dangerous at the moment.
-And you may recall that we were unable to reach any type of compromise before, so there isn't much point in trying again.
-Well, I didn't get shot at the party, but I did get Salmonella poisoning from undercooked barbacue. I won't be able to make it.
-I'm performing at a birthday party. I don't get paid very well, but at least I know I won't get shot.
-It's quite apparent that you and I will never reach a compromise.
-I can't work with Fox. She's causing all kinds of trouble. It's only a question of time before somebody on the team pays a price for her behaviour.
-
-
-Oh, I've forgot all about this dinner dance tonight being put on by the society of lesbian mimes.
-You're offering the best package, so I'm joining with you.
-I don't see why not. Sure, I'm in.
-Working with Stella would be real special. Alright, I'll ignore my concerns about you for the chance.
-
-
-The atmosphere here is gloomy. Nothing ever goes right and nothing gets done. When you're serious about completing a mission you can call me.
-Would you like me to act it out for you? I said...
-The way it was explained to me you have to have the cash on you.
-I'm going to leave now and see if I can't hook up with a more stable assingment.
-I'm new at this and too many of our people are getting killed. I'm not taking any more chances. I'm leaving.
-I can't work with Fox. She's causing all kinds of trouble. It's only a question of time before somebody on the team pays a price for her behaviour.
-
-
-Margaret and I are a team.
-
-
-Would you like me to act it out for you? I said...
-I'm sorry but you simply aren't offering the best package.
-I am as quiet as a mouse... That is, after all, how I got my nickname.
-Keep talking.
-Why did you even ask me to come?
-We might be able to work something out. Give me a little while to think about it.
-I really don't think so. I'm not convinced you know what you're doing.
-Fox, she's flaunting herself and making the situation unnecessarily dangerous for everybody.
-
-Wow! Margaret said it wouldn't be too long before I saw action and made some money.
-For the new girl in town I seem to be doing alright. A raise already!
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 245.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Enemy soldier present.
+[2]   | I've crept into an enemy.
+[3]   | Enemy soldiers!
+[4]   | That's disgusting.
+[5]   | It looks dangerous.
+[6]   | How could this happen?
+[7]   | What's the deal again?
+[8]   | The atmosphere here is gloomy.
+[9]   | They're telling some pretty funny stories about you around here!
+[10]  | I'm not scared! You think being a mime is easy?
+[11]  | Margaret!
+[12]  | Caught a glimpse of something.
+[13]  | Oh, look!
+[14]  | Need ammunition urgently.
+[15]  | It feels like I'm... I'm on my last breath...
+[16]  | How could this happen? I just moved into Margaret's place. Is she really dead?
+[17]  | 
+[18]  | 
+[19]  | What's the deal again?
+[20]  | When I pull the trigger nothing happens!
+[21]  | I'm a target!
+[22]  | Take five?
+[23]  | They aren't kidding!
+[24]  | It will be tricky.
+[25]  | This is real blood I'm spilling.
+[26]  | Right now I just want to live through the day.
+[27]  | Take five?
+[28]  | Good show!
+[29]  | Good show!
+[30]  | Fox is a whore. A cheap whore with wondering eyes, who should be killed slowly with deliberate pain and plenty of suffering. I'm so excited!
+[31]  | 
+[32]  | 
+[33]  | I'm sorry...
+[34]  | That's disgusting.
+[35]  | The atmosphere here is gloomy.
+[36]  | Our goal has been accomplished.
+[37]  | I won't do that.
+[38]  | Good show! She's gone.
+[39]  | Right now? I'm just grateful to be alive.
+[40]  | It's quite apparent that you and I will never reach a compromise.
+[41]  | Despite our best intentions, we will not be able to complete our goal.
+[42]  | I passed around the hat far too many times in my previous career.
+[43]  | Margaret!
+[44]  | It's garbage.
+[45]  | Margaret said it would be non-stop action. Well this place has about as much action as most of the street corners I performed on.
+[46]  | I could move in right behind you and you'd never know it!
+[47]  | I acquired some battle experience. Perhaps it will lead to more work. Thank you.
+[48]  | I'm not convinced you know what you're doing.
+[49]  | I can't see how I can stay.
+[50]  | Oh look. It's that harlot Guzzman!
+[51]  | 
+[52]  | I know Margaret comes off as a bit of a hard shell, but she's really a pussycat once you get to know her.
+[53]  | 
+[54]  | 
+[55]  | I've been lucky enough to receive a number of offers. I'm soliciting a signing bonus from anyone who's interrested in employing me.
+[56]  | We're reaching the final stage.
+[57]  | Margaret!
+[58]  | I'm not strong enough.
+[59]  | Keep talking.
+[60]  | Right now? I just want to live through the day.
+[61]  | I'm just grateful to be alive.
+[62]  | Though my knowledge is limited, we appear to have made out like bandits on the deal.
+[63]  | 
+[64]  | Oh, look!
+[65]  | You must have been hard pressed to have asked me.
+[66]  | We've cancelled that troop's ticket.
+[67]  | My knowledge of these type of things is limited. However, there's no mistaking the fact that you were severely ripped off.
+[68]  | We were unable to reach any type of compromise.
+[69]  | It looks dangerous.
+[70]  | Despite some frightening moments it was really quite a thrill.
+[71]  | I never imagined being a mercenary would be this easy!
+[72]  | Give me a little while.
+[73]  | I just want to live through the day.
+[74]  | Keep talking.
+[75]  | It's garbage.
+[76]  | It looks dangerous.
+[77]  | I don't know much about booby traps, but those bumps in the ground sure look weird.
+[78]  | I can't go much longer! I'm going under!
+[79]  | I just got there.
+[80]  | 
+[81]  | I'm pretty new at this. I wouldn't be comfortable not knowing who I was going to be working with on any given day.
+[82]  | It's not possible. Working for you seems too dangerous at the moment.
+[83]  | And you may recall that we were unable to reach any type of compromise before, so there isn't much point in trying again.
+[84]  | Well, I didn't get shot at the party, but I did get Salmonella poisoning from undercooked barbacue. I won't be able to make it.
+[85]  | I'm performing at a birthday party. I don't get paid very well, but at least I know I won't get shot.
+[86]  | It's quite apparent that you and I will never reach a compromise.
+[87]  | I can't work with Fox. She's causing all kinds of trouble. It's only a question of time before somebody on the team pays a price for her behaviour.
+[88]  | 
+[89]  | 
+[90]  | Oh, I've forgot all about this dinner dance tonight being put on by the society of lesbian mimes.
+[91]  | You're offering the best package, so I'm joining with you.
+[92]  | I don't see why not. Sure, I'm in.
+[93]  | Working with Stella would be real special. Alright, I'll ignore my concerns about you for the chance.
+[94]  | 
+[95]  | 
+[96]  | The atmosphere here is gloomy. Nothing ever goes right and nothing gets done. When you're serious about completing a mission you can call me.
+[97]  | Would you like me to act it out for you? I said...
+[98]  | The way it was explained to me you have to have the cash on you.
+[99]  | I'm going to leave now and see if I can't hook up with a more stable assingment.
+[100] | I'm new at this and too many of our people are getting killed. I'm not taking any more chances. I'm leaving.
+[101] | I can't work with Fox. She's causing all kinds of trouble. It's only a question of time before somebody on the team pays a price for her behaviour.
+[102] | 
+[103] | 
+[104] | Margaret and I are a team.
+[105] | 
+[106] | 
+[107] | Would you like me to act it out for you? I said...
+[108] | I'm sorry but you simply aren't offering the best package.
+[109] | I am as quiet as a mouse... That is, after all, how I got my nickname.
+[110] | Keep talking.
+[111] | Why did you even ask me to come?
+[112] | We might be able to work something out. Give me a little while to think about it.
+[113] | I really don't think so. I'm not convinced you know what you're doing.
+[114] | Fox, she's flaunting herself and making the situation unnecessarily dangerous for everybody.
+[115] | 
+[116] | Wow! Margaret said it wouldn't be too long before I saw action and made some money.
+[117] | For the new girl in town I seem to be doing alright. A raise already!

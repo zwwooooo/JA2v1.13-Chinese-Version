@@ -1,0 +1,123 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 044.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 115   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Oh, my!
+[2]   | Oh, non, I had hoped we would not be meeting them now!
+[3]   | I want to go home!
+[4]   | Mon Dieu, another one!
+[5]   | Mon Dieu! What in the world is that? I cannot believe it! I do not want to believe it.
+[6]   | Zut alors! The horrible things have been this way!
+[7]   | There is a noise!
+[8]   | I recognize that foul odor! It's the odor of those horrible creatures!
+[9]   | I sense that we are entering the door of danger.
+[10]  | I will just die if I have to see another one of those terrible monsters!
+[11]  | Help! Help!
+[12]  | Look there.
+[13]  | What is that I see?
+[14]  | My gun is void of ammo!
+[15]  | I don't want to die here...not here...don't let me die here.
+[16]  | Mon Dieu, Biff, you can't be dead! My poor Biff! Surely we should turn back now and go home, simply out of respect for Biff, yes?
+[17]  | 
+[18]  | Oh, Lynx, what a waste! Such beauty, such skill... and your hands, I love your hands... this is too sad, I cannot possibly go on. Perhaps I leave this Godforsaken place now.
+[19]  | The stress is beginning to affect my thoughts...
+[20]  | Now my gun is jammed! This is hopeless!
+[21]  | This is insanity! I'm going to be killed!
+[22]  | For a moment, I thought I was with the angels. Now I find I'm still in this enfer. My suffering knows no bounds.
+[23]  | They have alarmed my fear. I am terrified of death.
+[24]  | That is an impossible target.
+[25]  | Spilling blood for this cursed mission. How much more am I expected to do?
+[26]  | I feel faint. I simply cannot go on without sleep.
+[27]  | The air of Arulco is heavy. I am suffocated.
+[28]  | I killed somebody!
+[29]  | It is dead.
+[30]  | 
+[31]  | 
+[32]  | This Meltdown, she is not a woman at all. She is an affront to the female sex!
+[33]  | I cannot stand to be with Meltdown any longer. She is offensive and unfeminine and deserves only contempt. Good luck to you. I want no more of this!
+[34]  | That is revolting!
+[35]  | I don't believe I can go through with this... I am terrified.
+[36]  | Is there something else for me to do?
+[37]  | Absolutely not. I am nobody's dog.
+[38]  | She's dead. By my hand. I sense a feeling of power for the first time in my life. I like it!
+[39]  | All right, she's dead. I must get out of here and shower, or I will never feel clean again.
+[40]  | I hate to waste my brain thinking about that fool.
+[41]  | Right now, I would like to be back in my apartment, taking a hot bath and sipping champagne. Perhaps, I might be inspired to forget I was ever here.
+[42]  | The lowest of the low, the dust of humanity!
+[43]  | Enemy planes heading directly for us!
+[44]  | Don't we deserve something better than these crude implements? I cannot be at war without decent implements!
+[45]  | Mon Dieu! How do I find myself in this... I am terrified. My nerves are frail. I dream of being safe under the covers of my bed.
+[46]  | 
+[47]  | I make progress, non?
+[48]  | Perhaps there is a method that makes more sense?
+[49]  | I foresaw this! Not that anyone would have listened to me!
+[50]  | 
+[51]  | 
+[52]  | Excellent, Biff! Is it any wonder I like you...that is, like working with you so much?
+[53]  | 
+[54]  | You see now? Trust Lynx!
+[55]  | This job is taxing my sanity and not taxing my pocketbook. I am sorry. I can take this no longer. I leave now.
+[56]  | 
+[57]  | Merde! I have lost my eyes.
+[58]  | It is my fear that you have asked the wrong person.
+[59]  | Someone I would enjoy knowing more deeply.
+[60]  | The enemy is present.
+[61]  | Hopefully, someone will locate the remaining enemies, so they will no longer be a danger to me, eh... us.
+[62]  | 
+[63]  | Oh, mon dieu! That was more satisying than an orgasm.
+[64]  | Finalement. We have located the lost boy.
+[65]  | Oh well. It was fun while it lasted, non?
+[66]  | Tres bon! The enemies are no more.
+[67]  | Attend, something is missing here.
+[68]  | She was no good. She deserved all that come upon her and, perhaps, more.
+[69]  | Chat!
+[70]  | I wish there were champagne so we could celebrate with civility. But then, good friends are the most important thing.
+[71]  | The enemy, he has retreated.
+[72]  | I must sleep now. I will be much better when I wake.
+[73]  | I am up now, and starting where I stopped.
+[74]  | Mais oui! Me, too.
+[75]  | I cannot work with this... this stuff. It is broken.
+[76]  | Look! Careful, I think it holds danger.
+[77]  | Hmm. I think the enemy is trying to conceal something terrible.
+[78]  | Mon dieu! I am... drowning!
+[79]  | I have arrived! Something I can do now?
+[80]  | 
+[81]  | 
+[82]  | 
+[83]  | 
+[84]  | 
+[85]  | 
+[86]  | 
+[87]  | 
+[88]  | 
+[89]  | 
+[90]  | 
+[91]  | 
+[92]  | 
+[93]  | 
+[94]  | 
+[95]  | 
+[96]  | 
+[97]  | 
+[98]  | 
+[99]  | 
+[100] | 
+[101] | 
+[102] | 
+[103] | 
+[104] | 
+[105] | 
+[106] | 
+[107] | 
+[108] | 
+[109] | 
+[110] | 
+[111] | 
+[112] | 
+[113] | 
+[114] | 
+[115] | 

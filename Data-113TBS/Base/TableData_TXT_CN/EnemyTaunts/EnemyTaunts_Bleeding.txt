@@ -1,0 +1,16 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts_Bleeding.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText,szTextCensored
+# ID	字段	译文
+0	szText	我在流血！
+1	szText	我出血了！
+2	szText	大家赶紧停下手中的活来帮帮我！
+3	szText	唔...是血
+4	szText	我需要治疗！
+5	szText	我在喷血！
+6	szText	嘿！尝起来确实有铁锈味！
+7	szText	呃，我有点头晕了！
+8	szText	能记到我的献血卡上吗？
+9	szText	我在流血...应该是他们不是我！
+10	szText	需要缝上几针！
+11	szText	哦不...我珍贵的血！

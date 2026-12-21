@@ -1,0 +1,36 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 106.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 28   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Well, hello there. Fred Morris, head miner here. Pleasure to meet you.
+[2]  | Nice to see a friendly face.
+[3]  | This weather, the war, you name it - it's all El Nino, I'm telling you. Making people kinda crazy, it is.
+[4]  | I think all you outsiders are getting the wrong impression of the country. Been here all my life, and it wasn't always like this.
+[5]  | You probably need it more than I do.
+[6]  | Word's gotten around about you. Not all bad, nor all good.
+[7]  | I understand you're under a lot of stress, but that's really no way to talk to somebody.
+[8]  | Oh, no thanks. I got all I can handle right here.
+[9]  | Get me a doctor?
+[10] | Well, I expect you have things to do, so I won't keep you.
+[11] | Yeah, that did the trick.
+[12] | I don't understand!
+[13] | I was hoping I'd get to meet you. I knew when I did that me and my men would be finally liberated from the clutches of that slave driving... dictator! The Queen's in a class by herself when it comes to cruelty.
+[14] | To show my appreciation, I'm prepared to continue mining and turn the proceeds over to you. I'll gather the men I can, and the ore we dig is yours. You have to understand, though, a lot of the men are scared.
+[15] | Scared the Queen will return to punish them... I won't be able to convince all of them. That will be up to you. They need to know you're for real. That you're here to stay.
+[16] | If Deidranna does take back this town, the people will work for her like nothing happened. It's what they know. It's how they stay alive. You mustn't hold it against any one of us.
+[17] | I'm sure you'll find the same attitude amongst the other mine foremen and their workers. Heck! This whole country is hopeful, but we will remain cautious out of fear.
+[18] | I have some alarming news. It appears we're nearing the end of the ore deposit. Could be a matter of days before production starts to drop-off, then a couple more days before the mine is closed altogether.
+[19] | Unfortunately, I had to close the mine. A couple of my men say they spotted huge, hideous bugs down there. I don't know how true it is, but I can't allow anyone to work until I'm sure it's safe.
+[20] | Thank God! Thought you'd never be back. My men have been through an extremely rough time. I hope you'll make every effort to prevent that from happening again.
+[21] | I'll make time for you, once you inflict some peace on the area.
+[22] | You're turning out to be the answer to all our prayers.
+[23] | Thought you might want to be brought up-to-speed. The mine is currently running at full capacity. My men are behind you one hundred percent.
+[24] | Things could be going better. I'm still having problems recruiting workers. Hate to say it, but the people around here lack confidence in your ability to win this thing.
+[25] | Kind of quiet around here since the mine's been closed. It's too bad the lode went dry. I must say, I miss the responsibility the job gave me. You know, I personally carried the last nugget out...
+[26] | There are probably others who need it more.
+[27] | We've had another incident with those creatures. I had to shut down the mine again.
+[28] | Looks like everything's okay. I got the men to come back to work, too. Have to say, though, if I so much as suspect one of those creature things again, I'm stopping everything.

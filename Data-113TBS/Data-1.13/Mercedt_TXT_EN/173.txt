@@ -1,117 +1,125 @@
-Our friends are here again...
-Time to work...
-Holy Shit...
-Can you see what I see? Maggot alarm!
-Holy Shit! I have an insect allergy - is that a maggot?
-Well, it wasn't wolves - could be maggots...
-Sshh, hear that?
-I believe these insects cripple their enemies with their smell.
-It's too quiet for my liking...
-I think the maggots are near.
-C'MON...I'm your natural enemy - you don't believe it, eh?
-Something there!
-What's that there?
-Out of ammo! Reload!
-Won't last long without a medic...
-Verdammt Rudolf...I never thought they would get YOU. 
-
-Fidel, you're not dead! C'mon, stop acting!  Neiiin! He IS dead!
-What did I just want?
-Damn gun's jammed!
-Heavy shit here...
-That was hard to take...
-A near miss there...!
-No line of fire!
-I must stop this bleeding - fast.
-I really need some sleep.
-I need to breathe...
-It's all over for you...
-Ha! At last...
-I can take punishment - what I CAN'T take is that verdammt New-Age Thor. He better put his dick in his mouth...schnell.
-
-We have AT LEAST TWO lunatics here...there's Numb of course...- and the guy who hired him!
-Auf Wiedersehen, Mikey boy.
-Ouh! Red white and gray - and you're NOT ok! Heh-heh-heh
-
-Ready.
-I will not do that.
-She wasn't my type anyway.
-Jaaa! That finishes the monster maggot!
-I think it's time for a change - an idiot-free occupation this time...
-Arulco, hah...how interesting...
-This here is the company my Mom always warned me about....
-Air raid!
-They seem to think we don't need good equipment. I don't like that...
-This team has a lot to learn...but they don't put their minds to it...
-
-Not bad....I'm getting even better!
-We could send Deidranna a fax with our attack plan. That would be just as effective.
-Perhaps sarcasm is lost on some people...YES...the fax!
-If I'd known I'd have to listen to that windbag Thor, I would NOT have been here!
-
-Yees, Rudolf, you are the MAAAAN!
-
-That Fidel is priceless! Did you SEE THAT?
-To extend now? Too early, I think. 
-Holy Shit! Mike?
-What the hell...my eyes...burning...I'm blind!!
-Cannot be done!
-Quite pleasant, these people.
-Enemy presence...be alert.
-The enemy is still here - you must be careful.
-What's this?
-Good workmanship...
-Hey, that looks like Joey! After him!
-We have come to bring order to Arulco. You can depend on us to help you.
-Enemy eliminated - now we can look around in peace...
-Someone has been playing with our shipment.   Corrupt bastards!
-She was definitely NOT better class...
-A big cat...
-This was a good and important mission, perfectly organised and commanded. I enjoyed it. I would like to work with this team again.
-Not all of the enemy are dead, but there are no more here. I believe they have retreated.
-I'm losing my concentration...time to rest.
-Now I'm ready.
-And another here!
-This THING isn't working.
-Looks like a booby trap.
-Something suspicious on the ground there.
-Verdammt..I'm going down...
-Have arrived - await instructions.
-
-I expect outstanding qualities from a commander. From what I hear, you are lacking in that department.
-You lose too many good men - not interested
-Sorry, I'm writing a poem for my girl...and you can't interrupt genius at work.
-Oh, what a shame. If I had known that....mmmm. Remember I am a mercenary - so ask earlier next time, ja?
-Here is Henning von Branitz. I am not available at present. Please  leave a message after the tone.
-Looks like we're finished here. I wish you luck.
-Thor is with you too? Then I must decline. You will find out why. I wish you good luck....you'll need it...
-
-Nein! ... One mission with Numb is enough. Some people cannot learn, but he...he is a crazy shithead. No! NO chance! .
-I would suggest a contract extension, what do you think?
-Agreed!
-I'm on my way.
-You managed to get Rudolf? It will be a pleasure to work with him...even  in spite of certain doubts I have...
-
-Perhaps I'm making a mistake, but I won't miss out on the chance of a mission with Fidel
-I never thought you would ever ask me to work for you again...I live and learn!
-I said...
-The word merc means mercenary - and THAT means money. I don't work for charities...
-This is bad for the reputation...
-So, you are as rich as Croesus...one guy dies, you buy another, fine.  But for me your death rate is too high - much too high...
-I have a bad feeling about that Thor...like repairing his face by force.. A contract extension? No chance.
-
-You want to know in a word why I'm not renewing.......NUMB!
-Rudolf and me are a good team. I can't say that about many I know... In other words, I'm in.
-
-When I was an instructor on Cuba, I knew a guy like Fidel.  Good times...so because of Fidel I'll sign up...but for the record - it's not because I find your mission so attractive.
-I said...
-Your bank account is shitty - impossible.
-Hello!
-
-I don't have all the time in the world...
-How long should the contract be?
-Call again - but only when you know what you want.
-I'm telling you now - I HATE working with Thor.
-
-Just reminding you - my contract will soon be up.
-I have improved yet again. And experience pays, they say...but in cash, I hope.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 173.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Our friends are here again...
+[2]   | Time to work...
+[3]   | Holy Shit...
+[4]   | Can you see what I see? Maggot alarm!
+[5]   | Holy Shit! I have an insect allergy - is that a maggot?
+[6]   | Well, it wasn't wolves - could be maggots...
+[7]   | Sshh, hear that?
+[8]   | I believe these insects cripple their enemies with their smell.
+[9]   | It's too quiet for my liking...
+[10]  | I think the maggots are near.
+[11]  | C'MON...I'm your natural enemy - you don't believe it, eh?
+[12]  | Something there!
+[13]  | What's that there?
+[14]  | Out of ammo! Reload!
+[15]  | Won't last long without a medic...
+[16]  | Verdammt Rudolf...I never thought they would get YOU. 
+[17]  | 
+[18]  | Fidel, you're not dead! C'mon, stop acting!  Neiiin! He IS dead!
+[19]  | What did I just want?
+[20]  | Damn gun's jammed!
+[21]  | Heavy shit here...
+[22]  | That was hard to take...
+[23]  | A near miss there...!
+[24]  | No line of fire!
+[25]  | I must stop this bleeding - fast.
+[26]  | I really need some sleep.
+[27]  | I need to breathe...
+[28]  | It's all over for you...
+[29]  | Ha! At last...
+[30]  | I can take punishment - what I CAN'T take is that verdammt New-Age Thor. He better put his dick in his mouth...schnell.
+[31]  | 
+[32]  | We have AT LEAST TWO lunatics here...there's Numb of course...- and the guy who hired him!
+[33]  | Auf Wiedersehen, Mikey boy.
+[34]  | Ouh! Red white and gray - and you're NOT ok! Heh-heh-heh
+[35]  | 
+[36]  | Ready.
+[37]  | I will not do that.
+[38]  | She wasn't my type anyway.
+[39]  | Jaaa! That finishes the monster maggot!
+[40]  | I think it's time for a change - an idiot-free occupation this time...
+[41]  | Arulco, hah...how interesting...
+[42]  | This here is the company my Mom always warned me about....
+[43]  | Air raid!
+[44]  | They seem to think we don't need good equipment. I don't like that...
+[45]  | This team has a lot to learn...but they don't put their minds to it...
+[46]  | 
+[47]  | Not bad....I'm getting even better!
+[48]  | We could send Deidranna a fax with our attack plan. That would be just as effective.
+[49]  | Perhaps sarcasm is lost on some people...YES...the fax!
+[50]  | If I'd known I'd have to listen to that windbag Thor, I would NOT have been here!
+[51]  | 
+[52]  | Yees, Rudolf, you are the MAAAAN!
+[53]  | 
+[54]  | That Fidel is priceless! Did you SEE THAT?
+[55]  | To extend now? Too early, I think. 
+[56]  | Holy Shit! Mike?
+[57]  | What the hell...my eyes...burning...I'm blind!!
+[58]  | Cannot be done!
+[59]  | Quite pleasant, these people.
+[60]  | Enemy presence...be alert.
+[61]  | The enemy is still here - you must be careful.
+[62]  | What's this?
+[63]  | Good workmanship...
+[64]  | Hey, that looks like Joey! After him!
+[65]  | We have come to bring order to Arulco. You can depend on us to help you.
+[66]  | Enemy eliminated - now we can look around in peace...
+[67]  | Someone has been playing with our shipment.   Corrupt bastards!
+[68]  | She was definitely NOT better class...
+[69]  | A big cat...
+[70]  | This was a good and important mission, perfectly organised and commanded. I enjoyed it. I would like to work with this team again.
+[71]  | Not all of the enemy are dead, but there are no more here. I believe they have retreated.
+[72]  | I'm losing my concentration...time to rest.
+[73]  | Now I'm ready.
+[74]  | And another here!
+[75]  | This THING isn't working.
+[76]  | Looks like a booby trap.
+[77]  | Something suspicious on the ground there.
+[78]  | Verdammt..I'm going down...
+[79]  | Have arrived - await instructions.
+[80]  | 
+[81]  | I expect outstanding qualities from a commander. From what I hear, you are lacking in that department.
+[82]  | You lose too many good men - not interested
+[83]  | Sorry, I'm writing a poem for my girl...and you can't interrupt genius at work.
+[84]  | Oh, what a shame. If I had known that....mmmm. Remember I am a mercenary - so ask earlier next time, ja?
+[85]  | Here is Henning von Branitz. I am not available at present. Please  leave a message after the tone.
+[86]  | Looks like we're finished here. I wish you luck.
+[87]  | Thor is with you too? Then I must decline. You will find out why. I wish you good luck....you'll need it...
+[88]  | 
+[89]  | Nein! ... One mission with Numb is enough. Some people cannot learn, but he...he is a crazy shithead. No! NO chance! .
+[90]  | I would suggest a contract extension, what do you think?
+[91]  | Agreed!
+[92]  | I'm on my way.
+[93]  | You managed to get Rudolf? It will be a pleasure to work with him...even  in spite of certain doubts I have...
+[94]  | 
+[95]  | Perhaps I'm making a mistake, but I won't miss out on the chance of a mission with Fidel
+[96]  | I never thought you would ever ask me to work for you again...I live and learn!
+[97]  | I said...
+[98]  | The word merc means mercenary - and THAT means money. I don't work for charities...
+[99]  | This is bad for the reputation...
+[100] | So, you are as rich as Croesus...one guy dies, you buy another, fine.  But for me your death rate is too high - much too high...
+[101] | I have a bad feeling about that Thor...like repairing his face by force.. A contract extension? No chance.
+[102] | 
+[103] | You want to know in a word why I'm not renewing.......NUMB!
+[104] | Rudolf and me are a good team. I can't say that about many I know... In other words, I'm in.
+[105] | 
+[106] | When I was an instructor on Cuba, I knew a guy like Fidel.  Good times...so because of Fidel I'll sign up...but for the record - it's not because I find your mission so attractive.
+[107] | I said...
+[108] | Your bank account is shitty - impossible.
+[109] | Hello!
+[110] | 
+[111] | I don't have all the time in the world...
+[112] | How long should the contract be?
+[113] | Call again - but only when you know what you want.
+[114] | I'm telling you now - I HATE working with Thor.
+[115] | 
+[116] | Just reminding you - my contract will soon be up.
+[117] | I have improved yet again. And experience pays, they say...but in cash, I hope.

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>	
 <!--     
         o(Information about ALTERNATIVE_IMP_CREATION and REDUCED_IMP_CREATION)
 
@@ -104,7 +104,7 @@
 		That said, maybe if editing the additional backgrounds, be a little considerate to avoid a complete no show with REDUCED_IMP_CREATION
 		Anyway, up to anyone to do what they like, just my thoughts on the matter
 			
--->
+-->																																					  
 <BACKGROUNDS>
 	<BACKGROUND>
 		<uiIndex>0</uiIndex>
@@ -1517,9 +1517,9 @@
 	<!-- Robot -->
 	<BACKGROUND>
 		<uiIndex>62</uiIndex>
-		<szName>空的</szName>
-		<szShortName>空的</szShortName>
-		<szDescription>无背景</szDescription>
+		<szName>Robot</szName>
+		<szShortName>Robot</szShortName>
+		<szDescription>诞生于谷仓，仅凭一堆破烂零件拼装而成的这台机械作战单元，在它的创造者眼中，至少代表着未来战争的全新形态……</szDescription>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>

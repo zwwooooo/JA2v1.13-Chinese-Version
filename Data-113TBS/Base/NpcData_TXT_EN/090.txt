@@ -1,0 +1,30 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 090.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 22   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | I don't know no Joey...
+[2]  | Haven't ya got something better to do? Like...isn't there a war going on or something?
+[3]  | She's not my real mother, you know.
+[4]  | She said it was okay - I swear.
+[5]  | I don't want nothing from you.
+[6]  | Ya know, I could show ya around. Introduce you to some of the nicer girls in San Mona.
+[7]  | Ya sound just like my dad.
+[8]  | No way. I didn't come up here to get killed, you know. I came up here to get... ah, never mind.
+[9]  | Uggh... mommy... mommy!
+[10] | Just leave me alone.
+[11] | I bet ya won't even give me a chance to spend it before you force me to go home.
+[12] | Okay, I'll go with you. Just don't let anything happen to me. My mom will be really disappointed if she isn't the one that gets to kill me.
+[13] | What ya doing? You can't just leave me here! I'll be good... I swear.
+[14] | I hope my dad's not drunk when I get home. He's gonna kill me... Well maybe, if I'm lucky, he won't be there.
+[15] | I got lost, Mom... I took a wrong turn, and then I was a little confused as to where I was... and then they found me... I was really lucky, Mom.
+[16] | Okay, Mom... Uhh, dad hasn't been drinking, has he?
+[17] | I don't want to join you. I don't want to have anything to do with you. I just want to be left alone down here.
+[18] | I tell you what... Since I know you're gonna save my skin with my mom, I'll let you in on something... Somebody's stashing cash down here. There's tons of it!
+[19] | Sure, I'll take it, but I don't need it. This place is full of money.
+[20] | You're crazy!
+[21] | No more foolin' around, okay? I'll do exactly what you tell me - I promise!
+[22] | Make the shooting stop!

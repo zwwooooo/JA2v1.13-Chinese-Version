@@ -1,79 +1,87 @@
-One be here.
-One be here.
-Help me!
-One be here.
-Dis no nice.
-Dis no nice.
-Something be here.
-No nice.
-Dis no nice.
-Dis no nice.
-Help me!
-Something be here.
-Something be here.
-Gun be empty!
-I be hurt... very hurt...
-
-
-
-I no know what to do.
-Gun be broke!
-Help me! I be shoot at!
-I stop for a minute.
-I be shooting here.
-I no know what to do.
-I be hurt... very hurt...
-I stop for a minute.
-I stop for a minute.
-People be dying.
-Dis no nice.
-
-
-
-We be boss now.
-People be dying.
-Dis no nice.
-I no know what to do.
-Dis no nice.
-We be boss now.
-It be safe now.
-No nice.
-It be bad. I no take!
-No be going without me.
-It be bad. I no take!
-Dis no nice.
-I hope one day there be no more guns in Metavira.
-I know best way.
-We be boss now.
-We no have chance.
-We no have chance.
-
-
-
-
-
-Need to go home now.
-Crazy man! He kill everybody!
-Dis no nice.
-I try. I this lot of time.
-I know quiet place...
-I be shooting here.
-It look ok.
-Dis be important!
-
-One be here.
-I go.
-It be safe now.
-It be bad!
-We be boss now.
-One be here.
-Need to go home now.
-It be safe now.
-No be going without me.
-No be going without me.
-I know.
-It be broke.
-It be bad. I no take!
-No nice.
-I... be in trouble... No no can swim more...
-Be here!
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 197.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 79   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | One be here.
+[2]  | One be here.
+[3]  | Help me!
+[4]  | One be here.
+[5]  | Dis no nice.
+[6]  | Dis no nice.
+[7]  | Something be here.
+[8]  | No nice.
+[9]  | Dis no nice.
+[10] | Dis no nice.
+[11] | Help me!
+[12] | Something be here.
+[13] | Something be here.
+[14] | Gun be empty!
+[15] | I be hurt... very hurt...
+[16] | 
+[17] | 
+[18] | 
+[19] | I no know what to do.
+[20] | Gun be broke!
+[21] | Help me! I be shoot at!
+[22] | I stop for a minute.
+[23] | I be shooting here.
+[24] | I no know what to do.
+[25] | I be hurt... very hurt...
+[26] | I stop for a minute.
+[27] | I stop for a minute.
+[28] | People be dying.
+[29] | Dis no nice.
+[30] | 
+[31] | 
+[32] | 
+[33] | We be boss now.
+[34] | People be dying.
+[35] | Dis no nice.
+[36] | I no know what to do.
+[37] | Dis no nice.
+[38] | We be boss now.
+[39] | It be safe now.
+[40] | No nice.
+[41] | It be bad. I no take!
+[42] | No be going without me.
+[43] | It be bad. I no take!
+[44] | Dis no nice.
+[45] | I hope one day there be no more guns in Metavira.
+[46] | I know best way.
+[47] | We be boss now.
+[48] | We no have chance.
+[49] | We no have chance.
+[50] | 
+[51] | 
+[52] | 
+[53] | 
+[54] | 
+[55] | Need to go home now.
+[56] | Crazy man! He kill everybody!
+[57] | Dis no nice.
+[58] | I try. I this lot of time.
+[59] | I know quiet place...
+[60] | I be shooting here.
+[61] | It look ok.
+[62] | Dis be important!
+[63] | 
+[64] | One be here.
+[65] | I go.
+[66] | It be safe now.
+[67] | It be bad!
+[68] | We be boss now.
+[69] | One be here.
+[70] | Need to go home now.
+[71] | It be safe now.
+[72] | No be going without me.
+[73] | No be going without me.
+[74] | I know.
+[75] | It be broke.
+[76] | It be bad. I no take!
+[77] | No nice.
+[78] | I... be in trouble... No no can swim more...
+[79] | Be here!

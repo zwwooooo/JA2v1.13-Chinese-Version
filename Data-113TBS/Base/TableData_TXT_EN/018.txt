@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 018.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Bad dudes.
+[2]   | The bad dudes are here. Time for them to taste trouble.
+[3]   | I could use a hand here!
+[4]   | Gotta roach on patrol.
+[5]   | Check out the goon with the jaws! Man, I hope that thing stays outta my face.
+[6]   | I'd say the roaches been busy, man.
+[7]   | I sure as hell heard something.
+[8]   | (sniff...sniff) Let's watch our step. I think there's roach droppings around here.
+[9]   | Gotta stay ready for anything.
+[10]  | This place looks like a roach motel. They got to be around here somewhere.
+[11]  | Hey, dudes, I don't want to be the main course for these hungry goons.
+[12]  | I spotted something.
+[13]  | What's that over there?
+[14]  | Need some lead for this gun!
+[15]  | Don't think I'm gonna make it... If you dudes get desperate, you got my permission to eat me.
+[16]  | Magic, my brother, I owe you more than I can possibly tell ya. I swear I'm gonna avenge your death. I dunno how, but I'll try, man.
+[17]  | I'm gonna miss ya, Grizzly Bear... you were so cool under pressure. I wish I had your nerves, man. Sleep good, dude.
+[18]  | Blood, you were all right, dude. Your martial arts moves always blew me away, man. Save me a chair, dude.
+[19]  | Whoa, I zoned out. What was I in the middle of?
+[20]  | Aw, man, perfect time to jam.
+[21]  | I dunno what a smithereens is, but I'm about to be blown to 'em!
+[22]  | Barely felt it, dudes.
+[23]  | If ya bite it, Ice, who's gonna feed the dog?
+[24]  | We're talking missin' here, dude.
+[25]  | Aw, man, I'm bleedin' all over everything.
+[26]  | I can barely stay awake...
+[27]  | I'm outta breath. Shoulda never smoked.
+[28]  | You're history, dude.
+[29]  | That roach is a goner.
+[30]  | 
+[31]  | 
+[32]  | I got nothing against Bubba, but the way he looks at me... it's like he'd like to string me up. I know his kind, man.
+[33]  | Oh, man! I got Mike! Should get some sort of medal or something.
+[34]  | Whoa, dude... blood bath!
+[35]  | 
+[36]  | What's up, dude?
+[37]  | Don't ask me, man, 'cuz I ain't doin' it.
+[38]  | All right! That dude was no lady...
+[39]  | Yeah! Queen's been spaded, dudes.
+[40]  | That dipshit is full of it.
+[41]  | Things better shape up around here. I got one foot out the door already.
+[42]  | I don't know where most of these dudes get off callin' themselves Mercs. They're more like Jercs.
+[43]  | Bombers overhead! Gotta move our asses!
+[44]  | What kind of rinky-dink equipment is this? Somethin' from a blue-light special?
+[45]  | It'd be kinda cool if we weren't fightin' all the time, and we could just sit around and have a couple of beers and shoot the breeze.
+[46]  | I'm Black, so I can say it: the South Africans got chips on their shoulders a mile high and a mile wide.
+[47]  | On-the-job training, man!
+[48]  | Say, dude, I think your brains are scrambled slightly!
+[49]  | I coulda told you that wasn't gonna work, dude!
+[50]  | 
+[51]  | 
+[52]  | Way to be! Hey, they don't call him Magic for nothing!
+[53]  | Grizzly, you got it goin' on! Such style, dude!
+[54]  | You're the man, Blood!
+[55]  | Keep your shirt on, dude. I'll renew... maybe... once I'm ready.
+[56]  | It's Mike, man! This is a situation, ain't it?
+[57]  | Man that burns. Can't see squat.
+[58]  | This is a long way from happenin', dude.
+[59]  | He was quite the dude.
+[60]  | It looks like there's bad dudes in the area, man.
+[61]  | We got oustanding business. We haven't accounted for all the bad dudes.
+[62]  | 
+[63]  | That dude pissed me off!
+[64]  | Lookie! Lookie! It's the snot-nosed teenager dude. Should probably show him how my daddy would have taken care of things.
+[65]  | Well, she ain't gotta chance, dude, cuz we gonna remove her from the map. Lady's about to find out what's what.
+[66]  | Yeah, dude! Put another sector in the win column. Ain't nothing left breathing here.
+[67]  | You know, back home we break fingers for this sorta stuff, dude. It's not all here.
+[68]  | Shoulda done that sooner, man. She begged for it. It was the righteous thing.
+[69]  | Whoa, man, freaking big cat!
+[70]  | Yeah, we showed 'em what's what. Bet they won't forget us, but I know I won't forget them, dude. It was good hanging with ya.
+[71]  | Company's gone home, dude. We can turn out the lights.
+[72]  | I'm sacking up, dude. Be back.
+[73]  | Rise and shine, man. I'm on it.
+[74]  | I'm the same way here, dude.
+[75]  | Got a job for the fix-it list, dude.
+[76]  | Aw, man... it's set to blow.
+[77]  | Hang back, dudes. Looks kinda iffy around here.
+[78]  | Ah... man... dude... like, I'm going down... Can't do this... dude.
+[79]  | The trip's behind me, dude.
+[80]  | 
+[81]  | Look who's askin'! Not a chance, man. The grapevine says you're bad news.
+[82]  | No way, man. You're the Dr. Kevorkian of the merc world! Nobody survives...
+[83]  | No chance, dude. My new computer's coming. I gotta be here to set it up and everything. You understand that, don'tcha, man?
+[84]  | No can do, man. It's my anniversary, and the wife and I are goin' away for a while. You shoulda told me in advance, man. Maybe I could've juggled it around... well, not in this case, but most of the time.
+[85]  | This is Ice and Roberta Williams. We're not answering the phone right now. We're busy, dude. So, tell us what we can do for you, and we'll call you back!
+[86]  | Okay, dude, I'm hittin' the road. Have fun, keep cool.
+[87]  | 
+[88]  | 
+[89]  | Not a chance. I don't trust Bubba, I don't wanna work with him, and I sure as hell don't want to have to depend on him.
+[90]  | Hey, dude, my contract's comin' due. Time to squat or get off the pot.
+[91]  | Ask and ye shall receive, dude. I'm in.
+[92]  | All right, man. We'll give it a spin.
+[93]  | The hell with everything else. I want to work with Magic. I'm in.
+[94]  | I don't know, dude. You ain't exactly top-of-the-line, y'know? But you got Grizzly signed up, and I guess he knows what he's doing. So, I'm in.
+[95]  | I tell ya, dude, under other circumstances, I'd probably say no. But I think Blood's got a hell of a chance of making it big in this business, and I want to say, "I knew him when." So, I'm in.
+[96]  | Nope, not into it, man. Not my kinda project, not my kinda commander.
+[97]  | Dude, I said...
+[98]  | Trying to live beyond your means, dude?
+[99]  | Okay, you don't have to tell me twice. Just don't come crying to me later when you decide you need the Iceman again.
+[100] | No way, man. You're the Dr. Kevorkian of the merc world! Nobody survives...
+[101] | 
+[102] | 
+[103] | Not a chance. I don't trust Bubba. I don't wanna work with him, and I sure as hell don't want to have to depend on him.
+[104] | The hell with everything else. I want to work with Magic. I'm in.
+[105] | I don't know, dude. You ain't exactly top-of-the-line y'know? But you got Grizzly signed up, and I guess he knows what he's doing. So, I'm in.
+[106] | I tell ya, dude, under other circumstances, I'd probably say no. But I think Blood's got a hell of a chance of making it big in this business, and I want to say, "I knew him when." So, I'm in.
+[107] | Dude, I said...
+[108] | Trying to live beyond your means, dude?
+[109] | Yeah, this is Ice.
+[110] | My motto is, "Friendly service with a smile."
+[111] | This some kind of game?
+[112] | Let's talk schedule. Whatcha got in mind?
+[113] | Y'ever figure out what you want, call me. But don't bust my chops, I got things to do.
+[114] | 
+[115] | 
+[116] | Well, dude, it's almost time for me to split.
+[117] | Yeah, dude, figured if I'm better, my take should be, too. So, I gave my bottom line a little boost.

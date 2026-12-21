@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: civ72.edt
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | You guys from the nightshift?
+[2]  | Uh... hi?
+[3]  | Can't wait until this shift is over.
+[4]  | Hey! Stay away from the machinery.
+[5]  | Am I supposed to know you?
+[6]  | And who are you?
+[7]  | You're not supposed to be here.
+[8]  | Is this a surprise inspection?
+[9]  | What? I'm busy.
+[10] | What is going on?
+[11] | Yes, very interesting. Please bother someone else.
+[12] | And you are...?
+[13] | Are you one of the new guys?
+[14] | I have no time to chat.
+[15] | quote 15

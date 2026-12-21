@@ -1,0 +1,43 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 128.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 35   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | We no meet before... Arnold Brunzwell, Arulco's Blacksmith and Handyman. Whatever the need, I fix it for you in no time. Well, not much time, anyway.
+[2]  | You again, huh? You got work for me, I guess.
+[3]  | Is an old trade, blacksmith. Machines, computers, they no do it right. Take a special hand and eye to get metal into shape.
+[4]  | I fix anything for you, but I no like electronics. Me and Fredo, we have a pact. He no become a blacksmith, I no fix electronics.
+[5]  | Interesting, but I no want it.
+[6]  | Business pick up lately. Arulco's army men blow up everything! Is always something to be fixed. Bad for the country. Good for me.
+[7]  | Hot one outside, no? Dis weather, it make people go crazy! Hunh?
+[8]  | No, hot metal belongs in a forge, not in me. I no want to die.
+[9]  | I suffer, terribly...
+[10] | I get back to work now.
+[11] | Maybe you tell me first what you need fixed.
+[12] | You relax, man. Let me know what I can do for you. I get it done fast, fast, fast. Anything but electronics... get it back to you in about half an hour.
+[13] | I'm thinking, maybe someday, I do the half-hour guarantee, like a pizza place, no? Half-hour for your repair or it's free. Then again, maybe I wait 'til the war is over.
+[14] | Speed and efficiency, they be my mottos.
+[15] | 
+[16] | Something you need fixed, man?
+[17] | All right, then. Let me have a look at what you got.
+[18] | No, man. Not electronics. I told you, Fredo and I have a deal. You take the wirey stuff to him to fix. He in Grumm.
+[19] | Ah, dis looks fine! No need to fix it.
+[20] | Oh, I don't know if I could fix dis! I give it a try. Mean extra work for me, so I charge you a bit more.
+[21] | Yeah, dis stuff? I fix it for you, man. Won't take no time.
+[22] | Is not enough to cover charges here.
+[23] | Yeah, we done then. I appreciate it. Thank you.
+[24] | Thank you, and no forget your change. Is pleasure to deal with the good side.
+[25] | I do best to have it ready for you, as soon as I can.
+[26] | Maybe next time you find something you need.
+[27] | Think you forgot something here.
+[28] | Hey, man. There's only one of me.  You leave some now, and then some more later.
+[29] | You a crazy dog!
+[30] | I closed 'til the shooting stop.
+[31] | It's too dangerous to talk to you. You're not liked in Grumm. People will talk.
+[32] | You're a hero around here. It will be joy to serve you.
+[33] | Better now... I better now.
+[34] | Hey, I say quick service, not magic! I want to do good job! You come  back in a bit, and maybe it be ready.
+[35] | I be closing up now, so if you don't mind, it's time for you to go. You can come back tomorrow, if you like.

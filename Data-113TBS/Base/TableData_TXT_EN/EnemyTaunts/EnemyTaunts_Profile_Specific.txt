@@ -1,0 +1,63 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts_Profile_Specific.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText,szTextCensored
+# ID	字段	译文
+0	szText	Oh, Foxy. I didn't even have time to read you my poem....
+1	szText	Serves you right, you slut!
+2	szText	What can I say, I'm a better draw.
+3	szText	I'm gonna miss your cinematography...
+4	szText	Ashes to ashes, dust to dust.
+5	szText	Go to hell, Hellar!
+6	szText	That door revolved one time too many...
+7	szText	Rot in hell, you backstabbing bastard.
+8	szText	Take a hike, Mike! Damn, that sounded better in my head...
+9	szText	I'll give you my autograph, Gillitt... in your condolence book!
+10	szText	I knew I was better than you, Gillitt!
+11	szText	I just whacked Miguel Cordona! Finally, the Queen will hear about me!
+12	szText	Wanna see a magic trick? Bam, he's gone!
+13	szText	Oh no, he's going down! Prepare for the shockwave!
+14	szText	You are a sad, strange little man, and you have my pity!
+15	szText	Hey, Cordona! Queen Dee Dee says hi!
+16	szText	I'll get a promotion for killing you, rebel scum!
+17	szText	Bang-bang! Just like in 'Attack of the Clydesdales'!
+18	szText	Much Dust, Many Bullets!
+19	szText	Get back on your Honda, and travel away!
+20	szText	Forgive me, for I have sinned!
+21	szText	Get back to your grave, you freakin' zombie!
+22	szText	Please, tell us the story about Gettysburg again!
+23	szText	Now that's an easy target!
+24	szText	Nice ears, Jumbo! They'll look fine on my necklace!
+25	szText	Where's your God now?!
+26	szText	Father, what about the fifth commandment? You damn hypocrite!
+27	szText	Who's that psycho chick?
+28	szText	Aren't you a bit old for this, geezer?
+29	szText	All the fat didn't protect your internal organs?
+30	szText	No, not you Lynx! I wanted to hang your head over the chimney!
+31	szText	This one's delusional - he thinks he's a killer whale!
+32	szText	How appropriate, you fight like a big fat cow!
+33	szText	Stop shaking! I can't hit you!
+34	szText	Stop moving! I can't aim when the ground is shaking!
+35	szText	Holy shit, it's Gus Tarballs! We're fucked!
+35	szTextCensored	Holy shit, it's Gus Tarballs! We're screwed!
+36	szText	Hey, it's the guy from 'Wild, Wild East'! I'm your biggest fan!
+37	szText	Enemy detected! Damn, he's hard to miss...
+38	szText	Howdy, pardner!
+39	szText	You remind me of my Chinese friend... Ug Lee!
+40	szText	Well, if it ain't my favourite celebrity! I have all your posters back in the barracks...
+41	szText	You know, I could slap you right now, but I don't want a slut on my hand!
+42	szText	Nice guns you've got there! Are they real, or just replicas?
+43	szText	Guys, don't shoot the cushions!
+44	szText	Hey guys, I think this one's pregnant!
+45	szText	Quick, someone call Captain Ahab!
+46	szText	Are you lost? The auditions for 'Free Willy' are that way!
+47	szText	Please, don't eat me!
+48	szText	Hey honey, what are you doing here? You couldn't handle the washing machine?
+49	szText	Look guys, I've found a fossil!
+50	szText	Look guys, I've found a fossil!
+51	szText	Look guys, I've found a fossil!
+52	szText	Look guys, the dinosaurs are still alive!
+53	szText	Look guys, the dinosaurs are still alive!
+54	szText	Look guys, the dinosaurs are still alive!
+55	szText	Wow, you've got nice... personality.
+56	szText	You remind me of a younger, dumber Schwarzenegger!
+57	szText	Hey, asshole! Eighties called, they want their haircut back!

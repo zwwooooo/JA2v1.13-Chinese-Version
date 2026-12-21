@@ -1,0 +1,9 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts_Reload.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText,szTextCensored
+# ID	字段	译文
+0	szText	Cover me, I'm reloading!
+1	szText	I'm out, reloading!
+2	szText	Gotta reload!
+3	szText	Reloading!
+4	szText	Gotta put new batteries in my kill machine!

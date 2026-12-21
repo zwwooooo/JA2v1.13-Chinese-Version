@@ -1,0 +1,26 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 136.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 18   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | You have no idea how thankful we are. I am so honored to meet you!
+[2]  | Remember me?
+[3]  | Freedom! It is not something I believed I would see in my lifetime!
+[4]  | The Queen is dead at last! You may not believe this, but all of us wanted her dead! We feared her too much to rise against her. I hope you understand.
+[5]  | No, I could not possibly accept anything from you. It is me who should be giving YOU gifts!
+[6]  | Me? You want to talk to me? I don't know what to say! I am so grateful for everything you have done!
+[7]  | Oh, I understand. It is a great victory you have achieved today! Some time to relax, to understand, all that you have accomplished is what you need.
+[8]  | It's not for me.
+[9]  | Would you...help me?
+[10] | You are heroes, and I am happy for this brief moment with you...
+[11] | I shall never forget your kindness.
+[12] | Wha... what? I... I don't understand!
+[13] | You have more pressing matters...
+[14] | There... There they are! Everyone! It's them!
+[15] | Queen Deidranna! Never, never again! We never trusted her! Never liked her! Did we, huh! Did we! Better off dead and buried! Yeah!
+[16] | And generous, too! Thank you!
+[17] | And the creatures! You won't leave us alone with those... those disgusting things, will you? They'll kill us all!
+[18] | Yah! Then your job will be over!

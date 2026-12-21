@@ -1,0 +1,514 @@
+# JA2v113XmlTools TXT v1
+# 文件: MercProfiles.xml
+# 规则: 标识=uiIndex 条目=MERCPROFILES/PROFILE 字段=zName,zNickname
+# ID	字段	译文
+0	zName	Barry Unger
+0	zNickname	Barry
+1	zName	Keith "Blood" Hanson
+1	zNickname	Blood
+2	zName	Rudy "Lynx-Eyed" Roberts
+2	zNickname	Lynx
+3	zName	Steve "Grizzly" Bornell
+3	zNickname	Grizzly
+4	zName	Victoria Waters
+4	zNickname	Vicki
+5	zName	Trevor Colby
+5	zNickname	Trevor
+6	zName	Helmut Grunther
+6	zNickname	Grunty
+7	zName	Ivan Dolvich
+7	zNickname	Ivan
+8	zName	Bobby "Steroid" Gontarski
+8	zNickname	Steroid
+9	zName	Igor Dolvich
+9	zNickname	Igor
+10	zName	Kyle "Shadow" Simmons
+10	zNickname	Shadow
+11	zName	Ernie "Red" Spragg
+11	zNickname	Red
+12	zName	Carl "Reaper" Sheppards
+12	zNickname	Reaper
+13	zName	Fidel Dahan 
+13	zNickname	Fidel
+14	zName	Cynthia "Fox" Guzzman
+14	zNickname	Fox
+15	zName	Sidney Nettleson
+15	zNickname	Sidney
+16	zName	Gus Tarballs
+16	zNickname	Gus
+17	zName	Monica "Buns" Sondergaard
+17	zNickname	Buns
+18	zName	Ice Williams
+18	zNickname	Ice
+19	zName	Dr. Donna "Spider" Houston
+19	zNickname	Spider
+20	zName	Dr. Clifford Highball
+20	zNickname	Cliff
+21	zName	John "Bull" Peters
+21	zNickname	Bull
+22	zName	Frank "Hitman" Hennessy
+22	zNickname	Hitman
+23	zName	Louisa "Buzz" Garneau
+23	zNickname	Buzz
+24	zName	Ron "Raider" Higgens 
+24	zNickname	Raider
+25	zName	Charlene "Raven" Higgens
+25	zNickname	Raven
+26	zName	Kirk "Static" Stevenson 
+26	zNickname	Static
+27	zName	Corp. Len Anderson
+27	zNickname	Len
+28	zName	Dr. Daniel Quinten
+28	zNickname	Danny
+29	zName	Earl "Magic" Walker
+29	zNickname	Magic
+30	zName	Stephen Rothman
+30	zNickname	Stephen
+31	zName	Robert James Sullivan
+31	zNickname	Scully
+32	zName	J.P. "La Malice" Viau
+32	zNickname	Malice
+33	zName	Dr. Q. Huaong
+33	zNickname	Dr. Q
+34	zName	Edgar "Nails" Smorth
+34	zNickname	Nails
+35	zName	Thor Kaufman
+35	zNickname	Thor
+36	zName	Sheila "Scope" Sterling
+36	zNickname	Scope
+37	zName	Peter "Wolf" Sanderson
+37	zNickname	Wolf
+38	zName	Dr. Michael Dawson
+38	zNickname	MD
+39	zName	Norma "Meltdown" Jessop
+39	zNickname	Meltdown
+40	zName	Biff Apscott
+40	zNickname	Biff
+41	zName	Frankie "Haywire" Gordon
+41	zNickname	Haywire
+42	zName	Doug "Gasket" Milton
+42	zNickname	Gasket
+43	zName	Bill "Razor" Lamont
+43	zNickname	Razor
+44	zName	Florence Gabriel
+44	zNickname	Flo
+45	zName	Tim "Gumpy" Hillman
+45	zNickname	Gumpy
+46	zName	Larry Roachburn
+46	zNickname	Larry
+47	zName	Larry Roachburn
+47	zNickname	Larry
+48	zName	Jim "Cougar" Wallace
+48	zNickname	Cougar
+49	zName	Tim "Numb" Sutton
+49	zNickname	Numb
+50	zName	Thorton "Bubba" Jones
+50	zNickname	Bubba
+51	zName	
+51	zNickname	PGmale1
+52	zName	
+52	zNickname	PGmale2 
+53	zName	
+53	zNickname	PGmale3
+54	zName	
+54	zNickname	PGLady1
+55	zName	
+55	zNickname	PGLady2
+56	zName	
+56	zNickname	PGLady3
+57	zName	Miguel Cordona
+57	zNickname	Miguel
+58	zName	Carlos Dasouza
+58	zNickname	Carlos
+59	zName	Ira Smythe
+59	zNickname	Ira
+60	zName	Dimitri Guzzo
+60	zNickname	Dimitri
+61	zName	Devin Connell
+61	zNickname	Devin
+62	zName	Madlab's Robot
+62	zNickname	Robot
+63	zName	Hamous
+63	zNickname	Hamous
+64	zName	Slay
+64	zNickname	Terry
+65	zName	Eskimo - Removed
+65	zNickname	RPC65
+66	zName	Greg "Dynamo" Duncan
+66	zNickname	Dynamo
+67	zName	Breeham "Shank" Druz
+67	zNickname	Shank
+68	zName	Igmus "Iggy" Palkov
+68	zNickname	Iggy
+69	zName	Dr. Vincent Beaumont
+69	zNickname	Vince
+70	zName	Lt. Conrad Gillitt
+70	zNickname	Conrad
+71	zName	Combat Jeep
+71	zNickname	C. Jeep
+72	zName	Kevin "Maddog" Cameron
+72	zNickname	Maddog
+73	zName	Darrel Jr.
+73	zNickname	Darrel
+74	zName	Alish Perkopoulos
+74	zNickname	Perko
+75	zName	Queen Deidranna
+75	zNickname	Deidranna
+76	zName	Auntie
+76	zNickname	Auntie
+77	zName	Enrico Chivaldori
+77	zNickname	Enrico
+78	zName	Carmen Dancio
+78	zNickname	Carmen
+79	zName	Joseph Papanus
+79	zNickname	Joe
+80	zName	Dr. Steven Willis
+80	zNickname	Steve
+81	zName	Ricardo "Rat" Grimaldo
+81	zNickname	Rat
+82	zName	MoM
+82	zNickname	Annie
+83	zName	Imposter
+83	zNickname	Chris
+84	zName	Bob
+84	zNickname	Bob
+85	zName	Brenda Drake
+85	zNickname	Brenda
+86	zName	Peter "Kingpin" Klauss
+86	zNickname	Kingpin
+87	zName	Darren Van Haussen
+87	zNickname	Darren
+88	zName	Maria DaSilva
+88	zNickname	Maria
+89	zName	Angel Dasilva
+89	zNickname	Angel
+90	zName	Joey Graham
+90	zNickname	Joey
+91	zName	Tony
+91	zNickname	Tony
+92	zName	Frank
+92	zNickname	Frank
+93	zName	Spike
+93	zNickname	Spike
+94	zName	Damon Warrick
+94	zNickname	Damon
+95	zName	Kyle Lemmons
+95	zNickname	Kyle
+96	zName	Micky O'Brien
+96	zNickname	Micky
+97	zName	James "Skyrider" Bullock
+97	zNickname	Skyrider
+98	zName	Pablo Greco
+98	zNickname	Pablo
+99	zName	Salvatore Lappus
+99	zNickname	Sal
+100	zName	Father John Walker
+100	zNickname	Father
+101	zName	Fatima
+101	zNickname	Fatima
+102	zName	Christine Woltz
+102	zNickname	Warden
+103	zName	Gordon Jefferies
+103	zNickname	Gordon
+104	zName	Gary "Gabby" Mulnick  
+104	zNickname	Gabby
+105	zName	Dr. Ernest Poppin
+105	zNickname	Ernest
+106	zName	Fred Morris
+106	zNickname	Fred
+107	zName	Madame Layla
+107	zNickname	Madame
+108	zName	Yanni Nomigotta 
+108	zNickname	Yanni
+109	zName	Martha Graham
+109	zNickname	Martha
+110	zName	Tiffany
+110	zNickname	Joe
+111	zName	T-Rex
+111	zNickname	Jasmin
+112	zName	Druggist
+112	zNickname	Charlie
+113	zName	Jake Cameron
+113	zNickname	Jake
+114	zName	Pacos
+114	zNickname	Pacos
+115	zName	Dave Gerard
+115	zNickname	Dave
+116	zName	Skipper
+116	zNickname	Skipper
+117	zName	Hans Vanderkilt
+117	zNickname	Hans
+118	zName	John Kulba
+118	zNickname	John
+119	zName	Mary Kulba
+119	zNickname	Mary
+120	zName	General Theo Humphey
+120	zNickname	General
+121	zName	Sergeant Krott
+121	zNickname	Sergeant
+122	zName	Armand Ricci
+122	zNickname	Armand
+123	zName	Lora Ricci
+123	zNickname	Lora
+124	zName	Franz Hinkle
+124	zNickname	Franz
+125	zName	Howard Filmore
+125	zNickname	Howard
+126	zName	Sam Rozen
+126	zNickname	Sam
+127	zName	Eldin Fiddes
+127	zNickname	Eldin
+128	zName	Arnold Brunzwell
+128	zNickname	Arnie
+129	zName	Tina Elzan
+129	zNickname	Tina
+130	zName	Alexander Fredo
+130	zNickname	Fredo
+131	zName	Walter Bazzon
+131	zNickname	Walter
+132	zName	Jenny Walden
+132	zNickname	Jenny
+133	zName	Billy GoonBall
+133	zNickname	Billy
+134	zName	Brewster Woltz
+134	zNickname	Brewster
+135	zName	Messenger of bad news
+135	zNickname	Elliot
+136	zName	Part of crowd for end game
+136	zNickname	Derek
+137	zName	Part of endgame crowd
+137	zNickname	Oliver
+138	zName	Waldo Zimmer
+138	zNickname	Waldo
+139	zName	Doreen Harrows
+139	zNickname	Doreen
+140	zName	Jim Perry
+140	zNickname	Jim
+141	zName	Jack Remington
+141	zNickname	Jack
+142	zName	Olaf Helinski
+142	zNickname	Olaf
+143	zName	Ray Baker
+143	zNickname	Ray
+144	zName	Olga Statova
+144	zNickname	Olga
+145	zName	Tyrone Banks
+145	zNickname	Tyrone
+146	zName	Dr. Nathaniel "MadLab" Kairns
+146	zNickname	MadLab
+147	zName	Keith Hemps
+147	zNickname	Keith
+148	zName	Matt Duncan
+148	zNickname	Matt
+149	zName	Mike
+149	zNickname	Mike
+150	zName	Daryl Hick
+150	zNickname	Daryl
+151	zName	Herve Santos
+151	zNickname	Herve
+152	zName	Peter Santos
+152	zNickname	Peter
+153	zName	Alberto Santos
+153	zNickname	Alberto
+154	zName	Carlo Santos
+154	zNickname	Carlo
+155	zName	Manny Santos
+155	zNickname	Manny
+156	zName	Oswald Johnston
+156	zNickname	Oswald
+157	zName	Calvin Barkmore
+157	zNickname	Calvin 
+158	zName	Carl Tercel
+158	zNickname	Carl
+159	zName	
+159	zNickname	Speck...
+160	zName	悍马
+160	zNickname	悍马
+161	zName	凯迪拉克
+161	zNickname	凯迪拉克
+162	zName	冰淇淋车
+162	zNickname	冰淇淋车
+163	zName	直升机
+163	zNickname	直升机
+164	zName	坦克
+164	zNickname	坦克
+165	zName	Gaston Cavalier
+165	zNickname	Gaston
+166	zName	Lt. "Stogie" Horge
+166	zNickname	Stogie
+167	zName	Tex Colburn
+167	zNickname	Tex
+168	zName	Col. Frederick Biggins
+168	zNickname	Biggins
+169	zName	
+169	zNickname	
+170	zName	
+170	zNickname	
+171	zName	
+171	zNickname	
+172	zName	
+172	zNickname	
+173	zName	
+173	zNickname	
+174	zName	
+174	zNickname	
+175	zName	
+175	zNickname	
+176	zName	
+176	zNickname	
+177	zName	
+177	zNickname	
+178	zName	
+178	zNickname	
+179	zName	
+179	zNickname	
+180	zName	
+180	zNickname	
+181	zName	
+181	zNickname	
+182	zName	
+182	zNickname	
+183	zName	
+183	zNickname	
+184	zName	
+184	zNickname	
+185	zName	
+185	zNickname	
+186	zName	
+186	zNickname	
+187	zName	
+187	zNickname	
+188	zName	
+188	zNickname	
+189	zName	
+189	zNickname	
+190	zName	
+190	zNickname	
+191	zName	
+191	zNickname	
+192	zName	
+192	zNickname	
+193	zName	
+193	zNickname	
+194	zName	
+194	zNickname	
+195	zName	
+195	zNickname	
+196	zName	
+196	zNickname	
+197	zName	
+197	zNickname	
+198	zName	
+198	zNickname	
+199	zName	
+199	zNickname	
+200	zName	
+200	zNickname	
+201	zName	
+201	zNickname	
+202	zName	
+202	zNickname	
+203	zName	
+203	zNickname	
+204	zName	
+204	zNickname	
+205	zName	
+205	zNickname	
+206	zName	
+206	zNickname	
+207	zName	
+207	zNickname	
+208	zName	
+208	zNickname	
+209	zName	
+209	zNickname	
+210	zName	
+210	zNickname	
+211	zName	
+211	zNickname	
+212	zName	
+212	zNickname	
+213	zName	
+213	zNickname	
+214	zName	
+214	zNickname	
+215	zName	
+215	zNickname	
+216	zName	
+216	zNickname	
+217	zName	
+217	zNickname	
+218	zName	
+218	zNickname	
+219	zName	
+219	zNickname	
+220	zName	
+220	zNickname	
+221	zName	
+221	zNickname	
+222	zName	
+222	zNickname	
+223	zName	
+223	zNickname	
+224	zName	
+224	zNickname	
+225	zName	
+225	zNickname	
+226	zName	
+226	zNickname	
+227	zName	
+227	zNickname	
+228	zName	
+228	zNickname	
+229	zName	
+229	zNickname	
+230	zName	
+230	zNickname	
+231	zName	
+231	zNickname	
+232	zName	
+232	zNickname	
+233	zName	
+233	zNickname	
+234	zName	
+234	zNickname	
+235	zName	
+235	zNickname	
+236	zName	
+236	zNickname	
+237	zName	
+237	zNickname	
+238	zName	
+238	zNickname	
+239	zName	
+239	zNickname	
+240	zName	
+240	zNickname	
+241	zName	
+241	zNickname	
+242	zName	
+242	zNickname	
+243	zName	
+243	zNickname	
+244	zName	
+244	zNickname	
+245	zName	
+245	zNickname	
+246	zName	
+246	zNickname	
+247	zName	
+247	zNickname	
+248	zName	
+248	zNickname	
+249	zName	
+249	zNickname	
+250	zName	
+250	zNickname	
+251	zName	
+251	zNickname	
+252	zName	
+252	zNickname	
+253	zName	
+253	zNickname	
+254	zName	
+254	zNickname	

@@ -1,0 +1,1045 @@
+# JA2v113XmlTools TXT v1
+# 文件: Backgrounds.xml
+# 规则: 标识=uiIndex 条目=BACKGROUNDS/BACKGROUND 字段=szName,szShortName,szDescription
+# ID	字段	译文
+0	szName	Background name (128 letters)
+0	szShortName	short name (20)
+0	szDescription	Enter a description here. This will show up in the laptop and can be up to 256 letters long.
+1	szName	ANC Veteran
+1	szShortName	ANC Veteran
+1	szDescription	Militant veterans of the ANC's struggle were not only versed\n in jungle warfare, but also in political theory.
+2	szName	Big Game Hunter
+2	szShortName	Big Game Hunter
+2	szDescription	Travel to virgin soil, seek fascinating species, and \nKILL THEM ALL.
+3	szName	Veteran
+3	szShortName	Veteran
+3	szDescription	After several tours of duty in the middle east,#10;Grizzly became a freelancer.
+4	szName	Mercenary/Car Mechanic
+4	szShortName	Mercenary/Mechanic
+4	szDescription	Working day and night in her car repair shop when she's\nnot travelling around the world, Vicky is a very versed mechanic.\nBut she never overcame her fear of confined spaces.
+5	szName	Technical Wizard/Bomber
+5	szShortName	Tech Whiz/Bomber
+5	szDescription	The difference to MacGyver is that Trevor does use \nguns . . . and bombs.
+6	szName	Bodyguard
+6	szShortName	Bodyguard
+6	szDescription	Superbly trained, utterly loyal, and willing to pay the \nultimate price. What more could a potential employer want?.
+7	szName	Red Army Major
+7	szShortName	Red Army
+7	szDescription	Ivan's training program is the stuff of nightmares, \nbut it pays off evidently.
+8	szName	Firefighter
+8	szShortName	Firefighter
+8	szDescription	Just because it doesn't involve shooting, it doesn't have to be \nless dangerous.
+9	szName	Veteran Mountain Troop
+9	szShortName	Vet Mountain Troop
+9	szDescription	After serving in Chechnya,\nIgor is used to harsh environments.
+10	szName	Ranger
+10	szShortName	Ranger
+10	szDescription	Survival and ambush tactics were part of Shadow's intense training.
+11	szName	Veteran Sapper
+11	szShortName	Veteran Sapper
+11	szDescription	A sapper can only make two mistakes in his life. The first one is his \ncareer choice.
+12	szName	Hitman
+12	szShortName	Hitman
+12	szDescription	Professional assassins are obviously used to killing, \nthough might come in conflict with more idealistic team members.
+13	szName	Bomber
+13	szShortName	Bomber
+13	szDescription	Fidel is very apt at solving problems with various applications of \ndestruction, not so much at moderation.
+14	szName	Nurse
+14	szShortName	Nurse
+14	szDescription	While she isn't a full-blown doctor, Cynthia is always a welcome sight to her comrades in the field.
+15	szName	Nobility
+15	szShortName	Nobility
+15	szDescription	Some people do not join this business out of necessity. While easy \nto label them as sissy aristocrats, some are actually quite capable, as they have received the best training money can buy.
+16	szName	DFK Annihilator
+16	szShortName	DFK Annihilator
+16	szDescription	Your exploits earned you the respect and recognition you deserve. Who needs legs?
+17	szName	Nurse/Soldier/Shooter
+17	szShortName	Nurse/Soldier/Shooter
+17	szDescription	That combination definitely spices up your resume.
+18	szName	Paramilitary Instructor
+18	szShortName	Instructor
+18	szDescription	Just like boyscouts. But with violence. So not really like boyscouts \nat all.
+19	szName	Surgeon
+19	szShortName	Surgeon
+19	szDescription	Like a surgeon... cutting for the very first time... \nJust kidding. Spider is THE person to seek if your guts are spilling out.
+20	szName	General Practitioner
+20	szShortName	GP Doctor
+20	szDescription	Cliff is a highly qualified doctor, though there \nonce was a... darker... time in his life.
+21	szName	Prison Guard
+21	szShortName	Prison Guard
+21	szDescription	In longer and larger conflicts, former prison guards are natural \nchoices for running prison camps.
+22	szName	Veteran Mercenary/Instructor
+22	szShortName	Vet Merc/Instructor
+22	szDescription	This might be Frank's last tour - there are several private \norganisations that are interested in recruiting him to train their staff.
+23	szName	Rejected Love/Snitch/Veteran Merc
+23	szShortName	Rejected/Snitch/Vet
+23	szDescription	Turned down by her big love, Buzz is currently filled with a lot of hatred. \nShe chose the right job it seems.
+24	szName	SWAT Member
+24	szShortName	SWAT
+24	szDescription	Blurring the line between police and military, SWAT teams are \nused in urban operations too dangerous for normal law enforcement.
+25	szName	SWAT Sniper
+25	szShortName	SWAT Sniper
+25	szDescription	Blurring the line between police and military, SWAT teams are \nused in urban operations too dangerous for normal law enforcement.
+26	szName	Backstage Crew/Veteran Mercenary
+26	szShortName	Tech Crew/Vet Merc
+26	szDescription	Blasting sounds, fireworks, screaming people - isn't it odd how \nsimilar an acting stage is to the battlefield?
+27	szName	Green Beret
+27	szShortName	Green Beret
+27	szDescription	The Green Berets are a special operations force tasked with unconventional warfare.
+28	szName	Extreme Athlete
+28	szShortName	Extreme Athlete
+28	szDescription	If you want to put your life at risk, might as well earn \ncash by doing so...
+29	szName	Professional Thief
+29	szShortName	Thief
+29	szDescription	When offered to take it or leave it, you always choose 'take'.
+30	szName	Military Advisor
+30	szShortName	Military Advisor
+30	szDescription	Pointing the gun in the right direction is a start, but someone needs \nto teach these people how to teach other people where to point.
+31	szName	Veteran Mercenary
+31	szShortName	Veteran Merc
+31	szDescription	While most may prefer an easy, safe life, you've chosen \nthe life of a gun for hire - and embraced it. This is who you really are.
+32	szName	Bouncer
+32	szShortName	Bouncer
+32	szDescription	Doormen make good soldiers in close combat, though the \nkilling part is a change (hopefully).
+33	szName	Chinese Doctor
+33	szShortName	Chinese Doctor
+33	szDescription	Dr. Q is trained in the arts of ancient Chinese medicine. \nNot the fastest way to cure a patient, but it works.
+34	szName	Gang Member/Bomber
+34	szShortName	Gang Member/Bomber
+34	szDescription	Becoming a mercenary is a natural step for many gang members\n - job's the same, the tools and pay are much better.
+35	szName	New Age Spiritualist
+35	szShortName	New Age Spiritualist
+35	szDescription	Who needs an exam to be a practicing healer?
+36	szName	SAS
+36	szShortName	SAS
+36	szDescription	The british Special Air Service is one of the world's most \nfamous special forces units, and is not only trained in survival techniques in all environments, it is also exceptionally well versed in airborne missions.
+37	szName	Paramilitary Instructor
+37	szShortName	Instructor
+37	szDescription	Just like boyscouts. But with violence. So not really like boyscouts \nat all.
+38	szName	Graduate
+38	szShortName	Graduate
+38	szDescription	Fresh out of school, with a diploma still warm in hand, it's time \nto finally make yourself a living.
+39	szName	Mercenary
+39	szShortName	Merc
+39	szDescription	While most may prefer an easy, safe life, you've chosen \nthe life of a gun for hire - and embraced it. This is who you really are.
+40	szName	Momma's Boy
+40	szShortName	Momma's Boy
+40	szDescription	Your childhood left you with significant personal issues that have \nyet to be solved.
+41	szName	Wanna-be Mercenary
+41	szShortName	Wanna-be Merc
+41	szDescription	You chose the awesome life of a mercenary: visit new places, \nmeet new people, and kill them. And even get paid for it.
+42	szName	Hillbilly
+42	szShortName	Hillbilly
+42	szDescription	Overalls, straw sticking out of boots, and an inseparable blade of grass \nin the mouth - but with a knack for tools and all things mechanical.
+43	szName	Mad Slasher
+43	szShortName	Mad Slasher
+43	szDescription	There is something extremely not right here, but he has obviously \nuseful talents for this business.
+44	szName	Accountant
+44	szShortName	Accountant
+44	szDescription	Knowledge learned from years of keeping books for an arms dealer \nleads to better deals when buying and selling guns and gear.
+45	szName	Harvard graduate
+45	szShortName	Harvard graduate
+45	szDescription	University taught you many things, but combat isn't one of them.
+46	szName	Drug Addict/Bomber
+46	szShortName	Addict/Bomber
+46	szDescription	Given the nature of today's drugs, addicts can make fearsome, \nyet unreliable, opponents.
+47	szName	Drug Addict
+47	szShortName	Drug Addict
+47	szDescription	This... this is it! I get it now. HEAR THAT? I GET IT NOW!
+48	szName	Rejected Army Cadet
+48	szShortName	Rejected Army Cadet
+48	szDescription	Flunked out of the military academy, but not yet finished.
+49	szName	Punk
+49	szShortName	Punk
+49	szDescription	Turning the urban environment into a jungle is a tough job, but \nsomebody's gotta do it!
+50	szName	Prison Guard
+50	szShortName	Prison Guard
+50	szDescription	Look at this guy. Now look at you. Still feel like escaping?
+51	szName	Placeholder
+51	szShortName	Placeholder
+51	szDescription	Not needed!
+52	szName	Placeholder
+52	szShortName	Placeholder
+52	szDescription	Not needed!
+53	szName	Placeholder
+53	szShortName	Placeholder
+53	szDescription	Not needed!
+54	szName	Placeholder
+54	szShortName	Placeholder
+54	szDescription	Not needed!
+55	szName	Placeholder
+55	szShortName	Placeholder
+55	szDescription	Not needed!
+56	szName	Placeholder
+56	szShortName	Placeholder
+56	szDescription	Not needed!
+57	szName	Arulcan Rebel
+57	szShortName	Rebel
+57	szDescription	The only hope left for his oppressed people, Miguel IS the revolution.
+58	szName	Arulcan Rebel
+58	szShortName	Rebel
+58	szDescription	Miguel's right hand, Carlos keeps the men in line.
+59	szName	Rebel Scout/Medic
+59	szShortName	Rebel Scout/Medic
+59	szDescription	Aid worker turned rebel, Ira does what she can to keep the rebels alive.
+60	szName	Arulcan Rebel
+60	szShortName	Rebel
+60	szDescription	One might mistake him for a simpleton, but being alive after all these years proves Dimitri is made of sterner stuff.
+61	szName	IRA Bombexpert
+61	szShortName	IRA Bombexpert
+61	szDescription	Once building his bombs for the IRA, Devin recently considered selling his devices to other customers as well.
+62	szName	Placeholder
+62	szShortName	Placeholder
+62	szDescription	Not needed!
+63	szName	Metaviran Native
+63	szShortName	Metavira
+63	szDescription	The indigenous people of Metavira have adjusted to the hostile \njungle there. After the liberation, some joined the foreigners and sought their luck elsewhere.
+64	szName	Sniper Terrorist
+64	szShortName	Sniper Terrorist
+64	szDescription	No politician would admit it, but the same governments that hunt him employ him.
+65	szName	Placeholder
+65	szShortName	Placeholder
+65	szDescription	Not needed!
+66	szName	Prisoner
+66	szShortName	Prisoner
+66	szDescription	Being held and tortured in a regime prison left you scarred for the \nrest of your life. You're not afraid of death anymore - but there are other things to be afraid of.
+67	szName	Prisoner
+67	szShortName	Prisoner
+67	szDescription	Being held and tortured in a regime prison left you scarred for the \nrest of your life. You're not afraid of death anymore - but there are other things to be afraid of.
+68	szName	Red Army/Veteran Mercenary
+68	szShortName	Red Army/Vet Merc
+68	szDescription	A veteran of international conflict, Iggy found himself on the wrong \nside of the conflict until he joined the rebellion.
+69	szName	General Practitioner
+69	szShortName	GP
+69	szDescription	Frustrated by the anguish and misery he sees everyday, Vince has decided \nit might be time for a more active resistance against the queen.
+70	szName	Military Advisor
+70	szShortName	Military Advisor
+70	szDescription	Pointing the gun in the right direction is a start, but someone needs \nto teach these people how to teach other people where to point.
+71	szName	Placeholder
+71	szShortName	Placeholder
+71	szDescription	Not needed!
+72	szName	Crazy Redneck
+72	szShortName	Crazy Redneck
+72	szDescription	Not entirely sane, not entirely crazy, not entirely anything, \nyour life is at a crossroads.
+73	szName	Redneck
+73	szShortName	Redneck
+73	szDescription	When the Confederacy lost the war, your family moved further south . . . \nand is still fighting . . . everybody.
+74	szName	Expert Handyman
+74	szShortName	Expert Handyman
+74	szDescription	In a warzone without the usual comforts, it is very useful to \nhave people who can maintain your gear.
+75	szName	Evil Queen
+75	szShortName	Evil Queen
+75	szDescription	Living the life of an evil ruler of a small country certainly leads to astonishing survival talents.
+76	szName	Grandmother
+76	szShortName	Granny
+76	szDescription	Old people. They never seem to sleep.
+77	szName	Placeholder
+77	szShortName	Placeholder
+77	szDescription	Not needed!
+78	szName	Bounty Hunter
+78	szShortName	Bounty Hunter
+78	szDescription	Not needed!
+79	szName	Bodyguard
+79	szShortName	Bodyguard
+79	szDescription	Superbly trained, utterly loyal, and willing to pay the \nultimate price. What more could a potential employer want?.
+80	szName	Doctor
+80	szShortName	Doctor
+80	szDescription	A leader of nurses, aides, and candy-stripers -- oh, and healer of mercenaries.
+81	szName	Keeper of the Bugs
+81	szShortName	Bug Caretaker
+81	szDescription	Do you wonder why Rat is a bit on the nervous side?
+82	szName	Terrorist
+82	szShortName	Terrorist
+82	szDescription	Notorious mass-murderer? Insane criminal? They're just jealous.
+83	szName	Terrorist Slasher
+83	szShortName	Terrorist Slasher
+83	szDescription	Wanted by Interpol, a meat cleaver killer and master of disguise.
+84	szName	Placeholder
+84	szShortName	Placeholder
+84	szDescription	Not needed!
+85	szName	Punk
+85	szShortName	Punk
+85	szDescription	Turning the urban environment into a jungle is a tough job, \nbut somebody's gotta do it!
+86	szName	The Mob
+86	szShortName	Mobster
+86	szDescription	Organized crime is found anywhere. No exceptions.
+87	szName	The Mob
+87	szShortName	Mobster
+87	szDescription	Organized crime is found anywhere. No exceptions.
+88	szName	Sex slave
+88	szShortName	Sex slave
+88	szDescription	You don't want to know.
+89	szName	Shopkeeper/Craftsman
+89	szShortName	Shopkeeper/Craftsman
+89	szDescription	For many people, their trade IS trade.
+90	szName	Teenager
+90	szShortName	Teenager
+90	szDescription	So much angst.
+91	szName	Arms Dealer
+91	szShortName	Arms Dealer
+91	szDescription	You know the risk selling weapons to both sides, but the profit margin is just that good.
+92	szName	Barkeeper
+92	szShortName	Barkeeper
+92	szDescription	A friendly face can make violence unnecessary...
+93	szName	Bouncer
+93	szShortName	Bouncer
+93	szDescription	Doormen make good soldiers in close combat, though the \nkilling part is a change (hopefully).
+94	szName	Bodyguard
+94	szShortName	Bodyguard
+94	szDescription	Superbly trained, utterly loyal, and willing to pay the \nultimate price. What more could a potential employer want?
+95	szName	Shopkeeper/Craftsman
+95	szShortName	Shopkeeper/Craftsman
+95	szDescription	For many people, their trade IS trade.
+96	szName	Poacher/Smuggler
+96	szShortName	Poacher/Smuggler
+96	szDescription	Travel to virgin soil, seek fascinating species, and \nKILL THEM ALL.
+97	szName	Pilot
+97	szShortName	Pilot
+97	szDescription	Flying helicopters is second nature to him, as is getting the heck \nout of trouble!
+98	szName	Airport Cargo Manager/Thief
+98	szShortName	Cargo Manager/Thief
+98	szDescription	Pablo 'takes care of' the cargo coming in and going out of the Drassen airport.
+99	szName	Airport Cargo Manager
+99	szShortName	Cargo Manager
+99	szDescription	Sal tries to handle the cargo manager job.
+100	szName	Priest
+100	szShortName	Priest
+100	szDescription	Many devout followers of any religion or cult are surprisingly \nviolent and zealous if pushed into the right (or wrong) direction.
+101	szName	Placeholder
+101	szShortName	Placeholder
+101	szDescription	Not needed!
+102	szName	Warden
+102	szShortName	Warden
+102	szDescription	Former law enforcement personnel often seek work in the mercenary world, and are the logical choice for handling captives.
+103	szName	Prisoner
+103	szShortName	Prisoner
+103	szDescription	Being held and tortured in a regime prison left you scarred for the \nrest of your life. You're not afraid of death anymore - but there are other things to be afraid of.
+104	szName	Placeholder
+104	szShortName	Placeholder
+104	szDescription	Not needed!
+105	szName	Placeholder
+105	szShortName	Placeholder
+105	szDescription	Not needed!
+106	szName	Head Miner
+106	szShortName	Miner
+106	szDescription	Working in a mine is hard, punishing work. No wonder some start \nto look for easier cash.
+107	szName	Madame
+107	szShortName	Madame
+107	szDescription	Pleasing customers in a most unsavory way while keeping her charges captive.
+108	szName	Arulcan Elder
+108	szShortName	Arulcan Elder
+108	szDescription	Respected for his wisdom and knowledge of Arulcan history.
+109	szName	Joey's Mom
+109	szShortName	Joey's Mom
+109	szDescription	Totally clueless . . . about her son.
+110	szName	The Mob
+110	szShortName	Mafioso
+110	szDescription	Mess with him, you mess with the entire family...
+111	szName	Insurgent American Terrorist
+111	szShortName	Insurgent Terrorist
+111	szDescription	Paranoid, ignorant, fascist - yep, that's you.
+112	szName	Terrorist Poisoner
+112	szShortName	Terrorist Poisoner
+112	szDescription	Wanted by Interpol, terrorists know how to live undercover unnoticed.
+113	szName	Junk Dealer/Black Marketeer
+113	szShortName	Junk Dealer
+113	szDescription	Jake deals in junk . . . and other stuff.
+114	szName	Child
+114	szShortName	Child
+114	szDescription	And there goes the Geneva convention...
+115	szName	Car Mechanic
+115	szShortName	Car Mechanic
+115	szDescription	Dave used to run a service station . . . when there was fuel for vehicles.
+116	szName	Homeless Man
+116	szShortName	Homeless Man
+116	szDescription	The Queen had Skipper's family murdered, and his home burned to the ground.
+117	szName	Frontman
+117	szShortName	Frontman
+117	szDescription	Not needed!
+118	szName	Tourist
+118	szShortName	Tourist
+118	szDescription	Could you take a picture, please?
+119	szName	Tourist
+119	szShortName	Tourist
+119	szDescription	Could you take a picture, please?
+120	szName	General
+120	szShortName	General
+120	szDescription	This mercenary General is definitely not in your squad!
+121	szName	Sergeant Krott
+121	szShortName	Sergeant
+121	szDescription	Drafted into the Arulcan Army, this sergeant would rather be at \nhome with his family.
+122	szName	Corporatist
+122	szShortName	Corporatist
+122	szDescription	Rich classist bankrolling the Queen for social status.
+123	szName	B-Movie Star/Trophy Wife
+123	szShortName	B-Movie Star
+123	szDescription	Target of thrown popcorn in cinemas around the world, scoffed by critics \nyet adored by loyal fans.
+124	szName	Shopkeeper
+124	szShortName	Shopkeeper
+124	szDescription	For many people, their trade IS trade.
+125	szName	Apothecary
+125	szShortName	Apothecary
+125	szDescription	For many people, their trade IS trade.
+126	szName	Shopkeeper/Craftsman
+126	szShortName	Shopkeeper/Craftsman
+126	szDescription	For many people, their trade IS trade.
+127	szName	WWII Veteran
+127	szShortName	Veteran
+127	szDescription	In his prime, he'd have put all you youngsters to shame.
+128	szName	Expert Handyman
+128	szShortName	Expert Handyman
+128	szDescription	In a warzone without the usual comforts, it is very useful to \nhave people who can maintain your gear.
+129	szName	Shopkeeper
+129	szShortName	Shopkeeper
+129	szDescription	For many people, their trade IS trade.
+130	szName	Handyman
+130	szShortName	Handyman
+130	szDescription	Got something that needs fixing? Here's your man.
+131	szName	Scientist
+131	szShortName	Scientist
+131	szDescription	Single-minded scientist working for the Queen . . .
+132	szName	Nurse
+132	szShortName	Nurse
+132	szDescription	While not full-blown doctors, nurses are still in high demand \nin warzones, due to that grim business.
+133	szName	Bouncer
+133	szShortName	Bouncer
+133	szDescription	Doormen make good soldiers in close combat, though the \nkilling part is a change (hopefully).
+134	szName	Twit
+134	szShortName	Twit
+134	szDescription	Married to The Warden, two-faced, cowardly, unfaithful to the \npoint of facilitating murder.
+135	szName	Butt Monkey
+135	szShortName	Butt Monkey
+135	szDescription	One would expect the constant abuse and ridicule you withstand to eventually \nlead you to reconsider your life choices. Nope.
+136	szName	Placeholder
+136	szShortName	Placeholder
+136	szDescription	Not needed!
+137	szName	Placeholder
+137	szShortName	Placeholder
+137	szDescription	Not needed!
+138	szName	Helicopter Mechanic
+138	szShortName	Heli Mechanic
+138	szDescription	The best (and likely only) heli mechanic in Arulco.
+139	szName	Factory Owner
+139	szShortName	Factory Owner
+139	szDescription	A personal friend of Deidranna and a ruthless exploiter. How did you manage to recruit her?
+140	szName	Hitman
+140	szShortName	Hitman
+140	szDescription	Professional assassins are obviously used to killing, \nthough might come in conflict with more idealistic team members.
+141	szName	Hitman
+141	szShortName	Hitman
+141	szDescription	Professional assassins are obviously used to killing, \nthough might come in conflict with more idealistic team members.
+142	szName	Hitman
+142	szShortName	Hitman
+142	szDescription	Professional assassins are obviously used to killing, \nthough might come in conflict with more idealistic team members.
+143	szName	Hitman
+143	szShortName	Hitman
+143	szDescription	Professional assassins are obviously used to killing, \nthough might come in conflict with more idealistic team members.
+144	szName	Hitman
+144	szShortName	Hitman
+144	szDescription	Professional assassins are obviously used to killing, \nthough might come in conflict with more idealistic team members.
+145	szName	Hitman
+145	szShortName	Hitman
+145	szDescription	Professional assassins are obviously used to killing, \nthough might come in conflict with more idealistic team members.
+146	szName	Scientist
+146	szShortName	Scientist
+146	szDescription	Pursuing your insatiable appetite for knowledge led you into \ncommitting atrocities for The Queen, which you now seek to rectify.
+147	szName	Shopkeeper
+147	szShortName	Shopkeeper
+147	szDescription	For many people, their trade IS trade.
+148	szName	Head Miner
+148	szShortName	Miner
+148	szDescription	Working in a mine is hard, punishing work. No wonder some start \nto look for easier cash.
+149	szName	Veteran Mercenary
+149	szShortName	Veteran Merc
+149	szDescription	While most may prefer an easy, safe life, you've chosen \nthe life of a gun for hire - and embraced it. This is who you really are.
+150	szName	Redneck
+150	szShortName	Redneck
+150	szDescription	When the Confederacy lost the war, your family moved further south . . . \nand is still fighting . . . everybody.
+151	szName	Barkeeper
+151	szShortName	Barkeeper
+151	szDescription	A friendly face can make violence unnecessary...
+152	szName	Barkeeper
+152	szShortName	Barkeeper
+152	szDescription	A friendly face can make violence unnecessary...
+153	szName	Barkeeper
+153	szShortName	Barkeeper
+153	szDescription	A friendly face can make violence unnecessary...
+154	szName	Barkeeper
+154	szShortName	Barkeeper
+154	szDescription	A friendly face can make violence unnecessary...
+155	szName	Mentally Challenged
+155	szShortName	Mentally Challenged
+155	szDescription	Poor Manny...
+156	szName	Head Miner
+156	szShortName	Miner
+156	szDescription	Working in a mine is hard, punishing work. No wonder some start \nto look for easier cash.
+157	szName	Head Miner
+157	szShortName	Miner
+157	szDescription	Working in a mine is hard, punishing work. No wonder some start \nto look for easier cash.
+158	szName	Head Miner
+158	szShortName	Miner
+158	szDescription	Working in a mine is hard, punishing work. No wonder some start \nto look for easier cash.
+159	szName	Technical Wizard
+159	szShortName	Tech Whiz
+159	szDescription	No matter if it's thirty-years-old junk or the latest electronic \ngadget, a tech whiz can rewire, reassemble and reconfigure it with their eyes closed.
+160	szName	Placeholder
+160	szShortName	Placeholder
+160	szDescription	Not needed!
+161	szName	Placeholder
+161	szShortName	Placeholder
+161	szDescription	Not needed!
+162	szName	Placeholder
+162	szShortName	Placeholder
+162	szDescription	Not needed!
+163	szName	Placeholder
+163	szShortName	Placeholder
+163	szDescription	Not needed!
+164	szName	Placeholder
+164	szShortName	Placeholder
+164	szDescription	Not needed!
+165	szName	UN Peacekeeper
+165	szShortName	UN
+165	szDescription	Nations of the entire world provide these troops to solve all \nconflicts without any violence. Sadly, this statement is false.
+166	szName	Veteran Mercenary
+166	szShortName	Veteran Merc
+166	szDescription	While most may prefer an easy, safe life, you've chosen \nthe life of a gun for hire - and embraced it. This is who you really are.
+167	szName	B-Movie Star/Veteran Mercenary
+167	szShortName	Movie Star/Vet Merc
+167	szDescription	Target of thrown popcorn in cinemas around the world, scoffed by critics \nyet adored by loyal fans.
+168	szName	Veteran Mercenary/Bomber
+168	szShortName	Veteran Merc/Bomber
+168	szDescription	You were already famous in this business before those youngsters were \neven born. After years of battle, there's hardly anything that can shake you up.
+169	szName	Placeholder
+169	szShortName	Placeholder
+169	szDescription	Not needed!
+170	szName	Red Army
+170	szShortName	Red Army
+170	szDescription	With Russian stoicism, the Red Army prevailed against Hitler, \nFather Frost, and chronic shortages.
+171	szName	Red Army
+171	szShortName	Red Army
+171	szDescription	The Red Army prevailed against Hitler, Father Frost, \nand chronic shortages.
+172	szName	Red Army
+172	szShortName	Red Army
+172	szDescription	The Red Army prevailed against Hitler, Father Frost, \nand chronic shortages
+173	szName	Military Advisor
+173	szShortName	Military Advisor
+173	szDescription	Pointing the gun in the right direction is a start, but someone needs \nto teach these people how to teach other people where to point.
+174	szName	Bouncer
+174	szShortName	Bouncer
+174	szDescription	Doormen make good soldiers in close combat, though the \nkilling part is a change (hopefully).
+175	szName	Surgeon/Refugee
+175	szShortName	Surgeon/Refugee
+175	szDescription	Leaving your homeland has left you bitter. Learning to cut human \nflesh relieved your pain.
+176	szName	Circus Artist
+176	szShortName	Circus Artist
+176	szDescription	Let's hope you are as good at evading bullets as you \nare at evading knifes while tied to a board.
+177	szName	GSG9
+177	szShortName	GSG9
+177	szDescription	Formed after the disastrous Munich massacre in 1972, GSG9 is a \ngerman counter-terrorism unit.
+178	szName	SOG Member
+178	szShortName	SOG
+178	szDescription	The Studies and Observations Group was a classified special forces \nunit conducting unconventional warfare in Vietnam.
+179	szName	Mad Bomber
+179	szShortName	Mad Bomber
+179	szDescription	Explosives experts are hard to find . . . but everyone wishes \nthey hadn't found this one!
+180	szName	Snitch
+180	szShortName	Snitch
+180	szDescription	You know all about your teammates, wether or not they care.
+181	szName	Wrestler
+181	szShortName	Wrestler
+181	szDescription	It might be more of a spectacle than actual fighting, but getting thrown \naround a ring without breaking a neck still takes a lot of skill.
+182	szName	Veteran Physician
+182	szShortName	Veteran Physician
+182	szDescription	Several years of evaluating human lives ironically left your own \nhealth in disrepair - cheap cigarrettes flushed down with strong coffee took their toll. \nThe object-like way you started to treat your patients also doesn't make you very popular.
+183	szName	Veteran Mercenary/Undertaker
+183	szShortName	Vet/Undertaker
+183	szDescription	Pops has seen it all. What's left to frighten him?
+184	szName	Smith/Poor Shot
+184	szShortName	Smith/Poor Shot
+184	szDescription	Due to extreme short-sightedness Wally is a poor shot with next to no chance of improvement.
+185	szName	Surgeon
+185	szShortName	Surgeon
+185	szDescription	Everyone can cut human flesh - but sewing it back is a quest for \nthe best!
+186	szName	General Practitioner
+186	szShortName	GP
+186	szDescription	A versatile and educated doctor can save a human life, no matter what \nhis patient caught - a virus or a bullet.
+187	szName	Office Worker/Snitch
+187	szShortName	Office Worker
+187	szDescription	Air conditioning, watered-down coffee, and some papers to push \n- what else can you expect from life?
+188	szName	Coward/Teacher/Snitch
+188	szShortName	Coward/Snitch
+188	szDescription	When they said "those who can, do; those who can't, teach" - they \nwere talking about Lance.
+189	szName	Pretender
+189	szShortName	Pretender
+189	szDescription	Pretending to be anything and everything he is not, nobody knows \nwho he actually is.
+190	szName	Baseball player
+190	szShortName	Athlete
+190	szDescription	If your team ever needs someone to throw grenades on an even field, you'll be the man.
+191	szName	Technical Wizard
+191	szShortName	Tech Whiz
+191	szDescription	No matter if it's thirty-years-old junk or the latest electronic \ngadget, a tech whiz can rewire, reassemble and reconfigure it with their eyes closed.
+192	szName	Placeholder
+192	szShortName	Placeholder
+192	szDescription	Not needed!
+193	szName	Placeholder
+193	szShortName	Placeholder
+193	szDescription	Not needed!
+194	szName	Placeholder
+194	szShortName	Placeholder
+194	szDescription	Not needed!
+195	szName	Tourist Merc
+195	szShortName	Tourist
+195	szDescription	Subscribing to Soldier of Fortune magazine is as close to being a \nmercenary as you ever came . . . until now.
+196	szName	Metaviran Native
+196	szShortName	Metavira
+196	szDescription	The indigenous people of Metavira have adjusted to the hostile \njungle there. After the liberation, some joined the foreigners and sought their luck elsewhere.
+197	szName	Metaviran Native
+197	szShortName	Metavira
+197	szDescription	The indigenous people of Metavira have adjusted to the hostile \njungle there. After the liberation, some joined the foreigners and sought their luck elsewhere.
+198	szName	Metaviran Shaman
+198	szShortName	Shaman
+198	szDescription	Leaders of their communities since ages long forgotten, shamans \npossess medical knowledge unseen by western eyes.
+199	szName	Placeholder
+199	szShortName	Placeholder
+199	szDescription	Not needed!
+200	szName	Placeholder
+200	szShortName	Placeholder
+200	szDescription	Not needed!
+201	szName	Placeholder
+201	szShortName	Placeholder
+201	szDescription	Not needed!
+202	szName	Placeholder
+202	szShortName	Placeholder
+202	szDescription	Not needed!
+203	szName	Placeholder
+203	szShortName	Placeholder
+203	szDescription	Not needed!
+204	szName	Placeholder
+204	szShortName	Placeholder
+204	szDescription	Not needed!
+205	szName	Placeholder
+205	szShortName	Placeholder
+205	szDescription	Not needed!
+206	szName	Placeholder
+206	szShortName	Placeholder
+206	szDescription	Not needed!
+207	szName	Placeholder
+207	szShortName	Placeholder
+207	szDescription	Not needed!
+208	szName	Placeholder
+208	szShortName	Placeholder
+208	szDescription	Not needed!
+209	szName	Placeholder
+209	szShortName	Placeholder
+209	szDescription	Not needed!
+210	szName	Placeholder
+210	szShortName	Placeholder
+210	szDescription	Not needed!
+211	szName	Placeholder
+211	szShortName	Placeholder
+211	szDescription	Not needed!
+212	szName	Placeholder
+212	szShortName	Placeholder
+212	szDescription	Not needed!
+213	szName	Placeholder
+213	szShortName	Placeholder
+213	szDescription	Not needed!
+214	szName	Placeholder
+214	szShortName	Placeholder
+214	szDescription	Not needed!
+215	szName	Placeholder
+215	szShortName	Placeholder
+215	szDescription	Not needed!
+216	szName	Placeholder
+216	szShortName	Placeholder
+216	szDescription	Not needed!
+217	szName	Placeholder
+217	szShortName	Placeholder
+217	szDescription	Not needed!
+218	szName	Placeholder
+218	szShortName	Placeholder
+218	szDescription	Not needed!
+219	szName	The Mob
+219	szShortName	Mobster
+219	szDescription	Organized crime is found anywhere. No exceptions.
+220	szName	Postal Worker
+220	szShortName	Postal Worker
+220	szDescription	Through rain, snow, sleet and hail, the mail must get through - and IT NEVER STOPS!
+221	szName	Serial Killer
+221	szShortName	Serial Killer
+221	szDescription	There are different accounts of how you've managed to leave the \nconfinement, but everyone agrees - you should go back.
+222	szName	Veteran Mercenary/Snitch
+222	szShortName	Vet Merc/Snitch
+222	szDescription	You were already famous in this business before those youngsters were \neven born. After years of battle, there's hardly anything that can shake you up.
+223	szName	Military Brat/Snitch/Bomber
+223	szShortName	Brat/Snitch/Bomber
+223	szDescription	With Gary as a brother, is it any wonder that Larry drinks so hard?
+224	szName	Valley Girl Technician
+224	szShortName	Valley Girl/Tech
+224	szDescription	Valley girl wrench wench, and perhaps the best of the Roachburn siblings!
+225	szName	Nurse/Snitch
+225	szShortName	Nurse/Snitch
+225	szDescription	While not full-blown doctors, nurses are still in high demand \nin warzones, due to that grim business.
+226	szName	Veteran Mercenary
+226	szShortName	Veteran Merc
+226	szDescription	You were already famous in this business before those youngsters were \neven born. After years of battle, there's hardly anything that can shake you up.
+227	szName	Hypochondriac
+227	szShortName	Hypochondriac
+227	szDescription	When you enter a ward, all medical personnel tries to look overly \nbusy or hides around corners in a futile attempt to avoid you. The List of your possible afflictions just keeps getting bigger and bigger!
+228	szName	Battlefield Medic
+228	szShortName	Battlefield Medic
+228	szDescription	Everyone can cut human flesh - but sewing it back while under fire is a quest for \nthe best!
+229	szName	Arulcan Rebel
+229	szShortName	Rebel
+229	szDescription	Cut off from everyone, Manuel is a natural survivor.
+230	szName	Veteran Mercenary/Car Mechanic
+230	szShortName	Vet Merc/Mechanic
+230	szDescription	A car mechanic is very useful, as long as you actually have a car.
+231	szName	Hitman
+231	szShortName	Hitman
+231	szDescription	Professional assassins are obviously used to killing, \nthough might come in conflict with more idealistic team members.
+232	szName	UN Peacekeeper
+232	szShortName	UN
+232	szDescription	Spam was frustrated by the lack of a strong mandate that forced \nhim to do nothing. On the plus side, he is used to being fired at.
+233	szName	Veteran Ranger/Mercenary
+233	szShortName	Veteran Ranger/Merc
+233	szDescription	The Rangers form the elite of the US Army infantry.
+234	szName	Professional Thief/Convict
+234	szShortName	Thief/Convict
+234	szDescription	Prison is college for criminals . . . if they survive \nthe course load. Jimmy passed with honors.
+235	szName	Competitive Shooter
+235	szShortName	Competitive Shooter
+235	szDescription	Some people display a knack for shooting, and a disturbing \naggression against innocent paper bull's-eyes.
+236	szName	Airforce Pilot
+236	szShortName	Airforce Pilot
+236	szDescription	Bob is no stranger to tense situations, and lets others feel that as well.
+237	szName	Veteran Mercenary
+237	szShortName	Veteran Mercenary
+237	szDescription	While most may prefer an easy, safe life, you've chosen \nthe life of a gun for hire - and embraced it. This is who you really are.
+238	szName	The Mob
+238	szShortName	Mobster
+238	szDescription	Organized crime is found anywhere. No exceptions.
+239	szName	Veteran Bombmaker
+239	szShortName	Bombmaker
+239	szDescription	You make things go BOOM!
+240	szName	Lawyer/Snitch
+240	szShortName	Lawyer
+240	szDescription	A somewhat unorthodox background for a mercenary, former lawyers might be useful when there's a deal to be made on a knife's edge.
+241	szName	Pyrotechnician
+241	szShortName	Pyrotechnician
+241	szDescription	When you want to break an enemy's morale by blowing up his privy, it's time to get yourself a qualified pyrotechnician.
+242	szName	Surgeon
+242	szShortName	Surgeon
+242	szDescription	Everyone can cut human flesh - but sewing it back is a quest for \nthe best!
+243	szName	Gunsmith
+243	szShortName	Gunsmith
+243	szDescription	An expert in the workings and history of firearms, the army's \ncurious assortment of arms is this man's dream come true.
+244	szName	Convicted Watergate Burglar
+244	szShortName	Convict/Burglar
+244	szDescription	Well, that didn't go as planned.
+245	szName	Mime
+245	szShortName	Mime
+245	szDescription	...
+246	szName	Venezuelan Rebel
+246	szShortName	Venezuelan Rebel
+246	szDescription	The rebellion against the imperialists has succeeded in his country so Hector has since become a mercenary rebel.
+247	szName	Priest
+247	szShortName	Priest
+247	szDescription	Many devout followers of any religion or cult are surprisingly \nviolent and zealous if pushed into the right (or wrong) direction.
+248	szName	General Practitioner/Soldier
+248	szShortName	GP/Soldier
+248	szDescription	Versatile doctor and professional soldier, she can \nsave a human life or take it -- whichever the situation calls for.
+249	szName	Surveillance Expert
+249	szShortName	Surveillance Expert
+249	szDescription	A expert in both legal and illegal observation methods.\nCuriously, his resume never states where he learned all this.
+250	szName	Veteran Mercenary
+250	szShortName	Veteran Mercenary
+250	szDescription	You were already famous in this business before those youngsters were\n even born. After years of battle, there's hardly anything that can shake you up.
+251	szName	Pyrotechnician
+251	szShortName	Pyrotechnician
+251	szDescription	When you want to break an enemy's morale by blowing up his privy, it's time \nto get yourself a qualified pyrotechnician.
+252	szName	Mascot/Bomber
+252	szShortName	Mascot/Bomber
+252	szDescription	Nobody takes you seriously, because you used to walk around in a silly \ncostume? Well, a child's smile is enough compensation!
+253	szName	Law Enforcement
+253	szShortName	Law Enforcement
+253	szDescription	Hey detective, did you manage to solve the case of the disappearing \ndonuts yet?
+254	szName	Placeholder
+254	szShortName	Placeholder
+254	szDescription	Not needed!
+255	szName	Graduate/Bomber
+255	szShortName	Graduate/Bomber
+255	szDescription	Fresh out of school, with a diploma still warm in hand, it's time \nto finally make yourself a living.
+256	szName	Arms Dealer
+256	szShortName	Arms Dealer
+256	szDescription	Experience earned in years of arms trading leads to better \ndeals when buying and selling guns.
+257	szName	Law Enforcement
+257	szShortName	Law Enforcement
+257	szDescription	Former law enforcement personnel often seek work in the \nmercenary world, and are the logical choice for handling captives.
+258	szName	Prison Guard
+258	szShortName	Prison Guard
+258	szDescription	In longer and larger conflicts, former prison guards are natural \nchoices for running prison camps.
+259	szName	Gang Member
+259	szShortName	Gang Member
+259	szDescription	Becoming a mercenary is a natural step for many gang members\n - job's the same, the tools and pay are much better.
+260	szName	Convict
+260	szShortName	Convict
+260	szDescription	Anyone surviving in a merciless prison is bound to be more\n dangerous on release - if he survives that long.
+261	szName	Drug Addict
+261	szShortName	Drug Addict
+261	szDescription	Given the nature of today's drugs, addicts can make fearsome,\n yet unreliable, opponents.
+262	szName	Nobility
+262	szShortName	Nobility
+262	szDescription	Some people do not join this business out of necessity. While\n easy to label them as sissy aristocrats, some are actually quite capable,\n as they have received the best training money can buy.
+263	szName	Lawyer
+263	szShortName	Lawyer
+263	szDescription	A somewhat unorthodox background for a mercenary, former lawyers might be useful when there's a deal to be made on a knife's edge.
+264	szName	Pilot
+264	szShortName	Pilot
+264	szDescription	Used to physical stress over long periods of time, some pilots find the transition to ground combat surprisingly easy.
+265	szName	Priest
+265	szShortName	Priest
+265	szDescription	Many devout followers of any religion or cult are surprisingly\n violent and zealous if pushed into the right (or wrong) direction.
+266	szName	Nurse
+266	szShortName	Nurse
+266	szDescription	While not full-blown doctors, nurses are still in high demand\n in warzones, due to that grim business.
+267	szName	Construction Worker
+267	szShortName	Construction Worker
+267	szDescription	Construction workers are used to hard labour, and can construct\n fortifications better than deskjob heroes.
+268	szName	Skydiver
+268	szShortName	Skydiver
+268	szDescription	If you want to put your life at risk, might as well earn cash\n by doing so...
+269	szName	Drill Sergeant
+269	szShortName	Drill Sergeant
+269	szDescription	A drill sergeant's job is to create armies and traumatise young men and women.
+270	szName	Bouncer
+270	szShortName	Bouncer
+270	szDescription	Doormen make good soldiers in close combat, though the killing part is a change (hopefully).
+271	szName	Hitman
+271	szShortName	Hitman
+271	szDescription	Professional assassins are obviously used to killing, \nthough might come in conflict with more idealistic team members.
+272	szName	Bomber
+272	szShortName	Bomber
+272	szDescription	Whether you call them terrorists or freedom fighters often \ndepends on your relation towards those killed.
+273	szName	Bodyguard
+273	szShortName	Bodyguard
+273	szDescription	Superbly trained, utterly loyal, and willing to pay the \nultimate price. What more could a potential employer want?
+274	szName	SWAT Member
+274	szShortName	SWAT
+274	szDescription	Blurring the line between police and military, SWAT teams are used in urban operations too dangerous for normal law enforcement.
+275	szName	Barkeeper
+275	szShortName	Barkeeper
+275	szDescription	A friendly face can make violence unnecessary...
+276	szName	Miner
+276	szShortName	Miner
+276	szDescription	Working in a mine is hard, punishing work. No wonder some start to look for easier cash.
+277	szName	The Mob
+277	szShortName	Mobster
+277	szDescription	Organized crime is found anywhere. No exceptions.
+278	szName	UN Peacekeeper
+278	szShortName	UN
+278	szDescription	Nations of the entire world provide these troops to solve all \nconflicts without any violence. Sadly, this statement is false.
+279	szName	Paratrooper
+279	szShortName	Paratrooper
+279	szDescription	It takes guts to jump out of a plane to face numerically superior foes.
+280	szName	Guerilla
+280	szShortName	Guerilla
+280	szDescription	You are well-trained in evading enemy forces and striking where they least expect it.
+281	szName	Conscript
+281	szShortName	Conscript
+281	szDescription	Far from being a pro, you at least know the basic stuff.
+282	szName	Military Advisor
+282	szShortName	Military Advisor
+282	szDescription	Pointing the gun in the right direction is a start, but someone needs \nto teach these people how to teach other people where to point.
+283	szName	Paramilitary Instructor
+283	szShortName	Instructor
+283	szDescription	Just like boyscouts. But with violence. So not really like boyscouts \nat all.
+284	szName	Red Army
+284	szShortName	Red Army
+284	szDescription	With Russian stoicism, the Red Army prevailed against Hitler,\n Father Frost, and chronic shortages.
+285	szName	Undertaker
+285	szShortName	Undertaker
+285	szDescription	When you've seen it all, nothing can frighten you anymore.
+286	szName	Veteran
+286	szShortName	Veteran
+286	szDescription	You've been on one or two tours of duty and know trouble when you see it.
+287	szName	Tuareg
+287	szShortName	Tuareg
+287	szDescription	The tuareg are a berber people that lead a nomadic life in \nthe Sahara.
+288	szName	Firefighter
+288	szShortName	Firefighter
+288	szDescription	Just because it involves no shooting, it doesn't have to be \nless dangerous.
+289	szName	Competitive Shooter
+289	szShortName	Competitive Shooter
+289	szDescription	Some people display a knack for shooting, and a disturbing \naggression against innocent paper bull's-eyes.
+290	szName	Shopkeeper
+290	szShortName	Shopkeeper
+290	szDescription	For many people, their trade IS trade.
+291	szName	Car Mechanic
+291	szShortName	Car Mechanic
+291	szDescription	Car mechanics are very useful, as long as you actually have a car.
+292	szName	Smith
+292	szShortName	Smith
+292	szDescription	In a warzone without the usual comforts, it is very useful to \nhave people who can maintain your gear.
+293	szName	Counter-Terrorist Unit
+293	szShortName	Counter-Terrorist
+293	szDescription	Most countries don't deploy their army to deal with interior threats, but use special police forces.
+294	szName	Office Worker
+294	szShortName	Office Worker
+294	szDescription	Air conditioning, watered down coffee and some papers to push - \nwhat else can you expect from life?
+295	szName	Backstage Crew
+295	szShortName	Backstage Crew
+295	szDescription	Blasting sounds, fireworks, screaming people - isn't it odd how \nsimilar an acting stage is to the battlefield?
+296	szName	Technical Wizard
+296	szShortName	Tech Whiz
+296	szDescription	No matter if it's thirty-years-old junk or the latest electronic \ngadget, a tech whiz can rewire, reassemble, and reconfigure it with their eyes closed.
+297	szName	Graduate
+297	szShortName	Graduate
+297	szDescription	Fresh out of school, with a diploma still warm in hand, it's time \nto finally make yourself a living.
+298	szName	Professional Thief
+298	szShortName	Thief
+298	szDescription	When offered to take it or leave it, you always choose 'take'.
+299	szName	Mime
+299	szShortName	Mime
+299	szDescription	...
+300	szName	B-Movie Star
+300	szShortName	B-Movie Star
+300	szDescription	Target of thrown popcorn in cinemas around the world, scoffed by critics \nyet adored by loyal fans.
+301	szName	Pyrotechnician
+301	szShortName	Pyrotechnician
+301	szDescription	When you want to break an enemy's morale by blowing up his privy, it's time \nto get yourself a qualified pyrotechnician.
+302	szName	Sapper
+302	szShortName	Sapper
+302	szDescription	A sapper can only make two mistakes in his life. The first one is his \ncareer choice.
+303	szName	Daredevil
+303	szShortName	Daredevil
+303	szDescription	An imposing sight on the battlefield, you are never one to \nshy away from taking the enemy head-on.
+304	szName	Redneck
+304	szShortName	Redneck
+304	szDescription	When the Confederacy lost the war, your family moved further \nsouth . . . and is still fighting . . . everybody.
+305	szName	Stalker
+305	szShortName	Stalker
+305	szDescription	Creepy, relentless, and socially handicapped - it \nis only a matter of time before they put you away.
+306	szName	Academic
+306	szShortName	Academic
+306	szDescription	Most of your knowledge comes from books and secondhand reports - \nand it didn't prepare you for a grim reality of a war zone as well as you thought.
+307	szName	Mental Patient
+307	szShortName	Mental Patient
+307	szDescription	There are different accounts of how you've managed to leave the \nconfinement, but everyone agrees - you should go back.
+308	szName	Wrestler
+308	szShortName	Wrestler
+308	szDescription	It might be more of a spectacle than actual fighting, but getting thrown \naround a ring without breaking a neck still takes a lot of skill.
+309	szName	General Practitioner
+309	szShortName	GP Doctor
+309	szDescription	A versatile and educated doctor can save a human life, no matter what his \npatient caught - a virus or a bullet.
+310	szName	Surgeon
+310	szShortName	Surgeon
+310	szDescription	Everyone can cut human flesh - but sewing it back is a quest for\n the best!
+311	szName	Mercenary
+311	szShortName	Mercenary
+311	szDescription	While most may prefer an easy, safe life, you've chosen \nthe life of a gun for hire - and embraced it. This is who you really are.
+312	szName	Veteran Mercenary
+312	szShortName	Veteran Mercenary
+312	szDescription	You were already famous in this business before those youngsters were \neven born. After years of battles, there's hardly anything that can shake you up.
+313	szName	Big Game Hunter
+313	szShortName	Big Game Hunter
+313	szDescription	Travel to pristine nature, seek fascinating species, and \nKILL THEM ALL.
+314	szName	Spotter
+314	szShortName	Spotter
+314	szDescription	Paired with a sniper, it is your job to make out \ntargets and help in shot calculations
+315	szName	Bomb Disposal Unit
+315	szShortName	BDU
+315	szDescription	Displaying nerves of steel, you thrive at a job \nwhere every mistake can be the last one.
+316	szName	Renegade
+316	szShortName	Renegade
+316	szDescription	Others might disagree with your methods and accuse you of \nbrutality, but you always get the job done - no matter the cost.
+317	szName	Black Bloc
+317	szShortName	Black Bloc
+317	szDescription	Peaceful protests did not have the results you \nwanted so you have turned to violent direct action as a mercenary.
+318	szName	Con Artist
+318	szShortName	Con Artist
+318	szDescription	You have no moral compass and will cheat everyone out of \neverything they have while blaming them for their misfortune.
+319	szName	Arulcan Rebel
+319	szShortName	Rebel
+319	szDescription	This is your country, your land, your people, and you have \npledged your life to free them. More radical than Miguel, you have no leader.
+320	szName	Athlete
+320	szShortName	Athlete
+320	szDescription	Years of intense physical practice and gameday performance will certainly \nhelp you make those last-ditch efforts to survive.
+321	szName	Aid worker
+321	szShortName	Aid worker
+321	szDescription	You've been in much, MUCH worse situations, working for several \nwell-known aid organisations.
+322	szName	Badge Bunny
+322	szShortName	Badge Bunny
+322	szDescription	Growing up in a rural town, you found yourself strangely attracted\nto people in uniforms, much to the dismay of the local officers.\nAfter developing a keen eye for their equipment, snatching away\nsome soon became second nature to you.
+323	szName	Failed Attorney
+323	szShortName	Failed Attorney
+323	szDescription	The accused got away after you were framed for bribery, and you lost\nyour job and all faith in the system. In the end, you delivered justice\nwith your own hands, and found it oddly satisfying. You've been a\nmercenary vigilante ever since.
+324	szName	Private Eye
+324	szShortName	Private Eye
+324	szDescription	You're not afraid to get physical and your hands dirty to dig up evidence\nand you don't care one bit if you have to frame someone, anything goes\nif it rakes in some cash. That mindset has made you accept even the\nshadiest of jobs.
+325	szName	Cult Dropout
+325	szShortName	Cult Dropout
+325	szDescription	Our way is the true path, they said. Be grateful for our guidance, they said.\nHand over your money, they said. Come to the room tonight, they said.\nSnap! Rage! Gore! Run, don't look back, you said.
+326	szName	Tomboy Mercenary
+326	szShortName	Tomboy Mercenary
+326	szDescription	A childhood on the farm with five unruly brothers shaped your attitude,\nand the joy of beating men at their own games carried on into adult life.\nAfter several years in the military, you decided to become a freelancer.
+327	szName	Gamekeeper
+327	szShortName	Gamekeeper
+327	szDescription	Dedicated to a life in nature, you took great joy in managing the local\nwildlife. Then you were shot by poachers and left for dead, forced to\nlisten as they went on a killing spree. Hunting scum of their ilk\nis now your life's mission.
+328	szName	Poacher
+328	szShortName	Poacher
+328	szDescription	Nothing beats the thrill of taking prey, especially if it's endangered:\nthat's bound to bring in good money. Who cares about those filthy\ncreatures, anyway? And if it pays better, next time you could\neven go on a manhunt.
+329	szName	Nerd
+329	szShortName	Nerd
+329	szDescription	From early youth you've been fascinated by computers, and that landed you\na job at a secret government agency. Following a scandal, the agency closed\ndown and you hesitantly stepped into the world of freelance fieldwork.
+330	szName	Field Physician
+330	szShortName	Field Physician
+330	szDescription	In active duty you were always bothered by the rules and Geneva Covention\nonly allowing you a certain degree of self-defense. Eventually, you switched\nto a job where those things really don't concern you anymore.
+331	szName	Housewife
+331	szShortName	Housewife
+331	szDescription	After a messy divorce you found yourself at a diverging point in life.\nIn desperate search for an income, you mistook PMC as Private Music\nConservatorium, but soon found solace in the company of the\nstraightforward folks in this business.
+332	szName	Blaster
+332	szShortName	Blaster
+332	szDescription	You take pride in the fact that whatever you were assigned to demolish,\ntumbled and crumbled exactly as planned. A skyscraper in the city center,\na bridge over a ravine, your ex's new car - everything reduced to rubble\nand ashes.
+333	szName	Artilleryman
+333	szShortName	Artilleryman
+333	szDescription	"I simply love that roar", that's your answer when asked about what being\na crew member of a self-propelled howitzer was like. Even before you\nfinished boot camp you knew that heavy ordnance in all its forms would\nbe the true love of your life.
+334	szName	Mad Prepper
+334	szShortName	Mad Prepper
+334	szDescription	People say you're mad, but that's just them failing to grasp reality.\nThe apocalypse is coming, and you're going to do whatever it takes to\nsurvive it. So screw them, they're in cahoots with "them", anyway.
+335	szName	Emergency Medical Technician
+335	szShortName	EMT
+335	szDescription	Patch them up, keep them alive until the emergency room. Clean and restock\nthe ambulance and before you finish that cup of coffee, rush out to the\nnext emergency... Only to face some crazy bat spitting on you for\ngiving her daugher CPR.
+336	szName	Plumber
+336	szShortName	Plumber
+336	szDescription	Your father once told you that it would all go down the drain for you.\nHe wasn't wrong, you even get paid to keep the drains in working order,\nbut constantly fighting rats, cockroaches and crazy housewives has\nmade you consider a career change.
+337	szName	Frat Boy
+337	szShortName	Frat Boy
+337	szDescription	After years of non-stop partying, you ended up with an unjustified sense \nof superiority, a drug problem and a nasty itch in your groin. The latest\nin your long series of great ideas was to become a gun for hire.\nWhat could possibly go wrong?
+338	szName	MMA Fighter
+338	szShortName	MMA Fighter
+338	szDescription	You were a good fighter, but you lost your promoter and contracts when\nsome two-bit gangsters wanted to set up a fixed match and you refused.\nYou beat the crap out of their boss, but that turned into a "family matter"\nand you had to hit the road.
+339	szName	Cemetery Guard
+339	szShortName	Cemetery Guard
+339	szDescription	It was fun helping with burials, spooking teenage couples, scaring away\nthe wannabe satanists and beating up copper thieves. But constant night shifts\ntook a toll on your eyesight, and you were eventually laid off.
+340	szName	Merchant Seaman
+340	szShortName	Merchant Seaman
+340	szDescription	You joined the merchant marine to support your family, but long absences\nfrom home led to a divorce. To make more money for child support\nand the kids' college funds you turned to smuggling and human\ntrafficking, leading you down a dangerous path.
+341	szName	Trafficker
+341	szShortName	Trafficker
+341	szDescription	You only accept cash in advance, taking full advantage of every hint of\ndesperation. Push them into badly ventilated containers, put them into leaking\nboats, abandon them in a desert - as long as it's low-risk and high-profit,\neverything goes.
+342	szName	Drug Pusher
+342	szShortName	Drug Pusher
+342	szDescription	It's all about supply and demand - and there sure is a lot of demand.\nSomeone's got to provide what the people want, and all that fentanyl\nisn't going to deliver itself. Blame the ones creating the demand,\nnot the customer service.
+343	szName	Navy Pharmacist
+343	szShortName	Navy Pharmacist
+343	szDescription	A chance to get a degree in pharmacology sure was a tempting bait,\nbut your deployments turned out to be much less exciting than you\nhoped for. After some hesitation, you eventually left the Navy to\nstart a freelance career in the field.
+344	szName	Farmer
+344	szShortName	Farmer
+344	szDescription	You grew up on your family's land, preparing to one day take over the farm.\nBut then the lawyers showed up, demanding money for the use of crops their\ncompany just acquired the patents for. Ruined, you turned to mercenary\nwork to channel your anger.
+345	szName	Scaredy Cat
+345	szShortName	Scaredy Cat
+345	szDescription	Homeschooled, secluded at home, constantly warned about the evils of\nthe world, it came as a shock when your parents suddenly died and the\nbank took the house. You're definitely not cut out for this line of work,\nbut you're stuck with it now.
+346	szName	Rocket Scientist
+346	szShortName	Rocket Scientist
+346	szDescription	You always admired how Wernher von Braun could weasel his way from\nwar criminal to decorated NASA celebrity. Dedicated to achieving a similar\nuntouchable status, you became a capable scientist. But times have changed,\nand you were fired for harrassment.

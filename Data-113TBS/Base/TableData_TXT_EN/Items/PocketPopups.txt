@@ -1,0 +1,24 @@
+# JA2v113XmlTools TXT v1
+# 文件: Items/PocketPopups.xml
+# 规则: 标识=pIndex 条目=POCKETPOPUPS/POCKET 字段=pName
+# ID	字段	译文
+1	pName	Gun Sling
+2	pName	Knife
+6	pName	Ammo Belt
+7	pName	SMG Holster
+9	pName	LgMagPocket
+10	pName	AR Mag
+11	pName	Pistol Holster
+12	pName	SMG Mag
+13	pName	Rifle Grenade
+14	pName	Grenade
+15	pName	Pistol Mag
+19	pName	Speedloader
+22	pName	Double Belt
+4	pName	General Large
+5	pName	Combat Pack
+8	pName	Medium General
+16	pName	Tiny General
+17	pName	Small General
+20	pName	Medical Pocket
+21	pName	Syringe Pocket

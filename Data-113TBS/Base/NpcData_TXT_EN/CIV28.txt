@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV28.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | You in wrong place at good time.
+[2]  | You will not feel this. I promise.
+[3]  | I look forward to killing you.
+[4]  | Your death will complete my day.
+[5]  | You die now!
+[6]  | The pleasure will be mine.
+[7]  | You are about to meet your god.
+[8]  | Fool!
+[9]  | Die now!
+[10] | Stop living already!
+[11] | Hope you said goodbye to your momma.
+[12] | You will be remembered as a nobody.
+[13] | Say goodbye!
+[14] | You will die, stupid idiot.
+[15] | You are about to pay for your mistakes.

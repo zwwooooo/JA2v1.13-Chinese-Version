@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 021.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Enemies.
+[2]   | That's what I've been waiting on.
+[3]   | Problems here.
+[4]   | Mega-maggot over there.
+[5]   | That's one well-fed maggot.
+[6]   | It's the work of those monster maggots.
+[7]   | Wonder what that noise was.
+[8]   | (sniff) Those maggots can sure pass some mean gas.
+[9]   | Big trouble's comin'. Yeah...
+[10]  | Place is probably swarming with maggots.
+[11]  | I got maggots crawlin' up my ass here!
+[12]  | Someone drop something?
+[13]  | Lookit.
+[14]  | Gotta reload.
+[15]  | I'm fading, need help.
+[16]  | 
+[17]  | 
+[18]  | Poor Nails.
+[19]  | Whoa... What was I doing?
+[20]  | Uh-oh, jammed gun here.
+[21]  | C'mon, you sons o' bitches! Is that the best you can do?
+[22]  | Looks worse than it is.
+[23]  | Startin' to get exciting.
+[24]  | Probably just waste ammo.
+[25]  | Gotta do something about this bleeder before I need a freakin' transfusion.
+[26]  | Gotta catch some z's.
+[27]  | Gotta stop. Chest pain.
+[28]  | Lie still.
+[29]  | Dead bag of pus.
+[30]  | 
+[31]  | 
+[32]  | Maybe we should just cut the dead weight. Ain't that right, BIFF??
+[33]  | I wasted Mike. Not bad, huh?
+[34]  | Looks better without a head anyway.
+[35]  | 
+[36]  | Done here.
+[37]  | You know what you can do with THAT order, don't-cha?
+[38]  | Too bad I hadda kill her. She was my kinda gal... feisty.
+[39]  | Maggots lost their mommy!
+[40]  | I'm sick of that goddamned dumbass.
+[41]  | Gonna think twice before I lay my ass on the line for this outfit.
+[42]  | Great team, if you don't mind pullin' their redhot butts out of the fire every ten minutes.
+[43]  | Bombers!
+[44]  | We'd be better off throwing this cheap crap away and fighting hand-to-hand, bare-ass naked.
+[45]  | I don't believe in an eye-for-an-eye. Someone takes out my eye, I take out both of his.
+[46]  | 
+[47]  | Hard work and clean living pays off.
+[48]  | Freakin' brilliant.
+[49]  | Totally unpredictable.
+[50]  | 
+[51]  | 
+[52]  | 
+[53]  | 
+[54]  | Nails done good.
+[55]  | Not ready yet.
+[56]  | That's Mike. Good Merc. Too bad.
+[57]  | I can't see a damn thing!
+[58]  | Forget this!
+[59]  | Seemed all right.
+[60]  | From what I'm picking up, the sector's got a few too many people.
+[61]  | Some of them got lucky. Probably still close-by, I bet.
+[62]  | 
+[63]  | Nailed the sucker!
+[64]  | Could that be the missing kid over there? I should teach him to respect his mother.
+[65]  | Well, she's gotta another thing coming.
+[66]  | We fried 'em all. Got room to move around.
+[67]  | Shipment looks shy of a full load.
+[68]  | Nothing like poppin' it to someone who begged for it. They'll probably give us the key to the town.
+[69]  | Trophy sighting!
+[70]  | Yeah, good job. You need a job done right, you know who to call.
+[71]  | Looks like they didn't want to stay and play.
+[72]  | Gotta saw some logs before I punch someone. I'll be up in a bit.
+[73]  | Sleep makes me nice. And, yeah, I'm working.
+[74]  | You're not alone, pal.
+[75]  | This piece of... has shit the bed.
+[76]  | Whoa. Gotta nasty surprise here.
+[77]  | Lookit. Don't look good.
+[78]  | I... can't... float... much longer!
+[79]  | I'm here. What next?
+[80]  | 
+[81]  | Nothing burns me up more than a C.O. who doesn't know how to treat his guys. Call me when you figure it all out.
+[82]  | I don't do battle for reckless C.O.'s.
+[83]  | Sorry, I'm doin' an interview with "Soldier of Fortune." Try me again later.
+[84]  | Can't make it happen. Give me some warning next time.
+[85]  | John Peters. Not here right now. Leave a message.
+[86]  | Okay, I'm history.
+[87]  | 
+[88]  | 
+[89]  | No! You got Biff Apscott on the team. Looks like a carrot, fights like a pussy.
+[90]  | My contract's closin' down. You interested in doing something about it?
+[91]  | You got it.
+[92]  | I'll be there.
+[93]  | 
+[94]  | 
+[95]  | You got Nails signed up. That's good. That balances out your downside. Okay, you got it.
+[96]  | What, sign up for more of the same? In your dreams.
+[97]  | Once more...
+[98]  | Ya, right! What are you going to pay me with?
+[99]  | Ya, okay. That's it, then.
+[100] | I don't do battle for reckless C.O.'s.
+[101] | 
+[102] | 
+[103] | No! You got Biff Apscott on the team. Looks like a carrot, fights like a pussy.
+[104] | 
+[105] | 
+[106] | You got Nails signed up. That's good. That balances out your downside. Okay, you got it.
+[107] | Once more...
+[108] | Ya, right! What are you going to pay me with?
+[109] | Yes?
+[110] | I like to break people's necks. Maybe you could use a guy like that.
+[111] | You there or what?
+[112] | For how long?
+[113] | Call me when you're ready to do business. I'll think about answering.
+[114] | 
+[115] | 
+[116] | Yeah, getting near that time. Contract's closin' down.
+[117] | Ya gotta pay more to get more. And I'm more now.

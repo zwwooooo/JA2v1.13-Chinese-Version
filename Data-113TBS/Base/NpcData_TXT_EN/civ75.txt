@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: civ75.edt
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | What fresh hell is this?
+[2]  | HELP!!!
+[3]  | Nonononono....
+[4]  | Please! I didn't do anything!
+[5]  | Please let me go!
+[6]  | I beg you. Don't harm me.
+[7]  | You won't see me again, I promise!
+[8]  | Please! I just brew coffee and answer the phone. I didn't do anything!
+[9]  | Why?
+[10] | I didn't do anything to you!
+[11] | *cries*
+[12] | *sobs*
+[13] | Please, I have children.
+[14] | Anyone! Help me!
+[15] | quote 15

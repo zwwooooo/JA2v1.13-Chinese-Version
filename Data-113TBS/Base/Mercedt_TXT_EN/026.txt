@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 026.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Boneheads.
+[2]   | They're here, man.
+[3]   | Up to my armpits here, Bub.
+[4]   | Got a crawler! Man, I hate those things.
+[5]   | Big bummer! I've seen one of those before, man. I think it was, ah...'67, or ah, '69. Of course, then it wasn't real.
+[6]   | Those things got a nasty case of the munchies. They give me the willies, man.
+[7]   | Pretty sure I picked up noise, man.
+[8]   | <sniff> Wasn't me, man. I swear!
+[9]   | Gotta keep a clear head around here.
+[10]  | I hate this! Place is probably crawling with them crawlers.
+[11]  | Bummer! I'm livin' my nightmare, man.
+[12]  | Check this out.
+[13]  | Goodies here.
+[14]  | Ammo's spent, man.
+[15]  | Took it really bad, man... I need some medical attention...like now.
+[16]  | That's too bad, man. Larry seemed to be in a really good mood the past couple of days.
+[17]  | Oh that's one big drag, man. Spider was like the girl next door with like a medical degree on her wall to boot, man. Gonna miss her.
+[18]  | 
+[19]  | What's happenin'?
+[20]  | This ain't cool! My gun's broken, man.
+[21]  | Takin' heat, man!
+[22]  | Gonna be a long night, man.
+[23]  | That sucks.
+[24]  | I don't know. Don't look in the bag to me, man.
+[25]  | I'm staring at blood, man... my BLOOD!
+[26]  | Need to crash, man.
+[27]  | Hunh, woah. I'm wheezing.
+[28]  | I'm smokin'.
+[29]  | That's a relief.
+[30]  | Larry ain't right. He just ain't cool. He ain't the dude I used to know. Makes me sick to my stomach.
+[31]  | Something about Stephen that just reeks, man. He's just a little too...too. I can't put my finger on it, man.
+[32]  | Razor's on the edge...the stress level is like unnecessary, man. So keep some distance between us.
+[33]  | A.I.M.'s got another opening, man.
+[34]  | Had like a firework effect to it. Even made a kind of a chillin' pop sound, man.
+[35]  | I hate bugs, man. Especially bugs that are bigger than me.
+[36]  | I'm up-to-date, man!
+[37]  | I didn't quite get that... well, okay, I did... but I'm ignoring it.
+[38]  | That was like SO anti-climactic, man.
+[39]  | I think we should burn it just to be sure, man.
+[40]  | Conceived in something on wheels for sure, man.
+[41]  | I've had more fun clipping my toe nails.
+[42]  | This team is like losers anonymous.
+[43]  | Look out! They're attacking from above, man.
+[44]  | Bet somebody used this equipment in 'Nam, man.
+[45]  | It'd be kinda cool just to hangout down here.
+[46]  | The Swiss tick me off, man. I think it's 'cause they're just too damn neutral. You know, kinda like cardboard people.
+[47]  | I sort of felt something, man.
+[48]  | Might want to take a look at that on paper, man.
+[49]  | I'm stunned.
+[50]  | Larry's turned into one preachy pain in the ass. If you really feel ya need him, keep us apart, man.
+[51]  | Keep that Swiss desk jockey, Stephen, clear of me. I wouldn't be here if I'd known he was coming, man.
+[52]  | Larry's just so cool, man...you think his head's elsewhere, bingo! He comes through.
+[53]  | Two thumbs up, Spider!
+[54]  | 
+[55]  | Be patient, man... we'll get around to it.
+[56]  | So... this is where Mike's been working.
+[57]  | Got creature pee in my eyes, man!
+[58]  | This is a waste of time, man.
+[59]  | Seemed kinda cool.
+[60]  | Nice and slow, man... boneheads been detected in this area.
+[61]  | Tired of chasing 'em, man. They'll rear their ugly heads soon enough.
+[62]  | 
+[63]  | Ya just earned yourself a good cleaning, Mister gun.
+[64]  | Over there! Isn't that the momma's boy?
+[65]  | Hey man, good to be here. Rebels, hunh? Cool. Hey don't you worry, Miguel. We'll smoke her out.
+[66]  | Show's over baby. They're just pushing up weeds now.
+[67]  | You know, I don't think everything's here, dude.
+[68]  | Didn't have no choice, man... She wasn't gonna change.
+[69]  | Cat's on 'roids!
+[70]  | Man, I love this stuff. I can't get no high like it. I mean that, man. I'm gonna miss all of you. Gimme a call sometime, okay?
+[71]  | They caught the big wave outta here, dude.
+[72]  | My lids are heavy, man. Gotta catch a few.
+[73]  | Needed that sleep, man. I'm ready to work now.
+[74]  | Man, me too.
+[75]  | This thing ain't working.
+[76]  | Chill out. This thing is rigged.
+[77]  | Man, I don't like the way that ground looks at all.
+[78]  | Surf's way, way up! To up, man... I'm going under... drowning...
+[79]  | Traveling's over, man. I'm ready for whatever.
+[80]  | 
+[81]  | You've pulled some bonehead moves in the past, man. I'm gonna hang low for a bit and see what else comes up.
+[82]  | You got quite the collection of bodies, man. Think I'll pass on that offer.
+[83]  | It's out of the question, man. They're dedicating a park to Garcia this weekend. My presence is like required.
+[84]  | I gotta scoot back home. Can't change my plans on such short notice, man.
+[85]  | You're connected with Static, man. Can't yak right now, but let me know where I can find ya, and we'll touch base.
+[86]  | Hope I lived up to your expectations, man. Call me sometime, we'll yak.
+[87]  | I can't work with Larry, man. He's been lecturing me on the twelve steps to straightness, man. It's pathetic and annoying.
+[88]  | That dude Rothman makes me ill. Don't work with consultants, man. I want somebody beside me who can take a bullet, not tell ME how to.
+[89]  | Razor is like certifiable, man. One dangerous dude. I ain't comfy working beside him.
+[90]  | What you thinkin', man? 'Cause I was kinda thinkin' I'd be willing to stick around for a while longer, if you're interested.
+[91]  | Cool. Didn't feel much like packin' anyway.
+[92]  | I'm game, man. Catch ya soon.
+[93]  | I'll take a chance on you. Larry seems to be back to his normal self. It'll be just like the old days, man.
+[94]  | Okay, why not. Spider's on the team, and I like her style.
+[95]  | 
+[96]  | You're kiddin', right man? Gotta be! I can't get outta here fast enough.
+[97]  | Like I was saying, man...
+[98]  | Ah, we got a problem, man. Your bank put the brakes to the deal. It's too bad, man.
+[99]  | I was just gettin' used to the water, man.
+[100] | You got quite the collection of bodies, man. Think I'll pass on that offer.
+[101] | I can't work with Larry, man. He's been lecturing me on the twelve steps to straightness, man. It's pathetic and annoying.
+[102] | That dude Rothman makes me ill. Don't work with consultants, man. I want somebody beside me who can take a bullet, not tell ME how to.
+[103] | Razor is like certifiable, man. One dangerous dude. I ain't comfy working beside him.
+[104] | I'll take a chance on you. Larry seems to be back to his normal self. It'll be just like the old days, man.
+[105] | Okay, why not. Spider's on the team, and I like her style.
+[106] | 
+[107] | Like I was saying, man...
+[108] | Ah, we got a problem, man. Your bank put the brakes to the deal. It's too bad, man.
+[109] | Kirk Stevenson here. Otherwise known as Static. I used to answer that way, but everybody thought I was talking about havin' a poor video connection.
+[110] | I work best in the dark, man... I make sure everybody knows that, including the ladies.
+[111] | Take your time, man.
+[112] | You can really save big bucks on the long-term stuff, man.
+[113] | I've lost interest, man. Maybe another time.
+[114] | 
+[115] | I'm gonna be up-front about this, man. Me and that Swiss, Stephen, don't see eye-to-eye, if you know what I mean. I'll take the gig, but you gotta remember what I told ya, man.
+[116] | High-tide on my contract, man. It's almost up.
+[117] | You gotta figure experience is worth a few bucks more, man, so I upped my price.

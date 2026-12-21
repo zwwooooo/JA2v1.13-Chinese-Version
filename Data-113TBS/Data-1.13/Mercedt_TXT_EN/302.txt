@@ -1,79 +1,87 @@
-I've uncovered something here... 
-Someone's here.
-Have a target in mind?
-That's it, I'm out of here.
-Sorry, I just remembered, I have to go....
-Look, everyone.  I don't want to wreck the excitement of being the first one in. So, really, you go in ahead of me. 
-Was that who I think it was?!?
-What are going to do? ...But, uh, we're smart, we'll figure something out. I'm sure of it.
-Let's move along quietly, you know, so we don't attract any attention.
-You wouldn't let me die, would you? 
-Enough already! Won't someone help me here? 
-Found something!
-What's that? Over there...
-Pass some ammo! 
-Before I die, I have to tell you... ahhh... 
-
-
-
-What did you say?
-If you have a bright idea, now's the time to try it.
-Hey, I'm getting all beat up over here.
-Uck...
-It was close... but I'm okay!
-Might I suggest aiming that at yourself next time? 
-Might I suggest healing me before I die next time? It tends to be more effective. 
-*yawn* Looks like everyone could use a break. 
-Uck...I'm feeling pretty bad... 
-Sorry, you got in my way. 
-See you around!
-
-
-
-Not every day you get that notch on your belt.
-I wouldn't want anything like that to happen to any of you
-It's not safe for me.
-Finished that mission! 
-Nope. I know what's about to happen here
-Let's walk out of here quietly. Okay? You can congratulate me later. 
-Ahh, that's a relief, thank goodness that's over.
-Look at him, does he look normal to you? 
-I think this is a good time for someone strong and brave to lead the group. 
-Ah, I just don't feel like it right now. 
-I sense tremendous power.
-That's more like it. 
-Yeah. I've made some foolish choices when I was young. But, i can't take it back.
-
-That's an improvement.
-Um, no thanks. Maybe one the men would be interested?
-No way!
-
-
-
-
-
-
-Looks like we could be in for some trouble. Okay, listen. If anyone asks what we're doing here, say we're lost. Okay? 
-Ouch! I can't see!
-Anything would have been preferrable to this.
-Now there's a guy I can look up to.
-I'm ready! Let's fight! 
-Oh no... someone's missing
-Wow! This is, ah... nothing that important. I'll keep it.
-Good thing we have our hands on this.
-Well, guess what I found out? I think it's something we should take a look at!
-No one slips anything past me. You sign me up, and I'll get you through anything. Trust me. 
-They were no match for us. 
-Imagine how well I'd do if I had all the best stuff? 
-Love that finishing touch. 
-I've caught something... 
-now that peace has been successfully achieved...Time for me to take a well deserved bow. 
-Ahh, that's a relief. 
-
-
-I just said that. 
-Huh, I wonder what this contraption is? 
-A trap. What a nuisance. 
-Got a trap!
-mph! mmh! mmmpf!!!
-Well, hello everyone! a new destiny? a new direction?
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 302.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 79   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | I've uncovered something here... 
+[2]  | Someone's here.
+[3]  | Have a target in mind?
+[4]  | That's it, I'm out of here.
+[5]  | Sorry, I just remembered, I have to go....
+[6]  | Look, everyone.  I don't want to wreck the excitement of being the first one in. So, really, you go in ahead of me. 
+[7]  | Was that who I think it was?!?
+[8]  | What are going to do? ...But, uh, we're smart, we'll figure something out. I'm sure of it.
+[9]  | Let's move along quietly, you know, so we don't attract any attention.
+[10] | You wouldn't let me die, would you? 
+[11] | Enough already! Won't someone help me here? 
+[12] | Found something!
+[13] | What's that? Over there...
+[14] | Pass some ammo! 
+[15] | Before I die, I have to tell you... ahhh... 
+[16] | 
+[17] | 
+[18] | 
+[19] | What did you say?
+[20] | If you have a bright idea, now's the time to try it.
+[21] | Hey, I'm getting all beat up over here.
+[22] | Uck...
+[23] | It was close... but I'm okay!
+[24] | Might I suggest aiming that at yourself next time? 
+[25] | Might I suggest healing me before I die next time? It tends to be more effective. 
+[26] | *yawn* Looks like everyone could use a break. 
+[27] | Uck...I'm feeling pretty bad... 
+[28] | Sorry, you got in my way. 
+[29] | See you around!
+[30] | 
+[31] | 
+[32] | 
+[33] | Not every day you get that notch on your belt.
+[34] | I wouldn't want anything like that to happen to any of you
+[35] | It's not safe for me.
+[36] | Finished that mission! 
+[37] | Nope. I know what's about to happen here
+[38] | Let's walk out of here quietly. Okay? You can congratulate me later. 
+[39] | Ahh, that's a relief, thank goodness that's over.
+[40] | Look at him, does he look normal to you? 
+[41] | I think this is a good time for someone strong and brave to lead the group. 
+[42] | Ah, I just don't feel like it right now. 
+[43] | I sense tremendous power.
+[44] | That's more like it. 
+[45] | Yeah. I've made some foolish choices when I was young. But, i can't take it back.
+[46] | 
+[47] | That's an improvement.
+[48] | Um, no thanks. Maybe one the men would be interested?
+[49] | No way!
+[50] | 
+[51] | 
+[52] | 
+[53] | 
+[54] | 
+[55] | 
+[56] | Looks like we could be in for some trouble. Okay, listen. If anyone asks what we're doing here, say we're lost. Okay? 
+[57] | Ouch! I can't see!
+[58] | Anything would have been preferrable to this.
+[59] | Now there's a guy I can look up to.
+[60] | I'm ready! Let's fight! 
+[61] | Oh no... someone's missing
+[62] | Wow! This is, ah... nothing that important. I'll keep it.
+[63] | Good thing we have our hands on this.
+[64] | Well, guess what I found out? I think it's something we should take a look at!
+[65] | No one slips anything past me. You sign me up, and I'll get you through anything. Trust me. 
+[66] | They were no match for us. 
+[67] | Imagine how well I'd do if I had all the best stuff? 
+[68] | Love that finishing touch. 
+[69] | I've caught something... 
+[70] | now that peace has been successfully achieved...Time for me to take a well deserved bow. 
+[71] | Ahh, that's a relief. 
+[72] | 
+[73] | 
+[74] | I just said that. 
+[75] | Huh, I wonder what this contraption is? 
+[76] | A trap. What a nuisance. 
+[77] | Got a trap!
+[78] | mph! mmh! mmmpf!!!
+[79] | Well, hello everyone! a new destiny? a new direction?

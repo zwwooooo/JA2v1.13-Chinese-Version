@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV16.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Don't you's go gettin' too friendly with Clara Bell, cuz she be mine.
+[2]  | If Daryl says you's okay, den you's okay.
+[3]  | Are you's lonely?
+[4]  | Anyone ever tell ya, ya got pretty teeth?
+[5]  | You's probably heard about cow tipping, but ya sure don't hear much about whats you can to with 'em once they're down.
+[6]  | Don't you's be settlin' in. Ya ain't never gonna be one of us.
+[7]  | You know, alls ya really need is a shotgun. Yup... That's one fine weapon.
+[8]  | Yup. Killed me a man once... It was kin...sad accident.
+[9]  | We's real close, ya know. Closer than ya think.
+[10] | Daryl says, it's the inbreeding that makes us strong.
+[11] | Daryl's gonna build us a drive-in theatre, so we's can get dates.
+[12] | Nights get awful cool in these parts.
+[13] | Ya ever seen Deliverance?
+[14] | Got's an itch to shoot ya, but Daryl be mad.
+[15] | We's don't got no family tree - Just one big branch.

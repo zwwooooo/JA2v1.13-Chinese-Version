@@ -1,0 +1,46 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 069.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 38   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Doctor Vincent Beaumont. Pleasure to meet ya.
+[2]  | What can I do to help ya?
+[3]  | Until you guys came down here, I had given up on this country. The only reason I'm still here is I couldn't turn my back on its people.
+[4]  | You guys are nothing short of heroes.
+[5]  | You keep it.
+[6]  | You wouldn't believe what Deidranna's put these people through. Most of them are probably far too scared to tell ya. They desperately want to believe in ya.
+[7]  | Why the attitude? There's no reason for it.
+[8]  | I have my concerns about you. It's nothin' uh, personal, of course.
+[9]  | Ughhh - I'm hemorrhaging... Uhh - I'm weak...
+[10] | Don't mean to brush ya off, but I have to.
+[11] | It will help keep things going around here.
+[12] | Just the one wounded? That shouldn't pose any problems.
+[13] | Looks like I have a full slate ahead of me today.
+[14] | Though I hate to do this, I will have to charge you for any medical services rendered. Otherwise, we couldn't keep this place open.
+[15] | I'll cut you a little bit of a break on the price. I wouldn't feel right otherwise.
+[16] | Since you guys are for real, I'll only charge you for the cost of the supplies.
+[17] | You guys are out there putting it on the line for us. The least we can do is give ya a freebie this time.
+[18] | Unfortunately, I'm going to have to charge you for use of our services.
+[19] | Ya got to promise me you won't tell anyone... I really appreciate what you're doing, so I'm going to play with some numbers and bury the costs of this treatment somewhere. It's hush-hush, and I can't do it too often.
+[20] | Tell them I'm on my way.
+[21] | Good. Shouldn't be too long...
+[22] | All right! It could be a while, just leave it in my capable hands.
+[23] | I wish I was in a position where I could do something better on the cost, but I can't. Hope you'll reconsider.
+[24] | Don't take this wrong. Working with you was an adventure, but I sort of got it out of my system. I think the best place for me is right here.
+[25] | I'll give ya a decent price on my services, but I will have to include the money you still owe me.
+[26] | Before we get into any heavy conversation, I'd feel a lot better if you took care of the gunfire. I'm not crazy about the hospital being in the middle of a combat zone.
+[27] | I've actually been giving it some thought. I wouldn't mind getting a firsthand piece of some of those thugs the Queen calls her army. I could be the team doctor, you know, ready to treat, right on the spot.
+[28] | No more dragging people here for treatment... I do have some experience with field medicine, and I know a lot of the townsfolk in the countryside. It could help having me around...
+[29] | Of course, the risk would be higher. I'd be exposing myself to all kinds of possible dangers. But, I'd be willing to do it for, say, 500 dollars a day...
+[30] | Settled, let's get to it.
+[31] | Well... it was just a thought.
+[32] | I'm pretty sure we've still got the necessary supplies... The hospital has an inventory problem. The few supplies we do manage to get our hands on, some employee keeps stealing.
+[33] | Not today, I'm afraid. Someone's been ripping our stuff off. I couldn't find a bandage if your life depended on it.
+[34] | Thanks, but no thanks. Using medical supplies from a stranger would have malpractice written all over it.
+[35] | You sick son-of-a-bitch.
+[36] | Your efforts seem to be paying off. Sometimes I wish I was still part of it. But what's important is you're getting the job done.
+[37] | Don't mean to be a stickler about this, but I'll need the cash.
+[38] | The entire amount!

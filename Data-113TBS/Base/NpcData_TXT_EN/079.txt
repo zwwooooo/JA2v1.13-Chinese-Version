@@ -1,0 +1,29 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 079.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 21   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Who the hell?
+[2]  | What's your problem?
+[3]  | Bet every goddamn one of you is an American. You can't stay out of anything can you? You sons-of-a-bitches.
+[4]  | I'm not looking to make new friends.
+[5]  | Keep your own shit.
+[6]  | You know how it ends. Let's get it started.
+[7]  | I am going to put a huge hole in your midsection.
+[8]  | I not looking to join you! But I can be had for a price.
+[9]  | Ugh! Bandage this!
+[10] | Enough talking!
+[11] | At least you're trained.
+[12] | Life is a bitch!
+[13] | If you're willing to part with more, maybe we can work something out.
+[14] | She is all yours. I'm out of here.
+[15] | Those mercenaries, Queen. The ones causing all the trouble. You wanted them.
+[16] | Yeah, Queen. You do. You want me to tenderize them?
+[17] | Gladly Queen. How do you like this?
+[18] | Yeah! I'll star-spangle you!
+[19] | Aw, come on! You are full of it! Queen, just look at them!
+[20] | Right, Queen!
+[21] | Queen?

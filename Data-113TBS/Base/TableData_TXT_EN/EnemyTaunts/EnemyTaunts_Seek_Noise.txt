@@ -1,0 +1,24 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts_Seek_Noise.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText,szTextCensored
+# ID	字段	译文
+0	szText	I heard that!
+1	szText	Who's there?
+2	szText	What was that?
+3	szText	Hey! What the...
+4	szText	Show yourself!
+5	szText	I warn you... my detection skills are at their PEAK!
+6	szText	What the hell was that?
+7	szText	I'm not deaf, you know?
+8	szText	Hey!
+9	szText	Come out, coward!
+10	szText	Hey! Who's making all that racket?
+11	szText	Just show yourself, wherever you are!
+12	szText	Hey! I've heard something suspicious!
+13	szText	Anybody there?
+14	szText	Shoulda check it out.
+15	szText	Is someone being clever?
+16	szText	Strange noises...
+17	szText	It was just a wind... wait a sec, there's no wind!
+18	szText	Show yourself! We're friendly... and don't know how to fight.
+19	szText	I got a bad feeling on this one.

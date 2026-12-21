@@ -1,0 +1,151 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 064.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 143   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Victim.
+[2]   | Should take 'em out now.
+[3]   | Way over my head here!
+[4]   | Vermin...
+[5]   | Hmm. I see something like this, and I ask myself why the world has such a problem with me.
+[6]   | Figure they suffered?
+[7]   | Shh, hear that?
+[8]   | Their smell reminds me of the apartment building I used to live in.
+[9]   | Something tells me caution is the best weapon here.
+[10]  | Wonder where the vermin are.
+[11]  | You met your match, vermin!
+[12]  | Look.
+[13]  | Something there.
+[14]  | Weapon needs bullets.
+[15]  | Go on... without me...
+[16]  | 
+[17]  | 
+[18]  | Magic... my man. What I could have learned from you! The bastard who shot you will pay for this.
+[19]  | Thinking of a woman. Sorry, where was I?
+[20]  | Damnit! Gun is jammed.
+[21]  | I'm a target here!
+[22]  | The FBI did worse.
+[23]  | Close don't count.
+[24]  | Haven't got a good line on it.
+[25]  | If I get this bleeding to stop, I'll be fine.
+[26]  | I need to rest.
+[27]  | Let me catch my breath.
+[28]  | Terminated.
+[29]  | Prefer them dead.
+[30]  | 
+[31]  | 
+[32]  | I tried. But Flo is no longer acceptable for someone of my caliber. She embarrasses this effort. I would consider shooting her myself.
+[33]  | You made your choice, sticking with Flo. It was not a wise one, so I'll leave. And should anyone ask, you have never, ever heard of me.
+[34]  | Something like that doesn't happen often enough.
+[35]  | I prefer to stay out of the water. I nearly died on the canal in Ottawa as a boy, and it stayed with me.
+[36]  | Task complete. Next?
+[37]  | Not right now.
+[38]  | Yaaa! She was a freebie, but definitely one of my most enjoyable kills.
+[39]  | Yeah! The source of the vermin meets its maker!
+[40]  | Huh. A professional... idiot!
+[41]  | I can't wait for this deal to be over.
+[42]  | I thought I would be working with professionals. Oh, well... perhaps the next job.
+[43]  | Airplane!
+[44]  | Is it possible to upgrade this equipment to a slingshot and a piece of cardboard?
+[45]  | 
+[46]  | 
+[47]  | Commitment pays.
+[48]  | A bit TOO unique perhaps.
+[49]  | Must have seen that coming.
+[50]  | 
+[51]  | 
+[52]  | 
+[53]  | 
+[54]  | My man. Magic!
+[55]  | I can't wait for this deal to be over.
+[56]  | I did my time as promised. It's now time for me to disappear into the woodwork.
+[57]  | Damn it! I can't see!
+[58]  | I can't help you with this.
+[59]  | Some of them are rather friendly.
+[60]  | Our victims are here.
+[61]  | We should remain cautious. They're still within the area.
+[62]  | Excellent!
+[63]  | A man is only as good as his weapon.
+[64]  | It's the boy we're looking for, isn't it?
+[65]  | Well... If you want to end our deal prematurely, that's fine by me.
+[66]  | Ya! All of them are bagged and tagged. Time to search out new victims.
+[67]  | Someone is ripping us off. And if I find out who it is, I'll be ripping something off of them.
+[68]  | That was for the children, bitch! May they forget you quickly.
+[69]  | Purr for me...
+[70]  | I admit it, I joined to save my skin. But some things in life just happen for reasons we only truly realize later on. This was one of those things. And by the way, thanks for letting me keep my head.
+[71]  | They've gone.
+[72]  | I'm best rested. I'll sleep now.
+[73]  | Ya, I am at work again.
+[74]  | Make me a part of that.
+[75]  | This thing ain't any good. It needs to be repaired.
+[76]  | Oooh! Live one!
+[77]  | Careful. That's meant for us!
+[78]  | Been hunted by the FBI... the police... Inter...
+[79]  | Okay. I'm in the new location. I'm ready.
+[80]  | 
+[81]  | I thought I would be working with professionals. Oh, well... perhaps the next job.
+[82]  | 
+[83]  | 
+[84]  | 
+[85]  | 
+[86]  | 
+[87]  | 
+[88]  | 
+[89]  | 
+[90]  | Well... If you want to end our deal prematurely, that's fine by me.
+[91]  | Done.
+[92]  | Got it.
+[93]  | 
+[94]  | 
+[95]  | 
+[96]  | I did my time as promised. It's now time for me to disappear into the woodwork.
+[97]  | 
+[98]  | I thought I would be working with professionals. Oh, well... perhaps the next job.
+[99]  | Well... If you want to end our deal prematurely, that's fine by me.
+[100] | I can't wait for this deal to be over.
+[101] | 
+[102] | 
+[103] | 
+[104] | 
+[105] | 
+[106] | 
+[107] | You made your choice, sticking with Flo. It was not a wise one, so I'll leave. And should anyone ask, you have never, ever heard of me.
+[108] | I thought I would be working with professionals. Oh, well... perhaps the next job.
+[109] | 
+[110] | 
+[111] | 
+[112] | 
+[113] | 
+[114] | 
+[115] | 
+[116] | Well... If you want to end our deal prematurely, that's fine by me.
+[117] | Commitment pays.
+[118] | 
+[119] | 
+[120] | 
+[121] | 
+[122] | 
+[123] | 
+[124] | 
+[125] | 
+[126] | 
+[127] | 
+[128] | 
+[129] | 
+[130] | 
+[131] | 
+[132] | 
+[133] | 
+[134] | 
+[135] | 
+[136] | 
+[137] | 
+[138] | 
+[139] | 
+[140] | 
+[141] | 
+[142] | 
+[143] | 

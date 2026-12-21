@@ -1,0 +1,20 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 140.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 12   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Kingpin sends his regards...
+[2]  | 
+[3]  | 
+[4]  | 
+[5]  | Forget it, deadman!
+[6]  | 
+[7]  | 
+[8]  | 
+[9]  | 
+[10] | 
+[11] | 
+[12] | Next time pay your debts!

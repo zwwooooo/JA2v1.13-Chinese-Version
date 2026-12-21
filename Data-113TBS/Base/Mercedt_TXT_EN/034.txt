@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 034.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Rivals.
+[2]   | Let the games begin.
+[3]   | Gotta turn things around.
+[4]   | Bug!
+[5]   | Blowing those things away is gonna be a whole lot of fun. Hahhaha.
+[6]   | Those bugs sure do get around.
+[7]   | Sure I heard a sound. A bad sound!
+[8]   | Whoa! Ain't nothin' I know that smells quite like that!
+[9]   | Starting to smell a rumble.
+[10]  | Wouldn't mind killing me another bug right about now.
+[11]  | Hahhaha. These bugs are going to get it.
+[12]  | What's that?
+[13]  | Is it worth it?
+[14]  | Bullets be handy, man.
+[15]  | Oh, man... I'm toast.
+[16]  | Fox bought it? That's too bad. She was a hot chick.
+[17]  | 
+[18]  | They got Bull? Man... musta used an elephant gun.
+[19]  | Clued out, man.
+[20]  | Misfire.
+[21]  | They got my number.
+[22]  | I've been beaten by chicks worse than that.
+[23]  | Hahaha... You'll have to do better than that.
+[24]  | Ain't looking easy, Scooter.
+[25]  | Sight of my own blood makes me nauseous, man.
+[26]  | I'm zapped. Need to crash.
+[27]  | Ehhho - Man... I gotta cut back on the beer and cigarettes.
+[28]  | Suck my exhaust!
+[29]  | Hahaha... Wiped out.
+[30]  | Biff's driving me nuts! Maybe I could just rip out his vocal cords. Course, I'd have to catch him first.
+[31]  | 
+[32]  | 
+[33]  | There... that wasn't so tough.
+[34]  | Not much chance of picking up the pieces there.
+[35]  | I ain't crazy about tight places, man. This place is givin' me the sweats.
+[36]  | I'm done here.
+[37]  | Forget it, Scooter!
+[38]  | You're a carcass now, sweetheart.
+[39]  | Hahaha... grandma roach is cooked.
+[40]  | What a doorknob.
+[41]  | I'm really not into this...
+[42]  | Dealing with idiots down here.
+[43]  | Sky bandits!
+[44]  | The stuff I'm using should be in a museum.
+[45]  | 
+[46]  | Piss me off! Some people just think they're better than others. And they're usually wearing suits.
+[47]  | I'm catching on.
+[48]  | That ain't the way I'd go about it.
+[49]  | I won't tell anyone, Scooter.
+[50]  | Ah, man. What were you thinkin' when you brought that chicken boy, Biff, down here. His whining gives me migraines.
+[51]  | 
+[52]  | Talent and beauty. Gotta love it.
+[53]  | 
+[54]  | My man Bull!
+[55]  | Ahhh... not sure what I'm doing yet. We'll talk again.
+[56]  | All right! The chance to kill Mike!
+[57]  | Flamin' eyeballs! God damn thing's blinded me.
+[58]  | This ain't gonna happen.
+[59]  | Someone with a head on their shoulders.
+[60]  | There's rivals hanging out in the area.
+[61]  | We haven't eliminated the other club yet. Nobody get stupid!
+[62]  | Don't mess with the vest, Scooter!
+[63]  | It's you and me, baby.
+[64]  | There's the kid. Gonna drag him back to his mother by his short hairs.
+[65]  | Rebel force! Right on, Scooter. Let me tell ya, I'm a rebel from way back. Your business is my business, Mike. I'm your man.
+[66]  | Last puke wasted. I don't even know why they show up.
+[67]  | Hey! Some of the parts is missing here, Scooter.
+[68]  | You know, had I had the time, I woulda taught the chick a thing or two, maybe we coulda salvaged her. But something had to be done and done quick for the sake of the kids.
+[69]  | Seatcovers!
+[70]  | This is the life, Scooter. Just kick back, grab a brew and take it all in. We kicked some nasty ass! Cause ya put a nasty group of guys together. Catch ya on life's highway, man.
+[71]  | They took off, man...
+[72]  | Gonna do a short coma, man.
+[73]  | All right. I'm back standing vertical. Gonna finish up what I was doing.
+[74]  | I'm in on that, Scooter.
+[75]  | What I'm carrying here is piece of garbage. And I can't get nothing done with a piece of garbage.
+[76]  | Sit tight. This thing's loaded and ready to blow.
+[77]  | Hey, watch your step. Enemy's been on their knees playing around.
+[78]  | Scoot...errr... I can't keep... my head...longer...
+[79]  | Road trip's over, man.
+[80]  | 
+[81]  | We got a problem, Scooter. From what I hear, you haven't got a clue what you're doing.
+[82]  | I could flip a coin as to whether I come back from Arulco alive. I'm looking for better odds than that, Scooter.
+[83]  | Could use the cash, but I gotta rally, man.
+[84]  | Headed home, Scooter. Made other plans.
+[85]  | Nails. Talk to me, I'll listen to ya later.
+[86]  | Keep my name in mind, Scooter.
+[87]  | If I spend another minute with Biff, I'll kill him. It's that simple. So out of respect for Speck, I'm gonna pass on your offer.
+[88]  | 
+[89]  | 
+[90]  | We're coming up on the end of this contract, Scooter. What's the crystal ball telling ya?
+[91]  | Yeah... I could get into it for a little longer.
+[92]  | We got a deal. I'd shake your hand but these contraptions ain't quite at that point yet.
+[93]  | Hey, the Fox is in Arulco, I'm in Arulco. You can bank on that.
+[94]  | 
+[95]  | With Bull signed on, I'm signed on. He's kick-ass! I like that.
+[96]  | Scooter, I'm gonna go home, take something strong, crash on the couch with the TV on, and forget I was ever here.
+[97]  | Concentrate, Scooter. I was telling ya...
+[98]  | Your bank is making like they don't know ya, Scooter. Consider everything, ...off.
+[99]  | Ya needed a specialist, huh, Scooter. Someone to get the job done and get out.
+[100] | I could flip a coin as to whether I come back from Arulco alive. Looking for better odds than that, Scooter.
+[101] | If I spend another minute with Biff, I'll kill him. It's that simple. So out of respect for Speck, I'm gonna pass on your offer.
+[102] | 
+[103] | 
+[104] | Hey, the Fox is in Arulco, I'm in Arulco. You can bank on that.
+[105] | 
+[106] | With Bull signed on, I'm signed on. He's kick-ass! I like that.
+[107] | Concentrate, Scooter. I was telling ya...
+[108] | Your bank is making like they don't know ya, Scooter. Consider everything, ...off.
+[109] | Nails.
+[110] | Not too many people know this, but I can open just about anything you can lock.
+[111] | I got shit to do...
+[112] | What we talking, Scooter?
+[113] | The silence is killing me, Scooter. I gotta run.
+[114] | Okay, I'll work with Biff this time but keep in mind that I hate his guts. The less I see him the better. He irritates the crap out of me.
+[115] | 
+[116] | It's almost time for me to split, Scooter.
+[117] | When the tough get going, the price goes up. I gotta new bottom line, Scooter.

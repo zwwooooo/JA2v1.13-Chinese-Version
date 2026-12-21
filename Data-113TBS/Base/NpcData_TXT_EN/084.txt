@@ -1,0 +1,22 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 084.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 14   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | You..you don't look like a doctor.
+[2]  | I saw another... another one... I'm sure of it.
+[3]  | They're big... Big and ugly...
+[4]  | I..I don't...don't...know how I... I got away.
+[5]  | Get that...that away from me.
+[6]  | They smell...smell terrible.
+[7]  | It tried...tr-tried...tried to eat me.
+[8]  | I'm staying...staying right here.
+[9]  | It...It...hurts.
+[10] | I don't feel...feel up to talking.
+[11] | All...right....
+[12] | I was just looking...looking for gold dust in the mines. And...and I saw a hole that...that went down...down below the mines. I saw it...it attacked me fa...fa...fast.
+[13] | It was spitting...spitting...spitting and grabbing. It was scary... terrible. I don't know...know what happened after that.
+[14] | If...I could...I'd kill you.

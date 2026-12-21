@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV08.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | We are all behind you. Godspeed!
+[2]  | Everyone in town is pulling for ya.
+[3]  | Got my fingers crossed so tight they hurt. Good luck.
+[4]  | Things sure are starting to look better.
+[5]  | Don't even give her the chance to beg for her life.
+[6]  | This town is your town. We ain't never living under her again.
+[7]  | Death to the Queen.
+[8]  | You're gonna save us. I know it.
+[9]  | Way to go.
+[10] | Don't stop now. We're with ya.
+[11] | Ya got the whole town a buzz. The smart money's on you.
+[12] | Slit her throat slowly...in public. I've been living to see it.
+[13] | Got a lot of confidence in you. Whole town does.
+[14] | We were never for her, ya know. Just scared.
+[15] | Just want ya to know, we sure like having you around.

@@ -1,79 +1,87 @@
-This is bad!
-Oooh, hang on.
-Who should I focus on next?
-Uck ... bad case of negative energy!
-May fortune smile on us in this great battle.
-Oh, this has got to be a sign of bad things ahead.
-I sense a living being.
-I sense a creature!
-I'm picking up a very bad energy here, so be careful.
-It seems that our destiny awaits us below the waves. I just hope we come back to the surface again! 
-I'm paralized!
-Look!
-What's over there?
-I'm out of things to shoot.
-I guess I'm fated to die...
-
-
-
-What did you say?
-Hold on a second... Blocked!
-The odds are turning against me here!
-Uck...
-I guess the stars were in my favor.
-Fate works in strange ways. Who knows...
-Argh... I've got some serious injuries...
-*yawn* You know, rest helps restore positive energy.
-Uck... Carrying that much will seriously drain my personal energy.
-Farewell
-You can't avoid fate.
-
-
-
-Not every day you get that notch on your belt.
-I have a really hard time accepting that this was destined to happen.
-It's not safe for me.
-It was destined to be.
-This just isn't destined to be.
-We were destined to do it!
-This should help bring peace to this planet.
-I think our paths are fated to cross again ... and not peacefully.
-Uck... I don't feel right.
-I forsee bad things coming out of this alliance....
-I sense tremendous power.
-That's an improvement.
-Yeah. I've made some foolish choices when I was young. But, i can't take it back.
-
-That's an improvement.
-Um, no thanks. Maybe one the men would be interested?
-No way!
-
-
-
-
-
-
-Wait, I sense something...Many people lost their lives here, long ago. But how? Oh, I see now. Look at that wall!
-Everything's as dark as midnight!
-It's just not destined to happen.
-I feel a strong positive energy from him.
-Let's attack - now is the time!
-That's it, someone's missing!
-Wow
-Good thing we have our hands on this.
-How strange that fate would make our path cross with his.
-Thanks, i guess destiny has some nasty things in store for all of us.
-Fortune was with us!
-Something's wrong with the energy flow....
-I'm just glad that's over.
-This is bad!
-Fate works in strange ways. Who knows, perhaps this is all part of some bigger plan? Come on, let's go find out where Destiny is going to lead us.
-They got away, thanks the stars.
-
-
-We're in conjunction on that one.
-I guess things are a lot more complicated than I imagined. 
-I have a bad feeling about this trap!
-I'm picking up some strange energy... Something's hidden here!
-mph! mmh! mmmpf!!!
-I guess I'm destined to stay here a while longer.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 303.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 79   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | This is bad!
+[2]  | Oooh, hang on.
+[3]  | Who should I focus on next?
+[4]  | Uck ... bad case of negative energy!
+[5]  | May fortune smile on us in this great battle.
+[6]  | Oh, this has got to be a sign of bad things ahead.
+[7]  | I sense a living being.
+[8]  | I sense a creature!
+[9]  | I'm picking up a very bad energy here, so be careful.
+[10] | It seems that our destiny awaits us below the waves. I just hope we come back to the surface again! 
+[11] | I'm paralized!
+[12] | Look!
+[13] | What's over there?
+[14] | I'm out of things to shoot.
+[15] | I guess I'm fated to die...
+[16] | 
+[17] | 
+[18] | 
+[19] | What did you say?
+[20] | Hold on a second... Blocked!
+[21] | The odds are turning against me here!
+[22] | Uck...
+[23] | I guess the stars were in my favor.
+[24] | Fate works in strange ways. Who knows...
+[25] | Argh... I've got some serious injuries...
+[26] | *yawn* You know, rest helps restore positive energy.
+[27] | Uck... Carrying that much will seriously drain my personal energy.
+[28] | Farewell
+[29] | You can't avoid fate.
+[30] | 
+[31] | 
+[32] | 
+[33] | Not every day you get that notch on your belt.
+[34] | I have a really hard time accepting that this was destined to happen.
+[35] | It's not safe for me.
+[36] | It was destined to be.
+[37] | This just isn't destined to be.
+[38] | We were destined to do it!
+[39] | This should help bring peace to this planet.
+[40] | I think our paths are fated to cross again ... and not peacefully.
+[41] | Uck... I don't feel right.
+[42] | I forsee bad things coming out of this alliance....
+[43] | I sense tremendous power.
+[44] | That's an improvement.
+[45] | Yeah. I've made some foolish choices when I was young. But, i can't take it back.
+[46] | 
+[47] | That's an improvement.
+[48] | Um, no thanks. Maybe one the men would be interested?
+[49] | No way!
+[50] | 
+[51] | 
+[52] | 
+[53] | 
+[54] | 
+[55] | 
+[56] | Wait, I sense something...Many people lost their lives here, long ago. But how? Oh, I see now. Look at that wall!
+[57] | Everything's as dark as midnight!
+[58] | It's just not destined to happen.
+[59] | I feel a strong positive energy from him.
+[60] | Let's attack - now is the time!
+[61] | That's it, someone's missing!
+[62] | Wow
+[63] | Good thing we have our hands on this.
+[64] | How strange that fate would make our path cross with his.
+[65] | Thanks, i guess destiny has some nasty things in store for all of us.
+[66] | Fortune was with us!
+[67] | Something's wrong with the energy flow....
+[68] | I'm just glad that's over.
+[69] | This is bad!
+[70] | Fate works in strange ways. Who knows, perhaps this is all part of some bigger plan? Come on, let's go find out where Destiny is going to lead us.
+[71] | They got away, thanks the stars.
+[72] | 
+[73] | 
+[74] | We're in conjunction on that one.
+[75] | I guess things are a lot more complicated than I imagined. 
+[76] | I have a bad feeling about this trap!
+[77] | I'm picking up some strange energy... Something's hidden here!
+[78] | mph! mmh! mmmpf!!!
+[79] | I guess I'm destined to stay here a while longer.

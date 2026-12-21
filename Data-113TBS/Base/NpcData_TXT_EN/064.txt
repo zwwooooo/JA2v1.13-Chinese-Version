@@ -1,0 +1,26 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 064.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 18   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Hello.
+[2]  | We meet again. How nice.
+[3]  | I understand the necessity of war. But it just seems this whole thing could have been settled... with an assassination.
+[4]  | You're the hired guns I've heard of. I have a lot of respect for your line of work.
+[5]  | I don't want it.
+[6]  | I came down here to get away from it all. Finding myself in the middle of a war makes me nervous as hell. The Americans will come. They always come to a war! I don't like the Americans.
+[7]  | In case you hadn't noticed, I have a gun. Perhaps we can talk like professionals here.
+[8]  | No. Wasn't part of my plans.
+[9]  | I need a doctor...
+[10] | Good talking to you.
+[11] | Appreciated.
+[12] | You should have backed out when you had the chance!
+[13] | Stop! Okay, you know who I am. We can make a deal. How would you like to have the use of my talents? I'm an excellent sniper. Very comfortable on rooftops. Can pick off just about anything you want.
+[14] | I tell you what... I'll give you a week. You get the services of Richard Ruttwen, free of charge, for one week. Then, we're even, and I walk. If you know anything about my reputation, you won't pass on the chance.
+[15] | Okay... We got a deal. Just treat me like any of the others.
+[16] | You deceitful bastard!
+[17] | Don't be expecting me to do anything for it.
+[18] | Still a lot of fighting going on here. Not a good time to be talking.

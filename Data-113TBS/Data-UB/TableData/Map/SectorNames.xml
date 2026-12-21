@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <!--
 	<SectorGrid>:
 	Map sector, from A1 to P16
@@ -66,10 +66,10 @@
 <SECTOR_NAMES>
   <SECTOR>
     <SectorGrid>A1</SectorGrid>
-    <szUnexploredName>热带</szUnexploredName>
-    <szDetailedUnexploredName>热带</szDetailedUnexploredName>
-    <szExploredName>热带</szExploredName>
-    <szDetailedExploredName>热带</szDetailedExploredName>
+    <szUnexploredName>Tropical</szUnexploredName>
+    <szDetailedUnexploredName>Tropical</szDetailedUnexploredName>
+    <szExploredName>Tropical</szExploredName>
+    <szDetailedExploredName>Tropical</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>300</usNaturalDirt>
     <usCivilianPopulation>2</usCivilianPopulation>
@@ -100,10 +100,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>A3</SectorGrid>
-    <szUnexploredName>平原</szUnexploredName>
-    <szDetailedUnexploredName>平原</szDetailedUnexploredName>
-    <szExploredName>平原</szExploredName>
-    <szDetailedExploredName>平原</szDetailedExploredName>
+    <szUnexploredName>Plains</szUnexploredName>
+    <szDetailedUnexploredName>Plains</szDetailedUnexploredName>
+    <szExploredName>Plains</szExploredName>
+    <szDetailedExploredName>Plains</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
 	<rainchance>60</rainchance>
@@ -111,10 +111,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>A4</SectorGrid>
-    <szUnexploredName>未知</szUnexploredName>
-    <szDetailedUnexploredName>未知</szDetailedUnexploredName>
-    <szExploredName>未知</szExploredName>
-    <szDetailedExploredName>未知</szDetailedExploredName>
+    <szUnexploredName>Unknown</szUnexploredName>
+    <szDetailedUnexploredName>Unknown</szDetailedUnexploredName>
+    <szExploredName>Unknown</szExploredName>
+    <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
 	<rainchance>60</rainchance>
@@ -122,10 +122,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>A5</SectorGrid>
-    <szUnexploredName>未知</szUnexploredName>
-    <szDetailedUnexploredName>未知</szDetailedUnexploredName>
-    <szExploredName>未知</szExploredName>
-    <szDetailedExploredName>未知</szDetailedExploredName>
+    <szUnexploredName>Unknown</szUnexploredName>
+    <szDetailedUnexploredName>Unknown</szDetailedUnexploredName>
+    <szExploredName>Unknown</szExploredName>
+    <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
 	<rainchance>60</rainchance>
@@ -133,10 +133,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>A6</SectorGrid>
-    <szUnexploredName>丘陵</szUnexploredName>
-    <szDetailedUnexploredName>丘陵</szDetailedUnexploredName>
-    <szExploredName>丘陵</szExploredName>
-    <szDetailedExploredName>丘陵</szDetailedExploredName>
+    <szUnexploredName>Hills</szUnexploredName>
+    <szDetailedUnexploredName>Hills</szDetailedUnexploredName>
+    <szExploredName>Hills</szExploredName>
+    <szDetailedExploredName>Hills</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>225</usNaturalDirt>
 	<rainchance>50</rainchance>
@@ -145,10 +145,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>A7</SectorGrid>
-    <szUnexploredName>丘陵</szUnexploredName>
-    <szDetailedUnexploredName>丘陵</szDetailedUnexploredName>
-    <szExploredName>丘陵</szExploredName>
-    <szDetailedExploredName>丘陵</szDetailedExploredName>
+    <szUnexploredName>Hills</szUnexploredName>
+    <szDetailedUnexploredName>Hills</szDetailedUnexploredName>
+    <szExploredName>Hills</szExploredName>
+    <szDetailedExploredName>Hills</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>225</usNaturalDirt>
 	<rainchance>50</rainchance>
@@ -157,10 +157,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>A8</SectorGrid>
-    <szUnexploredName>丘陵</szUnexploredName>
-    <szDetailedUnexploredName>丘陵</szDetailedUnexploredName>
-    <szExploredName>丘陵</szExploredName>
-    <szDetailedExploredName>丘陵</szDetailedExploredName>
+    <szUnexploredName>Hills</szUnexploredName>
+    <szDetailedUnexploredName>Hills</szDetailedUnexploredName>
+    <szExploredName>Hills</szExploredName>
+    <szDetailedExploredName>Hills</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>225</usNaturalDirt>
 	<rainchance>50</rainchance>
@@ -195,10 +195,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>A11</SectorGrid>
-    <szUnexploredName>农田</szUnexploredName>
-    <szDetailedUnexploredName>农田</szDetailedUnexploredName>
-    <szExploredName>农田</szExploredName>
-    <szDetailedExploredName>农田</szDetailedExploredName>
+    <szUnexploredName>Farmland</szUnexploredName>
+    <szDetailedUnexploredName>Farmland</szDetailedUnexploredName>
+    <szExploredName>Farmland</szExploredName>
+    <szDetailedExploredName>Farmland</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>160</usNaturalDirt>
     <usCivilianPopulation>4</usCivilianPopulation>
@@ -208,10 +208,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>A12</SectorGrid>
-    <szUnexploredName>森林</szUnexploredName>
-    <szDetailedUnexploredName>森林</szDetailedUnexploredName>
-    <szExploredName>森林</szExploredName>
-    <szDetailedExploredName>森林</szDetailedExploredName>
+    <szUnexploredName>Forest</szUnexploredName>
+    <szDetailedUnexploredName>Forest</szDetailedUnexploredName>
+    <szExploredName>Forest</szExploredName>
+    <szDetailedExploredName>Forest</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>210</usNaturalDirt>
 	<rainchance>50</rainchance>
@@ -220,10 +220,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>A13</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
 	<rainchance>50</rainchance>
@@ -231,10 +231,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>A14</SectorGrid>
-    <szUnexploredName>平原</szUnexploredName>
-    <szDetailedUnexploredName>平原</szDetailedUnexploredName>
-    <szExploredName>平原</szExploredName>
-    <szDetailedExploredName>平原</szDetailedExploredName>
+    <szUnexploredName>Plains</szUnexploredName>
+    <szDetailedUnexploredName>Plains</szDetailedUnexploredName>
+    <szExploredName>Plains</szExploredName>
+    <szDetailedExploredName>Plains</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>225</usNaturalDirt>
 	<rainchance>40</rainchance>
@@ -242,10 +242,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>A15</SectorGrid>
-    <szUnexploredName>森林</szUnexploredName>
-    <szDetailedUnexploredName>森林</szDetailedUnexploredName>
-    <szExploredName>森林</szExploredName>
-    <szDetailedExploredName>森林</szDetailedExploredName>
+    <szUnexploredName>Forest</szUnexploredName>
+    <szDetailedUnexploredName>Forest</szDetailedUnexploredName>
+    <szExploredName>Forest</szExploredName>
+    <szDetailedExploredName>Forest</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>210</usNaturalDirt>
 	<rainchance>50</rainchance>
@@ -253,10 +253,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>A16</SectorGrid>
-    <szUnexploredName>未知</szUnexploredName>
-    <szDetailedUnexploredName>未知</szDetailedUnexploredName>
-    <szExploredName>未知</szExploredName>
-    <szDetailedExploredName>未知</szDetailedExploredName>
+    <szUnexploredName>Unknown</szUnexploredName>
+    <szDetailedUnexploredName>Unknown</szDetailedUnexploredName>
+    <szExploredName>Unknown</szExploredName>
+    <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
 	<rainchance>50</rainchance>
@@ -264,10 +264,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>B1</SectorGrid>
-    <szUnexploredName>热带</szUnexploredName>
-    <szDetailedUnexploredName>热带</szDetailedUnexploredName>
-    <szExploredName>热带</szExploredName>
-    <szDetailedExploredName>热带</szDetailedExploredName>
+    <szUnexploredName>Tropical</szUnexploredName>
+    <szDetailedUnexploredName>Tropical</szDetailedUnexploredName>
+    <szExploredName>Tropical</szExploredName>
+    <szDetailedExploredName>Tropical</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>300</usNaturalDirt>
 	<rainchance>80</rainchance>
@@ -293,10 +293,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>B3</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
 	<rainchance>60</rainchance>
@@ -304,10 +304,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>B4</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
 	<rainchance>50</rainchance>
@@ -315,10 +315,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>B5</SectorGrid>
-    <szUnexploredName>农田</szUnexploredName>
-    <szDetailedUnexploredName>农田</szDetailedUnexploredName>
-    <szExploredName>农田</szExploredName>
-    <szDetailedExploredName>农田</szDetailedExploredName>
+    <szUnexploredName>Farmland</szUnexploredName>
+    <szDetailedUnexploredName>Farmland</szDetailedUnexploredName>
+    <szExploredName>Farmland</szExploredName>
+    <szDetailedExploredName>Farmland</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>160</usNaturalDirt>
     <usCivilianPopulation>10</usCivilianPopulation>
@@ -328,10 +328,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>B6</SectorGrid>
-    <szUnexploredName>农田</szUnexploredName>
-    <szDetailedUnexploredName>农田</szDetailedUnexploredName>
-    <szExploredName>农田</szExploredName>
-    <szDetailedExploredName>农田</szDetailedExploredName>
+    <szUnexploredName>Farmland</szUnexploredName>
+    <szDetailedUnexploredName>Farmland</szDetailedUnexploredName>
+    <szExploredName>Farmland</szExploredName>
+    <szDetailedExploredName>Farmland</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>160</usNaturalDirt>
     <usCivilianPopulation>10</usCivilianPopulation>
@@ -341,10 +341,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>B7</SectorGrid>
-    <szUnexploredName>平原</szUnexploredName>
-    <szDetailedUnexploredName>平原</szDetailedUnexploredName>
-    <szExploredName>平原</szExploredName>
-    <szDetailedExploredName>平原</szDetailedExploredName>
+    <szUnexploredName>Plains</szUnexploredName>
+    <szDetailedUnexploredName>Plains</szDetailedUnexploredName>
+    <szExploredName>Plains</szExploredName>
+    <szDetailedExploredName>Plains</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
 	<rainchance>40</rainchance>
@@ -352,10 +352,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>B8</SectorGrid>
-    <szUnexploredName>农田</szUnexploredName>
-    <szDetailedUnexploredName>农田</szDetailedUnexploredName>
-    <szExploredName>农田</szExploredName>
-    <szDetailedExploredName>农田</szDetailedExploredName>
+    <szUnexploredName>Farmland</szUnexploredName>
+    <szDetailedUnexploredName>Farmland</szDetailedUnexploredName>
+    <szExploredName>Farmland</szExploredName>
+    <szDetailedExploredName>Farmland</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
     <usCivilianPopulation>10</usCivilianPopulation>
@@ -365,10 +365,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>B9</SectorGrid>
-    <szUnexploredName>平原, 道路</szUnexploredName>
-    <szDetailedUnexploredName>平原, 道路</szDetailedUnexploredName>
-    <szExploredName>平原, 道路</szExploredName>
-    <szDetailedExploredName>平原, 道路</szDetailedExploredName>
+    <szUnexploredName>Plains, road</szUnexploredName>
+    <szDetailedUnexploredName>Plains, road</szDetailedUnexploredName>
+    <szExploredName>Plains, road</szExploredName>
+    <szDetailedExploredName>Plains, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>180</usNaturalDirt>
 	<rainchance>40</rainchance>
@@ -376,10 +376,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>B10</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
 	<rainchance>45</rainchance>
@@ -387,10 +387,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>B11</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
 	<rainchance>45</rainchance>
@@ -398,10 +398,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>B12</SectorGrid>
-    <szUnexploredName>农场, 道路</szUnexploredName>
-    <szDetailedUnexploredName>农场, 道路</szDetailedUnexploredName>
-    <szExploredName>农场, 道路</szExploredName>
-    <szDetailedExploredName>农场, 道路</szDetailedExploredName>
+    <szUnexploredName>Farm, road</szUnexploredName>
+    <szDetailedUnexploredName>Farm, road</szDetailedUnexploredName>
+    <szExploredName>Farm, road</szExploredName>
+    <szDetailedExploredName>Farm, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>210</usNaturalDirt>
     <usCivilianPopulation>10</usCivilianPopulation>
@@ -428,10 +428,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>B14</SectorGrid>
-    <szUnexploredName>水域</szUnexploredName>
-    <szDetailedUnexploredName>水域</szDetailedUnexploredName>
-    <szExploredName>水域</szExploredName>
-    <szDetailedExploredName>水域</szDetailedExploredName>
+    <szUnexploredName>Water</szUnexploredName>
+    <szDetailedUnexploredName>Water</szDetailedUnexploredName>
+    <szExploredName>Water</szExploredName>
+    <szDetailedExploredName>Water</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>120</usNaturalDirt>
     <usCivilianPopulation>6</usCivilianPopulation>
@@ -440,10 +440,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>B15</SectorGrid>
-    <szUnexploredName>沼泽</szUnexploredName>
-    <szDetailedUnexploredName>沼泽</szDetailedUnexploredName>
-    <szExploredName>沼泽</szExploredName>
-    <szDetailedExploredName>沼泽</szDetailedExploredName>
+    <szUnexploredName>Swamp</szUnexploredName>
+    <szDetailedUnexploredName>Swamp</szDetailedUnexploredName>
+    <szExploredName>Swamp</szExploredName>
+    <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>500</usNaturalDirt>
 	<rainchance>70</rainchance>
@@ -453,10 +453,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>B16</SectorGrid>
-    <szUnexploredName>森林</szUnexploredName>
-    <szDetailedUnexploredName>森林</szDetailedUnexploredName>
-    <szExploredName>森林</szExploredName>
-    <szDetailedExploredName>森林</szDetailedExploredName>
+    <szUnexploredName>Forest</szUnexploredName>
+    <szDetailedUnexploredName>Forest</szDetailedUnexploredName>
+    <szExploredName>Forest</szExploredName>
+    <szDetailedExploredName>Forest</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
 	<rainchance>50</rainchance>
@@ -464,10 +464,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>C1</SectorGrid>
-    <szUnexploredName>热带</szUnexploredName>
-    <szDetailedUnexploredName>热带</szDetailedUnexploredName>
-    <szExploredName>热带</szExploredName>
-    <szDetailedExploredName>热带</szDetailedExploredName>
+    <szUnexploredName>Tropical</szUnexploredName>
+    <szDetailedUnexploredName>Tropical</szDetailedUnexploredName>
+    <szExploredName>Tropical</szExploredName>
+    <szDetailedExploredName>Tropical</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>300</usNaturalDirt>
 	<rainchance>80</rainchance>
@@ -475,10 +475,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>C2</SectorGrid>
-    <szUnexploredName>热带, 道路</szUnexploredName>
-    <szDetailedUnexploredName>热带, 道路</szDetailedUnexploredName>
-    <szExploredName>热带, 道路</szExploredName>
-    <szDetailedExploredName>热带, 道路</szDetailedExploredName>
+    <szUnexploredName>Tropical, road</szUnexploredName>
+    <szDetailedUnexploredName>Tropical, road</szDetailedUnexploredName>
+    <szExploredName>Tropical, road</szExploredName>
+    <szDetailedExploredName>Tropical, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>300</usNaturalDirt>
 	<rainchance>80</rainchance>
@@ -486,10 +486,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>C3</SectorGrid>
-    <szUnexploredName>热带, 道路</szUnexploredName>
-    <szDetailedUnexploredName>热带, 道路</szDetailedUnexploredName>
-    <szExploredName>热带, 道路</szExploredName>
-    <szDetailedExploredName>热带, 道路</szDetailedExploredName>
+    <szUnexploredName>Tropical, road</szUnexploredName>
+    <szDetailedUnexploredName>Tropical, road</szDetailedUnexploredName>
+    <szExploredName>Tropical, road</szExploredName>
+    <szDetailedExploredName>Tropical, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>300</usNaturalDirt>
 	<rainchance>70</rainchance>
@@ -497,10 +497,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>C4</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
 	<rainchance>60</rainchance>
@@ -534,10 +534,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>C7</SectorGrid>
-    <szUnexploredName>平原, 道路</szUnexploredName>
-    <szDetailedUnexploredName>平原, 道路</szDetailedUnexploredName>
-    <szExploredName>平原, 道路</szExploredName>
-    <szDetailedExploredName>平原, 道路</szDetailedExploredName>
+    <szUnexploredName>Plains, road</szUnexploredName>
+    <szDetailedUnexploredName>Plains, road</szDetailedUnexploredName>
+    <szExploredName>Plains, road</szExploredName>
+    <szDetailedExploredName>Plains, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>180</usNaturalDirt>
 	<rainchance>35</rainchance>
@@ -545,10 +545,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>C8</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
 	<rainchance>40</rainchance>
@@ -556,10 +556,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>C9</SectorGrid>
-    <szUnexploredName>平原, 道路</szUnexploredName>
-    <szDetailedUnexploredName>平原, 道路</szDetailedUnexploredName>
-    <szExploredName>平原, 道路</szExploredName>
-    <szDetailedExploredName>平原, 道路</szDetailedExploredName>
+    <szUnexploredName>Plains, road</szUnexploredName>
+    <szDetailedUnexploredName>Plains, road</szDetailedUnexploredName>
+    <szExploredName>Plains, road</szExploredName>
+    <szDetailedExploredName>Plains, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>160</usNaturalDirt>
 	<rainchance>40</rainchance>
@@ -567,10 +567,10 @@
   </SECTOR>
   <SECTOR>
     <SectorGrid>C10</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
  	<rainchance>40</rainchance>
@@ -578,10 +578,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>C11</SectorGrid>
-    <szUnexploredName>森林</szUnexploredName>
-    <szDetailedUnexploredName>森林</szDetailedUnexploredName>
-    <szExploredName>森林</szExploredName>
-    <szDetailedExploredName>森林</szDetailedExploredName>
+    <szUnexploredName>Forest</szUnexploredName>
+    <szDetailedUnexploredName>Forest</szDetailedUnexploredName>
+    <szExploredName>Forest</szExploredName>
+    <szDetailedExploredName>Forest</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -589,10 +589,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>C12</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -616,10 +616,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>C14</SectorGrid>
-    <szUnexploredName>水域</szUnexploredName>
-    <szDetailedUnexploredName>水域</szDetailedUnexploredName>
-    <szExploredName>水域</szExploredName>
-    <szDetailedExploredName>水域</szDetailedExploredName>
+    <szUnexploredName>Water</szUnexploredName>
+    <szDetailedUnexploredName>Water</szDetailedUnexploredName>
+    <szExploredName>Water</szExploredName>
+    <szDetailedExploredName>Water</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>140</usNaturalDirt>
  	<rainchance>60</rainchance>
@@ -627,10 +627,10 @@
   </SECTOR>	
    <SECTOR>
     <SectorGrid>C15</SectorGrid>
-    <szUnexploredName>沼泽</szUnexploredName>
-    <szDetailedUnexploredName>沼泽</szDetailedUnexploredName>
-    <szExploredName>沼泽</szExploredName>
-    <szDetailedExploredName>沼泽</szDetailedExploredName>
+    <szUnexploredName>Swamp</szUnexploredName>
+    <szDetailedUnexploredName>Swamp</szDetailedUnexploredName>
+    <szExploredName>Swamp</szExploredName>
+    <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>500</usNaturalDirt>
  	<rainchance>70</rainchance>
@@ -640,10 +640,10 @@
   </SECTOR>	
    <SECTOR>
     <SectorGrid>C16</SectorGrid>
-    <szUnexploredName>沼泽</szUnexploredName>
-    <szDetailedUnexploredName>沼泽</szDetailedUnexploredName>
-    <szExploredName>沼泽</szExploredName>
-    <szDetailedExploredName>沼泽</szDetailedExploredName>
+    <szUnexploredName>Swamp</szUnexploredName>
+    <szDetailedUnexploredName>Swamp</szDetailedUnexploredName>
+    <szExploredName>Swamp</szExploredName>
+    <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>3</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>70</rainchance>
@@ -653,10 +653,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>D1</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>80</rainchance>
@@ -664,10 +664,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>D2</SectorGrid>
-    <szUnexploredName>热带</szUnexploredName>
-    <szDetailedUnexploredName>热带</szDetailedUnexploredName>
-    <szExploredName>SAM阵地</szExploredName>
-    <szDetailedExploredName>热带, SAM阵地</szDetailedExploredName>
+    <szUnexploredName>Tropical</szUnexploredName>
+    <szDetailedUnexploredName>Tropical</szDetailedUnexploredName>
+    <szExploredName>SAM Site</szExploredName>
+    <szDetailedExploredName>Tropical, SAM Site</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>300</usNaturalDirt>
     <usCurfewValue>2</usCurfewValue>
@@ -680,10 +680,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>D3</SectorGrid>
-    <szUnexploredName>平原, 道路</szUnexploredName>
-    <szDetailedUnexploredName>平原, 道路</szDetailedUnexploredName>
-    <szExploredName>平原, 道路</szExploredName>
-    <szDetailedExploredName>平原, 道路</szDetailedExploredName>
+    <szUnexploredName>Plains, road</szUnexploredName>
+    <szDetailedUnexploredName>Plains, road</szDetailedUnexploredName>
+    <szExploredName>Plains, road</szExploredName>
+    <szDetailedExploredName>Plains, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>160</usNaturalDirt>
  	<rainchance>60</rainchance>
@@ -718,10 +718,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>D6</SectorGrid>
-    <szUnexploredName>农田</szUnexploredName>
-    <szDetailedUnexploredName>农田</szDetailedUnexploredName>
-    <szExploredName>农田</szExploredName>
-    <szDetailedExploredName>农田</szDetailedExploredName>
+    <szUnexploredName>Farmland</szUnexploredName>
+    <szDetailedUnexploredName>Farmland</szDetailedUnexploredName>
+    <szExploredName>Farmland</szExploredName>
+    <szDetailedExploredName>Farmland</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>180</usNaturalDirt>
     <usCivilianPopulation>10</usCivilianPopulation>
@@ -731,10 +731,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>D7</SectorGrid>
-    <szUnexploredName>森林, 道路</szUnexploredName>
-    <szDetailedUnexploredName>森林, 道路</szDetailedUnexploredName>
-    <szExploredName>森林, 道路</szExploredName>
-    <szDetailedExploredName>森林, 道路</szDetailedExploredName>
+    <szUnexploredName>Forest, road</szUnexploredName>
+    <szDetailedUnexploredName>Forest, road</szDetailedUnexploredName>
+    <szExploredName>Forest, road</szExploredName>
+    <szDetailedExploredName>Forest, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>170</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -742,10 +742,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>D8</SectorGrid>
-    <szUnexploredName>森林</szUnexploredName>
-    <szDetailedUnexploredName>森林</szDetailedUnexploredName>
-    <szExploredName>森林</szExploredName>
-    <szDetailedExploredName>森林</szDetailedExploredName>
+    <szUnexploredName>Forest</szUnexploredName>
+    <szDetailedUnexploredName>Forest</szDetailedUnexploredName>
+    <szExploredName>Forest</szExploredName>
+    <szDetailedExploredName>Forest</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -753,10 +753,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>D9</SectorGrid>
-    <szUnexploredName>平原, 道路</szUnexploredName>
-    <szDetailedUnexploredName>平原, 道路</szDetailedUnexploredName>
-    <szExploredName>平原, 道路</szExploredName>
-    <szDetailedExploredName>平原, 道路</szDetailedExploredName>
+    <szUnexploredName>Plains, road</szUnexploredName>
+    <szDetailedUnexploredName>Plains, road</szDetailedUnexploredName>
+    <szExploredName>Plains, road</szExploredName>
+    <szDetailedExploredName>Plains, road</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>150</usNaturalDirt>
  	<rainchance>40</rainchance>
@@ -764,10 +764,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>D10</SectorGrid>
-    <szUnexploredName>平原</szUnexploredName>
-    <szDetailedUnexploredName>平原</szDetailedUnexploredName>
-    <szExploredName>平原</szExploredName>
-    <szDetailedExploredName>平原</szDetailedExploredName>
+    <szUnexploredName>Plains</szUnexploredName>
+    <szDetailedUnexploredName>Plains</szDetailedUnexploredName>
+    <szExploredName>Plains</szExploredName>
+    <szDetailedExploredName>Plains</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>150</usNaturalDirt>
  	<rainchance>40</rainchance>
@@ -775,10 +775,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>D11</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
  	<rainchance>40</rainchance>
@@ -786,10 +786,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>D12</SectorGrid>
-    <szUnexploredName>沼泽</szUnexploredName>
-    <szDetailedUnexploredName>沼泽</szDetailedUnexploredName>
-    <szExploredName>沼泽</szExploredName>
-    <szDetailedExploredName>沼泽</szDetailedExploredName>
+    <szUnexploredName>Swamp</szUnexploredName>
+    <szDetailedUnexploredName>Swamp</szDetailedUnexploredName>
+    <szExploredName>Swamp</szExploredName>
+    <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>500</usNaturalDirt>
  	<rainchance>60</rainchance>
@@ -816,10 +816,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>D14</SectorGrid>
-    <szUnexploredName>水域</szUnexploredName>
-    <szDetailedUnexploredName>水域</szDetailedUnexploredName>
-    <szExploredName>水域</szExploredName>
-    <szDetailedExploredName>水域</szDetailedExploredName>
+    <szUnexploredName>Water</szUnexploredName>
+    <szDetailedUnexploredName>Water</szDetailedUnexploredName>
+    <szExploredName>Water</szExploredName>
+    <szDetailedExploredName>Water</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>130</usNaturalDirt>
  	<rainchance>60</rainchance>
@@ -827,10 +827,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>D15</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>SAM阵地</szExploredName>
-    <szDetailedExploredName>树林, SAM阵地</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>SAM Site</szExploredName>
+    <szDetailedExploredName>Woods, SAM Site</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>160</usNaturalDirt>
     <usCurfewValue>2</usCurfewValue>
@@ -843,10 +843,10 @@
   </SECTOR>  
    <SECTOR>
     <SectorGrid>D16</SectorGrid>
-    <szUnexploredName>森林</szUnexploredName>
-    <szDetailedUnexploredName>森林</szDetailedUnexploredName>
-    <szExploredName>森林</szExploredName>
-    <szDetailedExploredName>森林</szDetailedExploredName>
+    <szUnexploredName>Forest</szUnexploredName>
+    <szDetailedUnexploredName>Forest</szDetailedUnexploredName>
+    <szExploredName>Forest</szExploredName>
+    <szDetailedExploredName>Forest</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -854,10 +854,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>E1</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>80</rainchance>
@@ -865,10 +865,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>E2</SectorGrid>
-    <szUnexploredName>热带</szUnexploredName>
-    <szDetailedUnexploredName>热带</szDetailedUnexploredName>
-    <szExploredName>热带</szExploredName>
-    <szDetailedExploredName>热带</szDetailedExploredName>
+    <szUnexploredName>Tropical</szUnexploredName>
+    <szDetailedUnexploredName>Tropical</szDetailedUnexploredName>
+    <szExploredName>Tropical</szExploredName>
+    <szDetailedExploredName>Tropical</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>300</usNaturalDirt>
  	<rainchance>70</rainchance>
@@ -876,10 +876,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>E3</SectorGrid>
-    <szUnexploredName>平原, 道路</szUnexploredName>
-    <szDetailedUnexploredName>平原, 道路</szDetailedUnexploredName>
-    <szExploredName>平原, 道路</szExploredName>
-    <szDetailedExploredName>平原, 道路</szDetailedExploredName>
+    <szUnexploredName>Plains, road</szUnexploredName>
+    <szDetailedUnexploredName>Plains, road</szDetailedUnexploredName>
+    <szExploredName>Plains, road</szExploredName>
+    <szDetailedExploredName>Plains, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>160</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -887,10 +887,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>E4</SectorGrid>
-    <szUnexploredName>丘陵</szUnexploredName>
-    <szDetailedUnexploredName>丘陵</szDetailedUnexploredName>
-    <szExploredName>丘陵</szExploredName>
-    <szDetailedExploredName>丘陵</szDetailedExploredName>
+    <szUnexploredName>Hills</szUnexploredName>
+    <szDetailedUnexploredName>Hills</szDetailedUnexploredName>
+    <szExploredName>Hills</szExploredName>
+    <szDetailedExploredName>Hills</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>130</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -898,10 +898,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>E5</SectorGrid>
-    <szUnexploredName>丘陵</szUnexploredName>
-    <szDetailedUnexploredName>丘陵</szDetailedUnexploredName>
-    <szExploredName>丘陵</szExploredName>
-    <szDetailedExploredName>丘陵</szDetailedExploredName>
+    <szUnexploredName>Hills</szUnexploredName>
+    <szDetailedUnexploredName>Hills</szDetailedUnexploredName>
+    <szExploredName>Hills</szExploredName>
+    <szDetailedExploredName>Hills</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>130</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -910,10 +910,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>E6</SectorGrid>
-    <szUnexploredName>平原</szUnexploredName>
-    <szDetailedUnexploredName>平原</szDetailedUnexploredName>
-    <szExploredName>平原</szExploredName>
-    <szDetailedExploredName>平原</szDetailedExploredName>
+    <szUnexploredName>Plains</szUnexploredName>
+    <szDetailedUnexploredName>Plains</szDetailedUnexploredName>
+    <szExploredName>Plains</szExploredName>
+    <szDetailedExploredName>Plains</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>160</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -921,10 +921,10 @@
   </SECTOR> 	  	 	
    <SECTOR>
     <SectorGrid>E7</SectorGrid>
-    <szUnexploredName>农场, 道路</szUnexploredName>
-    <szDetailedUnexploredName>农场, 道路</szDetailedUnexploredName>
-    <szExploredName>农场, 道路</szExploredName>
-    <szDetailedExploredName>农场, 道路</szDetailedExploredName>
+    <szUnexploredName>Farm, road</szUnexploredName>
+    <szDetailedUnexploredName>Farm, road</szDetailedUnexploredName>
+    <szExploredName>Farm, road</szExploredName>
+    <szDetailedExploredName>Farm, road</szDetailedExploredName>
 	<sWaterType>0</sWaterType>
     <usNaturalDirt>180</usNaturalDirt>
 	<usCivilianPopulation>10</usCivilianPopulation>
@@ -934,10 +934,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>E8</SectorGrid>
-    <szUnexploredName>农田</szUnexploredName>
-    <szDetailedUnexploredName>农田</szDetailedUnexploredName>
-    <szExploredName>农田</szExploredName>
-    <szDetailedExploredName>农田</szDetailedExploredName>
+    <szUnexploredName>Farmland</szUnexploredName>
+    <szDetailedUnexploredName>Farmland</szDetailedUnexploredName>
+    <szExploredName>Farmland</szExploredName>
+    <szDetailedExploredName>Farmland</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>160</usNaturalDirt>
     <usCivilianPopulation>10</usCivilianPopulation>
@@ -947,10 +947,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>E9</SectorGrid>
-    <szUnexploredName>农场, 道路</szUnexploredName>
-    <szDetailedUnexploredName>农场, 道路</szDetailedUnexploredName>
-    <szExploredName>农场, 道路</szExploredName>
-    <szDetailedExploredName>农场, 道路</szDetailedExploredName>
+    <szUnexploredName>Farm, road</szUnexploredName>
+    <szDetailedUnexploredName>Farm, road</szDetailedUnexploredName>
+    <szExploredName>Farm, road</szExploredName>
+    <szDetailedExploredName>Farm, road</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>150</usNaturalDirt>
     <usCivilianPopulation>10</usCivilianPopulation>
@@ -960,10 +960,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>E10</SectorGrid>
-    <szUnexploredName>沼泽</szUnexploredName>
-    <szDetailedUnexploredName>沼泽</szDetailedUnexploredName>
-    <szExploredName>沼泽</szExploredName>
-    <szDetailedExploredName>沼泽</szDetailedExploredName>
+    <szUnexploredName>Swamp</szUnexploredName>
+    <szDetailedUnexploredName>Swamp</szDetailedUnexploredName>
+    <szExploredName>Swamp</szExploredName>
+    <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>500</usNaturalDirt>
  	<rainchance>70</rainchance>
@@ -973,10 +973,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>E11</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -984,10 +984,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>E12</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -995,10 +995,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>E13</SectorGrid>
-    <szUnexploredName>水域</szUnexploredName>
-    <szDetailedUnexploredName>水域</szDetailedUnexploredName>
-    <szExploredName>水域</szExploredName>
-    <szDetailedExploredName>水域</szDetailedExploredName>
+    <szUnexploredName>Water</szUnexploredName>
+    <szDetailedUnexploredName>Water</szDetailedUnexploredName>
+    <szExploredName>Water</szExploredName>
+    <szDetailedExploredName>Water</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>140</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -1006,10 +1006,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>E14</SectorGrid>
-    <szUnexploredName>沼泽</szUnexploredName>
-    <szDetailedUnexploredName>沼泽</szDetailedUnexploredName>
-    <szExploredName>沼泽</szExploredName>
-    <szDetailedExploredName>沼泽</szDetailedExploredName>
+    <szUnexploredName>Swamp</szUnexploredName>
+    <szDetailedUnexploredName>Swamp</szDetailedUnexploredName>
+    <szExploredName>Swamp</szExploredName>
+    <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>500</usNaturalDirt>
  	<rainchance>70</rainchance>
@@ -1019,10 +1019,10 @@
   </SECTOR> 
    <SECTOR>
     <SectorGrid>E15</SectorGrid>
-    <szUnexploredName>森林, 道路</szUnexploredName>
-    <szDetailedUnexploredName>森林, 道路</szDetailedUnexploredName>
-    <szExploredName>森林, 道路</szExploredName>
-    <szDetailedExploredName>森林, 道路</szDetailedExploredName>
+    <szUnexploredName>Forest, road</szUnexploredName>
+    <szDetailedUnexploredName>Forest, road</szDetailedUnexploredName>
+    <szExploredName>Forest, road</szExploredName>
+    <szDetailedExploredName>Forest, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>175</usNaturalDirt>
  	<rainchance>60</rainchance>
@@ -1030,10 +1030,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>E16</SectorGrid>
-    <szUnexploredName>未知</szUnexploredName>
-    <szDetailedUnexploredName>未知</szDetailedUnexploredName>
-    <szExploredName>未知</szExploredName>
-    <szDetailedExploredName>未知</szDetailedExploredName>
+    <szUnexploredName>Unknown</szUnexploredName>
+    <szDetailedUnexploredName>Unknown</szDetailedUnexploredName>
+    <szExploredName>Unknown</szExploredName>
+    <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -1041,10 +1041,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>F1</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>80</rainchance>
@@ -1052,10 +1052,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>F2</SectorGrid>
-    <szUnexploredName>海岸线</szUnexploredName>
-    <szDetailedUnexploredName>海岸线</szDetailedUnexploredName>
-    <szExploredName>海岸线</szExploredName>
-    <szDetailedExploredName>海岸线</szDetailedExploredName>
+    <szUnexploredName>Coastline</szUnexploredName>
+    <szDetailedUnexploredName>Coastline</szDetailedUnexploredName>
+    <szExploredName>Coastline</szExploredName>
+    <szDetailedExploredName>Coastline</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>180</usNaturalDirt>
  	<rainchance>75</rainchance>
@@ -1063,10 +1063,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>F3</SectorGrid>
-    <szUnexploredName>平原, 道路</szUnexploredName>
-    <szDetailedUnexploredName>平原, 道路</szDetailedUnexploredName>
-    <szExploredName>平原, 道路</szExploredName>
-    <szDetailedExploredName>平原, 道路</szDetailedExploredName>
+    <szUnexploredName>Plains, road</szUnexploredName>
+    <szDetailedUnexploredName>Plains, road</szDetailedUnexploredName>
+    <szExploredName>Plains, road</szExploredName>
+    <szDetailedExploredName>Plains, road</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>150</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -1074,10 +1074,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>F4</SectorGrid>
-    <szUnexploredName>丘陵</szUnexploredName>
-    <szDetailedUnexploredName>丘陵</szDetailedUnexploredName>
-    <szExploredName>丘陵</szExploredName>
-    <szDetailedExploredName>丘陵</szDetailedExploredName>
+    <szUnexploredName>Hills</szUnexploredName>
+    <szDetailedUnexploredName>Hills</szDetailedUnexploredName>
+    <szExploredName>Hills</szExploredName>
+    <szDetailedExploredName>Hills</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>130</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -1086,10 +1086,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>F5</SectorGrid>
-    <szUnexploredName>丘陵</szUnexploredName>
-    <szDetailedUnexploredName>丘陵</szDetailedUnexploredName>
-    <szExploredName>丘陵</szExploredName>
-    <szDetailedExploredName>丘陵</szDetailedExploredName>
+    <szUnexploredName>Hills</szUnexploredName>
+    <szDetailedUnexploredName>Hills</szDetailedUnexploredName>
+    <szExploredName>Hills</szExploredName>
+    <szDetailedExploredName>Hills</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>130</usNaturalDirt>
  	<rainchance>30</rainchance>
@@ -1098,10 +1098,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>F6</SectorGrid>
-    <szUnexploredName>丘陵</szUnexploredName>
-    <szDetailedUnexploredName>丘陵</szDetailedUnexploredName>
-    <szExploredName>丘陵</szExploredName>
-    <szDetailedExploredName>丘陵</szDetailedExploredName>
+    <szUnexploredName>Hills</szUnexploredName>
+    <szDetailedUnexploredName>Hills</szDetailedUnexploredName>
+    <szExploredName>Hills</szExploredName>
+    <szDetailedExploredName>Hills</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>130</usNaturalDirt>
  	<rainchance>30</rainchance>
@@ -1110,10 +1110,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>F7</SectorGrid>
-    <szUnexploredName>山, 道路</szUnexploredName>
-    <szDetailedUnexploredName>山, 道路</szDetailedUnexploredName>
-    <szExploredName>山, 道路</szExploredName>
-    <szDetailedExploredName>山, 道路</szDetailedExploredName>
+    <szUnexploredName>Mountain, road</szUnexploredName>
+    <szDetailedUnexploredName>Mountain, road</szDetailedUnexploredName>
+    <szExploredName>Mountain, road</szExploredName>
+    <szDetailedExploredName>Mountain, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>140</usNaturalDirt>
  	<rainchance>30</rainchance>
@@ -1153,10 +1153,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>F10</SectorGrid>
-    <szUnexploredName>农田</szUnexploredName>
-    <szDetailedUnexploredName>农田</szDetailedUnexploredName>
-    <szExploredName>农田</szExploredName>
-    <szDetailedExploredName>农田</szDetailedExploredName>
+    <szUnexploredName>Farmland</szUnexploredName>
+    <szDetailedUnexploredName>Farmland</szDetailedUnexploredName>
+    <szExploredName>Farmland</szExploredName>
+    <szDetailedExploredName>Farmland</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
     <usCivilianPopulation>50</usCivilianPopulation>
@@ -1166,10 +1166,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>F11</SectorGrid>
-    <szUnexploredName>平原</szUnexploredName>
-    <szDetailedUnexploredName>平原</szDetailedUnexploredName>
-    <szExploredName>平原</szExploredName>
-    <szDetailedExploredName>平原</szDetailedExploredName>
+    <szUnexploredName>Plains</szUnexploredName>
+    <szDetailedUnexploredName>Plains</szDetailedUnexploredName>
+    <szExploredName>Plains</szExploredName>
+    <szDetailedExploredName>Plains</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>160</usNaturalDirt>
  	<rainchance>45</rainchance>
@@ -1177,10 +1177,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>F12</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -1188,10 +1188,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>F13</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -1199,10 +1199,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>F14</SectorGrid>
-    <szUnexploredName>平原, 道路</szUnexploredName>
-    <szDetailedUnexploredName>平原, 道路</szDetailedUnexploredName>
-    <szExploredName>平原, 道路</szExploredName>
-    <szDetailedExploredName>平原, 道路</szDetailedExploredName>
+    <szUnexploredName>Plains, road</szUnexploredName>
+    <szDetailedUnexploredName>Plains, road</szDetailedUnexploredName>
+    <szExploredName>Plains, road</szExploredName>
+    <szDetailedExploredName>Plains, road</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>150</usNaturalDirt>
  	<rainchance>40</rainchance>
@@ -1210,10 +1210,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>F15</SectorGrid>
-    <szUnexploredName>森林, 道路</szUnexploredName>
-    <szDetailedUnexploredName>森林, 道路</szDetailedUnexploredName>
-    <szExploredName>森林, 道路</szExploredName>
-    <szDetailedExploredName>森林, 道路</szDetailedExploredName>
+    <szUnexploredName>Forest, road</szUnexploredName>
+    <szDetailedUnexploredName>Forest, road</szDetailedUnexploredName>
+    <szExploredName>Forest, road</szExploredName>
+    <szDetailedExploredName>Forest, road</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>170</usNaturalDirt>
  	<rainchance>45</rainchance>
@@ -1221,10 +1221,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>F16</SectorGrid>
-    <szUnexploredName>未知</szUnexploredName>
-    <szDetailedUnexploredName>未知</szDetailedUnexploredName>
-    <szExploredName>未知</szExploredName>
-    <szDetailedExploredName>未知</szDetailedExploredName>
+    <szUnexploredName>Unknown</szUnexploredName>
+    <szDetailedUnexploredName>Unknown</szDetailedUnexploredName>
+    <szExploredName>Unknown</szExploredName>
+    <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -1259,10 +1259,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>G3</SectorGrid>
-    <szUnexploredName>海岸, 道路</szUnexploredName>
-    <szDetailedUnexploredName>海岸, 道路</szDetailedUnexploredName>
-    <szExploredName>海岸, 道路</szExploredName>
-    <szDetailedExploredName>海岸, 道路</szDetailedExploredName>
+    <szUnexploredName>Coastal, road</szUnexploredName>
+    <szDetailedUnexploredName>Coastal, road</szDetailedUnexploredName>
+    <szExploredName>Coastal, road</szExploredName>
+    <szDetailedExploredName>Coastal, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>120</usNaturalDirt>
  	<rainchance>60</rainchance>
@@ -1270,10 +1270,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>G4</SectorGrid>
-    <szUnexploredName>山, 道路</szUnexploredName>
-    <szDetailedUnexploredName>山, 道路</szDetailedUnexploredName>
-    <szExploredName>山, 道路</szExploredName>
-    <szDetailedExploredName>山, 道路</szDetailedExploredName>
+    <szUnexploredName>Mountain, road</szUnexploredName>
+    <szDetailedUnexploredName>Mountain, road</szDetailedUnexploredName>
+    <szExploredName>Mountain, road</szExploredName>
+    <szDetailedExploredName>Mountain, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>140</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -1281,10 +1281,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>G5</SectorGrid>
-    <szUnexploredName>山, 道路</szUnexploredName>
-    <szDetailedUnexploredName>山, 道路</szDetailedUnexploredName>
-    <szExploredName>山, 道路</szExploredName>
-    <szDetailedExploredName>山, 道路</szDetailedExploredName>
+    <szUnexploredName>Mountain, road</szUnexploredName>
+    <szDetailedUnexploredName>Mountain, road</szDetailedUnexploredName>
+    <szExploredName>Mountain, road</szExploredName>
+    <szDetailedExploredName>Mountain, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>140</usNaturalDirt>
  	<rainchance>30</rainchance>
@@ -1293,10 +1293,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>G6</SectorGrid>
-    <szUnexploredName>山, 道路</szUnexploredName>
-    <szDetailedUnexploredName>山, 道路</szDetailedUnexploredName>
-    <szExploredName>山, 道路</szExploredName>
-    <szDetailedExploredName>山, 道路</szDetailedExploredName>
+    <szUnexploredName>Mountain, road</szUnexploredName>
+    <szDetailedUnexploredName>Mountain, road</szDetailedUnexploredName>
+    <szExploredName>Mountain, road</szExploredName>
+    <szDetailedExploredName>Mountain, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>140</usNaturalDirt>
  	<rainchance>30</rainchance>
@@ -1305,10 +1305,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>G7</SectorGrid>
-    <szUnexploredName>农场, 道路</szUnexploredName>
-    <szDetailedUnexploredName>农场, 道路</szDetailedUnexploredName>
-    <szExploredName>农场, 道路</szExploredName>
-    <szDetailedExploredName>农场, 道路</szDetailedExploredName>
+    <szUnexploredName>Farm, road</szUnexploredName>
+    <szDetailedUnexploredName>Farm, road</szDetailedUnexploredName>
+    <szExploredName>Farm, road</szExploredName>
+    <szDetailedExploredName>Farm, road</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>175</usNaturalDirt>
     <usCivilianPopulation>10</usCivilianPopulation>
@@ -1354,10 +1354,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>G10</SectorGrid>
-    <szUnexploredName>沙漠, 道路</szUnexploredName>
-    <szDetailedUnexploredName>沙漠, 道路</szDetailedUnexploredName>
-    <szExploredName>沙漠, 道路</szExploredName>
-    <szDetailedExploredName>沙漠, 道路</szDetailedExploredName>
+    <szUnexploredName>Desert, road</szUnexploredName>
+    <szDetailedUnexploredName>Desert, road</szDetailedUnexploredName>
+    <szExploredName>Desert, road</szExploredName>
+    <szDetailedExploredName>Desert, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>900</usNaturalDirt>
  	<rainchance>20</rainchance>
@@ -1365,10 +1365,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>G11</SectorGrid>
-    <szUnexploredName>沙漠, 道路</szUnexploredName>
-    <szDetailedUnexploredName>沙漠, 道路</szDetailedUnexploredName>
-    <szExploredName>沙漠, 道路</szExploredName>
-    <szDetailedExploredName>沙漠, 道路</szDetailedExploredName>
+    <szUnexploredName>Desert, road</szUnexploredName>
+    <szDetailedUnexploredName>Desert, road</szDetailedUnexploredName>
+    <szExploredName>Desert, road</szExploredName>
+    <szDetailedExploredName>Desert, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>900</usNaturalDirt>
  	<rainchance>20</rainchance>
@@ -1376,10 +1376,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>G12</SectorGrid>
-    <szUnexploredName>平原, 道路</szUnexploredName>
-    <szDetailedUnexploredName>平原, 道路</szDetailedUnexploredName>
-    <szExploredName>平原, 道路</szExploredName>
-    <szDetailedExploredName>平原, 道路</szDetailedExploredName>
+    <szUnexploredName>Plains, road</szUnexploredName>
+    <szDetailedUnexploredName>Plains, road</szDetailedUnexploredName>
+    <szExploredName>Plains, road</szExploredName>
+    <szDetailedExploredName>Plains, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>160</usNaturalDirt>
  	<rainchance>30</rainchance>
@@ -1387,10 +1387,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>G13</SectorGrid>
-    <szUnexploredName>平原</szUnexploredName>
-    <szDetailedUnexploredName>平原</szDetailedUnexploredName>
-    <szExploredName>平原</szExploredName>
-    <szDetailedExploredName>平原</szDetailedExploredName>
+    <szUnexploredName>Plains</szUnexploredName>
+    <szDetailedUnexploredName>Plains</szDetailedUnexploredName>
+    <szExploredName>Plains</szExploredName>
+    <szDetailedExploredName>Plains</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>170</usNaturalDirt>
  	<rainchance>30</rainchance>
@@ -1398,10 +1398,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>G14</SectorGrid>
-    <szUnexploredName>平原, 道路</szUnexploredName>
-    <szDetailedUnexploredName>平原, 道路</szDetailedUnexploredName>
-    <szExploredName>平原, 道路</szExploredName>
-    <szDetailedExploredName>平原, 道路</szDetailedExploredName>
+    <szUnexploredName>Plains, road</szUnexploredName>
+    <szDetailedUnexploredName>Plains, road</szDetailedUnexploredName>
+    <szExploredName>Plains, road</szExploredName>
+    <szDetailedExploredName>Plains, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>160</usNaturalDirt>
  	<rainchance>30</rainchance>
@@ -1409,10 +1409,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>G15</SectorGrid>
-    <szUnexploredName>森林</szUnexploredName>
-    <szDetailedUnexploredName>森林</szDetailedUnexploredName>
-    <szExploredName>森林</szExploredName>
-    <szDetailedExploredName>森林</szDetailedExploredName>
+    <szUnexploredName>Forest</szUnexploredName>
+    <szDetailedUnexploredName>Forest</szDetailedUnexploredName>
+    <szExploredName>Forest</szExploredName>
+    <szDetailedExploredName>Forest</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
  	<rainchance>40</rainchance>
@@ -1420,10 +1420,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>G16</SectorGrid>
-    <szUnexploredName>沼泽</szUnexploredName>
-    <szDetailedUnexploredName>沼泽</szDetailedUnexploredName>
-    <szExploredName>沼泽</szExploredName>
-    <szDetailedExploredName>沼泽</szDetailedExploredName>
+    <szUnexploredName>Swamp</szUnexploredName>
+    <szDetailedUnexploredName>Swamp</szDetailedUnexploredName>
+    <szExploredName>Swamp</szExploredName>
+    <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>500</usNaturalDirt>
  	<rainchance>60</rainchance>
@@ -1476,10 +1476,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>H4</SectorGrid>
-    <szUnexploredName>森林</szUnexploredName>
-    <szDetailedUnexploredName>森林</szDetailedUnexploredName>
-    <szExploredName>森林</szExploredName>
-    <szDetailedExploredName>森林</szDetailedExploredName>
+    <szUnexploredName>Forest</szUnexploredName>
+    <szDetailedUnexploredName>Forest</szDetailedUnexploredName>
+    <szExploredName>Forest</szExploredName>
+    <szDetailedExploredName>Forest</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
     <usCivilianPopulation>10</usCivilianPopulation>
@@ -1488,10 +1488,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>H5</SectorGrid>
-    <szUnexploredName>丘陵</szUnexploredName>
-    <szDetailedUnexploredName>丘陵</szDetailedUnexploredName>
-    <szExploredName>丘陵</szExploredName>
-    <szDetailedExploredName>丘陵</szDetailedExploredName>
+    <szUnexploredName>Hills</szUnexploredName>
+    <szDetailedUnexploredName>Hills</szDetailedUnexploredName>
+    <szExploredName>Hills</szExploredName>
+    <szDetailedExploredName>Hills</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>130</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -1500,10 +1500,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>H6</SectorGrid>
-    <szUnexploredName>山, 道路</szUnexploredName>
-    <szDetailedUnexploredName>山, 道路</szDetailedUnexploredName>
-    <szExploredName>山, 道路</szExploredName>
-    <szDetailedExploredName>山, 道路</szDetailedExploredName>
+    <szUnexploredName>Mountain, road</szUnexploredName>
+    <szDetailedUnexploredName>Mountain, road</szDetailedUnexploredName>
+    <szExploredName>Mountain, road</szExploredName>
+    <szDetailedExploredName>Mountain, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>140</usNaturalDirt>
  	<rainchance>40</rainchance>
@@ -1512,10 +1512,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>H7</SectorGrid>
-    <szUnexploredName>山脉</szUnexploredName>
-    <szDetailedUnexploredName>坠机现场</szDetailedUnexploredName>
-    <szExploredName>山脉</szExploredName>
-    <szDetailedExploredName>坠机现场</szDetailedExploredName>
+    <szUnexploredName>Mountains</szUnexploredName>
+    <szDetailedUnexploredName>Crash Site</szDetailedUnexploredName>
+    <szExploredName>Mountains</szExploredName>
+    <szDetailedExploredName>Crash Site</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>160</usNaturalDirt>
  	<rainchance>35</rainchance>
@@ -1523,10 +1523,10 @@
   </SECTOR>  
    <SECTOR>
     <SectorGrid>H8</SectorGrid>
-    <szUnexploredName>山脉</szUnexploredName>
-    <szDetailedUnexploredName>山脉</szDetailedUnexploredName>
-    <szExploredName>山脉</szExploredName>
-    <szDetailedExploredName>山脉</szDetailedExploredName>
+    <szUnexploredName>Mountains</szUnexploredName>
+    <szDetailedUnexploredName>Mountains</szDetailedUnexploredName>
+    <szExploredName>Mountains</szExploredName>
+    <szDetailedExploredName>Mountains</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>130</usNaturalDirt>
     <usCivilianPopulation>200</usCivilianPopulation>
@@ -1540,10 +1540,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>H9</SectorGrid>
-    <szUnexploredName>山脉</szUnexploredName>
-    <szDetailedUnexploredName>山脉</szDetailedUnexploredName>
-    <szExploredName>山脉</szExploredName>
-    <szDetailedExploredName>山脉</szDetailedExploredName>
+    <szUnexploredName>Mountains</szUnexploredName>
+    <szDetailedUnexploredName>Mountains</szDetailedUnexploredName>
+    <szExploredName>Mountains</szExploredName>
+    <szDetailedExploredName>Mountains</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>160</usNaturalDirt>
  	<rainchance>30</rainchance>
@@ -1551,10 +1551,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>H10</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>1000</usNaturalDirt>
  	<rainchance>5</rainchance>
@@ -1573,10 +1573,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>H12</SectorGrid>
-    <szUnexploredName>平原, 道路</szUnexploredName>
-    <szDetailedUnexploredName>平原, 道路</szDetailedUnexploredName>
-    <szExploredName>平原, 道路</szExploredName>
-    <szDetailedExploredName>平原, 道路</szDetailedExploredName>
+    <szUnexploredName>Plains, road</szUnexploredName>
+    <szDetailedUnexploredName>Plains, road</szDetailedUnexploredName>
+    <szExploredName>Plains, road</szExploredName>
+    <szDetailedExploredName>Plains, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>150</usNaturalDirt>
  	<rainchance>30</rainchance>
@@ -1619,10 +1619,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>H15</SectorGrid>
-    <szUnexploredName>沼泽</szUnexploredName>
-    <szDetailedUnexploredName>沼泽</szDetailedUnexploredName>
-    <szExploredName>沼泽</szExploredName>
-    <szDetailedExploredName>沼泽</szDetailedExploredName>
+    <szUnexploredName>Swamp</szUnexploredName>
+    <szDetailedUnexploredName>Swamp</szDetailedUnexploredName>
+    <szExploredName>Swamp</szExploredName>
+    <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>500</usNaturalDirt>
  	<rainchance>70</rainchance>
@@ -1632,10 +1632,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>H16</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -1643,10 +1643,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>I1</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>80</rainchance>
@@ -1654,10 +1654,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>I2</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>80</rainchance>
@@ -1665,10 +1665,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>I3</SectorGrid>
-    <szUnexploredName>海岸, 道路</szUnexploredName>
-    <szDetailedUnexploredName>海岸, 道路</szDetailedUnexploredName>
-    <szExploredName>海岸, 道路</szExploredName>
-    <szDetailedExploredName>海岸, 道路</szDetailedExploredName>
+    <szUnexploredName>Coastal, road</szUnexploredName>
+    <szDetailedUnexploredName>Coastal, road</szDetailedUnexploredName>
+    <szExploredName>Coastal, road</szExploredName>
+    <szDetailedExploredName>Coastal, road</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>140</usNaturalDirt>
  	<rainchance>70</rainchance>
@@ -1676,10 +1676,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>I4</SectorGrid>
-    <szUnexploredName>森林</szUnexploredName>
-    <szDetailedUnexploredName>森林</szDetailedUnexploredName>
-    <szExploredName>森林</szExploredName>
-    <szDetailedExploredName>森林</szDetailedExploredName>
+    <szUnexploredName>Forest</szUnexploredName>
+    <szDetailedUnexploredName>Forest</szDetailedUnexploredName>
+    <szExploredName>Forest</szExploredName>
+    <szDetailedExploredName>Forest</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -1687,10 +1687,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>I5</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
  	<rainchance>45</rainchance>
@@ -1711,10 +1711,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>I7</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
  	<rainchance>30</rainchance>
@@ -1722,10 +1722,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>I8</SectorGrid>
-    <szUnexploredName>沙漠</szUnexploredName>
-    <szDetailedUnexploredName>沙漠</szDetailedUnexploredName>
-    <szExploredName>SAM阵地</szExploredName>
-    <szDetailedExploredName>沙漠, SAM阵地</szDetailedExploredName>
+    <szUnexploredName>Desert</szUnexploredName>
+    <szDetailedUnexploredName>Desert</szDetailedUnexploredName>
+    <szExploredName>SAM Site</szExploredName>
+    <szDetailedExploredName>Desert, SAM Site</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>850</usNaturalDirt>
     <usCurfewValue>2</usCurfewValue>
@@ -1738,10 +1738,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>I9</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>1000</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -1771,10 +1771,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>I12</SectorGrid>
-    <szUnexploredName>森林</szUnexploredName>
-    <szDetailedUnexploredName>森林</szDetailedUnexploredName>
-    <szExploredName>森林</szExploredName>
-    <szDetailedExploredName>森林</szDetailedExploredName>
+    <szUnexploredName>Forest</szUnexploredName>
+    <szDetailedUnexploredName>Forest</szDetailedUnexploredName>
+    <szExploredName>Forest</szExploredName>
+    <szDetailedExploredName>Forest</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>170</usNaturalDirt>
  	<rainchance>35</rainchance>
@@ -1782,10 +1782,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>I13</SectorGrid>
-    <szUnexploredName>废弃矿山</szUnexploredName>
-    <szDetailedUnexploredName>废弃矿山</szDetailedUnexploredName>
-    <szExploredName>废弃矿山</szExploredName>
-    <szDetailedExploredName>废弃矿山</szDetailedExploredName>
+    <szUnexploredName>Abandoned Mine</szUnexploredName>
+    <szDetailedUnexploredName>Abandoned Mine</szDetailedUnexploredName>
+    <szExploredName>Abandoned Mine</szExploredName>
+    <szDetailedExploredName>Abandoned Mine</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <usCurfewValue>2</usCurfewValue>
@@ -1830,10 +1830,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>I15</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -1841,10 +1841,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>I16</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -1852,10 +1852,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>J1</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>80</rainchance>
@@ -1863,10 +1863,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>J2</SectorGrid>
-    <szUnexploredName>海岸, 道路</szUnexploredName>
-    <szDetailedUnexploredName>海岸, 道路</szDetailedUnexploredName>
-    <szExploredName>海岸, 道路</szExploredName>
-    <szDetailedExploredName>海岸, 道路</szDetailedExploredName>
+    <szUnexploredName>Coastal, road</szUnexploredName>
+    <szDetailedUnexploredName>Coastal, road</szDetailedUnexploredName>
+    <szExploredName>Coastal, road</szExploredName>
+    <szDetailedExploredName>Coastal, road</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>140</usNaturalDirt>
  	<rainchance>70</rainchance>
@@ -1874,10 +1874,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>J3</SectorGrid>
-    <szUnexploredName>海岸, 道路</szUnexploredName>
-    <szDetailedUnexploredName>海岸, 道路</szDetailedUnexploredName>
-    <szExploredName>海岸, 道路</szExploredName>
-    <szDetailedExploredName>海岸, 道路</szDetailedExploredName>
+    <szUnexploredName>Coastal, road</szUnexploredName>
+    <szDetailedUnexploredName>Coastal, road</szDetailedUnexploredName>
+    <szExploredName>Coastal, road</szExploredName>
+    <szDetailedExploredName>Coastal, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>140</usNaturalDirt>
  	<rainchance>60</rainchance>
@@ -1885,10 +1885,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>J4</SectorGrid>
-    <szUnexploredName>沼泽</szUnexploredName>
-    <szDetailedUnexploredName>沼泽</szDetailedUnexploredName>
-    <szExploredName>沼泽</szExploredName>
-    <szDetailedExploredName>沼泽</szDetailedExploredName>
+    <szUnexploredName>Swamp</szUnexploredName>
+    <szDetailedUnexploredName>Swamp</szDetailedUnexploredName>
+    <szExploredName>Swamp</szExploredName>
+    <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>3</sWaterType>
     <usNaturalDirt>500</usNaturalDirt>
  	<rainchance>75</rainchance>
@@ -1898,10 +1898,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>J5</SectorGrid>
-    <szUnexploredName>沼泽</szUnexploredName>
-    <szDetailedUnexploredName>沼泽</szDetailedUnexploredName>
-    <szExploredName>沼泽</szExploredName>
-    <szDetailedExploredName>沼泽</szDetailedExploredName>
+    <szUnexploredName>Swamp</szUnexploredName>
+    <szDetailedUnexploredName>Swamp</szDetailedUnexploredName>
+    <szExploredName>Swamp</szExploredName>
+    <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>3</sWaterType>
     <usNaturalDirt>500</usNaturalDirt>
  	<rainchance>75</rainchance>
@@ -1911,10 +1911,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>J6</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -1922,10 +1922,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>J7</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
  	<rainchance>25</rainchance>
@@ -1933,10 +1933,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>J8</SectorGrid>
-    <szUnexploredName>沙漠</szUnexploredName>
-    <szDetailedUnexploredName>沙漠</szDetailedUnexploredName>
-    <szExploredName>沙漠</szExploredName>
-    <szDetailedExploredName>沙漠</szDetailedExploredName>
+    <szUnexploredName>Desert</szUnexploredName>
+    <szDetailedUnexploredName>Desert</szDetailedUnexploredName>
+    <szExploredName>Desert</szExploredName>
+    <szDetailedExploredName>Desert</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>1000</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -1944,8 +1944,8 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>J9</SectorGrid>
-    <szUnexploredName>沙漠</szUnexploredName>
-    <szDetailedUnexploredName>沙漠</szDetailedUnexploredName>
+    <szUnexploredName>Desert</szUnexploredName>
+    <szDetailedUnexploredName>Desert</szDetailedUnexploredName>
     <szExploredName>Tixa</szExploredName>
     <szDetailedExploredName>Tixa</szDetailedExploredName>
     <sWaterType>0</sWaterType>
@@ -1974,10 +1974,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>J10</SectorGrid>
-    <szUnexploredName>沙漠</szUnexploredName>
-    <szDetailedUnexploredName>沙漠</szDetailedUnexploredName>
-    <szExploredName>沙漠</szExploredName>
-    <szDetailedExploredName>沙漠</szDetailedExploredName>
+    <szUnexploredName>Desert</szUnexploredName>
+    <szDetailedUnexploredName>Desert</szDetailedUnexploredName>
+    <szExploredName>Desert</szExploredName>
+    <szDetailedExploredName>Desert</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>1000</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -1985,10 +1985,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>J11</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>1000</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -1996,10 +1996,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>J12</SectorGrid>
-    <szUnexploredName>森林</szUnexploredName>
-    <szDetailedUnexploredName>森林</szDetailedUnexploredName>
-    <szExploredName>森林</szExploredName>
-    <szDetailedExploredName>森林</szDetailedExploredName>
+    <szUnexploredName>Forest</szUnexploredName>
+    <szDetailedUnexploredName>Forest</szDetailedUnexploredName>
+    <szExploredName>Forest</szExploredName>
+    <szDetailedExploredName>Forest</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
  	<rainchance>20</rainchance>
@@ -2007,10 +2007,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>J13</SectorGrid>
-    <szUnexploredName>未知</szUnexploredName>
-    <szDetailedUnexploredName>未知</szDetailedUnexploredName>
-    <szExploredName>发电厂</szExploredName>
-    <szDetailedExploredName>发电厂</szDetailedExploredName>
+    <szUnexploredName>Unknown</szUnexploredName>
+    <szDetailedUnexploredName>Unknown</szDetailedUnexploredName>
+    <szExploredName>Power Plant</szExploredName>
+    <szDetailedExploredName>Power Plant</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
  	<rainchance>30</rainchance>
@@ -2018,10 +2018,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>J14</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>175</usNaturalDirt>
     <usCivilianPopulation>10</usCivilianPopulation>
@@ -2031,10 +2031,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>J15</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
  	<rainchance>40</rainchance>
@@ -2042,10 +2042,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>J16</SectorGrid>
-    <szUnexploredName>未知</szUnexploredName>
-    <szDetailedUnexploredName>未知</szDetailedUnexploredName>
-    <szExploredName>未知</szExploredName>
-    <szDetailedExploredName>未知</szDetailedExploredName>
+    <szUnexploredName>Unknown</szUnexploredName>
+    <szDetailedUnexploredName>Unknown</szDetailedUnexploredName>
+    <szExploredName>Unknown</szExploredName>
+    <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -2053,10 +2053,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>K1</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>80</rainchance>
@@ -2064,10 +2064,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>K2</SectorGrid>
-    <szUnexploredName>海岸, 道路</szUnexploredName>
-    <szDetailedUnexploredName>海岸, 道路</szDetailedUnexploredName>
-    <szExploredName>海岸, 道路</szExploredName>
-    <szDetailedExploredName>海岸, 道路</szDetailedExploredName>
+    <szUnexploredName>Coastal, road</szUnexploredName>
+    <szDetailedUnexploredName>Coastal, road</szDetailedUnexploredName>
+    <szExploredName>Coastal, road</szExploredName>
+    <szDetailedExploredName>Coastal, road</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>140</usNaturalDirt>
  	<rainchance>80</rainchance>
@@ -2075,10 +2075,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>K3</SectorGrid>
-    <szUnexploredName>沼泽</szUnexploredName>
-    <szDetailedUnexploredName>沼泽</szDetailedUnexploredName>
-    <szExploredName>沼泽</szExploredName>
-    <szDetailedExploredName>沼泽</szDetailedExploredName>
+    <szUnexploredName>Swamp</szUnexploredName>
+    <szDetailedUnexploredName>Swamp</szDetailedUnexploredName>
+    <szExploredName>Swamp</szExploredName>
+    <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>3</sWaterType>
     <usNaturalDirt>500</usNaturalDirt>
  	<rainchance>80</rainchance>
@@ -2088,8 +2088,8 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>K4</SectorGrid>
-    <szUnexploredName>沼泽</szUnexploredName>
-    <szDetailedUnexploredName>沼泽</szDetailedUnexploredName>
+    <szUnexploredName>Swamp</szUnexploredName>
+    <szDetailedUnexploredName>Swamp</szDetailedUnexploredName>
     <szExploredName>Orta</szExploredName>
     <szDetailedExploredName>Orta Military Base</szDetailedExploredName>
     <sWaterType>1</sWaterType>
@@ -2102,10 +2102,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>K5</SectorGrid>
-    <szUnexploredName>沼泽</szUnexploredName>
-    <szDetailedUnexploredName>沼泽</szDetailedUnexploredName>
-    <szExploredName>沼泽</szExploredName>
-    <szDetailedExploredName>沼泽</szDetailedExploredName>
+    <szUnexploredName>Swamp</szUnexploredName>
+    <szDetailedUnexploredName>Swamp</szDetailedUnexploredName>
+    <szExploredName>Swamp</szExploredName>
+    <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>3</sWaterType>
     <usNaturalDirt>500</usNaturalDirt>
  	<rainchance>80</rainchance>
@@ -2115,10 +2115,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>K6</SectorGrid>
-    <szUnexploredName>平原, 道路</szUnexploredName>
-    <szDetailedUnexploredName>平原, 道路</szDetailedUnexploredName>
-    <szExploredName>平原, 道路</szExploredName>
-    <szDetailedExploredName>平原, 道路</szDetailedExploredName>
+    <szUnexploredName>Plains, road</szUnexploredName>
+    <szDetailedUnexploredName>Plains, road</szDetailedUnexploredName>
+    <szExploredName>Plains, road</szExploredName>
+    <szDetailedExploredName>Plains, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>150</usNaturalDirt>
  	<rainchance>60</rainchance>
@@ -2126,10 +2126,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>K7</SectorGrid>
-    <szUnexploredName>沙漠, 道路</szUnexploredName>
-    <szDetailedUnexploredName>沙漠, 道路</szDetailedUnexploredName>
-    <szExploredName>沙漠, 道路</szExploredName>
-    <szDetailedExploredName>沙漠, 道路</szDetailedExploredName>
+    <szUnexploredName>Desert, road</szUnexploredName>
+    <szDetailedUnexploredName>Desert, road</szDetailedUnexploredName>
+    <szExploredName>Desert, road</szExploredName>
+    <szDetailedExploredName>Desert, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>900</usNaturalDirt>
  	<rainchance>5</rainchance>
@@ -2137,10 +2137,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>K8</SectorGrid>
-    <szUnexploredName>沙漠, 道路</szUnexploredName>
-    <szDetailedUnexploredName>沙漠, 道路</szDetailedUnexploredName>
-    <szExploredName>沙漠, 道路</szExploredName>
-    <szDetailedExploredName>沙漠, 道路</szDetailedExploredName>
+    <szUnexploredName>Desert, road</szUnexploredName>
+    <szDetailedUnexploredName>Desert, road</szDetailedUnexploredName>
+    <szExploredName>Desert, road</szExploredName>
+    <szDetailedExploredName>Desert, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>900</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -2148,10 +2148,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>K9</SectorGrid>
-    <szUnexploredName>沙漠, 道路</szUnexploredName>
-    <szDetailedUnexploredName>沙漠, 道路</szDetailedUnexploredName>
-    <szExploredName>沙漠, 道路</szExploredName>
-    <szDetailedExploredName>沙漠, 道路</szDetailedExploredName>
+    <szUnexploredName>Desert, road</szUnexploredName>
+    <szDetailedUnexploredName>Desert, road</szDetailedUnexploredName>
+    <szExploredName>Desert, road</szExploredName>
+    <szDetailedExploredName>Desert, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>900</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -2159,10 +2159,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>K10</SectorGrid>
-    <szUnexploredName>沙漠, 道路</szUnexploredName>
-    <szDetailedUnexploredName>沙漠, 道路</szDetailedUnexploredName>
-    <szExploredName>沙漠, 道路</szExploredName>
-    <szDetailedExploredName>沙漠, 道路</szDetailedExploredName>
+    <szUnexploredName>Desert, road</szUnexploredName>
+    <szDetailedUnexploredName>Desert, road</szDetailedUnexploredName>
+    <szExploredName>Desert, road</szExploredName>
+    <szDetailedExploredName>Desert, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>900</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -2170,10 +2170,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>K11</SectorGrid>
-    <szUnexploredName>沙漠, 道路</szUnexploredName>
-    <szDetailedUnexploredName>沙漠, 道路</szDetailedUnexploredName>
-    <szExploredName>沙漠, 道路</szExploredName>
-    <szDetailedExploredName>沙漠, 道路</szDetailedExploredName>
+    <szUnexploredName>Desert, road</szUnexploredName>
+    <szDetailedUnexploredName>Desert, road</szDetailedUnexploredName>
+    <szExploredName>Desert, road</szExploredName>
+    <szDetailedExploredName>Desert, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>900</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -2181,10 +2181,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>K12</SectorGrid>
-    <szUnexploredName>沙漠, 道路</szUnexploredName>
-    <szDetailedUnexploredName>沙漠, 道路</szDetailedUnexploredName>
-    <szExploredName>沙漠, 道路</szExploredName>
-    <szDetailedExploredName>沙漠, 道路</szDetailedExploredName>
+    <szUnexploredName>Desert, road</szUnexploredName>
+    <szDetailedUnexploredName>Desert, road</szDetailedUnexploredName>
+    <szExploredName>Desert, road</szExploredName>
+    <szDetailedExploredName>Desert, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>900</usNaturalDirt>
  	<rainchance>10</rainchance>
@@ -2192,10 +2192,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>K13</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
  	<rainchance>30</rainchance>
@@ -2203,10 +2203,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>K14</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
  	<rainchance>35</rainchance>
@@ -2214,10 +2214,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>K15</SectorGrid>
-    <szUnexploredName>未知</szUnexploredName>
-    <szDetailedUnexploredName>未知</szDetailedUnexploredName>
+    <szUnexploredName>Unknown</szUnexploredName>
+    <szDetailedUnexploredName>Unknown</szDetailedUnexploredName>
     <szExploredName>Complex</szExploredName>
-    <szDetailedExploredName>综合体</szDetailedExploredName>
+    <szDetailedExploredName>Complex</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>190</usNaturalDirt>
  	<rainchance>40</rainchance>
@@ -2225,10 +2225,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>K16</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -2236,10 +2236,10 @@
   </SECTOR> 
    <SECTOR>
     <SectorGrid>L1</SectorGrid>
-    <szUnexploredName>海岸线</szUnexploredName>
-    <szDetailedUnexploredName>海岸线</szDetailedUnexploredName>
-    <szExploredName>海岸线</szExploredName>
-    <szDetailedExploredName>海岸线</szDetailedExploredName>
+    <szUnexploredName>Coastline</szUnexploredName>
+    <szDetailedUnexploredName>Coastline</szDetailedUnexploredName>
+    <szExploredName>Coastline</szExploredName>
+    <szDetailedExploredName>Coastline</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>150</usNaturalDirt>
  	<rainchance>80</rainchance>
@@ -2247,10 +2247,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>L2</SectorGrid>
-    <szUnexploredName>海岸, 道路</szUnexploredName>
-    <szDetailedUnexploredName>海岸, 道路</szDetailedUnexploredName>
-    <szExploredName>海岸, 道路</szExploredName>
-    <szDetailedExploredName>海岸, 道路</szDetailedExploredName>
+    <szUnexploredName>Coastal, road</szUnexploredName>
+    <szDetailedUnexploredName>Coastal, road</szDetailedUnexploredName>
+    <szExploredName>Coastal, road</szExploredName>
+    <szDetailedExploredName>Coastal, road</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>140</usNaturalDirt>
  	<rainchance>70</rainchance>
@@ -2258,10 +2258,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>L3</SectorGrid>
-    <szUnexploredName>沼泽</szUnexploredName>
-    <szDetailedUnexploredName>沼泽</szDetailedUnexploredName>
-    <szExploredName>沼泽</szExploredName>
-    <szDetailedExploredName>沼泽</szDetailedExploredName>
+    <szUnexploredName>Swamp</szUnexploredName>
+    <szDetailedUnexploredName>Swamp</szDetailedUnexploredName>
+    <szExploredName>Swamp</szExploredName>
+    <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>3</sWaterType>
     <usNaturalDirt>500</usNaturalDirt>
  	<rainchance>80</rainchance>
@@ -2271,10 +2271,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>L4</SectorGrid>
-    <szUnexploredName>沼泽</szUnexploredName>
-    <szDetailedUnexploredName>沼泽</szDetailedUnexploredName>
-    <szExploredName>沼泽</szExploredName>
-    <szDetailedExploredName>沼泽</szDetailedExploredName>
+    <szUnexploredName>Swamp</szUnexploredName>
+    <szDetailedUnexploredName>Swamp</szDetailedUnexploredName>
+    <szExploredName>Swamp</szExploredName>
+    <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>3</sWaterType>
     <usNaturalDirt>500</usNaturalDirt>
  	<rainchance>80</rainchance>
@@ -2284,10 +2284,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>L5</SectorGrid>
-    <szUnexploredName>森林</szUnexploredName>
-    <szDetailedUnexploredName>森林</szDetailedUnexploredName>
-    <szExploredName>森林</szExploredName>
-    <szDetailedExploredName>森林</szDetailedExploredName>
+    <szUnexploredName>Forest</szUnexploredName>
+    <szDetailedUnexploredName>Forest</szDetailedUnexploredName>
+    <szExploredName>Forest</szExploredName>
+    <szDetailedExploredName>Forest</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>180</usNaturalDirt>
  	<rainchance>60</rainchance>
@@ -2295,10 +2295,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>L6</SectorGrid>
-    <szUnexploredName>平原, 道路</szUnexploredName>
-    <szDetailedUnexploredName>平原, 道路</szDetailedUnexploredName>
-    <szExploredName>平原, 道路</szExploredName>
-    <szDetailedExploredName>平原, 道路</szDetailedExploredName>
+    <szUnexploredName>Plains, road</szUnexploredName>
+    <szDetailedUnexploredName>Plains, road</szDetailedUnexploredName>
+    <szExploredName>Plains, road</szExploredName>
+    <szDetailedExploredName>Plains, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>160</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -2306,10 +2306,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>L7</SectorGrid>
-    <szUnexploredName>平原</szUnexploredName>
-    <szDetailedUnexploredName>平原</szDetailedUnexploredName>
-    <szExploredName>平原</szExploredName>
-    <szDetailedExploredName>平原</szDetailedExploredName>
+    <szUnexploredName>Plains</szUnexploredName>
+    <szDetailedUnexploredName>Plains</szDetailedUnexploredName>
+    <szExploredName>Plains</szExploredName>
+    <szDetailedExploredName>Plains</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>170</usNaturalDirt>
  	<rainchance>25</rainchance>
@@ -2317,10 +2317,10 @@
   </SECTOR>
     <SECTOR>
     <SectorGrid>L8</SectorGrid>
-    <szUnexploredName>沙漠</szUnexploredName>
-    <szDetailedUnexploredName>沙漠</szDetailedUnexploredName>
-    <szExploredName>沙漠</szExploredName>
-    <szDetailedExploredName>沙漠</szDetailedExploredName>
+    <szUnexploredName>Desert</szUnexploredName>
+    <szDetailedUnexploredName>Desert</szDetailedUnexploredName>
+    <szExploredName>Desert</szExploredName>
+    <szDetailedExploredName>Desert</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>1000</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -2328,10 +2328,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>L9</SectorGrid>
-    <szUnexploredName>平原</szUnexploredName>
-    <szDetailedUnexploredName>平原</szDetailedUnexploredName>
-    <szExploredName>平原</szExploredName>
-    <szDetailedExploredName>平原</szDetailedExploredName>
+    <szUnexploredName>Plains</szUnexploredName>
+    <szDetailedUnexploredName>Plains</szDetailedUnexploredName>
+    <szExploredName>Plains</szExploredName>
+    <szDetailedExploredName>Plains</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>170</usNaturalDirt>
  	<rainchance>15</rainchance>
@@ -2339,10 +2339,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>L10</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
     <usCivilianPopulation>10</usCivilianPopulation>
@@ -2383,10 +2383,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>L13</SectorGrid>
-    <szUnexploredName>海岸线</szUnexploredName>
-    <szDetailedUnexploredName>海岸线</szDetailedUnexploredName>
-    <szExploredName>海岸线</szExploredName>
-    <szDetailedExploredName>海岸线</szDetailedExploredName>
+    <szUnexploredName>Coastline</szUnexploredName>
+    <szDetailedUnexploredName>Coastline</szDetailedUnexploredName>
+    <szExploredName>Coastline</szExploredName>
+    <szDetailedExploredName>Coastline</szDetailedExploredName>
     <sWaterType>3</sWaterType>
     <usNaturalDirt>150</usNaturalDirt>
  	<rainchance>70</rainchance>
@@ -2394,10 +2394,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>L14</SectorGrid>
-    <szUnexploredName>沼泽</szUnexploredName>
-    <szDetailedUnexploredName>沼泽</szDetailedUnexploredName>
-    <szExploredName>沼泽</szExploredName>
-    <szDetailedExploredName>沼泽</szDetailedExploredName>
+    <szUnexploredName>Swamp</szUnexploredName>
+    <szDetailedUnexploredName>Swamp</szDetailedUnexploredName>
+    <szExploredName>Swamp</szExploredName>
+    <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>3</sWaterType>
     <usNaturalDirt>500</usNaturalDirt>
  	<rainchance>80</rainchance>
@@ -2407,10 +2407,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>L15</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>180</usNaturalDirt>
  	<rainchance>60</rainchance>
@@ -2418,10 +2418,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>L16</SectorGrid>
-    <szUnexploredName>未知</szUnexploredName>
-    <szDetailedUnexploredName>未知</szDetailedUnexploredName>
-    <szExploredName>未知</szExploredName>
-    <szDetailedExploredName>未知</szDetailedExploredName>
+    <szUnexploredName>Unknown</szUnexploredName>
+    <szDetailedUnexploredName>Unknown</szDetailedUnexploredName>
+    <szExploredName>Unknown</szExploredName>
+    <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -2429,10 +2429,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>M1</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -2440,10 +2440,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>M2</SectorGrid>
-    <szUnexploredName>海岸, 道路</szUnexploredName>
-    <szDetailedUnexploredName>海岸, 道路</szDetailedUnexploredName>
-    <szExploredName>海岸, 道路</szExploredName>
-    <szDetailedExploredName>海岸, 道路</szDetailedExploredName>
+    <szUnexploredName>Coastal, road</szUnexploredName>
+    <szDetailedUnexploredName>Coastal, road</szDetailedUnexploredName>
+    <szExploredName>Coastal, road</szExploredName>
+    <szDetailedExploredName>Coastal, road</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>140</usNaturalDirt>
     <usCurfewValue>1</usCurfewValue>
@@ -2452,10 +2452,10 @@
   </SECTOR> 
    <SECTOR>
     <SectorGrid>M3</SectorGrid>
-    <szUnexploredName>沼泽, 道路</szUnexploredName>
-    <szDetailedUnexploredName>沼泽, 道路</szDetailedUnexploredName>
-    <szExploredName>沼泽, 道路</szExploredName>
-    <szDetailedExploredName>沼泽, 道路</szDetailedExploredName>
+    <szUnexploredName>Swamp, road</szUnexploredName>
+    <szDetailedUnexploredName>Swamp, road</szDetailedUnexploredName>
+    <szExploredName>Swamp, road</szExploredName>
+    <szDetailedExploredName>Swamp, road</szDetailedExploredName>
     <sWaterType>3</sWaterType>
     <usNaturalDirt>450</usNaturalDirt>
     <usCurfewValue>1</usCurfewValue>
@@ -2466,10 +2466,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>M4</SectorGrid>
-    <szUnexploredName>农田</szUnexploredName>
-    <szDetailedUnexploredName>农田</szDetailedUnexploredName>
-    <szExploredName>农田</szExploredName>
-    <szDetailedExploredName>农田</szDetailedExploredName>
+    <szUnexploredName>Farmland</szUnexploredName>
+    <szDetailedUnexploredName>Farmland</szDetailedUnexploredName>
+    <szExploredName>Farmland</szExploredName>
+    <szDetailedExploredName>Farmland</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>175</usNaturalDirt>
     <usCurfewValue>1</usCurfewValue>
@@ -2480,10 +2480,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>M5</SectorGrid>
-    <szUnexploredName>森林, 道路</szUnexploredName>
-    <szDetailedUnexploredName>森林, 道路</szDetailedUnexploredName>
-    <szExploredName>森林, 道路</szExploredName>
-    <szDetailedExploredName>森林, 道路</szDetailedExploredName>
+    <szUnexploredName>Forest, road</szUnexploredName>
+    <szDetailedUnexploredName>Forest, road</szDetailedUnexploredName>
+    <szExploredName>Forest, road</szExploredName>
+    <szDetailedExploredName>Forest, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>160</usNaturalDirt>
     <usCurfewValue>1</usCurfewValue>
@@ -2492,10 +2492,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>M6</SectorGrid>
-    <szUnexploredName>森林, 道路</szUnexploredName>
-    <szDetailedUnexploredName>森林, 道路</szDetailedUnexploredName>
-    <szExploredName>森林, 道路</szExploredName>
-    <szDetailedExploredName>森林, 道路</szDetailedExploredName>
+    <szUnexploredName>Forest, road</szUnexploredName>
+    <szDetailedUnexploredName>Forest, road</szDetailedUnexploredName>
+    <szExploredName>Forest, road</szExploredName>
+    <szDetailedExploredName>Forest, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>160</usNaturalDirt>
     <usCurfewValue>1</usCurfewValue>
@@ -2504,10 +2504,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>M7</SectorGrid>
-    <szUnexploredName>平原</szUnexploredName>
-    <szDetailedUnexploredName>平原</szDetailedUnexploredName>
-    <szExploredName>平原</szExploredName>
-    <szDetailedExploredName>平原</szDetailedExploredName>
+    <szUnexploredName>Plains</szUnexploredName>
+    <szDetailedUnexploredName>Plains</szDetailedUnexploredName>
+    <szExploredName>Plains</szExploredName>
+    <szDetailedExploredName>Plains</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>170</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -2515,10 +2515,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>M8</SectorGrid>
-    <szUnexploredName>平原</szUnexploredName>
-    <szDetailedUnexploredName>平原</szDetailedUnexploredName>
-    <szExploredName>平原</szExploredName>
-    <szDetailedExploredName>平原</szDetailedExploredName>
+    <szUnexploredName>Plains</szUnexploredName>
+    <szDetailedUnexploredName>Plains</szDetailedUnexploredName>
+    <szExploredName>Plains</szExploredName>
+    <szDetailedExploredName>Plains</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>170</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -2526,10 +2526,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>M9</SectorGrid>
-    <szUnexploredName>平原</szUnexploredName>
-    <szDetailedUnexploredName>平原</szDetailedUnexploredName>
-    <szExploredName>平原</szExploredName>
-    <szDetailedExploredName>平原</szDetailedExploredName>
+    <szUnexploredName>Plains</szUnexploredName>
+    <szDetailedUnexploredName>Plains</szDetailedUnexploredName>
+    <szExploredName>Plains</szExploredName>
+    <szDetailedExploredName>Plains</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>170</usNaturalDirt>
  	<rainchance>50</rainchance>
@@ -2537,10 +2537,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>M10</SectorGrid>
-    <szUnexploredName>热带, 道路</szUnexploredName>
-    <szDetailedUnexploredName>热带, 道路</szDetailedUnexploredName>
-    <szExploredName>热带, 道路</szExploredName>
-    <szDetailedExploredName>热带, 道路</szDetailedExploredName>
+    <szUnexploredName>Tropical, road</szUnexploredName>
+    <szDetailedUnexploredName>Tropical, road</szDetailedUnexploredName>
+    <szExploredName>Tropical, road</szExploredName>
+    <szDetailedExploredName>Tropical, road</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>250</usNaturalDirt>
  	<rainchance>70</rainchance>
@@ -2548,10 +2548,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>M11</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>80</rainchance>
@@ -2559,10 +2559,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>M12</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>80</rainchance>
@@ -2570,10 +2570,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>M13</SectorGrid>
-    <szUnexploredName>树林</szUnexploredName>
-    <szDetailedUnexploredName>树林</szDetailedUnexploredName>
-    <szExploredName>树林</szExploredName>
-    <szDetailedExploredName>树林</szDetailedExploredName>
+    <szUnexploredName>Woods</szUnexploredName>
+    <szDetailedUnexploredName>Woods</szDetailedUnexploredName>
+    <szExploredName>Woods</szExploredName>
+    <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
  	<rainchance>60</rainchance>
@@ -2581,10 +2581,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>M14</SectorGrid>
-    <szUnexploredName>沼泽</szUnexploredName>
-    <szDetailedUnexploredName>沼泽</szDetailedUnexploredName>
-    <szExploredName>沼泽</szExploredName>
-    <szDetailedExploredName>沼泽</szDetailedExploredName>
+    <szUnexploredName>Swamp</szUnexploredName>
+    <szDetailedUnexploredName>Swamp</szDetailedUnexploredName>
+    <szExploredName>Swamp</szExploredName>
+    <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>3</sWaterType>
     <usNaturalDirt>500</usNaturalDirt>
  	<rainchance>70</rainchance>
@@ -2594,10 +2594,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>M15</SectorGrid>
-    <szUnexploredName>未知</szUnexploredName>
-    <szDetailedUnexploredName>未知</szDetailedUnexploredName>
-    <szExploredName>未知</szExploredName>
-    <szDetailedExploredName>未知</szDetailedExploredName>
+    <szUnexploredName>Unknown</szUnexploredName>
+    <szDetailedUnexploredName>Unknown</szDetailedUnexploredName>
+    <szExploredName>Unknown</szExploredName>
+    <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -2605,10 +2605,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>M16</SectorGrid>
-    <szUnexploredName>未知</szUnexploredName>
+    <szUnexploredName>Unknown</szUnexploredName>
     <szDetailedUnexploredName>Unknown</szDetailedUnexploredName>
-    <szExploredName>未知</szExploredName>
-    <szDetailedExploredName>未知</szDetailedExploredName>
+    <szExploredName>Unknown</szExploredName>
+    <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -2616,10 +2616,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>N1</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -2627,10 +2627,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>N2</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>80</rainchance>
@@ -2657,8 +2657,8 @@
     <SectorGrid>N4</SectorGrid>
     <szUnexploredName>Meduna</szUnexploredName>
     <szDetailedUnexploredName>Meduna</szDetailedUnexploredName>
-    <szExploredName>SAM阵地</szExploredName>
-    <szDetailedExploredName>Meduna, SAM阵地</szDetailedExploredName>
+    <szExploredName>SAM Site</szExploredName>
+    <szDetailedExploredName>Meduna, SAM Site</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <usCurfewValue>1</usCurfewValue>
@@ -2687,10 +2687,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>N6</SectorGrid>
-    <szUnexploredName>热带, 道路</szUnexploredName>
-    <szDetailedUnexploredName>热带, 道路</szDetailedUnexploredName>
-    <szExploredName>热带, 道路</szExploredName>
-    <szDetailedExploredName>热带, 道路</szDetailedExploredName>
+    <szUnexploredName>Tropical, road</szUnexploredName>
+    <szDetailedUnexploredName>Tropical, road</szDetailedUnexploredName>
+    <szExploredName>Tropical, road</szExploredName>
+    <szDetailedExploredName>Tropical, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>250</usNaturalDirt>
     <usCurfewValue>1</usCurfewValue>
@@ -2699,10 +2699,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>N7</SectorGrid>
-    <szUnexploredName>海岸, 道路</szUnexploredName>
-    <szDetailedUnexploredName>海岸, 道路</szDetailedUnexploredName>
-    <szExploredName>海岸, 道路</szExploredName>
-    <szDetailedExploredName>海岸, 道路</szDetailedExploredName>
+    <szUnexploredName>Coastal, road</szUnexploredName>
+    <szDetailedUnexploredName>Coastal, road</szDetailedUnexploredName>
+    <szExploredName>Coastal, road</szExploredName>
+    <szDetailedExploredName>Coastal, road</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>140</usNaturalDirt>
     <sRadioScanModifier>1</sRadioScanModifier>
@@ -2712,10 +2712,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>N8</SectorGrid>
-    <szUnexploredName>海岸, 道路</szUnexploredName>
-    <szDetailedUnexploredName>海岸, 道路</szDetailedUnexploredName>
-    <szExploredName>海岸, 道路</szExploredName>
-    <szDetailedExploredName>海岸, 道路</szDetailedExploredName>
+    <szUnexploredName>Coastal, road</szUnexploredName>
+    <szDetailedUnexploredName>Coastal, road</szDetailedUnexploredName>
+    <szExploredName>Coastal, road</szExploredName>
+    <szDetailedExploredName>Coastal, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>140</usNaturalDirt>
  	<rainchance>70</rainchance>
@@ -2723,10 +2723,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>N9</SectorGrid>
-    <szUnexploredName>热带, 道路</szUnexploredName>
-    <szDetailedUnexploredName>热带, 道路</szDetailedUnexploredName>
-    <szExploredName>热带, 道路</szExploredName>
-    <szDetailedExploredName>热带, 道路</szDetailedExploredName>
+    <szUnexploredName>Tropical, road</szUnexploredName>
+    <szDetailedUnexploredName>Tropical, road</szDetailedUnexploredName>
+    <szExploredName>Tropical, road</szExploredName>
+    <szDetailedExploredName>Tropical, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>250</usNaturalDirt>
  	<rainchance>70</rainchance>
@@ -2734,10 +2734,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>N10</SectorGrid>
-    <szUnexploredName>热带, 道路</szUnexploredName>
-    <szDetailedUnexploredName>热带, 道路</szDetailedUnexploredName>
-    <szExploredName>热带, 道路</szExploredName>
-    <szDetailedExploredName>热带, 道路</szDetailedExploredName>
+    <szUnexploredName>Tropical, road</szUnexploredName>
+    <szDetailedUnexploredName>Tropical, road</szDetailedUnexploredName>
+    <szExploredName>Tropical, road</szExploredName>
+    <szDetailedExploredName>Tropical, road</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>250</usNaturalDirt>
  	<rainchance>70</rainchance>
@@ -2745,10 +2745,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>N11</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -2756,10 +2756,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>N12</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -2767,10 +2767,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>N13</SectorGrid>
-    <szUnexploredName>未知</szUnexploredName>
-    <szDetailedUnexploredName>未知</szDetailedUnexploredName>
-    <szExploredName>未知</szExploredName>
-    <szDetailedExploredName>未知</szDetailedExploredName>
+    <szUnexploredName>Unknown</szUnexploredName>
+    <szDetailedUnexploredName>Unknown</szDetailedUnexploredName>
+    <szExploredName>Unknown</szExploredName>
+    <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -2778,10 +2778,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>N14</SectorGrid>
-    <szUnexploredName>未知</szUnexploredName>
-    <szDetailedUnexploredName>未知</szDetailedUnexploredName>
-    <szExploredName>未知</szExploredName>
-    <szDetailedExploredName>未知</szDetailedExploredName>
+    <szUnexploredName>Unknown</szUnexploredName>
+    <szDetailedUnexploredName>Unknown</szDetailedUnexploredName>
+    <szExploredName>Unknown</szExploredName>
+    <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -2789,10 +2789,10 @@
   </SECTOR> 
    <SECTOR>
     <SectorGrid>N15</SectorGrid>
-    <szUnexploredName>未知</szUnexploredName>
-    <szDetailedUnexploredName>未知</szDetailedUnexploredName>
-    <szExploredName>未知</szExploredName>
-    <szDetailedExploredName>未知</szDetailedExploredName>
+    <szUnexploredName>Unknown</szUnexploredName>
+    <szDetailedUnexploredName>Unknown</szDetailedUnexploredName>
+    <szExploredName>Unknown</szExploredName>
+    <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -2800,10 +2800,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>N16</SectorGrid>
-    <szUnexploredName>未知</szUnexploredName>
-    <szDetailedUnexploredName>未知</szDetailedUnexploredName>
-    <szExploredName>未知</szExploredName>
-    <szDetailedExploredName>未知</szDetailedExploredName>
+    <szUnexploredName>Unknown</szUnexploredName>
+    <szDetailedUnexploredName>Unknown</szDetailedUnexploredName>
+    <szExploredName>Unknown</szExploredName>
+    <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -2811,10 +2811,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>O1</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -2822,10 +2822,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>O2</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>80</rainchance>
@@ -2860,10 +2860,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>O5</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>80</rainchance>
@@ -2871,10 +2871,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>O6</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>80</rainchance>
@@ -2882,10 +2882,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>O7</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>80</rainchance>
@@ -2893,10 +2893,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>O8</SectorGrid>
-    <szUnexploredName>热带</szUnexploredName>
-    <szDetailedUnexploredName>热带</szDetailedUnexploredName>
-    <szExploredName>热带</szExploredName>
-    <szDetailedExploredName>热带</szDetailedExploredName>
+    <szUnexploredName>Tropical</szUnexploredName>
+    <szDetailedUnexploredName>Tropical</szDetailedUnexploredName>
+    <szExploredName>Tropical</szExploredName>
+    <szDetailedExploredName>Tropical</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>300</usNaturalDirt>
  	<rainchance>80</rainchance>
@@ -2904,10 +2904,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>O9</SectorGrid>
-    <szUnexploredName>热带</szUnexploredName>
-    <szDetailedUnexploredName>热带</szDetailedUnexploredName>
-    <szExploredName>热带</szExploredName>
-    <szDetailedExploredName>热带</szDetailedExploredName>
+    <szUnexploredName>Tropical</szUnexploredName>
+    <szDetailedUnexploredName>Tropical</szDetailedUnexploredName>
+    <szExploredName>Tropical</szExploredName>
+    <szDetailedExploredName>Tropical</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>300</usNaturalDirt>
  	<rainchance>80</rainchance>
@@ -2915,10 +2915,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>O10</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -2926,10 +2926,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>O11</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>80</rainchance>
@@ -2937,10 +2937,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>O12</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -2948,10 +2948,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>O13</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -2959,10 +2959,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>O14</SectorGrid>
-    <szUnexploredName>未知</szUnexploredName>
-    <szDetailedUnexploredName>未知</szDetailedUnexploredName>
-    <szExploredName>未知</szExploredName>
-    <szDetailedExploredName>未知</szDetailedExploredName>
+    <szUnexploredName>Unknown</szUnexploredName>
+    <szDetailedUnexploredName>Unknown</szDetailedUnexploredName>
+    <szExploredName>Unknown</szExploredName>
+    <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -2970,10 +2970,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>O15</SectorGrid>
-    <szUnexploredName>未知</szUnexploredName>
-    <szDetailedUnexploredName>未知</szDetailedUnexploredName>
-    <szExploredName>未知</szExploredName>
-    <szDetailedExploredName>未知</szDetailedExploredName>
+    <szUnexploredName>Unknown</szUnexploredName>
+    <szDetailedUnexploredName>Unknown</szDetailedUnexploredName>
+    <szExploredName>Unknown</szExploredName>
+    <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -2981,10 +2981,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>O16</SectorGrid>
-    <szUnexploredName>未知</szUnexploredName>
-    <szDetailedUnexploredName>未知</szDetailedUnexploredName>
-    <szExploredName>未知</szExploredName>
-    <szDetailedExploredName>未知</szDetailedExploredName>
+    <szUnexploredName>Unknown</szUnexploredName>
+    <szDetailedUnexploredName>Unknown</szDetailedUnexploredName>
+    <szExploredName>Unknown</szExploredName>
+    <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -2992,10 +2992,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>P1</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -3003,10 +3003,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>P2</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>80</rainchance>
@@ -3028,10 +3028,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>P4</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>80</rainchance>
@@ -3039,10 +3039,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>P5</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -3050,10 +3050,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>P6</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -3061,10 +3061,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>P7</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -3072,10 +3072,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>P8</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -3083,10 +3083,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>P9</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -3094,10 +3094,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>P10</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -3105,10 +3105,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>P11</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -3116,10 +3116,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>P12</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -3127,10 +3127,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>P13</SectorGrid>
-    <szUnexploredName>不可通行</szUnexploredName>
-    <szDetailedUnexploredName>不可通行</szDetailedUnexploredName>
-    <szExploredName>不可通行</szExploredName>
-    <szDetailedExploredName>不可通行</szDetailedExploredName>
+    <szUnexploredName>Impassable</szUnexploredName>
+    <szDetailedUnexploredName>Impassable</szDetailedUnexploredName>
+    <szExploredName>Impassable</szExploredName>
+    <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -3138,10 +3138,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>P14</SectorGrid>
-    <szUnexploredName>未知</szUnexploredName>
-    <szDetailedUnexploredName>未知</szDetailedUnexploredName>
-    <szExploredName>未知</szExploredName>
-    <szDetailedExploredName>未知</szDetailedExploredName>
+    <szUnexploredName>Unknown</szUnexploredName>
+    <szDetailedUnexploredName>Unknown</szDetailedUnexploredName>
+    <szExploredName>Unknown</szExploredName>
+    <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -3149,10 +3149,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>P15</SectorGrid>
-    <szUnexploredName>未知</szUnexploredName>
-    <szDetailedUnexploredName>未知</szDetailedUnexploredName>
-    <szExploredName>未知</szExploredName>
-    <szDetailedExploredName>未知</szDetailedExploredName>
+    <szUnexploredName>Unknown</szUnexploredName>
+    <szDetailedUnexploredName>Unknown</szDetailedUnexploredName>
+    <szExploredName>Unknown</szExploredName>
+    <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>
@@ -3160,10 +3160,10 @@
   </SECTOR>
    <SECTOR>
     <SectorGrid>P16</SectorGrid>
-    <szUnexploredName>未知</szUnexploredName>
-    <szDetailedUnexploredName>未知</szDetailedUnexploredName>
-    <szExploredName>未知</szExploredName>
-    <szDetailedExploredName>未知</szDetailedExploredName>
+    <szUnexploredName>Unknown</szUnexploredName>
+    <szDetailedUnexploredName>Unknown</szDetailedUnexploredName>
+    <szExploredName>Unknown</szExploredName>
+    <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
  	<rainchance>0</rainchance>

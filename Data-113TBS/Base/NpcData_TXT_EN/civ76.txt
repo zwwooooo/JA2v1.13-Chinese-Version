@@ -1,0 +1,22 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: civ76.edt
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 14   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | I heard the army killed another dozen of those traitors last night.
+[2]  | I hope the queen doesn't go easy on the rebels.
+[3]  | Have you heard? The rebels are paid from the outside.
+[4]  | Why does the world hate us so?
+[5]  | What did we ever do to deserve this?
+[6]  | Uh... What is going on?
+[7]  | All hail Deidranna!
+[8]  | Long live the queen!
+[9]  | What do those peasants complain about? Life in Arulco is great.
+[10] | Did you know Miguel Cordona makes his money in human trafficking?
+[11] | I hate the rebels.
+[12] | I hate mercenaries.
+[13] | Go away.
+[14] | I sooo don't need this today.

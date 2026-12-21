@@ -1,0 +1,9 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts_Deafened.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText,szTextCensored
+# ID	字段	译文
+0	szText	What? Hello? I can't hear anything!
+1	szText	Argh! My ears are bleeding!
+2	szText	What's this ringing?
+3	szText	Huh? It's all silent now...
+4	szText	Suddenly all went quiet. What the hell?

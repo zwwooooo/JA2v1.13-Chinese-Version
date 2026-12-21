@@ -1,117 +1,125 @@
-Bogie sighted!
-Bogie in range! My location unknown to him!
-Multiple bogies present!
-Bogie sighted!
-Bogie in range! My location unknown to him!
-Bogie sighted!
-What are you?
-Bogie sighted!
-Watch for anything jutting out of the ground!
-It goes against my grain, but...
-Multiple bogies present!
-Something here!
-Something here!
-Need to be resupplied with ammunition.
-I'm in dire need of...of medical attention. I... I'm unable to move!
-With Bud's passing, the military community has suffered an undeniable loss.
-
-
-
-My gun has jammed!
-Beeing fired at!
-Blood is flowing out of my wounds.
-You can be court-martialed for that soldier!
-I wish it was possible.
-Request assistance.
-I'm wiped!
-I'm wiped!
-Sined em out!
-Sined em out!
-I'd drop the gaffer in a minute. Sam Garver's been a thorn in my side for years.
-
-
-An overwhelming success!
-A godsend...
-You won't be commanding me, Commander.
-Objective accomplished!
-I respectfully refuse!
-An overwhelming success!
-An overwhelming success!
-This is going nowhere fast!
-If I was working for you, soldier, I'd be A.-FRIGGIN'-W.O.L.
-Where were you assigned before soldier? The motor pool?
-You're nowhere close to snuff, soldier!
-Not while in uniform, soldier!
-I bet you weren't good at competitive sports as a child.
-
-Primo performance, soldier!
-Tactical error.
-Tactical error.
-It's that stick-in-the-mud Garver!
-
-I've always gotten along really well with Bud... 
-
-
-It might be best to remember you're not the only job on the block.
-Bogie sighted!
-Taking heat!
-Unfortunately, it looks easier than it is!
-It seems I might have been too quick to judge you...
-Watch for anything jutting out of the ground!
-It's an affirmative, Commander! Let's get down to it!
-
-Sined em out!
-
-We only have a short time remaining.
-Pleased to report a change in sector status. This one is ours now!
-
-An overwhelming success!
-A godsend...
-This is definitely one of my proudest victories!
-We downed that entire squad!
-I'm wiped!
-Let's get to it!
-Maybe we should just pack up and go home.
-This is no longer functional.
-Boobytrap! I think I can disable it.
-Beware! Things don't look right around here!
-Can't keep my he...ad above water... much longer!
-We are at the turning point, soldier! Its time to bring it on!
-
-Not right now! Give me some time to run a background check on you.
-Your offer doesn't appeal to me! You've had some trouble the past couple of days. I've got no time for losers!
-Get the cash together and come back and see me.
-That's it for me! You don't appear to be interested in accomplishing objectives.
-As of yet, no one has returned my calls. As soon as I can gather some detailed info on you, I'll listen to your offer!
-The bonuses are even, we'll have to try one more time, Commander.
-I don't work with Sam Garver... And I never will! Fire him, or I quit!
-
-
-I can't say I'm not disappointed, however the length of the assignment was adequate, and rotation is part and parcel of this business.
-It be great to work for you, Commander. I should be in a position to accept the assignment shortly.
-I'm in your squad, Commander!
-Although I have my doubts about you, Lieutenant Bud Hellar is an exemplary soldier and a gentleman. It would be privilege to serve with him.
-
-
-I have to leave! I've been subpoenaed to testify before your war crimes tribunal. I still find it hard to believe that so many of your men have died!
-I repeat...
-Get the cash together and come back and see me.
-I got pressing business to attend to. I have to leave.
-Forget it! Your butt's on the line! We're talking war crimes! We're talking far too many men leaving their hopes and dreams on your battlefield, BUDDY!
-Not as long as you've got that old fart, Sam Garver, working for you. I can't stand him!
-
-
-Bud Hellar was willing to put it all on the line for you.
-
-
-I repeat...
-Get the cash together and come back and see me.
-I know I can fulfill your needs, Commander. How many other Captains did you notice in the lineup?
-Ya, sure I will! And Saddam wants to be an American some day!
-Yep... I've been up to seven Gees. Which sounds impressive until you've seen Lt. Commander Iggy Turner suck on a Marlboro at six.
-You've acquired excellent value for the buck, Commander.
-I'm not in a position to accept your proposal at face value. I have variety of offers, Commander, and I'm asking all potentials for a signing bonus.
-
-
-And, in case you've forgotten, I've already bargained my way around the block with you, Commander. And we won't be doing it again!
-You will mention in my file that I was let go for purely economic reasons!
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 236.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Bogie sighted!
+[2]   | Bogie in range! My location unknown to him!
+[3]   | Multiple bogies present!
+[4]   | Bogie sighted!
+[5]   | Bogie in range! My location unknown to him!
+[6]   | Bogie sighted!
+[7]   | What are you?
+[8]   | Bogie sighted!
+[9]   | Watch for anything jutting out of the ground!
+[10]  | It goes against my grain, but...
+[11]  | Multiple bogies present!
+[12]  | Something here!
+[13]  | Something here!
+[14]  | Need to be resupplied with ammunition.
+[15]  | I'm in dire need of...of medical attention. I... I'm unable to move!
+[16]  | With Bud's passing, the military community has suffered an undeniable loss.
+[17]  | 
+[18]  | 
+[19]  | 
+[20]  | My gun has jammed!
+[21]  | Beeing fired at!
+[22]  | Blood is flowing out of my wounds.
+[23]  | You can be court-martialed for that soldier!
+[24]  | I wish it was possible.
+[25]  | Request assistance.
+[26]  | I'm wiped!
+[27]  | I'm wiped!
+[28]  | Sined em out!
+[29]  | Sined em out!
+[30]  | I'd drop the gaffer in a minute. Sam Garver's been a thorn in my side for years.
+[31]  | 
+[32]  | 
+[33]  | An overwhelming success!
+[34]  | A godsend...
+[35]  | You won't be commanding me, Commander.
+[36]  | Objective accomplished!
+[37]  | I respectfully refuse!
+[38]  | An overwhelming success!
+[39]  | An overwhelming success!
+[40]  | This is going nowhere fast!
+[41]  | If I was working for you, soldier, I'd be A.-FRIGGIN'-W.O.L.
+[42]  | Where were you assigned before soldier? The motor pool?
+[43]  | You're nowhere close to snuff, soldier!
+[44]  | Not while in uniform, soldier!
+[45]  | I bet you weren't good at competitive sports as a child.
+[46]  | 
+[47]  | Primo performance, soldier!
+[48]  | Tactical error.
+[49]  | Tactical error.
+[50]  | It's that stick-in-the-mud Garver!
+[51]  | 
+[52]  | I've always gotten along really well with Bud... 
+[53]  | 
+[54]  | 
+[55]  | It might be best to remember you're not the only job on the block.
+[56]  | Bogie sighted!
+[57]  | Taking heat!
+[58]  | Unfortunately, it looks easier than it is!
+[59]  | It seems I might have been too quick to judge you...
+[60]  | Watch for anything jutting out of the ground!
+[61]  | It's an affirmative, Commander! Let's get down to it!
+[62]  | 
+[63]  | Sined em out!
+[64]  | 
+[65]  | We only have a short time remaining.
+[66]  | Pleased to report a change in sector status. This one is ours now!
+[67]  | 
+[68]  | An overwhelming success!
+[69]  | A godsend...
+[70]  | This is definitely one of my proudest victories!
+[71]  | We downed that entire squad!
+[72]  | I'm wiped!
+[73]  | Let's get to it!
+[74]  | Maybe we should just pack up and go home.
+[75]  | This is no longer functional.
+[76]  | Boobytrap! I think I can disable it.
+[77]  | Beware! Things don't look right around here!
+[78]  | Can't keep my he...ad above water... much longer!
+[79]  | We are at the turning point, soldier! Its time to bring it on!
+[80]  | 
+[81]  | Not right now! Give me some time to run a background check on you.
+[82]  | Your offer doesn't appeal to me! You've had some trouble the past couple of days. I've got no time for losers!
+[83]  | Get the cash together and come back and see me.
+[84]  | That's it for me! You don't appear to be interested in accomplishing objectives.
+[85]  | As of yet, no one has returned my calls. As soon as I can gather some detailed info on you, I'll listen to your offer!
+[86]  | The bonuses are even, we'll have to try one more time, Commander.
+[87]  | I don't work with Sam Garver... And I never will! Fire him, or I quit!
+[88]  | 
+[89]  | 
+[90]  | I can't say I'm not disappointed, however the length of the assignment was adequate, and rotation is part and parcel of this business.
+[91]  | It be great to work for you, Commander. I should be in a position to accept the assignment shortly.
+[92]  | I'm in your squad, Commander!
+[93]  | Although I have my doubts about you, Lieutenant Bud Hellar is an exemplary soldier and a gentleman. It would be privilege to serve with him.
+[94]  | 
+[95]  | 
+[96]  | I have to leave! I've been subpoenaed to testify before your war crimes tribunal. I still find it hard to believe that so many of your men have died!
+[97]  | I repeat...
+[98]  | Get the cash together and come back and see me.
+[99]  | I got pressing business to attend to. I have to leave.
+[100] | Forget it! Your butt's on the line! We're talking war crimes! We're talking far too many men leaving their hopes and dreams on your battlefield, BUDDY!
+[101] | Not as long as you've got that old fart, Sam Garver, working for you. I can't stand him!
+[102] | 
+[103] | 
+[104] | Bud Hellar was willing to put it all on the line for you.
+[105] | 
+[106] | 
+[107] | I repeat...
+[108] | Get the cash together and come back and see me.
+[109] | I know I can fulfill your needs, Commander. How many other Captains did you notice in the lineup?
+[110] | Ya, sure I will! And Saddam wants to be an American some day!
+[111] | Yep... I've been up to seven Gees. Which sounds impressive until you've seen Lt. Commander Iggy Turner suck on a Marlboro at six.
+[112] | You've acquired excellent value for the buck, Commander.
+[113] | I'm not in a position to accept your proposal at face value. I have variety of offers, Commander, and I'm asking all potentials for a signing bonus.
+[114] | 
+[115] | 
+[116] | And, in case you've forgotten, I've already bargained my way around the block with you, Commander. And we won't be doing it again!
+[117] | You will mention in my file that I was let go for purely economic reasons!

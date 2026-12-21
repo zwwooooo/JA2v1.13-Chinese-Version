@@ -1,0 +1,13 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts_Robbed.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText,szTextCensored
+# ID	字段	译文
+0	szText	Hey, who touched me?
+1	szText	Hey, didn't your momma buy your own toys?
+2	szText	Damn, this one was swift!
+3	szText	Stealing stuff will only get you killed!
+4	szText	Hey! That's mine!
+5	szText	Get your own stuff, you cheapskate!
+6	szText	Meh... keep it, it's junk anyway!
+7	szText	I'll cut off your hands for that, you bastard!
+8	szText	I'll show you how we treat thieves in these parts!

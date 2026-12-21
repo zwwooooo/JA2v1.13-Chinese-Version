@@ -14,7 +14,7 @@
 	CHITZENA  12
    
   <szTextX> Range: <szText0> - <szText9>   
--->
+-->	                                                                         
 <CAMPAIGNSTATSEVENTS>
   <EVENT>
     <uiIndex>0</uiIndex><!-- beginning of campaign: landing in Omerta -->
@@ -26,8 +26,8 @@
     <szText5>不过由于近年来Arulco的持续大规模扩军，新的暴乱不太可能成功。</szText5>
     <szText6>当然，女王Deidranna和盘踞在San Mona市的恶名昭著的武装犯罪集团之间的嫌隙也是一个不可忽视的因素，</szText6>
     <szText7>但是考虑到这两个集团之间明显的武装力量差异，由犯罪集团挑起暴乱也是不可能的。</szText7>
-    <szText8/>
-    <szText9/>
+    <szText8></szText8>
+    <szText9></szText9>
     <usCityTaken>0</usCityTaken>
   </EVENT>
   <EVENT>
@@ -41,7 +41,7 @@
     <szText6>但是可以确信，San Mona的市长，同时也是受人尊敬的企业家Peter Klaus先生已经和他的绝大部分雇员一起被谋杀。</szText6>
     <szText7>与此同时还有大量无辜居民被杀，其私有财产或被破坏或被洗劫一空，这些凶残行为描绘了一幅叛军烧杀抢掠罪恶滔天的画面。另有谣言称某些居民被当做人质掳走，但是暂时未得到准确消息。</szText7>
     <szText8>美国副国务卿Kenneth B. Hawkeburger在新闻发布会上再次对叛军的行为表示谴责。</szText8>
-    <szText9/>
+    <szText9></szText9>
   </EVENT>
   <EVENT>
     <uiIndex>2</uiIndex><!-- Hicks massacre -->
@@ -53,8 +53,8 @@
     <szText5>我们无法得知叛军原本希望从该屠杀中获得什么，但是，有知情人士透露，截至目前为止，叛军自己也处于粮食极其短缺的困境中。</szText5>
     <szText6>另外，有准确消息称Cambria市的企业家和当地农民之间的关系一直比较紧张，并且Cambria城里的人也加入到了暴乱的行列。</szText6>
     <szText7>在叛军实力快要和皇家卫队平分秋色的的Arulco，竟然有本地势力串联叛军并借用叛军的名义解决私人恩怨，这种借刀杀人的派系斗争是十分令人不齿的。</szText7>
-    <szText8/>
-    <szText9/>
+    <szText8></szText8>
+    <szText9></szText9>
   </EVENT>
   <EVENT>
     <uiIndex>3</uiIndex><!-- bloodcat lair cleared -->
@@ -67,7 +67,7 @@
     <szText6>相对于交战中的城镇里的矿山，不喜欢亲近人的血猫就无疑成为了一个相对简单的目标。世界著名的权威血猫学者Ernest Poppin博士对于血猫族群的数量能否从叛军的滥捕行为中恢复过来存疑。</szText6>
     <szText7>对于这次大屠杀，他表示：“血猫仅存于Arulco，世界其他地方都没有，并且从来没有人工养殖的成功先例。这是一个悲剧。作为一个科学家，我被这一毫无人性的屠杀震惊了。</szText7>
     <szText8>我只能呼吁相关部门采取最强硬的措施迅速的解决这一暴乱，以免导致其他物种的灭绝。”</szText8>
-    <szText9/>
+    <szText9></szText9>
   </EVENT>
   <EVENT>
     <uiIndex>4</uiIndex><!-- army retakes a city -->
@@ -80,7 +80,7 @@
     <szText6>我们伟大的领袖这样说：“死刑是对于这些犯罪分子犯下的罪行的唯一适用刑罚。在所有的渣滓受到应有的惩罚之前，我将夜以继日，呕心沥血。”</szText6>
     <szText7>我们每一个Arulco的国民，肯定也会说出与女王Deidranna同样的话语。让我们联合起来，就在现在，终结这场战争，让侵略者们从哪里来就滚回哪里去。</szText7>
     <szText8>祖国Arulco万岁！女王Deidranna万岁！</szText8>
-    <szText9/>
+    <szText9></szText9>
   </EVENT>
   <EVENT>
     <uiIndex>5</uiIndex><!-- Drassen liberated -->
@@ -92,8 +92,8 @@
     <szText5>Arulco仅有的两个机场之一坐落于该市，使它成为每一个试图反抗Deidranna女王暴政的势力的首要目标。</szText5>
     <szText6>不仅如此，绝大部分该市居民在当地的矿山工作，当地还建有Arulco境内少数的几个具备生产和加工出口产品能力的工厂之一，这两个单位给Arulco带来了不少收入。</szText6>
     <szText7>出于以上因素考虑，皇家卫队的反击不力显得更加难以置信、不明所以。到底这次的失守是一次罕见的战术失策，还是暴露出了Arulco皇家卫队军力的系统性不足暂时还难以定论，需要进一步观察事态发展。</szText7>
-    <szText8/>
-    <szText9/>
+    <szText8></szText8>
+    <szText9></szText9>
     <usCityTaken>2</usCityTaken>
   </EVENT>
   <EVENT>
@@ -105,9 +105,9 @@
     <szText4>此外，我们还将存放在城中的大量军事物资和装备收归己用，以帮助我们更好的反抗暴君。</szText4>
     <szText5>我们的革命领袖Miguel Cordona感谢了并肩作战的子弟兵们：</szText5>
     <szText6>“只要我们团结起来，就能战胜愚蠢的女王。Arulco的儿女们，和我们并肩战斗吧，一起解放我们的祖国；Arulco的国民们，加入我们的行列吧，一起开创美好的明天。”</szText6>
-    <szText7/>
-    <szText8/>
-    <szText9/>
+    <szText7></szText7>
+    <szText8></szText8>
+    <szText9></szText9>
     <usCityTaken>3</usCityTaken>
   </EVENT>
   <EVENT>
@@ -117,11 +117,11 @@
     <szText2>可就在今天，Arulco解放阵线表示他们已经占领了整个城市。不过根据我社前方记者观察，叛军对该城的戒严并不像当初预测的那么厉害，所以叛军到底是否打算长时间占领该城也无从得知。</szText2>
     <szText3>不仅出于经济因素考量，出于战略位置考量，Grumm城位于通往首都Meduna的主干道上，皇家卫队无疑会派遣重兵进行夺还作战。</szText3>
     <szText4>由于皇家卫队人数众多，叛军很难在巷战中占到便宜，所以Grumm城内最可能的决战场所是东部的矿区。</szText4>
-    <szText5/>
-    <szText6/>
-    <szText7/>
-    <szText8/>
-    <szText9/>
+    <szText5></szText5>
+    <szText6></szText6>
+    <szText7></szText7>
+    <szText8></szText8>
+    <szText9></szText9>
     <usCityTaken>4</usCityTaken>
   </EVENT>
   <EVENT>
@@ -131,11 +131,11 @@
     <szText2>除了这些罪犯以外，攻陷Tixa监狱根本没有任何战略意义。从该事件上可以看出，暴乱分子并没有信心和实力在全国范围内与我们正面交战，而是招徕恶贯满盈的恐怖分子、杀人犯和强奸犯充军。</szText2>
     <szText3>毫无疑问，该事件也再次的印证了那些联手对付我们祖国Arulco的阴谋家们的狼子野心。陆军参谋长Humphey将军严厉但是恰如其分的谴责了这次无端的攻击行为：</szText3>
     <szText4>“在让这群罪犯接受应有的审判之前，我们会不眠不休的战斗。这些罪犯曾经在正义的审判下被判处了多年徒刑，他们虽然暂时从监狱里面出来了，但我们会重新把他们送回监狱里面去。”</szText4>
-    <szText5/>
-    <szText6/>
-    <szText7/>
-    <szText8/>
-    <szText9/>
+    <szText5></szText5>
+    <szText6></szText6>
+    <szText7></szText7>
+    <szText8></szText8>
+    <szText9></szText9>
     <usCityTaken>5</usCityTaken>
   </EVENT>
   <EVENT>
@@ -145,11 +145,11 @@
     <szText2>当然，皇家卫队仍然在Arulco的腹地，包括一个位于南部沙漠地带的军事基地中，驻扎了重兵把守。</szText2>
     <szText3>另一方面，从叛军的动向来看他们准备死守Cambria市，在攻下该市以后，他们马不停蹄的开始了征召当地人加入叛军的工作。</szText3>
     <szText4>鉴于现在皇家卫队必须夺回Cambria市才能避免失去对整个Arulco北部地区的控制这个现状，在Cambria市附近肯定还会发生更多的拉锯战。</szText4>
-    <szText5/>
-    <szText6/>
-    <szText7/>
-    <szText8/>
-    <szText9/>
+    <szText5></szText5>
+    <szText6></szText6>
+    <szText7></szText7>
+    <szText8></szText8>
+    <szText9></szText9>
     <usCityTaken>6</usCityTaken>
   </EVENT>
   <EVENT>
@@ -203,9 +203,9 @@
     <szText4>鉴于当地居民并不愿意加入叛军，特别是在皇家卫队应该极其渴望收复该地的状况下，叛军能够坚守这个城镇多长时间还是个未知数。</szText4>
     <szText5>由于惧怕叛军中某些人会迁怒于当地居民来报复他们口中所谓的暴政，当地的紧张情绪节节攀升，已经有大批居民从城中逃走，到Meduna城避难。</szText5>
     <szText6>有传言称，陈列着很多反映Arulco历史的奇珍异宝的博物馆已经被叛军洗劫一空，但是截至目前该传言并没有被核实。</szText6>
-    <szText7/>
-    <szText8/>
-    <szText9/>
+    <szText7></szText7>
+    <szText8></szText8>
+    <szText9></szText9>
     <usCityTaken>10</usCityTaken>
   </EVENT>
   <EVENT>
@@ -218,8 +218,8 @@
     <szText5>在这次高机动性的游击战中，叛军消耗了数量巨大的反坦克火箭和迫击炮，看起来他们从暴乱伊始就一直在为这个时刻做准备。</szText5>
     <szText6>我们目前并未收到Deidranna女王和她的亲信们到哪里避难的消息，但是整个城市的交通由于正在进行的战斗已经完全瘫痪，Meduna机场也在惨烈的战斗之后失守。另有传言Deidranna政权的新闻发言人Elliot也已经阵亡。</szText6>
     <szText7>这场战斗应该是内战的终结，叛军是笑到最后的胜利者。</szText7>    
-    <szText8/>
-    <szText9/>
+    <szText8></szText8>
+    <szText9></szText9>
     <usCityTaken>11</usCityTaken>
   </EVENT>
   <EVENT>
@@ -228,12 +228,12 @@
     <szText1>据我社分析师分析，种种迹象表明叛军已经不仅仅满足于发动零星的突然袭击来打击暴政，而是试图将皇家卫队从所有的城镇中驱逐出去。</szText1>
     <szText2>Chitzena的战略价值很低，当地并没有任何工业和矿产资源，但是当地的历史遗迹对于所有Arulco国民来说都有着重要的意义。</szText2>
     <szText3>具体叛军会如何镇守这一偏远的居民区还是个未知数。</szText3>
-    <szText4/>
-    <szText5/>
-    <szText6/>
-    <szText7/>
-    <szText8/>
-    <szText9/>
+    <szText4></szText4>
+    <szText5></szText5>
+    <szText6></szText6>
+    <szText7></szText7>
+    <szText8></szText8>
+    <szText9></szText9>
     <usCityTaken>12</usCityTaken>
   </EVENT>
 </CAMPAIGNSTATSEVENTS>

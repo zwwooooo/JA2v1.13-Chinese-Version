@@ -1,79 +1,87 @@
-The hordes keep coming! 
-Look - it's alive! 
-Oh, we're in for a slaughter now!
-Ahh, a creature.
-Impressive, I suppose, but it's nothing compared to the power of Death! 
-The forces of darkness are way ahead of us. As always. 
-Who, or what, is that? 
-I sense something strange about this.
-Doom lurks all around us. 
-What a delightfully gloomy place. 
-By the seven hells, be careful! 
-Look there!
-What could that be? 
-I have nothing to fire. 
-Death...waits for me... 
-
-
-
-Zoned out for a second. Run that by me again.
-Now what is this devious device for? 
-
-I'm afflicted!
-Not yet. 
-Out of reach!
-Is all this blood mine?
-I must rest in the arms of Sleep. 
-My insides churn like the black pit. 
-Death has taken him. Lucky fellow. 
-Who's my next victim? 
-
-
-
-
-How completely, utterly awful. 
-
-Mission complete!
-That was nothing but a feeble lie.
-She has escaped into sweet oblivion. 
-By the black pit, yes! 
-He seems like a kind, generous soul. I hate him.
-Ah well, Death waits for us all. 
-Ah well, Death waits for us all. 
-By the seven hells, do something! 
-I hate going into battle with stuff I can't trust. This is the flimsiest crap I've ever been asked to use.
-
-
-Beware! My power grows stronger! 
-Gotta be kiddin' me. Wanna do WHAT?
-Didn't really expect that to work, didja?
-
-
-
-
-
-
-By all the powers of darkness, this is a fine situation to be in! What is this place? Where are we? 
-All is darkness! 
-The very hordes of hell could not do it. 
-A sensitive soul. I understand his point of view.
-This will be a beautiful battle. 
-They are near... I can sense it. Let's finish this once and for all!
-Ah, how exquisite! 
-
-Ahh, magnificent. 
-If I leave this place, I suffer the torments of the dammned! The only way to stop it is to destroy her.
-Why has Death taken them, and not me?
-We've been short-shipped or finger-slipped! Either way, there's stuff missing.
-A magnificent kill, if I do say so myself! 
-Ahh, a creature!
-More proof that Death conquers all. Now let's get moving, before Death conquers us!
-Death should be welcomed, not feared. 
-Grabbing a catnap 'fore I smack my head off the floor.
-Yup, I'm back on it.
-Yes, yes...
-It's a fake!
-Ohh, it's booby trapped!
-By the seven hells, a trap! 
-I'm going down... fast!
-That was worse than a journey through the seven hells and back. 
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 304.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 79   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | The hordes keep coming! 
+[2]  | Look - it's alive! 
+[3]  | Oh, we're in for a slaughter now!
+[4]  | Ahh, a creature.
+[5]  | Impressive, I suppose, but it's nothing compared to the power of Death! 
+[6]  | The forces of darkness are way ahead of us. As always. 
+[7]  | Who, or what, is that? 
+[8]  | I sense something strange about this.
+[9]  | Doom lurks all around us. 
+[10] | What a delightfully gloomy place. 
+[11] | By the seven hells, be careful! 
+[12] | Look there!
+[13] | What could that be? 
+[14] | I have nothing to fire. 
+[15] | Death...waits for me... 
+[16] | 
+[17] | 
+[18] | 
+[19] | Zoned out for a second. Run that by me again.
+[20] | Now what is this devious device for? 
+[21] | 
+[22] | I'm afflicted!
+[23] | Not yet. 
+[24] | Out of reach!
+[25] | Is all this blood mine?
+[26] | I must rest in the arms of Sleep. 
+[27] | My insides churn like the black pit. 
+[28] | Death has taken him. Lucky fellow. 
+[29] | Who's my next victim? 
+[30] | 
+[31] | 
+[32] | 
+[33] | 
+[34] | How completely, utterly awful. 
+[35] | 
+[36] | Mission complete!
+[37] | That was nothing but a feeble lie.
+[38] | She has escaped into sweet oblivion. 
+[39] | By the black pit, yes! 
+[40] | He seems like a kind, generous soul. I hate him.
+[41] | Ah well, Death waits for us all. 
+[42] | Ah well, Death waits for us all. 
+[43] | By the seven hells, do something! 
+[44] | I hate going into battle with stuff I can't trust. This is the flimsiest crap I've ever been asked to use.
+[45] | 
+[46] | 
+[47] | Beware! My power grows stronger! 
+[48] | Gotta be kiddin' me. Wanna do WHAT?
+[49] | Didn't really expect that to work, didja?
+[50] | 
+[51] | 
+[52] | 
+[53] | 
+[54] | 
+[55] | 
+[56] | By all the powers of darkness, this is a fine situation to be in! What is this place? Where are we? 
+[57] | All is darkness! 
+[58] | The very hordes of hell could not do it. 
+[59] | A sensitive soul. I understand his point of view.
+[60] | This will be a beautiful battle. 
+[61] | They are near... I can sense it. Let's finish this once and for all!
+[62] | Ah, how exquisite! 
+[63] | 
+[64] | Ahh, magnificent. 
+[65] | If I leave this place, I suffer the torments of the dammned! The only way to stop it is to destroy her.
+[66] | Why has Death taken them, and not me?
+[67] | We've been short-shipped or finger-slipped! Either way, there's stuff missing.
+[68] | A magnificent kill, if I do say so myself! 
+[69] | Ahh, a creature!
+[70] | More proof that Death conquers all. Now let's get moving, before Death conquers us!
+[71] | Death should be welcomed, not feared. 
+[72] | Grabbing a catnap 'fore I smack my head off the floor.
+[73] | Yup, I'm back on it.
+[74] | Yes, yes...
+[75] | It's a fake!
+[76] | Ohh, it's booby trapped!
+[77] | By the seven hells, a trap! 
+[78] | I'm going down... fast!
+[79] | That was worse than a journey through the seven hells and back. 

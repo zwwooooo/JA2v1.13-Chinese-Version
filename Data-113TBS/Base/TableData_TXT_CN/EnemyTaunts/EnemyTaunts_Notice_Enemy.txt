@@ -1,0 +1,25 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts_Notice_Enemy.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText,szTextCensored
+# ID	字段	译文
+0	szText	很好。
+1	szText	“他们肯定不敢打你。”是么。
+2	szText	大家保持冷静，我们会挺过去的。
+3	szText	唔唔唔...
+4	szText	马失前蹄！
+5	szText	哎呦我操！
+6	szText	敌人！
+7	szText	有敌人！！！
+8	szText	那里有敌人！
+9	szText	入侵者！
+10	szText	我去！
+11	szText	没什么能逃过我的小眼珠子！
+12	szText	发现目标！
+13	szText	敌军！
+14	szText	发现敌人！
+15	szText	敌人在那儿！
+16	szText	我去！在他们壮大前赶紧消灭！
+17	szText	冒昧地说，女士，我可不想让我的家伙碰到你！
+18	szText	看看谁来参加野餐了！
+19	szText	你们敢来这儿，是疯掉了吧！
+20	szText	在这儿，你们这群蠢货！

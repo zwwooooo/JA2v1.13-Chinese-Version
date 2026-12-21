@@ -1,0 +1,45 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 155.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 37   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Hello. I am Manny Santos. Maybe you have met brother of me.
+[2]  | Hello. I, um, shoot. I forget your name again.
+[3]  | My brothers, dey tell me, "Manny, one day you be bartender, too." It be good, five Santos brothers all bartenders.
+[4]  | I can mix many drinks. Beer, dis is my favorite.
+[5]  | Um, no. I no need dis.
+[6]  | Dere are many lovely ladies here in Arulco, no? De ladies, dey like me. Dey say I remind them of my brothers that would no date them.
+[7]  | My brothers, dey say, "Manny, is no good to hit de clients." I ask if dey would say dat now.
+[8]  | No, thank you. I am part of de famous Santos brothers. I just wish to be bartender.
+[9]  | Ooh. Uch. Uh. Dis hurts. Need strong drink. Get me Shirley Temple.
+[10] | I be here if you need me.
+[11] | A tip! Thank you.
+[12] | I mix you up nice, no? You tell me what you like.
+[13] | Take time. Dey say age good for drinks.
+[14] | You afraid I can no make it?
+[15] | I can no take dat for drinks. Is cash bar only.
+[16] | Dey no pay me yet. I am in training, you see? I have no money.
+[17] | Ooh. Many fun objects...
+[18] | 
+[19] | Yes, but dis cash bar. Sorry.
+[20] | 
+[21] | 
+[22] | 
+[23] | Hm. No tip? Maybe next time, I serve you better.
+[24] | And thank you for de tip. Enjoy de drink.
+[25] | You need another, you call Manny.
+[26] | Maybe you come back when you thirsty.
+[27] | You want I should drink this?
+[28] | 
+[29] | You insult de Santos family! You garbage!
+[30] | Oooh. Much better. Me get drink.
+[31] | No talk now... de glasses get all shot up. Wait 'til is quiet.
+[32] | Oh! Dat's it! Is time for me to go home. I no forget last call, did I? Ah, well.
+[33] | I do dis until I learn de trade. Bartending hard, no? You have de liquor, de glasses, de money, much to do. But one day, I, Manny Santos, will be famous bartender like my brothers.
+[34] | I like dis place. Charlie, de bartender, he is no mean to me. Teach me how to do job. Yesterday, I learn to make ice. I wonder, though. Charlie, sometimes he mix funny drinks. I no think dey good.
+[35] | De money is de hardest part for me. I only count to five. I work on it though.
+[36] | Why you yell at Manny? What I do? Maybe I fix you up with one of Charlie's mean drinks! Is no good to drink those! They hurt peop... oh. Wait. You no hear me say dat. Good bartender no talk, Manny. No talk.
+[37] | Dis mean I bartender now, no? Sudden opening is like dream come true.

@@ -1,0 +1,18 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV36.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 10   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | I'm glad to be working for ya.
+[2]  | The days don't seem as long now that our hard work is going to a good cause.
+[3]  | No need to waste your time down here. We'll keep an eye on things.
+[4]  | Every shovel full of ore puts us that much closer to freedom. I like coming to work now.
+[5]  | You show that Queen what's what!
+[6]  | We're working as fast as we can. And doin' it with pleasure.
+[7]  | Ya might want to take care of business up top. We got everything under control down here.
+[8]  | Let me tell ya, it's a lot better digging for you guys.
+[9]  | Ya come down here for the peace and quiet? Not much else to do here.
+[10] | You're doing a great job. And we're working as fast as we can to do our part. Keep it up!

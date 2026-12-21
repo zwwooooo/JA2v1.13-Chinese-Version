@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 001.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Enemy in sight.
+[2]   | Well, what do we have here?
+[3]   | This bites, man! Big time!
+[4]   | It's another one of them skuzzwads.
+[5]   | Jellydog, that's one ugly son of a bitch.
+[6]   | Somethin' wicked came this way, man.
+[7]   | Sounds like somethin's moving.
+[8]   | <sniff> <sniff> Guess those things never heard of deodorant.
+[9]   | My stomach's doin' flips.
+[10]  | I bet those suckers are watchin' us, man.
+[11]  | These skuzzwads are tryin' to make me the entree!
+[12]  | Well, lookee here.
+[13]  | Somethin's over here.
+[14]  | Out of ammo.
+[15]  | Oh, man, I'm dead meat.
+[16]  | Shoot. Outta everyone, I never thought you'd be the one to bite it, Magic. Thought you were invincible, man.
+[17]  | 
+[18]  | 
+[19]  | Um...sorry, I'm out of it.
+[20]  | Oh, perfect time for my gun to jam.
+[21]  | These suckers are bustin' my chops!
+[22]  | They're not wastin' me that easily.
+[23]  | I wasn't worried. Right.
+[24]  | Like I'm gonna pull that off...
+[25]  | Oh, man, Blood's bleedin' blood.
+[26]  | I'm bushed.
+[27]  | Gotta stop for a moment. I'm not 18 anymore.
+[28]  | Hah! He's toast!
+[29]  | One filleted mignon, comin' up!
+[30]  | That old wino Highball's gettin' on my nerves.
+[31]  | 
+[32]  | Bubba's just a trash-talkin', knuckle-walkin' redneck.
+[33]  | Aww, Mike wasn't so tough after all! I killed women who went down a lot harder than he did!
+[34]  | Jellydog, nothin's left of that guy but hamburger.
+[35]  | 
+[36]  | All done here.
+[37]  | I don't think so.
+[38]  | No autographs, please. I'm a humble hero!
+[39]  | All right! I heard they taste like chicken. Now I get to find out!
+[40]  | Fool's got spam for brains.
+[41]  | I could be home right now, eatin' take out.
+[42]  | If I wanted to work with clowns, I woulda joined the circus.
+[43]  | Blue ice coming down!
+[44]  | Why doesn't anyone ever check out my gear? It's crap.
+[45]  | 
+[46]  | Don't get me started on South Africans, man. I wanna stay focused on the job here.
+[47]  | I surprise myself sometimes.
+[48]  | Even I can see that's a pitiful plan.
+[49]  | A blind man coulda seen that comin'.
+[50]  | Hey, you brought on that cracker Cliff, I'm halfway out the door. You know what I'm sayin'? I'll think twice about renewing if working with him's part of the deal.
+[51]  | 
+[52]  | Magic's got it goin' on. You know what I'm sayin'? Class act!
+[53]  | 
+[54]  | 
+[55]  | Well, I gotta see how things go awhile yet.
+[56]  | Oh, man, it's Mike! That dude is like a legend!
+[57]  | It burns like acid, man. Can't see nothin'.
+[58]  | This is like going nowhere fast!
+[59]  | Everybody's got an angle. You know what I'm saying?
+[60]  | Pickin' up signs of aggressors movin' about.
+[61]  | We didn't do a clean sweep. Still got a couple of scuzzballs hanging around.
+[62]  | 
+[63]  | Don't mess with me!
+[64]  | Gotta grab that kid. If it's Joey boy, I think I'm gonna play daddy for a bit.
+[65]  | We'll take care of business, Miguel. They don't want to be messing with us.
+[66]  | They're all cooked!
+[67]  | Hey... It's not all here. Someone want to tell me where the stuff has gone?
+[68]  | Hey man, she was like a burned piece of chicken. Sometimes you gotta throw food away. You know what I'm saying?
+[69]  | Skinned cat coming up!
+[70]  | That's it, man! Like, when I get this feeling right in the gut like a great steak, you know? But this is even better. You keep tight, man. You know where to find me.
+[71]  | They've gone running back to mama. We're alone for now.
+[72]  | I gotta crash for a bit. I'll get back on it when I get some sleep.
+[73]  | Ah, feeling good and moving on.
+[74]  | Same here!
+[75]  | It broke! Crappy hand-me-downs...
+[76]  | Whoa, man. This is trapped!
+[77]  | Careful. Looks like someone's trying to dice us.
+[78]  | <glub> Don't let me... go under...
+[79]  | Order's up, man. I'm here.
+[80]  | 
+[81]  | I know of your command. And I don't need the work that badly.
+[82]  | No thank you. I'm not goin' home in a baggie.
+[83]  | Well, see, the annual Texas Chili Cook-off is this weekend, and I don't wanna miss that.
+[84]  | My old lady wants me to get a vasectomy, and if I skip out on one more appointment, she's gonna do it herself. Gimme some notice next time.
+[85]  | Hello! Pretty high-tech, eh? This is cool. I'm into this! Leave me a message! And hey...welcome to the 90's!
+[86]  | Okay by me, I got places to go and things to do. Maybe I'll catch you some other time.
+[87]  | I ain't working with that Cliff Highball. There's something about drunks and scalpels that just gives me the sweats.
+[88]  | 
+[89]  | Oh, yeah, that Bubba's just achin' to put a bullet in my back while nobody's lookin'. Not me, unh-unh.
+[90]  | Hey, brother, my contract's almost up. Anything else I can do for you?
+[91]  | All right, I'm back in the saddle again.
+[92]  | All right, now you're cookin' with fire.
+[93]  | Anyone who's got Magic Walker on their team's gotta be doin' something right. You got me, too.
+[94]  | 
+[95]  | 
+[96]  | I dunno. I kinda lost my appetite for this whole deal. Later, man.
+[97]  | Listen, I said...
+[98]  | Y'see, I gotta get paid, and your portfolio looks a bit thin right now.
+[99]  | Well, if that's how it's gotta be, then that's how it'll be. Your loss, man. Later.
+[100] | No thank you. I'm not goin' home in a baggie.
+[101] | I ain't working with that Cliff Highball. There's something about drunks and scalpels that just gives me the sweats.
+[102] | 
+[103] | Oh, yeah, that Bubba's just achin' to put a bullet in my back while nobody's lookin'. Not me, unh-unh.
+[104] | Anyone who's got Magic Walker on their team's gotta be doin' something right. You got me, too.
+[105] | 
+[106] | 
+[107] | Listen, I said...
+[108] | Y'see, I gotta get paid, and your portfolio looks a bit thin right now.
+[109] | Yeah, Blood here, wussup?
+[110] | I'm heavy into martial arts, man...tae kwon do, ju jitsu, karate, judo, you name it. I'm into enough stuff that they didn't have room for it on my resume.
+[111] | Pick it up, man.
+[112] | How long are you planning to keep me on?
+[113] | Let me know when you got it goin' on. I might be around.
+[114] | 
+[115] | 
+[116] | Sorry to say it, man, but my time here's almost up.
+[117] | I'm worth a bit more now. Know what I'm saying?

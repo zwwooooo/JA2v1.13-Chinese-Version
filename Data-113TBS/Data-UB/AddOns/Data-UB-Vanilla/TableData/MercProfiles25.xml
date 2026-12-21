@@ -1,7 +1,8 @@
-<?xml version='1.0' encoding='UTF-8'?>
 <!-- Max Profiles 0 - 254 -->
 <!-- uiIndex 200 - can not be profile! 				-->
+
 <!-- Type -->
+
 <!-- (0) None (not used) 							-->
 <!-- (1) AIM 										-->
 <!-- (2) MERC 										-->
@@ -9,7 +10,9 @@
 <!-- (4) NPC 										-->
 <!-- (5) Vehicle 									-->
 <!-- (6) IMP 										-->
+
 <!-- Original Attitude -->
+
 <!-- (0) Normal										-->
 <!-- (1) Friendly									-->
 <!-- (2) Loner										-->
@@ -20,7 +23,9 @@
 <!-- (7) Big Shot									-->
 <!-- (8) Asshole									-->
 <!-- (9) Coward										-->
+
 <!-- Original Skill List -->
+
 <!-- (0) None			 							-->
 <!-- (1) Lock Picking								-->
 <!-- (2) Hand-to-Hand								-->
@@ -37,7 +42,9 @@
 <!-- (13) Knifing									-->
 <!-- (14) Rooftop Sniping							-->
 <!-- (15) Camouflaged								-->
+
 <!-- STOMP Skill List -->
+
 <!-- major Skill (1)	Auto Weapons/Machinegunner 	-->
 <!-- major Skill (2)	Heavy Weapons/Bombardier 	-->
 <!-- major Skill (3)	Marksman/Sniper 			-->
@@ -48,11 +55,12 @@
 <!-- major Skill (8)	Technician/Engineer			-->
 <!-- major Skill (9)	Paramedic/Doctor			-->
 <!-- major Skill (20)	Covert Ops					-->
+
 <!-- minor Skill (10)	Ambidexterous				-->
-<!-- minor Skill (11)	Melee						-->
+<!-- minor Skill (11)	Melee						-->	
 <!-- minor Skill (12)	Throwing					-->
 <!-- minor Skill (13)	Night Ops					-->
-<!-- minor Skill (14)	Stealthy					-->
+<!-- minor Skill (14)	Stealthy					-->	
 <!-- minor Skill (15)	Athletics					-->
 <!-- minor Skill (16)	Bodybuilding				-->
 <!-- minor Skill (17)	Demolitions					-->
@@ -61,7 +69,9 @@
 <!-- minor Skill (21)	Radio Operator				-->
 <!-- minor Skill (22)	Snitch						-->
 <!-- minor Skill (23)	Survival					-->
+
 <!-- STOMP Character Traits -->
+
 <!-- (0) Neutral 									-->
 <!-- (1) Sociable 									-->
 <!-- (2) Loner										-->
@@ -76,7 +86,9 @@
 <!-- (11) Malicious									-->
 <!-- (12) Show-off									-->
 <!-- (13) Coward									-->
+
 <!-- STOMP Disabilities -->
+
 <!-- (0) None 										-->
 <!-- (1) Heat Intolerant 							-->
 <!-- (2) Nervous 									-->
@@ -90,83 +102,172 @@
 <!-- (10) Hemophiliac 								-->
 <!-- (11) Fear of Heights 							-->
 <!-- (12) Self-Harming								-->
+
 <!-- Appearance -->
+
 <!-- (0) Average -->
 <!-- (1) Ugly -->
 <!-- (2) Homely -->
 <!-- (3) Attractive -->
 <!-- (4) Babe -->
+
 <!-- Refinement -->
+
 <!-- (0) Average -->
 <!-- (1) Slob -->
 <!-- (2) Snob -->
+
 <!-- Race -->
+
 <!-- (0) White -->
 <!-- (1) Black -->
 <!-- (2) Asian -->
 <!-- (3) Eskimo -->
 <!-- (4) Hispanic -->
+
 <!-- Racism -->
+
 <!-- (0) None -->
 <!-- (1) Some -->
 <!-- (2) Very -->
+
 <!-- Sexism -->
+
 <!-- (0) Not -->
 <!-- (1) Somewhat -->
 <!-- (2) Very -->
 <!-- (3) Genleman -->
+
 <!-- Carelevels (Appearance, Refinement, HatedNationality -->
+
 <!-- (0) None -->
 <!-- (1) Some -->
 <!-- (2) Extreme -->
-<!-- Nationality & HatedNationality -->
-<!-- (-1) No Nation (only used for HatedNationality) -->
-<!--  AMERICAN = 0,		// take that, Murica! Sirtech knew you have no value :-)
-      ARAB = 1,
-      AUSTRALIAN = 2,
-      BRITISH = 3,
-      CANADIAN = 4,
-      CUBAN = 5,
-      DANISH = 6,
-      FRENCH = 7,
-      RUSSIAN = 8,
-      NIGERIAN = 9,		// this was simply not defined in original data (I did not find any country), but we can't have any holes in here, so just invented soemthing
-      SWISS = 10,
-      JAMAICAN = 11,
-      POLISH = 12,
-      CHINESE = 13,
-      IRISH = 14,
-      SOUTH_AFRICAN = 15,
-      HUNGARIAN = 16,
-      SCOTTISH = 17,
-      ARULCAN = 18,
-      GERMAN = 19,
-      AFRICAN = 20,
-      ITALIAN = 21,
-      DUTCH = 22,
-      ROMANIAN = 23,
-      METAVIRAN = 24,
 
-      // new values, because why not
-      GREEK,		// 25
-      ESTONIAN,
-      VENEZUELAN ,
-      JAPANESE,
-      TURKISH,
-      INDIAN,		// 30
-      MEXICAN,
-      NORWEGIAN,
-      SPANISH,
-      BRASILIAN,
-      FINNISH,	// 35
-      IRANIAN,
-      ISRAELI,
-      BULGARIAN,
-      SWEDISH,
-      IRAQI,		// 40
-      SYRIAN,
-      BELGIAN,
-      PORTOGUESE, -->
+<!-- Nationality & HatedNationality -->
+
+<!-- (-1) No Nation (only used for HatedNationality) -->
+<!-- 	// old Sirtech values
+	AMERICAN = 0,		// take that, Murica! Sirtech knew you have no value :-)
+	ARAB = 1,          
+	AUSTRALIAN = 2,
+	BRITISH = 3,
+	CANADIAN = 4,
+	CUBAN 5,
+	DANISH = 6,
+	FRENCH = 7,
+	RUSSIAN = 8,       
+	TRACONIAN = 9,	   changed 9 from nigerian (moved down) to traconian (UB takes place in Tracona)
+	SWISS = 10,
+	JAMAICAN = 11,
+	POLISH = 12,
+	CHINESE = 13,
+	IRISH = 14,
+	SOUTH_AFRICAN = 15,
+	HUNGARIAN = 16,
+	SCOTTISH = 17,
+	ARULCAN = 18,
+	GERMAN = 19,
+	AFRICAN = 20,   
+	ITALIAN = 21,
+	DUTCH = 22,
+	ROMANIAN = 23,
+	METAVIRAN = 24,
+
+	// new values, because why not
+	// more:
+	// added a few more and removed some, hoping to achieve a decent amount from every inhabited continent (plus one, in the 90's, relatively well-known fictional one)
+	// 0-24 original ja2 nationalities (except 9, see there)
+	// sorted non-original ones in (english) alphabetic order for some more ease of use during IMP creation
+	AFGHAN,       // 25 
+	ALBANIAN,
+	ARGENTINIAN,
+	ARMENIAN,
+	AZERBAIJANI,
+	BANGLADESHI,  // 30
+	BELARUSIAN,
+	BELGIAN,     
+	BENINESE,
+	BOLIVIAN,
+	BOSNIAN,      // 35
+	BRASILIAN,
+	BULGARIAN,
+	CAMBODIAN,
+	CHADIAN,
+	CHILEAN,      // 40
+	COLUMBIAN,
+	CONGOLESE,
+	CROATIAN,
+	ECUADORIAN,
+	EGYPTIAN,     // 45 
+	ENGLISH,    
+	ERITREAN,
+	ESTONIAN,
+	ETHIOPIAN,
+	FILIPINO,     // 50
+	FINNISH,  
+	GEORGIAN,
+	GREEK,
+	GUATEMALAN,
+	HAITIAN,      // 55
+	HONDURAN, 
+	INDIAN,
+	INDONESIAN,
+	IRANIAN,
+	IRAQI,        // 60
+	ISLANDIC, 
+	ISRAELI,
+	JAPANESE,
+	JORDANIAN,
+	KAZAKHSTANI,  // 65
+	KOREAN,    
+	KYRGYZSTANI,
+	LAOTIAN,
+	LATVIAN,
+	LEBANESE,     // 70
+	LITHUANIAN, 
+	LYBIAN,
+	MACEDONIAN,
+	MALAYSIAN,
+	MEXICAN,      // 75
+	MONGOLIAN,
+	MOROCCAN,
+	MOZAMBICAN,
+	MYANMA,
+	NAMIBIAN,     // 80
+	NICARAGUAN,
+	NIGERIAN,      
+	NIGERIEN,     
+	NORWEGIAN,
+	PAKISTANI,    // 85
+	PANAMANIAN,
+	PORTOGUESE,
+	RWANDANESE,
+	SALVADORAN,
+	SAUDI,        // 90
+	SERBIAN,
+	SLOVAKIAN,
+	SLOVENIAN,
+	SOMALI,
+	SPANISH,      // 95
+	SUDANESE,
+	SWEDISH,
+	SYRIAN,
+	THAI,
+	TOGOLESE,     // 100
+	TUNISIAN,
+	TURKISH,
+	UGANDAN,
+	UKRAINIAN,
+	URUGUAYAN,    // 105
+	UZBEKISTANI,
+	VENEZUELAN,
+	VIETNAMESE,
+	WELSH,
+	YEMENI,       // 110
+	ZAMUNDAN,     // Zamunda 
+	ZIMBABWEAN, -->
+
 <MERCPROFILES>
 	<PROFILE>
 		<uiIndex>0</uiIndex>
@@ -1420,7 +1521,7 @@
 	<PROFILE>
 		<uiIndex>13</uiIndex>
 		<Type>1</Type>
-		<zName>Fidel Dahan</zName>
+		<zName>Fidel Dahan </zName>
 		<zNickname>Fidel</zNickname>
 		<ubFaceIndex>13</ubFaceIndex>
 		<usVoiceIndex>13</usVoiceIndex>
@@ -2476,7 +2577,7 @@
 	<PROFILE>
 		<uiIndex>24</uiIndex>
 		<Type>1</Type>
-		<zName>Ron "Raider" Higgens</zName>
+		<zName>Ron "Raider" Higgens </zName>
 		<zNickname>Raider</zNickname>
 		<ubFaceIndex>24</ubFaceIndex>
 		<usVoiceIndex>24</usVoiceIndex>
@@ -2668,7 +2769,7 @@
 	<PROFILE>
 		<uiIndex>26</uiIndex>
 		<Type>1</Type>
-		<zName>Kirk "Static" Stevenson</zName>
+		<zName>Kirk "Static" Stevenson </zName>
 		<zNickname>Static</zNickname>
 		<ubFaceIndex>26</ubFaceIndex>
 		<usVoiceIndex>26</usVoiceIndex>
@@ -3340,7 +3441,7 @@
 	<PROFILE>
 		<uiIndex>33</uiIndex>
 		<Type>1</Type>
-		<zName>Dr. Q. Huaong</zName>
+		<zName>Dr Q. Huaong</zName>
 		<zNickname>Dr. Q</zNickname>
 		<ubFaceIndex>33</ubFaceIndex>
 		<usVoiceIndex>33</usVoiceIndex>
@@ -5166,7 +5267,7 @@
 		<uiIndex>52</uiIndex>
 		<Type>6</Type>
 		<zName></zName>
-		<zNickname>PGmale2</zNickname>
+		<zNickname>PGmale2 </zNickname>
 		<ubFaceIndex>52</ubFaceIndex>
 		<usVoiceIndex>52</usVoiceIndex>
 		<usEyesX>0</usEyesX>
@@ -5645,7 +5746,7 @@
 	<PROFILE>
 		<uiIndex>57</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
+		<zName>Miguel Cordona</zName>
 		<zNickname>PGmale4</zNickname>
 		<ubFaceIndex>57</ubFaceIndex>
 		<usVoiceIndex>57</usVoiceIndex>
@@ -5823,7 +5924,7 @@
 		<ubCivilianGroup>0</ubCivilianGroup>
 		<bTown>0</bTown>
 		<bTownAttachment>0</bTownAttachment>
-		<usBackground>58</usBackground>
+		<usBackground>165</usBackground>
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>59</uiIndex>
@@ -5918,7 +6019,7 @@
 		<ubCivilianGroup>0</ubCivilianGroup>
 		<bTown>0</bTown>
 		<bTownAttachment>0</bTownAttachment>
-		<usBackground>59</usBackground>
+		<usBackground>166</usBackground>
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>60</uiIndex>
@@ -6014,7 +6115,7 @@
 		<ubCivilianGroup>0</ubCivilianGroup>
 		<bTown>0</bTown>
 		<bTownAttachment>70</bTownAttachment>
-		<usBackground>60</usBackground>
+		<usBackground>229</usBackground>
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>61</uiIndex>
@@ -6990,10 +7091,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>3000</uiBlinkFrequency>
 		<uiExpressionFrequency>2000</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -7329,7 +7430,7 @@
 		<bLearnToHate>255</bLearnToHate>
 		<bLearnToHateTime>0</bLearnToHateTime>
 		<bRace>0</bRace>
-		<bNationality>25</bNationality>
+		<bNationality>0</bNationality>
 		<bAppearance>0</bAppearance>
 		<bAppearanceCareLevel>0</bAppearanceCareLevel>
 		<bRefinement>0</bRefinement>
@@ -9282,7 +9383,7 @@
 	<PROFILE>
 		<uiIndex>95</uiIndex>
 		<Type>4</Type>
-		<zName>Kyle Lemmons</zName>
+		<zName>Kyle  Lemmons</zName>
 		<zNickname>Kyle</zNickname>
 		<ubFaceIndex>95</ubFaceIndex>
 		<usVoiceIndex>95</usVoiceIndex>
@@ -10146,7 +10247,7 @@
 	<PROFILE>
 		<uiIndex>104</uiIndex>
 		<Type>4</Type>
-		<zName>Gary "Gabby" Mulnick</zName>
+		<zName>Gary "Gabby" Mulnick  </zName>
 		<zNickname>Gabby</zNickname>
 		<ubFaceIndex>104</ubFaceIndex>
 		<usVoiceIndex>104</usVoiceIndex>
@@ -10530,7 +10631,7 @@
 	<PROFILE>
 		<uiIndex>108</uiIndex>
 		<Type>4</Type>
-		<zName>Yanni Nomigotta</zName>
+		<zName>Yanni Nomigotta </zName>
 		<zNickname>Yanni</zNickname>
 		<ubFaceIndex>108</ubFaceIndex>
 		<usVoiceIndex>108</usVoiceIndex>
@@ -15138,7 +15239,7 @@
 	<PROFILE>
 		<uiIndex>156</uiIndex>
 		<Type>4</Type>
-		<zName>Oswald Johnston</zName>
+		<zName>Oswald  Johnston</zName>
 		<zNickname>Oswald</zNickname>
 		<ubFaceIndex>156</ubFaceIndex>
 		<usVoiceIndex>156</usVoiceIndex>
@@ -15235,7 +15336,7 @@
 		<uiIndex>157</uiIndex>
 		<Type>4</Type>
 		<zName>Calvin Barkmore</zName>
-		<zNickname>Calvin</zNickname>
+		<zNickname>Calvin </zNickname>
 		<ubFaceIndex>157</ubFaceIndex>
 		<usVoiceIndex>157</usVoiceIndex>
 		<usEyesX>29</usEyesX>
@@ -15822,10 +15923,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>3000</uiBlinkFrequency>
 		<uiExpressionFrequency>2000</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -15918,10 +16019,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>3000</uiBlinkFrequency>
 		<uiExpressionFrequency>2000</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -16257,7 +16358,7 @@
 		<bLearnToHate>255</bLearnToHate>
 		<bLearnToHateTime>0</bLearnToHateTime>
 		<bRace>2</bRace>
-		<bNationality>28</bNationality>
+		<bNationality>63</bNationality>
 		<bAppearance>0</bAppearance>
 		<bAppearanceCareLevel>0</bAppearanceCareLevel>
 		<bRefinement>0</bRefinement>
@@ -16397,10 +16498,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>3000</uiBlinkFrequency>
 		<uiExpressionFrequency>2000</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -16470,8 +16571,8 @@
 	<PROFILE>
 		<uiIndex>170</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Victor "Monk" Kolesnikov</zName>
+		<zNickname>Monk</zNickname>
 		<ubFaceIndex>170</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -16481,10 +16582,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -16554,8 +16655,8 @@
 	<PROFILE>
 		<uiIndex>171</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Janno "Brain" Allik</zName>
+		<zNickname>Brain</zNickname>
 		<ubFaceIndex>171</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -16565,10 +16666,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -16638,8 +16739,8 @@
 	<PROFILE>
 		<uiIndex>172</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Lennart "Scream" Vilde</zName>
+		<zNickname>Scream</zNickname>
 		<ubFaceIndex>172</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -16649,10 +16750,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -16722,8 +16823,8 @@
 	<PROFILE>
 		<uiIndex>173</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Henning von Branitz</zName>
+		<zNickname>Henning</zNickname>
 		<ubFaceIndex>173</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -16733,10 +16834,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -16806,8 +16907,8 @@
 	<PROFILE>
 		<uiIndex>174</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Luc Fabre</zName>
+		<zNickname>Lucky</zNickname>
 		<ubFaceIndex>174</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -16817,10 +16918,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -16890,8 +16991,8 @@
 	<PROFILE>
 		<uiIndex>175</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Dr. Laura Colin</zName>
+		<zNickname>Laura</zNickname>
 		<ubFaceIndex>175</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -16901,10 +17002,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -16974,8 +17075,8 @@
 	<PROFILE>
 		<uiIndex>176</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Graziella "Grace" Girelli</zName>
+		<zNickname>Grace</zNickname>
 		<ubFaceIndex>176</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -16985,10 +17086,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -17058,8 +17159,8 @@
 	<PROFILE>
 		<uiIndex>177</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Rudolf Steiger</zName>
+		<zNickname>Rudolf</zNickname>
 		<ubFaceIndex>177</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -17069,10 +17170,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -17142,8 +17243,8 @@
 	<PROFILE>
 		<uiIndex>178</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Gregory Block</zName>
+		<zNickname>Spooky</zNickname>
 		<ubFaceIndex>178</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -17153,10 +17254,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -17226,8 +17327,8 @@
 	<PROFILE>
 		<uiIndex>179</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Bruce "Skitz" Bonner</zName>
+		<zNickname>Skitz</zNickname>
 		<ubFaceIndex>179</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -17237,10 +17338,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -17310,8 +17411,8 @@
 	<PROFILE>
 		<uiIndex>180</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Willy "Weasel" Augustin</zName>
+		<zNickname>Weasel</zNickname>
 		<ubFaceIndex>180</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -17321,10 +17422,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -17394,8 +17495,8 @@
 	<PROFILE>
 		<uiIndex>181</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Carl "It" Goodman</zName>
+		<zNickname>It</zNickname>
 		<ubFaceIndex>181</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -17405,10 +17506,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -17478,8 +17579,8 @@
 	<PROFILE>
 		<uiIndex>182</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Dr. Bernie Gloveless</zName>
+		<zNickname>Bernie</zNickname>
 		<ubFaceIndex>182</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -17489,10 +17590,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -17562,8 +17663,8 @@
 	<PROFILE>
 		<uiIndex>183</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Murray "Pops" McGillicutty</zName>
+		<zNickname>Pops</zNickname>
 		<ubFaceIndex>183</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -17573,10 +17674,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -17646,8 +17747,8 @@
 	<PROFILE>
 		<uiIndex>184</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Walter Yuntz</zName>
+		<zNickname>Wally</zNickname>
 		<ubFaceIndex>184</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -17657,10 +17758,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -17730,8 +17831,8 @@
 	<PROFILE>
 		<uiIndex>185</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Dr. Eli Summers</zName>
+		<zNickname>Eli</zNickname>
 		<ubFaceIndex>185</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -17741,10 +17842,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -17814,8 +17915,8 @@
 	<PROFILE>
 		<uiIndex>186</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Dr. Mitch Shudlem</zName>
+		<zNickname>Mitch</zNickname>
 		<ubFaceIndex>186</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -17825,10 +17926,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -17898,8 +17999,8 @@
 	<PROFILE>
 		<uiIndex>187</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Howard "Carp" Melfield</zName>
+		<zNickname>Carp</zNickname>
 		<ubFaceIndex>187</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -17909,10 +18010,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -17982,8 +18083,8 @@
 	<PROFILE>
 		<uiIndex>188</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Lance Fisher</zName>
+		<zNickname>Lance</zNickname>
 		<ubFaceIndex>188</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -17993,10 +18094,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -18066,8 +18167,8 @@
 	<PROFILE>
 		<uiIndex>189</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Dr. Raffitto "Raffi" Leevon</zName>
+		<zNickname>Raffi</zNickname>
 		<ubFaceIndex>189</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -18077,10 +18178,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -18150,8 +18251,8 @@
 	<PROFILE>
 		<uiIndex>190</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Wink E. Dickerson</zName>
+		<zNickname>Wink</zNickname>
 		<ubFaceIndex>190</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -18161,10 +18262,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -18245,10 +18346,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -18329,10 +18430,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -18413,10 +18514,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -18497,10 +18598,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -18570,8 +18671,8 @@
 	<PROFILE>
 		<uiIndex>195</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>John Kulba</zName>
+		<zNickname>John</zNickname>
 		<ubFaceIndex>195</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -18581,10 +18682,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -18654,8 +18755,8 @@
 	<PROFILE>
 		<uiIndex>196</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Elio</zName>
+		<zNickname>Elio</zNickname>
 		<ubFaceIndex>196</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -18665,10 +18766,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -18738,8 +18839,8 @@
 	<PROFILE>
 		<uiIndex>197</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Juan</zName>
+		<zNickname>Juan</zNickname>
 		<ubFaceIndex>197</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -18749,10 +18850,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -18822,8 +18923,8 @@
 	<PROFILE>
 		<uiIndex>198</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Wahan</zName>
+		<zNickname>Wahan</zNickname>
 		<ubFaceIndex>198</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -18833,10 +18934,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -18917,10 +19018,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -19002,10 +19103,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -19097,10 +19198,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -19192,10 +19293,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -19287,10 +19388,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -19382,10 +19483,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -19477,10 +19578,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -19572,10 +19673,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -19667,10 +19768,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -19762,10 +19863,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -19857,10 +19958,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -19952,10 +20053,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -20047,10 +20148,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -20142,10 +20243,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -20237,10 +20338,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -20332,10 +20433,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -20427,10 +20528,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -20522,10 +20623,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -20617,10 +20718,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -20712,10 +20813,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -20807,10 +20908,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -20890,8 +20991,8 @@
 	<PROFILE>
 		<uiIndex>220</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Jack "Postie" Durham</zName>
+		<zNickname>Postie</zNickname>
 		<ubFaceIndex>220</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -20901,10 +21002,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -20974,8 +21075,8 @@
 	<PROFILE>
 		<uiIndex>221</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Unusually Ruthless Reuban</zName>
+		<zNickname>Reuban</zNickname>
 		<ubFaceIndex>221</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -20985,10 +21086,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -21058,8 +21159,8 @@
 	<PROFILE>
 		<uiIndex>222</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Col. Leon Roachburn</zName>
+		<zNickname>Leon</zNickname>
 		<ubFaceIndex>222</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -21069,10 +21170,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -21142,8 +21243,8 @@
 	<PROFILE>
 		<uiIndex>223</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Gary Roachburn</zName>
+		<zNickname>Gary</zNickname>
 		<ubFaceIndex>223</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -21153,10 +21254,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -21226,8 +21327,8 @@
 	<PROFILE>
 		<uiIndex>224</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Megan "Sparky" Roachburn</zName>
+		<zNickname>Sparky</zNickname>
 		<ubFaceIndex>224</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -21237,10 +21338,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -21310,8 +21411,8 @@
 	<PROFILE>
 		<uiIndex>225</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Mary Beth Wilkens</zName>
+		<zNickname>Beth</zNickname>
 		<ubFaceIndex>225</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -21321,10 +21422,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -21394,8 +21495,8 @@
 	<PROFILE>
 		<uiIndex>226</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Samuel Garver</zName>
+		<zNickname>Sam</zNickname>
 		<ubFaceIndex>226</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -21405,10 +21506,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -21478,8 +21579,8 @@
 	<PROFILE>
 		<uiIndex>227</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Hurl E. Cutter</zName>
+		<zNickname>Hurl</zNickname>
 		<ubFaceIndex>227</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -21489,10 +21590,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -21562,8 +21663,8 @@
 	<PROFILE>
 		<uiIndex>228</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Dr. Ahmad "Doc" Koolhan</zName>
+		<zNickname>Doc</zNickname>
 		<ubFaceIndex>228</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -21573,10 +21674,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -21646,8 +21747,8 @@
 	<PROFILE>
 		<uiIndex>229</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Manuel Rivas</zName>
+		<zNickname>Manuel</zNickname>
 		<ubFaceIndex>229</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -21657,10 +21758,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -21730,8 +21831,8 @@
 	<PROFILE>
 		<uiIndex>230</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Glen "Boss" Hatchet</zName>
+		<zNickname>Boss</zNickname>
 		<ubFaceIndex>230</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -21741,10 +21842,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -21814,8 +21915,8 @@
 	<PROFILE>
 		<uiIndex>231</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Johnny "Snake" Edwards</zName>
+		<zNickname>Snake</zNickname>
 		<ubFaceIndex>231</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -21825,10 +21926,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -21898,8 +21999,8 @@
 	<PROFILE>
 		<uiIndex>232</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Alan "Spam" Webster</zName>
+		<zNickname>Spam</zNickname>
 		<ubFaceIndex>232</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -21909,10 +22010,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -21982,8 +22083,8 @@
 	<PROFILE>
 		<uiIndex>233</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Maj. Spike Scallion</zName>
+		<zNickname>Spike</zNickname>
 		<ubFaceIndex>233</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -21993,10 +22094,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -22066,8 +22167,8 @@
 	<PROFILE>
 		<uiIndex>234</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Jimmy Upton</zName>
+		<zNickname>Jimmy</zNickname>
 		<ubFaceIndex>234</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -22077,10 +22178,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -22150,8 +22251,8 @@
 	<PROFILE>
 		<uiIndex>235</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Timothy "Leech" Jenkins</zName>
+		<zNickname>Leech</zNickname>
 		<ubFaceIndex>235</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -22161,10 +22262,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -22234,8 +22335,8 @@
 	<PROFILE>
 		<uiIndex>236</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Capt. Bob Adams</zName>
+		<zNickname>Bob</zNickname>
 		<ubFaceIndex>236</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -22245,10 +22346,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -22318,8 +22419,8 @@
 	<PROFILE>
 		<uiIndex>237</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Col. Leo Kelly</zName>
+		<zNickname>Kelly</zNickname>
 		<ubFaceIndex>237</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -22329,10 +22430,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -22402,8 +22503,8 @@
 	<PROFILE>
 		<uiIndex>238</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Vincenzo Massimo</zName>
+		<zNickname>Vinny</zNickname>
 		<ubFaceIndex>238</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -22413,10 +22514,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -22486,8 +22587,8 @@
 	<PROFILE>
 		<uiIndex>239</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Marty "Kaboom" Moffat</zName>
+		<zNickname>Kaboom</zNickname>
 		<ubFaceIndex>239</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -22497,10 +22598,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -22570,8 +22671,8 @@
 	<PROFILE>
 		<uiIndex>240</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Lt. Bud Hellar</zName>
+		<zNickname>Bud</zNickname>
 		<ubFaceIndex>240</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -22581,10 +22682,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -22654,8 +22755,8 @@
 	<PROFILE>
 		<uiIndex>241</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Russel Hunter</zName>
+		<zNickname>Rusty</zNickname>
 		<ubFaceIndex>241</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -22665,10 +22766,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -22738,8 +22839,8 @@
 	<PROFILE>
 		<uiIndex>242</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Dr. Mark "Needle" Kranhuim</zName>
+		<zNickname>Needle</zNickname>
 		<ubFaceIndex>242</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -22749,10 +22850,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -22822,8 +22923,8 @@
 	<PROFILE>
 		<uiIndex>243</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Patrick "Screw" Phillips</zName>
+		<zNickname>Screw</zNickname>
 		<ubFaceIndex>243</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -22833,10 +22934,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -22906,8 +23007,8 @@
 	<PROFILE>
 		<uiIndex>244</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Elroy B. Tolken</zName>
+		<zNickname>Elroy</zNickname>
 		<ubFaceIndex>244</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -22917,10 +23018,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -22990,8 +23091,8 @@
 	<PROFILE>
 		<uiIndex>245</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Anita "Mouse" Backman</zName>
+		<zNickname>Mouse</zNickname>
 		<ubFaceIndex>245</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -23001,10 +23102,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -23074,8 +23175,8 @@
 	<PROFILE>
 		<uiIndex>246</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Hector Alvarez</zName>
+		<zNickname>Hector</zNickname>
 		<ubFaceIndex>246</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -23085,10 +23186,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -23158,8 +23259,8 @@
 	<PROFILE>
 		<uiIndex>247</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Reverend Clyde Potter</zName>
+		<zNickname>Rev</zNickname>
 		<ubFaceIndex>247</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -23169,10 +23270,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -23242,8 +23343,8 @@
 	<PROFILE>
 		<uiIndex>248</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Dr. Margaret "Stella" Trammel</zName>
+		<zNickname>Stella</zNickname>
 		<ubFaceIndex>248</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -23253,10 +23354,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -23326,8 +23427,8 @@
 	<PROFILE>
 		<uiIndex>249</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Edward "Ears" Stockwell</zName>
+		<zNickname>Ears</zNickname>
 		<ubFaceIndex>249</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -23337,10 +23438,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -23410,8 +23511,8 @@
 	<PROFILE>
 		<uiIndex>250</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Murray "Moses" Ebstern</zName>
+		<zNickname>Moses</zNickname>
 		<ubFaceIndex>250</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -23421,10 +23522,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -23494,8 +23595,8 @@
 	<PROFILE>
 		<uiIndex>251</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Lesley "Smoke" Petersen</zName>
+		<zNickname>Smoke</zNickname>
 		<ubFaceIndex>251</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -23505,10 +23606,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -23578,8 +23679,8 @@
 	<PROFILE>
 		<uiIndex>252</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Roger "Dyno" Wittman</zName>
+		<zNickname>Dyno</zNickname>
 		<ubFaceIndex>252</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -23589,10 +23690,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -23662,8 +23763,8 @@
 	<PROFILE>
 		<uiIndex>253</uiIndex>
 		<Type>6</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<zName>Herman "Turtle" Regents</zName>
+		<zNickname>Turtle</zNickname>
 		<ubFaceIndex>253</ubFaceIndex>
 		<usEyesX>0</usEyesX>
 		<usEyesY>0</usEyesY>
@@ -23673,10 +23774,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
@@ -23757,10 +23858,10 @@
 		<uiMouthDelay>0</uiMouthDelay>
 		<uiBlinkFrequency>0</uiBlinkFrequency>
 		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS/>
-		<VEST/>
-		<SKIN/>
-		<HAIR/>
+		<PANTS></PANTS>
+		<VEST></VEST>
+		<SKIN></SKIN>
+		<HAIR></HAIR>
 		<bSex>0</bSex>
 		<ubBodyType>0</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>

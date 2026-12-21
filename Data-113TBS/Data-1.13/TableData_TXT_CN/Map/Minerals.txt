@@ -1,4 +1,8 @@
-0:MINERALS/TYPE[0]/sNameType:矿井
-0:MINERALS/TYPE[0]/sMineral:银矿
-1:MINERALS/TYPE[1]/sNameType:矿井
-1:MINERALS/TYPE[1]/sMineral:银矿
+# JA2v113XmlTools TXT v1
+# 文件: Map/Minerals.xml
+# 规则: 标识=uiIndex 条目=MINERALS/TYPE 字段=sNameType,sMineral
+# ID	字段	译文
+0	sNameType	矿井
+0	sMineral	银矿
+1	sNameType	矿井
+1	sMineral	金矿

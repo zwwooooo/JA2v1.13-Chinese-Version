@@ -1,0 +1,30 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 132.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 22   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Hi. Nurse Jenny, how can I help you?
+[2]  | I thought we'd see you again.
+[3]  | Sometimes, I don't know how these doctors keep up the pace. There's always an emergency coming through the front door.
+[4]  | There's a lot of people in this place pulling for you. But you didn't hear that from me.
+[5]  | Thanks, but hospital policy strictly forbids accepting any gifts.
+[6]  | We're running out of everything. I don't know how much longer this can go on.
+[7]  | There's really no call for that. We're all in this together.
+[8]  | I'm flattered, but I'm needed here, at the hospital.
+[9]  | Aaah...get Doctor Willis...or...or any doctor.
+[10] | There's a virus going around. I don't have time to chat right now.
+[11] | Thank you. I can't say I get tipped too often.
+[12] | Just wait here for a moment while I go see if I can find you a doctor.
+[13] | Doctor Willis, these soldiers are here wishing to see a doctor.
+[14] | We have patients, Doctor Beaumont. It's those paramilitary people.
+[15] | I'm sorry, but the doctors will not be seeing any patients until the hostilities calm.
+[16] | There was a shady looking man in here claiming to know you. He said if you came by, you could find him in San Mona. He didn't say precisely where.
+[17] | Some creepy man named Carmen wanted me to tell you he was in Drassen.
+[18] | I can't accept those supplies. The hospital policy is very clear on that.
+[19] | Have you lost your mind?
+[20] | Huhh, finally the bleeding is under control. Sort of ironic, needing medical aid in the middle of the hospital.
+[21] | It is most unfortunate, but we can't help you. We are the only medical facility in the countryside. And we mustn't lose the trust of the people we serve. Gain their trust, and then we will be able to help you.
+[22] | From what I hear, you seem to be making headway against the army. It is very good news. It offers us all hope.

@@ -1,102 +1,110 @@
-Enemy in view!
-I have an unsuspecting enemy!
-I've uncovered some antagonists!
-Enemy in view!
-Oh. This is terrible. This is terrible!
-It's not a very pleasurable sight.
-Hello?
-This is disturbing.
-I remain reluctant.
-I should have accepted that job in aerospace industry.
-I'm engaged in a hostile situation!
-I see an item of interest.
-I see an item of interest.
-Being without ammo is unacceptable!
-Can't... move... my legs. I'm... losing... consciousness...
-Victoria Waters has died? It is indeed a sad day for all who've made her acquaintance.
-
-
-Request some form of help.
-I'm gonna have to take better care of my firearm. It's jammed!
-Apparently I've become a target!
-I'm exhausted.
-I feel sligthly vulnerable, some backup would be appreciated!
-I'd prefer a better angle.
-I am bleeding profusely!
-It's getting late in a day.
-Allow me a moment to collect myself.
-It never gets easy.
-It never gets easy.
-
-
-
-I should consider myself fortunate.
-I hope this doesn't result in any hard feelings!
-That's unpardonable...
-This mission, for all intents and purposes, is over!
-It must be an error!
-I'm extremely proud of our accomplishment.
-I've never been prouder than with the work we've just accomplished.
-If I was twice the man, I'd slap you!
-Some behaviour modification on your part might allow you to avoid resorting to bribery.
-Personal relations don't seem to be your forte.
-Apparently I've become a target!
-This device is in dire need of repair!
-This is a rather unique arrangement. However, I personally do have a problem with it.
-Between you and I, I must say that I served for A.I.M., and I am aware of their practices, many illegal. The truth is that regardless of what they or their members say about me, they are known to be habitual liars.
-It appears that I may have to retake the test.
-I find myself questioning your seriousness.
-What a loss!
-
-
-Miss Vicki...
-
-
-These negotiations have come to their conclusion.
-By the way, are you cognizant of the fact that nearly 95 percent of A.I.M.'s mercenaries are repeat offenders?
-Request some form of help!
-I'm a poor choice.
-I don't believe it would be a stretch to say the feeling is mutual.
-In all probability, we will defeat you!
-Your feeble efforts only prolong the inevitable!
-
-I find it to be exhilarating!
-Everything appears to be going in our favor.
-I was definitely the man for the job. I really don't know how I messed it up.
-I'm gratified to announce the demise of that team!
-It looks highly suspicious.
-You don't know how long I've been waiting for you to do that!
-Enemy in view!
-Despite the odds, we have brought this mission to a succesful conclusion!
-You cannot imagine what I can do with a screwdriver and a pair of pliers!
-I never should've drunk that much coffee.
-Were you guys planning on leaving me behind?
-Sure.
-This device is in dire need of repair!
-It looks highly suspicious.
-It looks highly suspicious.
-Help...! I'm drowning!
-I promise you, you won't regret this decision.
-
-How shall I say this? Well, firstly, understand it is a purely business decision on my part, and while I do appreciate your business, I regret that I cannot allow you any new recruits until your account is paid.
-You see, I regret it's come to this, but your outstanding balance is causing great financial difficulty for us, and may, I fear, render our venture insolvent.
-I am certain you understand all the labor, the dreams and the hopes that we had instilled in M.E.R.C., and perhaps you could see to it to correct what I am hoping is only an accounting oversight and remit your balance.
-I am most pleased to inform you that, in no small part fueled by your active patronage of M.E.R.C., we were able to secure the services of new mercenaries.
-This, this Internet is all so new to me, and today, the main server apparently lost our routing tables. It is very complicated, but I am attempting to insure it doesn't happen again.
-You'll have to pardon me, but at the risk of sounding forward, numerous M.E.R.C. members have perished while serving under your command. This is disturbing. I encourage you to exercise more caution with my employees.
-I suppose it was an eventuality, but the first seems so hard to accept. Well...
-He was, well, my business partner, the reason M.E.R.C. came into being. At least he was thoughtful enough to leave me the outstanding shares in his will.
-I recall when we interviewed him for a position with us. He had the potential to go far, provided he continued to take his medication. It is a sad day for M.E.R.C.
-It is with regret that I accept the news of Gasket's death. Just the other day, I had received word that his family was planning a revival for his homecoming. He was, they say, a "good old boy."
-When we first met, he came for Thanksgiving dinner. What skill! He carved the turkey, as well as portions of the table, in five minutes. His spirit will be difficult to replace.
-Be aware that this is a trying time for Biff. I should have mentioned that to him, Flo was everything. I fear that for the foreseeable future, Biff will likely be indisposed.
-Somehow, and pardon me if I sound morose, but I feel a sense of comfort knowing that she and Biff are together in spirit. I had, one day, believed they would marry.
-When critics scoffed and suggested M.E.R.C. would attract only the fringe, I would hail Gumpy as our Harvard embassador. Truly sorrowful.
-Larry Roachburn! What a loss we all partake of this day. A fervent supporter of M.E.R.C., he will be remembered fondly by all. I suspect he'll need no embalming.
-Allow me a moment to collect myself. Cougar. He was, without question, our top performer, someone who could champion M.E.R.C.'s cause across the world. This hits us particularly hard.
-It is most strange how I feel about Numb's death. We conversed about this very topic, and he was undaunted at its prospect. All he requested was that his tattoos be displayed, post mortem, as art.
-I have been advised of Bubba's death. Perhaps in this world, some individuals do not benefit from chance. I do believe Bubba was such an unfortunate. He seems to have been born that way.
-Oh, yes, the unpleasantness of Gaston's demise. One the most impressive dossiers to ever come across my desk. And his cutting sense of humor...
-Every time I light up a Cuban cigar I shall remember that man fondly. And, that could be for some time, as he forgot three boxes in my office.
-I have heard that Larry has once again succumbed to his addictive demons. Just terrible.
-Florence has married? Perhaps we should have seen it coming. Biff has taken the news as if she were, well, dead. Poor Biff. I fear he will be indisposed for some time.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 191.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 102   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Enemy in view!
+[2]   | I have an unsuspecting enemy!
+[3]   | I've uncovered some antagonists!
+[4]   | Enemy in view!
+[5]   | Oh. This is terrible. This is terrible!
+[6]   | It's not a very pleasurable sight.
+[7]   | Hello?
+[8]   | This is disturbing.
+[9]   | I remain reluctant.
+[10]  | I should have accepted that job in aerospace industry.
+[11]  | I'm engaged in a hostile situation!
+[12]  | I see an item of interest.
+[13]  | I see an item of interest.
+[14]  | Being without ammo is unacceptable!
+[15]  | Can't... move... my legs. I'm... losing... consciousness...
+[16]  | Victoria Waters has died? It is indeed a sad day for all who've made her acquaintance.
+[17]  | 
+[18]  | 
+[19]  | Request some form of help.
+[20]  | I'm gonna have to take better care of my firearm. It's jammed!
+[21]  | Apparently I've become a target!
+[22]  | I'm exhausted.
+[23]  | I feel sligthly vulnerable, some backup would be appreciated!
+[24]  | I'd prefer a better angle.
+[25]  | I am bleeding profusely!
+[26]  | It's getting late in a day.
+[27]  | Allow me a moment to collect myself.
+[28]  | It never gets easy.
+[29]  | It never gets easy.
+[30]  | 
+[31]  | 
+[32]  | 
+[33]  | I should consider myself fortunate.
+[34]  | I hope this doesn't result in any hard feelings!
+[35]  | That's unpardonable...
+[36]  | This mission, for all intents and purposes, is over!
+[37]  | It must be an error!
+[38]  | I'm extremely proud of our accomplishment.
+[39]  | I've never been prouder than with the work we've just accomplished.
+[40]  | If I was twice the man, I'd slap you!
+[41]  | Some behaviour modification on your part might allow you to avoid resorting to bribery.
+[42]  | Personal relations don't seem to be your forte.
+[43]  | Apparently I've become a target!
+[44]  | This device is in dire need of repair!
+[45]  | This is a rather unique arrangement. However, I personally do have a problem with it.
+[46]  | Between you and I, I must say that I served for A.I.M., and I am aware of their practices, many illegal. The truth is that regardless of what they or their members say about me, they are known to be habitual liars.
+[47]  | It appears that I may have to retake the test.
+[48]  | I find myself questioning your seriousness.
+[49]  | What a loss!
+[50]  | 
+[51]  | 
+[52]  | Miss Vicki...
+[53]  | 
+[54]  | 
+[55]  | These negotiations have come to their conclusion.
+[56]  | By the way, are you cognizant of the fact that nearly 95 percent of A.I.M.'s mercenaries are repeat offenders?
+[57]  | Request some form of help!
+[58]  | I'm a poor choice.
+[59]  | I don't believe it would be a stretch to say the feeling is mutual.
+[60]  | In all probability, we will defeat you!
+[61]  | Your feeble efforts only prolong the inevitable!
+[62]  | 
+[63]  | I find it to be exhilarating!
+[64]  | Everything appears to be going in our favor.
+[65]  | I was definitely the man for the job. I really don't know how I messed it up.
+[66]  | I'm gratified to announce the demise of that team!
+[67]  | It looks highly suspicious.
+[68]  | You don't know how long I've been waiting for you to do that!
+[69]  | Enemy in view!
+[70]  | Despite the odds, we have brought this mission to a succesful conclusion!
+[71]  | You cannot imagine what I can do with a screwdriver and a pair of pliers!
+[72]  | I never should've drunk that much coffee.
+[73]  | Were you guys planning on leaving me behind?
+[74]  | Sure.
+[75]  | This device is in dire need of repair!
+[76]  | It looks highly suspicious.
+[77]  | It looks highly suspicious.
+[78]  | Help...! I'm drowning!
+[79]  | I promise you, you won't regret this decision.
+[80]  | 
+[81]  | How shall I say this? Well, firstly, understand it is a purely business decision on my part, and while I do appreciate your business, I regret that I cannot allow you any new recruits until your account is paid.
+[82]  | You see, I regret it's come to this, but your outstanding balance is causing great financial difficulty for us, and may, I fear, render our venture insolvent.
+[83]  | I am certain you understand all the labor, the dreams and the hopes that we had instilled in M.E.R.C., and perhaps you could see to it to correct what I am hoping is only an accounting oversight and remit your balance.
+[84]  | I am most pleased to inform you that, in no small part fueled by your active patronage of M.E.R.C., we were able to secure the services of new mercenaries.
+[85]  | This, this Internet is all so new to me, and today, the main server apparently lost our routing tables. It is very complicated, but I am attempting to insure it doesn't happen again.
+[86]  | You'll have to pardon me, but at the risk of sounding forward, numerous M.E.R.C. members have perished while serving under your command. This is disturbing. I encourage you to exercise more caution with my employees.
+[87]  | I suppose it was an eventuality, but the first seems so hard to accept. Well...
+[88]  | He was, well, my business partner, the reason M.E.R.C. came into being. At least he was thoughtful enough to leave me the outstanding shares in his will.
+[89]  | I recall when we interviewed him for a position with us. He had the potential to go far, provided he continued to take his medication. It is a sad day for M.E.R.C.
+[90]  | It is with regret that I accept the news of Gasket's death. Just the other day, I had received word that his family was planning a revival for his homecoming. He was, they say, a "good old boy."
+[91]  | When we first met, he came for Thanksgiving dinner. What skill! He carved the turkey, as well as portions of the table, in five minutes. His spirit will be difficult to replace.
+[92]  | Be aware that this is a trying time for Biff. I should have mentioned that to him, Flo was everything. I fear that for the foreseeable future, Biff will likely be indisposed.
+[93]  | Somehow, and pardon me if I sound morose, but I feel a sense of comfort knowing that she and Biff are together in spirit. I had, one day, believed they would marry.
+[94]  | When critics scoffed and suggested M.E.R.C. would attract only the fringe, I would hail Gumpy as our Harvard embassador. Truly sorrowful.
+[95]  | Larry Roachburn! What a loss we all partake of this day. A fervent supporter of M.E.R.C., he will be remembered fondly by all. I suspect he'll need no embalming.
+[96]  | Allow me a moment to collect myself. Cougar. He was, without question, our top performer, someone who could champion M.E.R.C.'s cause across the world. This hits us particularly hard.
+[97]  | It is most strange how I feel about Numb's death. We conversed about this very topic, and he was undaunted at its prospect. All he requested was that his tattoos be displayed, post mortem, as art.
+[98]  | I have been advised of Bubba's death. Perhaps in this world, some individuals do not benefit from chance. I do believe Bubba was such an unfortunate. He seems to have been born that way.
+[99]  | Oh, yes, the unpleasantness of Gaston's demise. One the most impressive dossiers to ever come across my desk. And his cutting sense of humor...
+[100] | Every time I light up a Cuban cigar I shall remember that man fondly. And, that could be for some time, as he forgot three boxes in my office.
+[101] | I have heard that Larry has once again succumbed to his addictive demons. Just terrible.
+[102] | Florence has married? Perhaps we should have seen it coming. Biff has taken the news as if she were, well, dead. Poor Biff. I fear he will be indisposed for some time.

@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 011.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Enemy's about!
+[2]   | This could be our Welcoming Committee.
+[3]   | 'Tis a disaster!
+[4]   | Another beastie!
+[5]   | Good Lord! It looks like haggis... with legs!
+[6]   | 'Tis the tracks o' the big walkin' haggis... and I dinna want to see the sheep it came from.
+[7]   | Och, somethin' stirred!
+[8]   | Either someone's boilin' cabbage... or there be beasties about!
+[9]   | Steady on, Red...brace yerself for anything...
+[10]  | I keep seeing beasties out o' the corner o' me eye!
+[11]  | By God! It's the revenge o' the haggis!
+[12]  | There's something there.
+[13]  | Let's take a look at that.
+[14]  | Out o' ammo.
+[15]  | Och, Lord almighty, I'm as good as dead.
+[16]  | 
+[17]  | 
+[18]  | 
+[19]  | Am I losing ma mind?
+[20]  | Now ma gun's jamming. Somebody up there must hate me.
+[21]  | Have at you, ye scoundrels! I ain't bought the farm yit!
+[22]  | I've been thrashed within an inch o' ma life!
+[23]  | Thought I was a goner for sure that time.
+[24]  | Hate to be wastin' one.
+[25]  | Ma life's blood is trickling out o' me.
+[26]  | I canna go on. I'll die without sleep.
+[27]  | Ma lungs are killing me!
+[28]  | Better not be faking it.
+[29]  | Looks dead.
+[30]  | Bad enough to have women in combat, but a prudish Dane woman, that's goin'a wee bit too far!
+[31]  | 
+[32]  | 
+[33]  | I took out Mike! Trust a Scot to do what everybody said couldn't be done!
+[34]  | That's the most disgusting thing I've seen since ma last English pub meal.
+[35]  | 
+[36]  | I'm prepared for whatever be next.
+[37]  | There's no way in heaven or earth I'd do that.
+[38]  | If only she'd had known her place, I never would have had to do that.
+[39]  | I hope that's the biggest, ugliest thing I ever have to kill.
+[40]  | That sodger's the biggest scunner o' the whole lot.
+[41]  | I'm no one to complain, but I am.
+[42]  | Most o' these sodgers are fools with skulls full o' clapshot.
+[43]  | Enemy aircraft!
+[44]  | I had more functional equipment in the Boy Scouts!
+[45]  | I just worry we've bitten off more than we can chew, if ya know what I mean.
+[46]  | The Danes are a bunch o' puddock-faced numpties, and that's not just me opinion, it's a well known truth.
+[47]  | I be getting better at that.
+[48]  | That'll never work in a million years!
+[49]  | I knew there was no way to pull that off.
+[50]  | Och, had I but known you'd be invitin' Buns to the party, I'd not have given ye the time o' day!
+[51]  | 
+[52]  | 
+[53]  | 
+[54]  | 
+[55]  | I canna make that choice yet! Time is what I be needin'.
+[56]  | Oh, sweet mother, it's Mike! 'Tis a tragedy in the makin'!
+[57]  | I be sufferin' temporary blindness. Ma hopes it be temporary anyway.
+[58]  | Be a waste of ma time.
+[59]  | I kinda like her.
+[60]  | Enemies about. We best take heed.
+[61]  | My instincts tell me we're being watched. Keep y'er wits.
+[62]  | Left by the Gods, I tell ya.
+[63]  | 
+[64]  | Is that not the wee-lad that mum be in search of?
+[65]  | I know what ya mean, Miguel, but I'm worried the situation's got a wee bit outta yer hands. All the same, we'll do our right best by ya.
+[66]  | All gone! Cannae say I miss 'em.
+[67]  | Have they no mercy! We's been robbed.
+[68]  | Ya make yer bed and ya lie in it. I did what needed to be done.
+[69]  | Shit ma keeks!
+[70]  | I'm proud to say I stood by yer side through thick and thin, even though ya nearly killed me. Could 'ave been a wee splatter on the grass! But I dinnae die... and I had enough fun to last this Scot a lifetime.
+[71]  | Dodgers... they up and took off. Just us here now.
+[72]  | Need ma sleep. I'm no good to ya like this.
+[73]  | I'm up and right into me work.
+[74]  | Wot? Me, too!
+[75]  | Ma equipment's broke. Figures.
+[76]  | Ah.. It's been jerried! I could take it apart.
+[77]  | Look, something isn't right here.
+[78]  | I gonna... drown 'ere...
+[79]  | This is the end of me path. What be in the plans?
+[80]  | 
+[81]  | No, thank ye, I ken all about ye and yer losing propositions.
+[82]  | Sure, I'll sign up with ye. The next thing you know, I'm waking up dead! No chance.
+[83]  | What, and miss the Eastern Division Curling Championships? I think not!
+[84]  | I've got an appointment at the Hair Club for Scotsmen. You've got to give me more advance warning.
+[85]  | This is yer bomb man, Ernie Spragg, with detonations for all occasions and where no explosion is too large or too small. Leave me yer name and number, and I'll get back to ye post-haste!
+[86]  | I could tell ye haven't been satisfied with the job I was doing. I dinnae blame ye for not wanting me on yer team. In fact, I respect ye for letting me go. So long, then.
+[87]  | I have two problems: I dinnae fight alongside Danes, and I dinnae like guns in the hands of women. And you got a Danish woman on yer team, so what does that tell ye?
+[88]  | 
+[89]  | 
+[90]  | Guess we're about at the end o' ma contract. Ye dinnae want me to keep working for ye, do ye?
+[91]  | Oh! Well, I'll be happy to keep working with ye. Didn't think ye wanted me back.
+[92]  | Okay. I'll do ma best for ye.
+[93]  | 
+[94]  | 
+[95]  | 
+[96]  | I dinnae think I can work for ye again. I dinnae ken why, just feeling a wee bit dejected, I guess. No point in explaining anyway.
+[97]  | Are ye deaf? I said...
+[98]  | I can't work with ye. Every penny has to be up front. I'll not be running a tab for ye, ye know.
+[99]  | I dinna ken why ye even hired me in the first place.
+[100] | Sure, I'll sign up with ye. The next thing you know, I'm waking up dead! No chance.
+[101] | I have two problems: I dinnae fight alongside Danes, and I dinnae like guns in the hands of women. And you got a Danish woman on yer team, so what does that tell ye?
+[102] | 
+[103] | 
+[104] | 
+[105] | 
+[106] | 
+[107] | Are ye deaf? I said...
+[108] | I can't work with ye. Every penny has to be up front. I'll not be running a tab for ye, ye know.
+[109] | Aye? I'm here, talk to me!
+[110] | If yer lookin' to make things blow up real good, ya needn't look any farther than ol' Red Spragg!
+[111] | We be burnin' daylight!
+[112] | And may I ask what ye'd be needin'?
+[113] | Yer wastin' my time! Call me when ye figure out what ye want!
+[114] | I'm tellin' ye now, that blasted Dane Buns puts me in a lather. The more I'm around her, the less I'll be likin' it.
+[115] | 
+[116] | Wanted to mention to ya that ma tour of duty is nearly up.
+[117] | Ya be pleased to know that I'm getting better at this. And so have granted meself a slight increase in pay.

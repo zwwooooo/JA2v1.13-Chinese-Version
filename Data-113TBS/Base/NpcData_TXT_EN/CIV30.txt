@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV30.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Do something. It's very dangerous.
+[2]  | All of us will die!
+[3]  | Kill them before they kill us.
+[4]  | Be careful. And watch where you shoot.
+[5]  | You must stop this. We are all in danger.
+[6]  | Protect the innocent. Please.
+[7]  | Stop the shooting!
+[8]  | Our town is a battlefield.
+[9]  | Be done with them quickly, before more civilians die.
+[10] | We are caught in the middle. Do something!
+[11] | You must take control of the situation.
+[12] | This country is crazy.
+[13] | Bullets! Everywhere bullets.
+[14] | Can't something be done? We are in the middle of a war.
+[15] | Get away. You are a target.

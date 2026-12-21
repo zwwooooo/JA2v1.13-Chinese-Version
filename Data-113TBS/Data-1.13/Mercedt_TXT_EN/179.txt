@@ -1,79 +1,87 @@
-There's someone looking to die.
-This one's gonna die with surprise plastered across the face.
-Which one to choose?
-I found something to shoot.
-I found something to shoot.
-Did you lose it for a minute?
-I'm getting really paranoid.
-I'm getting really paranoid.
-I'm expierencing anxiety build-up. This area looks awfully suspicious.
-Yeah. Right.
-Which one to choose?
-What's this?
-I wonder who this belongs to?
-I got no ammo, and I'm getting really paranoid.
-This is it... I'm dying. So peaceful. So many colors...
-Larry always was a little accident-prone. I might even miss him.
-
-
-I was daydreaming and now... I'm confused.
-This gun! Useless...
-I don't scare that easily.
-I felt rushed.
-The nerve of this guy! Shooting at me.
-I don't mind firing for nothing...
-Oh neat. I'm bleeding.
-I doubt I'll sleep tonight.
-I have no energy.
-It's such a let down when they finally die...
-It's such a let down when they finally die...
-The voice on that Sparky just drives me insane.
-
-
-Hang on! I think he's still breathing.
-You only made one mistake! Being here.
-What a day. My!
-Boring, boring, boring. I'm not spillng my fair share of blood.
-Forget it.
-You know what's strange? I can never remember how many people I killed.
-I think I've just heard a fat lady singing.
-Wait till your mom meets me.
-If I was you, I'd start looking underneath my bunk.
-I got a real hankerin'... to kill somebody...
-
-This is a piece of useless junk. We should just chuck it.
-Alright. You're my paycheck. Just don't tell me we're wearing yellow.
-I like to kill. I even like to watch killings. But when I don't get to do enough of my own killing, I don't go back. Ever.
-My old man wouldn't even let me light the barbecue.
-He's crazier than me! I've gotta get out of here.
-You're a loser.
-If I, like... hear that, like... Sparky chick's voice again, I'm gonna, like, blow her freakin' brains out!
-
-Larry's the man. He's almost gifted.
-
-
-Your time is up. I've had it with you.
-I'm gonna kill you! Then I'm gonna eat you! I'm gonna start with your ears. They're the best part when you know how to cook 'em. Crispy... not burned.
-I'll never forget this.
-Yeah. Just what was your point?
-You know any women?
-I'd never miss the chance to get in on a good shootin'!
-Hang on. The job ain't done... till I say it's done.
-
-It must be Christmas!
-Loser.
-I can't get out of this hellhole fast enough.
-Everyone on that team... is dead.
-I just love for somebody to try and get this off of us.
-Did you lose it for a minute?
-Dogs of war!
-I find this whole mission thing... a real distraction. But now that it's done, we can go back to killin' people... right?
-We can clean our guns now. Don't think we'll be seeing any more of them for a while.
-
-It's time to go back.
-I guess.
-This is a piece of useless junk. We should just chuck it.
-It's wired. But it's an amateur job.
-We step in the wrong place - and it's ka-blooey!
-What a rush! I'm about to drown...
-If I don't spot something to shoot soon, I'm gonna shoot myself.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 179.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 79   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | There's someone looking to die.
+[2]  | This one's gonna die with surprise plastered across the face.
+[3]  | Which one to choose?
+[4]  | I found something to shoot.
+[5]  | I found something to shoot.
+[6]  | Did you lose it for a minute?
+[7]  | I'm getting really paranoid.
+[8]  | I'm getting really paranoid.
+[9]  | I'm expierencing anxiety build-up. This area looks awfully suspicious.
+[10] | Yeah. Right.
+[11] | Which one to choose?
+[12] | What's this?
+[13] | I wonder who this belongs to?
+[14] | I got no ammo, and I'm getting really paranoid.
+[15] | This is it... I'm dying. So peaceful. So many colors...
+[16] | Larry always was a little accident-prone. I might even miss him.
+[17] | 
+[18] | 
+[19] | I was daydreaming and now... I'm confused.
+[20] | This gun! Useless...
+[21] | I don't scare that easily.
+[22] | I felt rushed.
+[23] | The nerve of this guy! Shooting at me.
+[24] | I don't mind firing for nothing...
+[25] | Oh neat. I'm bleeding.
+[26] | I doubt I'll sleep tonight.
+[27] | I have no energy.
+[28] | It's such a let down when they finally die...
+[29] | It's such a let down when they finally die...
+[30] | The voice on that Sparky just drives me insane.
+[31] | 
+[32] | 
+[33] | Hang on! I think he's still breathing.
+[34] | You only made one mistake! Being here.
+[35] | What a day. My!
+[36] | Boring, boring, boring. I'm not spillng my fair share of blood.
+[37] | Forget it.
+[38] | You know what's strange? I can never remember how many people I killed.
+[39] | I think I've just heard a fat lady singing.
+[40] | Wait till your mom meets me.
+[41] | If I was you, I'd start looking underneath my bunk.
+[42] | I got a real hankerin'... to kill somebody...
+[43] | 
+[44] | This is a piece of useless junk. We should just chuck it.
+[45] | Alright. You're my paycheck. Just don't tell me we're wearing yellow.
+[46] | I like to kill. I even like to watch killings. But when I don't get to do enough of my own killing, I don't go back. Ever.
+[47] | My old man wouldn't even let me light the barbecue.
+[48] | He's crazier than me! I've gotta get out of here.
+[49] | You're a loser.
+[50] | If I, like... hear that, like... Sparky chick's voice again, I'm gonna, like, blow her freakin' brains out!
+[51] | 
+[52] | Larry's the man. He's almost gifted.
+[53] | 
+[54] | 
+[55] | Your time is up. I've had it with you.
+[56] | I'm gonna kill you! Then I'm gonna eat you! I'm gonna start with your ears. They're the best part when you know how to cook 'em. Crispy... not burned.
+[57] | I'll never forget this.
+[58] | Yeah. Just what was your point?
+[59] | You know any women?
+[60] | I'd never miss the chance to get in on a good shootin'!
+[61] | Hang on. The job ain't done... till I say it's done.
+[62] | 
+[63] | It must be Christmas!
+[64] | Loser.
+[65] | I can't get out of this hellhole fast enough.
+[66] | Everyone on that team... is dead.
+[67] | I just love for somebody to try and get this off of us.
+[68] | Did you lose it for a minute?
+[69] | Dogs of war!
+[70] | I find this whole mission thing... a real distraction. But now that it's done, we can go back to killin' people... right?
+[71] | We can clean our guns now. Don't think we'll be seeing any more of them for a while.
+[72] | 
+[73] | It's time to go back.
+[74] | I guess.
+[75] | This is a piece of useless junk. We should just chuck it.
+[76] | It's wired. But it's an amateur job.
+[77] | We step in the wrong place - and it's ka-blooey!
+[78] | What a rush! I'm about to drown...
+[79] | If I don't spot something to shoot soon, I'm gonna shoot myself.

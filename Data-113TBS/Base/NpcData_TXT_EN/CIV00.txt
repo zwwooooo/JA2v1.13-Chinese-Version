@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV00.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | My family is starving.
+[2]  | I am starving.
+[3]  | My life is a shambles.
+[4]  | I have very little means to survive.
+[5]  | I used to work for a living, now I beg.
+[6]  | I'm poor.
+[7]  | I need money for food.
+[8]  | Do you have any food to spare?
+[9]  | I'm sorry... but I'm hungry.
+[10] | I must eat soon.
+[11] | I hope you can change this country. I don't want to be a beggar forever.
+[12] | I need to buy medicine for my daughter.
+[13] | I wish I was healthy like you.
+[14] | Please don't hurt me - I'm only a beggar.
+[15] | I am so tired of begging for food.

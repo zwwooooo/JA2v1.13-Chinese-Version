@@ -1,46 +1,50 @@
-0:STRUCTURESLIST/STRUCTURE[0]/szTileSetDisplayName:气瓶
-1:STRUCTURESLIST/STRUCTURE[1]/szTileSetDisplayName:家具
-2:STRUCTURESLIST/STRUCTURE[2]/szTileSetDisplayName:沙袋
-3:STRUCTURESLIST/STRUCTURE[3]/szTileSetDisplayName:雪沙袋
-4:STRUCTURESLIST/STRUCTURE[4]/szTileSetDisplayName:箱子
-5:STRUCTURESLIST/STRUCTURE[5]/szTileSetDisplayName:桶
-6:STRUCTURESLIST/STRUCTURE[6]/szTileSetDisplayName:桶
-7:STRUCTURESLIST/STRUCTURE[7]/szTileSetDisplayName:桶
-8:STRUCTURESLIST/STRUCTURE[8]/szTileSetDisplayName:轮胎
-9:STRUCTURESLIST/STRUCTURE[9]/szTileSetDisplayName:家具
-10:STRUCTURESLIST/STRUCTURE[10]/szTileSetDisplayName:家具
-11:STRUCTURESLIST/STRUCTURE[11]/szTileSetDisplayName:家具
-12:STRUCTURESLIST/STRUCTURE[12]/szTileSetDisplayName:家具
-13:STRUCTURESLIST/STRUCTURE[13]/szTileSetDisplayName:家具
-14:STRUCTURESLIST/STRUCTURE[14]/szTileSetDisplayName:家具
-15:STRUCTURESLIST/STRUCTURE[15]/szTileSetDisplayName:桶
-16:STRUCTURESLIST/STRUCTURE[16]/szTileSetDisplayName:瓦砾
-17:STRUCTURESLIST/STRUCTURE[17]/szTileSetDisplayName:椅子
-18:STRUCTURESLIST/STRUCTURE[18]/szTileSetDisplayName:椅子
-19:STRUCTURESLIST/STRUCTURE[19]/szTileSetDisplayName:储物柜
-20:STRUCTURESLIST/STRUCTURE[20]/szTileSetDisplayName:家具
-21:STRUCTURESLIST/STRUCTURE[21]/szTileSetDisplayName:破旧家具
-22:STRUCTURESLIST/STRUCTURE[22]/szTileSetDisplayName:储物柜
-23:STRUCTURESLIST/STRUCTURE[23]/szTileSetDisplayName:椅子
-24:STRUCTURESLIST/STRUCTURE[24]/szTileSetDisplayName:储物柜
-25:STRUCTURESLIST/STRUCTURE[25]/szTileSetDisplayName:家具
-26:STRUCTURESLIST/STRUCTURE[26]/szTileSetDisplayName:家具
-27:STRUCTURESLIST/STRUCTURE[27]/szTileSetDisplayName:家具
-28:STRUCTURESLIST/STRUCTURE[28]/szTileSetDisplayName:桶
-29:STRUCTURESLIST/STRUCTURE[29]/szTileSetDisplayName:家具
-30:STRUCTURESLIST/STRUCTURE[30]/szTileSetDisplayName:家具
-31:STRUCTURESLIST/STRUCTURE[31]/szTileSetDisplayName:椅子
-32:STRUCTURESLIST/STRUCTURE[32]/szTileSetDisplayName:气瓶
-33:STRUCTURESLIST/STRUCTURE[33]/szTileSetDisplayName:家具
-34:STRUCTURESLIST/STRUCTURE[34]/szTileSetDisplayName:旧家具
-35:STRUCTURESLIST/STRUCTURE[35]/szTileSetDisplayName:精致装饰品
-36:STRUCTURESLIST/STRUCTURE[36]/szTileSetDisplayName:精美家具
-37:STRUCTURESLIST/STRUCTURE[37]/szTileSetDisplayName:天鹅绒椅子
-38:STRUCTURESLIST/STRUCTURE[38]/szTileSetDisplayName:家具
-39:STRUCTURESLIST/STRUCTURE[39]/szTileSetDisplayName:家具
-40:STRUCTURESLIST/STRUCTURE[40]/szTileSetDisplayName:椅子
-41:STRUCTURESLIST/STRUCTURE[41]/szTileSetDisplayName:容器
-42:STRUCTURESLIST/STRUCTURE[42]/szTileSetDisplayName:家具
-43:STRUCTURESLIST/STRUCTURE[43]/szTileSetDisplayName:包裹
-44:STRUCTURESLIST/STRUCTURE[44]/szTileSetDisplayName:包裹
-45:STRUCTURESLIST/STRUCTURE[45]/szTileSetDisplayName:箱子
+# JA2v113XmlTools TXT v1
+# 文件: Items/StructureMove.xml
+# 规则: 标识=szTileSetName 条目=STRUCTURESLIST/STRUCTURE 字段=szTileSetDisplayName
+# ID	字段	译文
+ASTUFF1.sti	szTileSetDisplayName	气瓶
+BASEFRN1.sti	szTileSetDisplayName	家具
+sandbag.sti	szTileSetDisplayName	沙袋
+SNOW_BAG.sti	szTileSetDisplayName	雪沙袋
+2CRATE.sti	szTileSetDisplayName	箱子
+2DRUMS.sti	szTileSetDisplayName	桶
+DRUM_01.sti	szTileSetDisplayName	桶
+drum_02.sti	szTileSetDisplayName	桶
+dump.sti	szTileSetDisplayName	轮胎
+FLAT_R3.sti	szTileSetDisplayName	家具
+FURN_4.sti	szTileSetDisplayName	家具
+FURN_5.sti	szTileSetDisplayName	家具
+FURN_6.sti	szTileSetDisplayName	家具
+FURN_7.sti	szTileSetDisplayName	家具
+FURN_8.sti	szTileSetDisplayName	家具
+FURN_MIX.sti	szTileSetDisplayName	桶
+GASTUF1.sti	szTileSetDisplayName	瓦砾
+G-FURN.sti	szTileSetDisplayName	椅子
+G-FURNX.sti	szTileSetDisplayName	椅子
+H-FURN1.sti	szTileSetDisplayName	储物柜
+H-FURN2.sti	szTileSetDisplayName	家具
+HILFURN1.sti	szTileSetDisplayName	破旧家具
+JAILSTUF.sti	szTileSetDisplayName	储物柜
+JAILSTF2.sti	szTileSetDisplayName	Chair
+JAILSTF3.sti	szTileSetDisplayName	储物柜
+LAWLESS.sti	szTileSetDisplayName	Furniture
+LAWLESS2.sti	szTileSetDisplayName	家具
+LAWLESS4.sti	szTileSetDisplayName	家具
+I_CRATES.sti	szTileSetDisplayName	桶
+M-FURN1.sti	szTileSetDisplayName	家具
+M-FURN3.sti	szTileSetDisplayName	家具
+M-FURN4.sti	szTileSetDisplayName	椅子
+M-OUT2.sti	szTileSetDisplayName	气瓶
+O_FURN.sti	szTileSetDisplayName	家具
+OLD_FURN.sti	szTileSetDisplayName	破旧家具
+P-FURN1.sti	szTileSetDisplayName	精致装饰品
+P-FURN2.sti	szTileSetDisplayName	精美家具
+P-FURN3.sti	szTileSetDisplayName	天鹅绒椅子
+P-FURN4.sti	szTileSetDisplayName	Furniture
+SCHOOL.sti	szTileSetDisplayName	家具
+SEWFURN.sti	szTileSetDisplayName	椅子
+SHOP.sti	szTileSetDisplayName	容器
+TR_FURN1.sti	szTileSetDisplayName	家具
+WORKSHOP.sti	szTileSetDisplayName	包裹
+WORKSHP2.sti	szTileSetDisplayName	包裹
+WP_STUF1.sti	szTileSetDisplayName	箱子

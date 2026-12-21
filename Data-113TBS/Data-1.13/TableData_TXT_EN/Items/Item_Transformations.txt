@@ -1,86 +1,96 @@
-194:TRANSFORMATIONS_LIST/TRANSFORM[0]/szMenuRowText:Tear apart
-194:TRANSFORMATIONS_LIST/TRANSFORM[0]/szTooltipText:Tear this T-Shirt into two pieces of cloth.
-195:TRANSFORMATIONS_LIST/TRANSFORM[1]/szMenuRowText:Tear apart
-195:TRANSFORMATIONS_LIST/TRANSFORM[1]/szTooltipText:Tear this T-Shirt into two pieces of cloth.
-296:TRANSFORMATIONS_LIST/TRANSFORM[2]/szMenuRowText:Tear apart
-296:TRANSFORMATIONS_LIST/TRANSFORM[2]/szTooltipText:Tear this T-Shirt into two pieces of cloth.
-950:TRANSFORMATIONS_LIST/TRANSFORM[3]/szMenuRowText:ON
-950:TRANSFORMATIONS_LIST/TRANSFORM[3]/szTooltipText:Switch on flashlight.
-1015:TRANSFORMATIONS_LIST/TRANSFORM[4]/szMenuRowText:Build mode
-1015:TRANSFORMATIONS_LIST/TRANSFORM[4]/szTooltipText:Ready for building.
-1528:TRANSFORMATIONS_LIST/TRANSFORM[5]/szMenuRowText:Remove tripwire
-1528:TRANSFORMATIONS_LIST/TRANSFORM[5]/szTooltipText:Remove tripwire from stun grenade.
-1529:TRANSFORMATIONS_LIST/TRANSFORM[6]/szMenuRowText:Remove tripwire
-1529:TRANSFORMATIONS_LIST/TRANSFORM[6]/szTooltipText:Remove tripwire from tear gas grenade.
-1530:TRANSFORMATIONS_LIST/TRANSFORM[7]/szMenuRowText:Remove tripwire
-1530:TRANSFORMATIONS_LIST/TRANSFORM[7]/szTooltipText:Remove tripwire from mustard gas grenade.
-1531:TRANSFORMATIONS_LIST/TRANSFORM[8]/szMenuRowText:Remove tripwire
-1531:TRANSFORMATIONS_LIST/TRANSFORM[8]/szTooltipText:Remove tripwire from mini grenade.
-1532:TRANSFORMATIONS_LIST/TRANSFORM[9]/szMenuRowText:Remove tripwire
-1532:TRANSFORMATIONS_LIST/TRANSFORM[9]/szTooltipText:Remove tripwire from MK2 grenade.
-1533:TRANSFORMATIONS_LIST/TRANSFORM[10]/szMenuRowText:Remove tripwire
-1533:TRANSFORMATIONS_LIST/TRANSFORM[10]/szTooltipText:Remove tripwire from emergency flare.
-1534:TRANSFORMATIONS_LIST/TRANSFORM[11]/szMenuRowText:Remove tripwire
-1534:TRANSFORMATIONS_LIST/TRANSFORM[11]/szTooltipText:Remove tripwire from smoke grenade.
-1543:TRANSFORMATIONS_LIST/TRANSFORM[12]/szMenuRowText:Combat mode
-1543:TRANSFORMATIONS_LIST/TRANSFORM[12]/szTooltipText:Ready for combat.
-1591:TRANSFORMATIONS_LIST/TRANSFORM[13]/szMenuRowText:Transform tripwire
-1591:TRANSFORMATIONS_LIST/TRANSFORM[13]/szTooltipText:Make tripwire stackable.
-1592:TRANSFORMATIONS_LIST/TRANSFORM[14]/szMenuRowText:Transform tripwire
-1592:TRANSFORMATIONS_LIST/TRANSFORM[14]/szTooltipText:Make tripwire stackable.
-1593:TRANSFORMATIONS_LIST/TRANSFORM[15]/szMenuRowText:Transform tripwire
-1593:TRANSFORMATIONS_LIST/TRANSFORM[15]/szTooltipText:Make tripwire stackable.
-1594:TRANSFORMATIONS_LIST/TRANSFORM[16]/szMenuRowText:Transform tripwire
-1594:TRANSFORMATIONS_LIST/TRANSFORM[16]/szTooltipText:Make tripwire stackable.
-1595:TRANSFORMATIONS_LIST/TRANSFORM[17]/szMenuRowText:Transform tripwire
-1595:TRANSFORMATIONS_LIST/TRANSFORM[17]/szTooltipText:Make tripwire stackable.
-1596:TRANSFORMATIONS_LIST/TRANSFORM[18]/szMenuRowText:Transform tripwire
-1596:TRANSFORMATIONS_LIST/TRANSFORM[18]/szTooltipText:Make tripwire stackable.
-1597:TRANSFORMATIONS_LIST/TRANSFORM[19]/szMenuRowText:Transform tripwire
-1597:TRANSFORMATIONS_LIST/TRANSFORM[19]/szTooltipText:Make tripwire stackable.
-1598:TRANSFORMATIONS_LIST/TRANSFORM[20]/szMenuRowText:Transform tripwire
-1598:TRANSFORMATIONS_LIST/TRANSFORM[20]/szTooltipText:Make tripwire stackable.
-1599:TRANSFORMATIONS_LIST/TRANSFORM[21]/szMenuRowText:Transform tripwire
-1599:TRANSFORMATIONS_LIST/TRANSFORM[21]/szTooltipText:Make tripwire stackable.
-1600:TRANSFORMATIONS_LIST/TRANSFORM[22]/szMenuRowText:Transform tripwire
-1600:TRANSFORMATIONS_LIST/TRANSFORM[22]/szTooltipText:Make tripwire stackable.
-1601:TRANSFORMATIONS_LIST/TRANSFORM[23]/szMenuRowText:Transform tripwire
-1601:TRANSFORMATIONS_LIST/TRANSFORM[23]/szTooltipText:Make tripwire stackable.
-1602:TRANSFORMATIONS_LIST/TRANSFORM[24]/szMenuRowText:Transform tripwire
-1602:TRANSFORMATIONS_LIST/TRANSFORM[24]/szTooltipText:Make tripwire stackable.
-1603:TRANSFORMATIONS_LIST/TRANSFORM[25]/szMenuRowText:Transform tripwire
-1603:TRANSFORMATIONS_LIST/TRANSFORM[25]/szTooltipText:Make tripwire stackable.
-1604:TRANSFORMATIONS_LIST/TRANSFORM[26]/szMenuRowText:Transform tripwire
-1604:TRANSFORMATIONS_LIST/TRANSFORM[26]/szTooltipText:Make tripwire stackable.
-1605:TRANSFORMATIONS_LIST/TRANSFORM[27]/szMenuRowText:Transform tripwire
-1605:TRANSFORMATIONS_LIST/TRANSFORM[27]/szTooltipText:Make tripwire stackable.
-1635:TRANSFORMATIONS_LIST/TRANSFORM[28]/szMenuRowText:OFF
-1635:TRANSFORMATIONS_LIST/TRANSFORM[28]/szTooltipText:Switch off flashlight.
-1636:TRANSFORMATIONS_LIST/TRANSFORM[29]/szMenuRowText:ON
-1636:TRANSFORMATIONS_LIST/TRANSFORM[29]/szTooltipText:Switch on flashlight.
-1637:TRANSFORMATIONS_LIST/TRANSFORM[30]/szMenuRowText:OFF
-1637:TRANSFORMATIONS_LIST/TRANSFORM[30]/szTooltipText:Switch off flashlight.
-1722:TRANSFORMATIONS_LIST/TRANSFORM[31]/szMenuRowText:Separate Stacks
-1722:TRANSFORMATIONS_LIST/TRANSFORM[31]/szTooltipText:Separate into 2 small stacks.
-1723:TRANSFORMATIONS_LIST/TRANSFORM[32]/szMenuRowText:Separate Stacks
-1723:TRANSFORMATIONS_LIST/TRANSFORM[32]/szTooltipText:Separate into 2 medium stacks.
-1723:TRANSFORMATIONS_LIST/TRANSFORM[33]/szMenuRowText:Separate Stacks
-1723:TRANSFORMATIONS_LIST/TRANSFORM[33]/szTooltipText:Separate into 1 medium and 2 small stacks.
-1723:TRANSFORMATIONS_LIST/TRANSFORM[34]/szMenuRowText:Separate Stacks
-1723:TRANSFORMATIONS_LIST/TRANSFORM[34]/szTooltipText:Separate into 4 small stacks.
-1008:TRANSFORMATIONS_LIST/TRANSFORM[35]/szMenuRowText:Fold stock
-1008:TRANSFORMATIONS_LIST/TRANSFORM[35]/szTooltipText:Fold stock.
-1745:TRANSFORMATIONS_LIST/TRANSFORM[36]/szMenuRowText:Unfold stock
-1745:TRANSFORMATIONS_LIST/TRANSFORM[36]/szTooltipText:Unfold stock.
-1746:TRANSFORMATIONS_LIST/TRANSFORM[37]/szMenuRowText:Fold stock
-1746:TRANSFORMATIONS_LIST/TRANSFORM[37]/szTooltipText:Fold stock.
-1747:TRANSFORMATIONS_LIST/TRANSFORM[38]/szMenuRowText:Unfold stock
-1747:TRANSFORMATIONS_LIST/TRANSFORM[38]/szTooltipText:Unfold stock.
-1009:TRANSFORMATIONS_LIST/TRANSFORM[39]/szMenuRowText:Retract stock
-1009:TRANSFORMATIONS_LIST/TRANSFORM[39]/szTooltipText:Retract stock.
-1748:TRANSFORMATIONS_LIST/TRANSFORM[40]/szMenuRowText:Extend stock
-1748:TRANSFORMATIONS_LIST/TRANSFORM[40]/szTooltipText:Extend stock.
-1749:TRANSFORMATIONS_LIST/TRANSFORM[41]/szMenuRowText:Retract stock
-1749:TRANSFORMATIONS_LIST/TRANSFORM[41]/szTooltipText:Retract stock.
-1750:TRANSFORMATIONS_LIST/TRANSFORM[42]/szMenuRowText:Extend stock
-1750:TRANSFORMATIONS_LIST/TRANSFORM[42]/szTooltipText:Extend stock.
+# JA2v113XmlTools TXT v1
+# 文件: Items/Item_Transformations.xml
+# 规则: 标识=usItem 条目=TRANSFORMATIONS_LIST/TRANSFORM 字段=szMenuRowText,szTooltipText
+# ID	字段	译文
+194	szMenuRowText	Tear apart
+194	szTooltipText	Tear this T-Shirt into two pieces of cloth.
+195	szMenuRowText	Tear apart
+195	szTooltipText	Tear this T-Shirt into two pieces of cloth.
+296	szMenuRowText	Tear apart
+296	szTooltipText	Tear this T-Shirt into two pieces of cloth.
+950	szMenuRowText	ON
+950	szTooltipText	Switch on flashlight.
+1015	szMenuRowText	Build mode
+1015	szTooltipText	Ready for building.
+1528	szMenuRowText	Remove tripwire
+1528	szTooltipText	Remove tripwire from stun grenade.
+1529	szMenuRowText	Remove tripwire
+1529	szTooltipText	Remove tripwire from tear gas grenade.
+1530	szMenuRowText	Remove tripwire
+1530	szTooltipText	Remove tripwire from mustard gas grenade.
+1531	szMenuRowText	Remove tripwire
+1531	szTooltipText	Remove tripwire from mini grenade.
+1532	szMenuRowText	Remove tripwire
+1532	szTooltipText	Remove tripwire from MK2 grenade.
+1533	szMenuRowText	Remove tripwire
+1533	szTooltipText	Remove tripwire from emergency flare.
+1534	szMenuRowText	Remove tripwire
+1534	szTooltipText	Remove tripwire from smoke grenade.
+1543	szMenuRowText	Combat mode
+1543	szTooltipText	Ready for combat.
+1584	szMenuRowText	Transform Claymore
+1584	szTooltipText	Accept attachments and be stackable.
+1585	szMenuRowText	Transform Claymore
+1585	szTooltipText	Accept attachments and be stackable.
+1586	szMenuRowText	Transform Claymore
+1586	szTooltipText	Accept attachments and be stackable.
+1587	szMenuRowText	Transform Claymore
+1587	szTooltipText	Accept attachments and be stackable.
+1588	szMenuRowText	Transform Claymore
+1588	szTooltipText	Accept attachments and be stackable.
+1589	szMenuRowText	Transform Claymore
+1589	szTooltipText	Accept attachments and be stackable.
+1590	szMenuRowText	Transform Claymore
+1590	szTooltipText	Accept attachments and be stackable.
+1591	szMenuRowText	Restore tripwire
+1591	szTooltipText	Make tripwire attachable and stackable.
+1592	szMenuRowText	Restore tripwire
+1592	szTooltipText	Make tripwire attachable and stackable.
+1593	szMenuRowText	Restore tripwire
+1593	szTooltipText	Make tripwire attachable and stackable.
+1594	szMenuRowText	Restore tripwire
+1594	szTooltipText	Make tripwire attachable and stackable.
+1595	szMenuRowText	Restore tripwire
+1595	szTooltipText	Make tripwire attachable and stackable.
+1596	szMenuRowText	Restore tripwire
+1596	szTooltipText	Make tripwire attachable and stackable.
+1597	szMenuRowText	Restore tripwire
+1597	szTooltipText	Make tripwire attachable and stackable.
+1598	szMenuRowText	Restore tripwire
+1598	szTooltipText	Make tripwire attachable and stackable.
+1599	szMenuRowText	Restore tripwire
+1599	szTooltipText	Make tripwire attachable and stackable.
+1600	szMenuRowText	Restore tripwire
+1600	szTooltipText	Make tripwire attachable and stackable.
+1601	szMenuRowText	Restore tripwire
+1601	szTooltipText	Make tripwire attachable and stackable.
+1602	szMenuRowText	Restore tripwire
+1602	szTooltipText	Make tripwire attachable and stackable.
+1603	szMenuRowText	Restore tripwire
+1603	szTooltipText	Make tripwire attachable and stackable.
+1604	szMenuRowText	Restore tripwire
+1604	szTooltipText	Make tripwire attachable and stackable.
+1605	szMenuRowText	Restore tripwire
+1605	szTooltipText	Make tripwire attachable and stackable.
+1635	szMenuRowText	OFF
+1635	szTooltipText	Switch off flashlight.
+1636	szMenuRowText	ON
+1636	szTooltipText	Switch on flashlight.
+1637	szMenuRowText	OFF
+1637	szTooltipText	Switch off flashlight.
+1008	szMenuRowText	Fold stock
+1008	szTooltipText	Fold stock.
+1745	szMenuRowText	Unfold stock
+1745	szTooltipText	Unfold stock.
+1746	szMenuRowText	Fold stock
+1746	szTooltipText	Fold stock.
+1747	szMenuRowText	Unfold stock
+1747	szTooltipText	Unfold stock.
+1009	szMenuRowText	Retract stock
+1009	szTooltipText	Retract stock.
+1748	szMenuRowText	Extend stock
+1748	szTooltipText	Extend stock.
+1749	szMenuRowText	Retract stock
+1749	szTooltipText	Retract stock.
+1750	szMenuRowText	Extend stock
+1750	szTooltipText	Extend stock.

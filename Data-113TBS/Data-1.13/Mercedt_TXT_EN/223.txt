@@ -1,117 +1,125 @@
-I got an enemy sighted up and ready for a box!
-I've got an enemy in sight! Still hasn't seen me.
-I've got my hands full here!
-Spotted one!
-Spotted one!
-Well well!
-I'm not sure about this... Something's wrong.
-Well well!
-You should order more body bags!
-I don't feel much like it.
-I've got my hands full here!
-I see something here.
-I see something here.
-I need some lead. And I need it now!
-Need help... I'm fading fast!
-Mike... Mike... Answer me, Mike... Ah geez!
-
-
-
-Crap! My gun won't fire!
-I'm taking heat here! I want to build a little fire of my own!
-We got screwed bad!
-They got screwed bad!
-Nobody could make that shot from here!
-I'm bleeding...
-I'm out of here...
-I'm out of breath...
-Kiss my rifle butt!
-I wish they were all this easy.
-Killing Larry will get me back into my old man's good books.
-
-
-Mike... Mike... Answer me, Mike... Ah geez!
-I've been luckier.
-You're going to be sorry you messed with me!
-I knew with me around... The job would get done.
-I don't do that kind of thing!
-You deserve it!
-Kiss my rifle butt!
-I'm gonna make this guy sorry he ever messed with me!
-We made out like bandits!
-Is this the best you can do?
-This place is going to blow!
-This thing's a piece of garbage! Doesn't anything work around here?
-
-
-Consider yourself lucky...
-Get your hands off me!
-That can't be right!
-Lookie, lookie! It's my loser brother, Larry.
-
-Mike's my idol!
-
-
-We tried to work it out. Didn't happen... Don't bother me anymore.
-Crraaap...it's Mike. I don't want to do this... Mike's my idol!
-I'm taking it here!
-I'm not good at this kind of stuff!
-You're in the right neighborhood.
-You can open your eyes now!
-I think we got the last one around here.
-
-Kiss my rifle butt!
-
-With me in charge, you can count on it.
-Ya... We did it!
-I'm a little concerned...
-She's DEAD?
-Well well!
-With me on your side, they didn't have a chance!
-That's one group less.
-Don't bother me anymore.
-It's your lucky day. We're on!
-I should have brought a book.
-This thing is a piece of garbage! Doesn't anything work around here?
-This locale looks suspicious..
-The ground looks suspicious.
-I can't breathe... I'm DRO...WNING!
-I'll have to get more specific directions!
-
-I'd never join up with someone І like you!
-Forget this... You're not taking me serious enough.
-You're a loser!
-I'm outta here! You can't even get a decent haircut for that kind of money.
-Well... Well... Busy, busy! I've got too many options. I'll join up with the team willing to put up the most cash, right now!
-It wasn't that bad working for you. I guess if you need my services again you can call.
-Get rid of my brother, pill-head Larry, or I'm І out of here!
-
-
-Your amount was matched. We'll go again. This time make me proud!
-Fortunate for you, money is tight right now... So, I'll take it!
-I'll join even though you don't deserve me!
-I'm a little concerned. Mike says you're quick with the axe.
-
-
-What about the money you already owe me? You give me three times what you you owe up-front and I'll go back!
-Try listening...
-You're stiffing a Roachburn! I thought you might want to be aware of that!
-You stiffed a Roachburn, and now that I have the money... This Roachburn's stiffing you!
-You're not even worth listening to anymore!
-Get rid of my brother, pill-head Larry, or I'm І out of here!
-
-
-I'm a little concerned. Mike says you're quick with the axe.
-
-
-Try listening...
-Had you really wanted me, you would have bid a little higher. So, too bad!
-I'm the best man for the job!
-My father wasn't badmouthing me, was he?
-I've got a bigger mouth than my father, and I'm a heck of a lot younger.
-How you planning on paying me?
-Don't bug me no more!
-I don't work with my brother, 'anything but a placebo' Larry!
-
-It's a good possibility. I'll need some time to weigh all my options.
-You seem to be a little quick with the axe. I want double my regular salary!
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 223.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | I got an enemy sighted up and ready for a box!
+[2]   | I've got an enemy in sight! Still hasn't seen me.
+[3]   | I've got my hands full here!
+[4]   | Spotted one!
+[5]   | Spotted one!
+[6]   | Well well!
+[7]   | I'm not sure about this... Something's wrong.
+[8]   | Well well!
+[9]   | You should order more body bags!
+[10]  | I don't feel much like it.
+[11]  | I've got my hands full here!
+[12]  | I see something here.
+[13]  | I see something here.
+[14]  | I need some lead. And I need it now!
+[15]  | Need help... I'm fading fast!
+[16]  | Mike... Mike... Answer me, Mike... Ah geez!
+[17]  | 
+[18]  | 
+[19]  | 
+[20]  | Crap! My gun won't fire!
+[21]  | I'm taking heat here! I want to build a little fire of my own!
+[22]  | We got screwed bad!
+[23]  | They got screwed bad!
+[24]  | Nobody could make that shot from here!
+[25]  | I'm bleeding...
+[26]  | I'm out of here...
+[27]  | I'm out of breath...
+[28]  | Kiss my rifle butt!
+[29]  | I wish they were all this easy.
+[30]  | Killing Larry will get me back into my old man's good books.
+[31]  | 
+[32]  | 
+[33]  | Mike... Mike... Answer me, Mike... Ah geez!
+[34]  | I've been luckier.
+[35]  | You're going to be sorry you messed with me!
+[36]  | I knew with me around... The job would get done.
+[37]  | I don't do that kind of thing!
+[38]  | You deserve it!
+[39]  | Kiss my rifle butt!
+[40]  | I'm gonna make this guy sorry he ever messed with me!
+[41]  | We made out like bandits!
+[42]  | Is this the best you can do?
+[43]  | This place is going to blow!
+[44]  | This thing's a piece of garbage! Doesn't anything work around here?
+[45]  | 
+[46]  | 
+[47]  | Consider yourself lucky...
+[48]  | Get your hands off me!
+[49]  | That can't be right!
+[50]  | Lookie, lookie! It's my loser brother, Larry.
+[51]  | 
+[52]  | Mike's my idol!
+[53]  | 
+[54]  | 
+[55]  | We tried to work it out. Didn't happen... Don't bother me anymore.
+[56]  | Crraaap...it's Mike. I don't want to do this... Mike's my idol!
+[57]  | I'm taking it here!
+[58]  | I'm not good at this kind of stuff!
+[59]  | You're in the right neighborhood.
+[60]  | You can open your eyes now!
+[61]  | I think we got the last one around here.
+[62]  | 
+[63]  | Kiss my rifle butt!
+[64]  | 
+[65]  | With me in charge, you can count on it.
+[66]  | Ya... We did it!
+[67]  | I'm a little concerned...
+[68]  | She's DEAD?
+[69]  | Well well!
+[70]  | With me on your side, they didn't have a chance!
+[71]  | That's one group less.
+[72]  | Don't bother me anymore.
+[73]  | It's your lucky day. We're on!
+[74]  | I should have brought a book.
+[75]  | This thing is a piece of garbage! Doesn't anything work around here?
+[76]  | This locale looks suspicious..
+[77]  | The ground looks suspicious.
+[78]  | I can't breathe... I'm DRO...WNING!
+[79]  | I'll have to get more specific directions!
+[80]  | 
+[81]  | I'd never join up with someone І like you!
+[82]  | Forget this... You're not taking me serious enough.
+[83]  | You're a loser!
+[84]  | I'm outta here! You can't even get a decent haircut for that kind of money.
+[85]  | Well... Well... Busy, busy! I've got too many options. I'll join up with the team willing to put up the most cash, right now!
+[86]  | It wasn't that bad working for you. I guess if you need my services again you can call.
+[87]  | Get rid of my brother, pill-head Larry, or I'm І out of here!
+[88]  | 
+[89]  | 
+[90]  | Your amount was matched. We'll go again. This time make me proud!
+[91]  | Fortunate for you, money is tight right now... So, I'll take it!
+[92]  | I'll join even though you don't deserve me!
+[93]  | I'm a little concerned. Mike says you're quick with the axe.
+[94]  | 
+[95]  | 
+[96]  | What about the money you already owe me? You give me three times what you you owe up-front and I'll go back!
+[97]  | Try listening...
+[98]  | You're stiffing a Roachburn! I thought you might want to be aware of that!
+[99]  | You stiffed a Roachburn, and now that I have the money... This Roachburn's stiffing you!
+[100] | You're not even worth listening to anymore!
+[101] | Get rid of my brother, pill-head Larry, or I'm І out of here!
+[102] | 
+[103] | 
+[104] | I'm a little concerned. Mike says you're quick with the axe.
+[105] | 
+[106] | 
+[107] | Try listening...
+[108] | Had you really wanted me, you would have bid a little higher. So, too bad!
+[109] | I'm the best man for the job!
+[110] | My father wasn't badmouthing me, was he?
+[111] | I've got a bigger mouth than my father, and I'm a heck of a lot younger.
+[112] | How you planning on paying me?
+[113] | Don't bug me no more!
+[114] | I don't work with my brother, 'anything but a placebo' Larry!
+[115] | 
+[116] | It's a good possibility. I'll need some time to weigh all my options.
+[117] | You seem to be a little quick with the axe. I want double my regular salary!

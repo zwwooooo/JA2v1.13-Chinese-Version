@@ -1,0 +1,88 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 057.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 80   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | See soldier.
+[2]  | I am prepared for battle.
+[3]  | I will teach them.
+[4]  | Ant beast!
+[5]  | It be an enemy I am not familiar with. I must find its weakness.
+[6]  | I must stop the ant beasts.
+[7]  | Caution! I sure I hear a voice.
+[8]  | Most revolting. It be smell of ant beast.
+[9]  | I wait for chance to meet enemy. It will come soon.
+[10] | Ant beasts be close. I must kill them to protect my people.
+[11] | Like ants, the beasts are abundant and annoying.
+[12] | I see item.
+[13] | There be item.
+[14] | My gun must be reloaded.
+[15] | I see darkness. Must see doctor... or I will die.
+[16] | The revolution has lost an important member. Carlos was my most trusted soldier.
+[17] | Ira died for cause. She will be missed by many.
+[18] | I was impressed by Shadow. He would have performed well as a member of the rebel force.
+[19] | It be unusual for me, but I am...lost.
+[20] | Must fix gun.
+[21] | They do not know they shoot at Miguel. When they stop, I will show them.
+[22] | They must try harder!
+[23] | They will not kill me. I have lived through too much.
+[24] | I do not think I can hit that.
+[25] | I have damage.
+[26] | I am too tired to think. I must sleep.
+[27] | I need time. Need break.
+[28] | Dead!
+[29] | Death to beast.
+[30] | I am most uncomfortable with Iggy on team. A traitor can never be trusted.
+[31] | 
+[32] | This woman, Buzz, she be filled with many problems. Problems we do not need.
+[33] | 
+[34] | War be most unpleasant.
+[35] | 
+[36] | I wait for direction.
+[37] | I will not obey.
+[38] | In the name of the people of Arulco, I pronounce you DEAD. There will be no burial.
+[39] | Mother of ant beasts be a nightmare I have no more.
+[40] | Person like this would not work one day for me.
+[41] | I think I like better being leader more than soldier.
+[42] | I am not always proud of my people.
+[43] | Planes! They will try to harm to us.
+[44] | I am leader of rebel force. I should not be getting such junk to use.
+[45] | 
+[46] | My father, ruler of Arulco, had much bad to say about Germans. He led our people through first war of world. I cannot accept them to this day.
+[47] | I become better.
+[48] | I do not understand. Have you touched tequila?
+[49] | It be stupid. I would not do it.
+[50] | 
+[51] | 
+[52] | Most excellent, Carlos.
+[53] | Ira, you are full of surprises.
+[54] | Shadow can teach my forces much.
+[55] | 
+[56] | 
+[57] | It not possible. I cannot see!
+[58] | I cannot do this. I have no excuse.
+[59] | It is for people like this that I give my life for country.
+[60] | Enemy forces are here.
+[61] | We have not found everyone. Enemy forces are close.
+[62] | 
+[63] | The gun is a good teacher of lessons.
+[64] | It be Joseph Graham. He be trouble. Cause his mother much pain.
+[65] | It be best that I lead my own people. I will meet you again in victory.
+[66] | Deidranna's forces be finished here. Death take them all.
+[67] | It is unacceptable to find items missing from new shipment. I do not trust Pablo. He is from family of thieves.
+[68] | Doreen, you left no choice with us. My people, they will understand what I had to do this day.
+[69] | Bloodcat! Be careful...
+[70] | I knew that you had the courage, and intelligence to lead us through. I will miss you, my friend.
+[71] | Deidranna's men flee to safety. Their time will come another day.
+[72] | I sleep. I return to work when I am finished.
+[73] | I work.
+[74] | I am included.
+[75] | This operation is too important for such poor equipment.
+[76] | Hm-mm. This trap does not fool me.
+[77] | There is danger there.
+[78] | I cannot stay... above water... Save Arulco... for me...
+[79] | As you asked, I have reached new location.
+[80] | 

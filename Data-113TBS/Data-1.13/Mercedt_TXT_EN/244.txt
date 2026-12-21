@@ -1,79 +1,87 @@
-Found one! I wanna fry this sucker!
-I wanna fry this sucker before I'm spotted.
-I'm having it out with some unfriendlies over here!
-Found one!
-I wanna fry this sucker before I'm spotted.
-If you were doing things right, there wouldn't be so many bodies!
-You could avoid the rush.
-Can taste the danger in the air! Let's be extremely careful around here.
-I don't like this! Everything's quiet. Soon I'll feel a short twinge between my shoulders and cold blood will start dripping down my back.
-Call the networks! I found the missing link!
-I'm in contact with a few!
-Found something.
-I'll take care of it.
-Need ammo! I've been caught short!
-Can't... seem to move my legs. Need aid... now.
-
-
-
-I'm slightly disoriented.
-It's jammed. I can't believe this, my gun is jammed!
-I'm caught in shell storm!
-Just take a deep breath...
-Extremely close!
-I question whether even a sharp-shooter could make that.
-I need bandaging.
-I'm pooped!
-Then again - maybe I won't.
-You asked for it!
-You asked for it!
-Goodman's a slob! He's a pig's pig. If you don't get rid of "It", I'm looking for a more civilized outfit.
-
-
-You cold-blooded, spineless wimp.
-We apologize for the damage!
-I'm pooped.
-Everything went the way we wanted it to.
-Nonsense!
-I'd say we've earned our pay.
-I can't wait to get out of here.
-I don't see any more point in talking.
-Team spirit has hit an all-time low, and the way you shuffle us around it's no wonder.
-You aren't the type of employer I wanna work for more than once.
-This isn't good!
-This thing have seemed better days.
-They're doing the PBS special on the Watergate break-in! I hear they want to interview me. Heck! They could make me a star!
-You know, not only did I served more time than anyone else involved in Watergate break-in, I served more time than all of them put together.
-I'm hoping to be hearing from a few people.
-Get your act together!
-Like always, everything I've been hoping for - falls through.
-Goodman is a creature. I don't even think he's human. When you get rid of "It", you give me a buzz.
-
-
-
-
-I've seen enough! Have you ever actually paid anyone?
-He should be put down like a dog.
-This isn't good!
-I ain't making any progress!
-No problem. It wasn't your fault.
-It's simply a question of time!
-Come on out, so we can get this over with!
-
-Money can't buy you everything.
-I'll take care of it.
-This is crazy! I couldn't possibly have done anything to get fired!
-We're in control here!
-You'd have to be crazy to pay what you did!
-You asked for it!
-Found one!
-It was good. If I fit into your plans again, you look me up!
-That's one less team to contend with.
-I could use some sun, sand and surf.
-Those guys from PBS are supposed to be calling any minute. I don't wanna miss out.
-Didn't you hear me?
-This thing have seemed better days.
-It's got one wire too many.
-Let's pay special attention to where we walk around here.
-I... I can't believe! I'm drowning!
-Everything appears to be in order.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 244.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 79   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Found one! I wanna fry this sucker!
+[2]  | I wanna fry this sucker before I'm spotted.
+[3]  | I'm having it out with some unfriendlies over here!
+[4]  | Found one!
+[5]  | I wanna fry this sucker before I'm spotted.
+[6]  | If you were doing things right, there wouldn't be so many bodies!
+[7]  | You could avoid the rush.
+[8]  | Can taste the danger in the air! Let's be extremely careful around here.
+[9]  | I don't like this! Everything's quiet. Soon I'll feel a short twinge between my shoulders and cold blood will start dripping down my back.
+[10] | Call the networks! I found the missing link!
+[11] | I'm in contact with a few!
+[12] | Found something.
+[13] | I'll take care of it.
+[14] | Need ammo! I've been caught short!
+[15] | Can't... seem to move my legs. Need aid... now.
+[16] | 
+[17] | 
+[18] | 
+[19] | I'm slightly disoriented.
+[20] | It's jammed. I can't believe this, my gun is jammed!
+[21] | I'm caught in shell storm!
+[22] | Just take a deep breath...
+[23] | Extremely close!
+[24] | I question whether even a sharp-shooter could make that.
+[25] | I need bandaging.
+[26] | I'm pooped!
+[27] | Then again - maybe I won't.
+[28] | You asked for it!
+[29] | You asked for it!
+[30] | Goodman's a slob! He's a pig's pig. If you don't get rid of "It", I'm looking for a more civilized outfit.
+[31] | 
+[32] | 
+[33] | You cold-blooded, spineless wimp.
+[34] | We apologize for the damage!
+[35] | I'm pooped.
+[36] | Everything went the way we wanted it to.
+[37] | Nonsense!
+[38] | I'd say we've earned our pay.
+[39] | I can't wait to get out of here.
+[40] | I don't see any more point in talking.
+[41] | Team spirit has hit an all-time low, and the way you shuffle us around it's no wonder.
+[42] | You aren't the type of employer I wanna work for more than once.
+[43] | This isn't good!
+[44] | This thing have seemed better days.
+[45] | They're doing the PBS special on the Watergate break-in! I hear they want to interview me. Heck! They could make me a star!
+[46] | You know, not only did I served more time than anyone else involved in Watergate break-in, I served more time than all of them put together.
+[47] | I'm hoping to be hearing from a few people.
+[48] | Get your act together!
+[49] | Like always, everything I've been hoping for - falls through.
+[50] | Goodman is a creature. I don't even think he's human. When you get rid of "It", you give me a buzz.
+[51] | 
+[52] | 
+[53] | 
+[54] | 
+[55] | I've seen enough! Have you ever actually paid anyone?
+[56] | He should be put down like a dog.
+[57] | This isn't good!
+[58] | I ain't making any progress!
+[59] | No problem. It wasn't your fault.
+[60] | It's simply a question of time!
+[61] | Come on out, so we can get this over with!
+[62] | 
+[63] | Money can't buy you everything.
+[64] | I'll take care of it.
+[65] | This is crazy! I couldn't possibly have done anything to get fired!
+[66] | We're in control here!
+[67] | You'd have to be crazy to pay what you did!
+[68] | You asked for it!
+[69] | Found one!
+[70] | It was good. If I fit into your plans again, you look me up!
+[71] | That's one less team to contend with.
+[72] | I could use some sun, sand and surf.
+[73] | Those guys from PBS are supposed to be calling any minute. I don't wanna miss out.
+[74] | Didn't you hear me?
+[75] | This thing have seemed better days.
+[76] | It's got one wire too many.
+[77] | Let's pay special attention to where we walk around here.
+[78] | I... I can't believe! I'm drowning!
+[79] | Everything appears to be in order.

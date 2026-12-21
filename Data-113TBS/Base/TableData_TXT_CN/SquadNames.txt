@@ -1,0 +1,45 @@
+# JA2v113XmlTools TXT v1
+# 文件: SquadNames.xml
+# 规则: 标识=uiIndex 条目=SQUAD_NAMES/SQUADNAME 字段=Squad
+# ID	字段	译文
+0	Squad	第1小队
+1	Squad	第2小队
+2	Squad	第3小队
+3	Squad	第4小队
+4	Squad	第5小队
+5	Squad	第6小队
+6	Squad	第7小队
+7	Squad	第8小队
+8	Squad	第9小队
+9	Squad	第10小队
+10	Squad	突击小队
+11	Squad	侦察小队
+12	Squad	狙击小队
+13	Squad	医疗小队
+14	Squad	支援小队
+15	Squad	爆破小队
+16	Squad	间谍小队
+17	Squad	暗杀小队
+18	Squad	轰炸小队
+19	Squad	运输小队
+20	Squad	后勤小队
+21	Squad	第11小队
+22	Squad	第12小队
+23	Squad	第13小队
+24	Squad	第14小队
+25	Squad	第15小队
+26	Squad	第16小队
+27	Squad	第17小队
+28	Squad	第18小队
+29	Squad	第19小队
+30	Squad	第20小队
+31	Squad	第21小队
+32	Squad	第22小队
+33	Squad	第23小队
+34	Squad	第24小队
+35	Squad	第25小队
+36	Squad	第26小队
+37	Squad	第27小队
+38	Squad	第28小队
+39	Squad	第29小队
+40	Squad	第30小队

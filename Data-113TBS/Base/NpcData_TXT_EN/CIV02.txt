@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV02.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | You have to do something. Those gruesome bugs are eating us alive.
+[2]  | Those beasts are everywhere!
+[3]  | The insects are eating people! I've seen it.
+[4]  | Those god-awful bugs are everywhere.
+[5]  | Can't you do something about those insects?
+[6]  | I heard those creatures ate someone else last night.
+[7]  | You have to help us. The spiders are terrorizing us.
+[8]  | I saw one... It was disgusting.
+[9]  | If you really cared about us, you'd do something about those beasts.
+[10] | The town barely sleeps. The threat of a attack from those creatures terrifies us.
+[11] | I've heard the bugs are as big as we are... It can't be true.
+[12] | Is it true? Do giant bugs kill people at night?
+[13] | Between you and me, I find this whole creature thing hard to swallow.
+[14] | You are the only ones capable of stopping the giant spiders, you must do something.
+[15] | First the queen, and now the bugs. Haven't we suffered enough?

@@ -1,0 +1,9 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts_Steal.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText,szTextCensored
+# ID	字段	译文
+0	szText	嘿，这个给我！
+1	szText	不错的玩意！
+2	szText	给我，反正你的用法也不对！
+3	szText	哦哦哦，好漂亮！
+4	szText	你的东西...很...漂...亮！

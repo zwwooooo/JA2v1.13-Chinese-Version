@@ -1,5 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!--
+﻿<!--
 
 This file contains the email text for each merc (that is available on the A.I.M website), 
 when the merc contacts us back (now the merc is available to work with us).
@@ -9,6 +8,7 @@ Subject:		The email subject
 Message:		The email message boy
 
 -->
+
 <EMAIL_MERC_AVAILABLE>
 	<EMAIL>
 		<!-- Barry -->

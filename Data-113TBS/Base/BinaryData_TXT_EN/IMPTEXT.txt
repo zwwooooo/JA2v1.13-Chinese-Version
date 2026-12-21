@@ -1,0 +1,247 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: IMPTEXT.EDT
+# 格式: 17 (IMP's website (BINARYDATA\IMPText.EDT))
+# 行宽: 400   行数: 239   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | On Target Killer Profiles!
+[2]   | Not affiliated with A.I.M.
+[3]   | Institute for Mercenary Profiling
+[4]   | About Us
+[5]   | Activation Code:
+[6]   | Type in Code and Press Enter
+[7]   | "I'm not a mercenary, but I play one on TV. IMP's quick and accurate profiling service gave me exactly what I needed . . . and expected!"
+[8]   | "While I found IMP's service tailored to the needs of the merc, technically we are still investigating their involvement in alleged illegal activities."
+[9]   | C. Brawnson
+[10]  | J. Reneault
+[11]  | Can You Be Your Own Worst Enemy?
+[12]  | Should you just watch your back, or is there something else you should know about? Some little personality flaw that's going to take you down and out . . . At IMP, we know the mercenary trade. We know the pressures you're under, and we know what it takes--advice you won't find at any candyass "pc" site.
+[13]  | 
+[14]  | As professional armed "servicemen," you need psychological profiling (and sometimes counseling) to get ahead in your profession and to use your God-and-Smith-&-Wesson given talents to their fullest potential. IMP takes you there.
+[15]  | IMP analyzes you scientifically. We look at your personality, your skills, your physical attributes . . . right down to voice and portrait identification. You get a look at your character, an in-depth profile of who you are and what makes you tick (or get clocked).
+[16]  | For only $3,000 (a savings of $2,500 off regularly advertised prices).
+[17]  | Once you have completed our survey, you will get immediate results. Additional follow-up information will be emailed to you in 2 to 3 business days, giving you further insight into your psychological profile.
+[18]  | How much:
+[19]  | When:
+[20]  | Why you need us:
+[21]  | What you get:
+[22]  | 
+[23]  | The Most Accurate Profiling System
+[24]  | Our patented 4 Step Process can break any person into their main components (without the aid of a machete).
+[25]  | BEGIN
+[26]  | Cancel
+[27]  | Personality
+[28]  | Attributes & Skills
+[29]  | Portrait
+[30]  | Voice
+[31]  | Institute for Mercenary Profiling
+[32]  | I.M.P. Registry
+[33]  | Please provide us this basic information about yourself for our confidential files.
+[34]  | Name:
+[35]  | Nickname:
+[36]  | (To insure confidentiality)
+[37]  | Gender:
+[38]  | DONE
+[39]  | Cancel
+[40]  | Institute for Mercenary Profiling
+[41]  | Male
+[42]  | Female
+[43]  | Unlike other quizzes that try to get you excited about ink stains on paper, our thorough assessment is designed to elicit the answers that indicate the skills you identify with most strongly.
+[44]  | And, while we know it's a hazy concept, try to be honest. Choose answers that most closely mirror your actual thoughts, traits or desires. Trust us, we've had worse than you.
+[45]  | BEGIN
+[46]  | Cancel
+[47]  | Institute for Mercenary Profiling
+[48]  | I.M.P. Personality
+[49]  | Start Over
+[50]  | Yes, I choose the highlighted answer.
+[51]  | Cancel
+[52]  | Institute for Mercenary Profiling
+[53]  | Question
+[54]  | of
+[55]  | When you were a kid, you most wanted to be:
+[56]  | Bruce Lee
+[57]  | Clint Eastwood
+[58]  | Rocky
+[59]  | Houdini
+[60]  | Terry Bradshaw
+[61]  | The President
+[62]  | You are waiting in line at a circus watching a punk teenager attempt to throw darts at balloons in order to win a prize. He misses the first three shots, and pays for more, apparently after a luxurious prize: a gold nose ring for his girlfriend. After watching him for 20 minutes, you grow frustrated. You have quite a bit of skill in this game. So, you:
+[63]  | Decide to offer him a bit of on-the-spot coaching and show him how to throw a dart properly.
+[64]  | Skillfully toss darts over his shoulder so that no one notices and he wins the prize.
+[65]  | Grab him by his chain-wearing neck and stick his concrete hard, pointy, purple hair spikes through the gigantic balloons he cannot seem to otherwise hit.
+[66]  | Kindly ask the game's other attendant if he could possibly spare a moment from his 12-pack so that you, too, could play.
+[67]  | You have just watched someone put $1,000,000 into a locker at a bus station. Amazed that he just walks away, albeit with the key, you find yourself in a moral dilemma. Thankfully, it does not last long. You:
+[68]  | Wait for the coast to clear, pick the lock and take the money.
+[69]  | Clear the coast yourself . . . Who cares? You've got a million bucks! Blow open the lock with your gun, walk coolly out of the building and grab the first blonde you happen to pass by.
+[70]  | Follow him. Under the cover of darkness, you ambush him and grab the key along with any other goodies he might be carrying, like keys to other lockers.
+[71]  | Call the police, sure that something illegal is taking place and hope for a small reward.
+[72]  | Suppose you owned a pick-up truck and lived in Tennessee. What is the most likely item to be displayed in the rear window?
+[73]  | Your rack of semiautomatic hunting rifles for those really aggressive deer.
+[74]  | A peace sign.
+[75]  | The Rebel flag.
+[76]  | A silhouette of a naked woman to complement those on your mud flaps.
+[77]  | A comical character with two big ol' guns and the words "Back Off!" in blood red letters.
+[78]  | A certain, annoying, pathetic, furry, purple dinosaur should be:
+[79]  | Held up as a loving role-model for children's morals and values.
+[80]  | Hung from a tree.
+[81]  | Hung from a tree and shot.
+[82]  | Hung from a tree, shot, gutted and run over by a Buick.
+[83]  | You are alone and asleep in your bed at night when you hear a sound downstairs. You are certain someone is breaking into your house. In the lingering seconds between awakening and your impending heart attack, you reach for the phone and call 911. What would you most likely do next:
+[84]  | Scream at the top of your lungs until your vocal chords feel like gravel.
+[85]  | Grab a knife and head downstairs after the intruder.
+[86]  | Stay on the phone and hide under the bed.
+[87]  | Realizing that you're trapped, you bolt out the nearest exit, even if that means jumping out of the second story window.
+[88]  | Grab your gun, begin blowing holes through the floor of your bedroom and yell, "Yeah, come on up and get some of this, Tough Guy!"
+[89]  | In the middle of a normal day in a large American city, you notice an army surplus store being looted. Thinking, with a decided lack of morals, that this must be your lucky day, you rush inside. There are, however, only four things left in the store. You grab one and rush out. Which one do you grab?
+[90]  | A brand new computer minus, of course, the necessary manuals.
+[91]  | A complete set of survival knives with the special "slicer and dicer" attachment kit.
+[92]  | Night vision goggles bundled with an illustrated guide, "Daytime: The Unnecessary Hazard."
+[93]  | Bob, the night clerk, who is wrapped in duct tape but otherwise okay.
+[94]  | You are applying for a job as a butcher. In an effort to give yourself the edge over other applicants, you:
+[95]  | Demonstrate that you can skillfully wield two blades at the same time.
+[96]  | Take a few liberties with your background, such as that high profile (and fictional) position you held as foreman at Bob's Slaughterhouse.
+[97]  | Show up well-dressed and confident that you are the perfect candidate.
+[98]  | Begin practicing prime cuts on neighborhood pets.
+[99]  | Your wife is three hours late coming home and hasn't called. You:
+[100] | Didn't really notice.
+[101] | Tell Candy there's no rush to leave.
+[102] | Assume she is with someone else, no doubt a strapping 18-year-old young buck.
+[103] | Pace back and forth in the living room until you wear a path in the carpet.
+[104] | You live next door to a college frat house. Following weekend after weekend of loud and crazy parties, you:
+[105] | Decide that, yes, you really are too old for this.
+[106] | Really begin to doubt that your wife is having a Rubbermaid party for the boys.
+[107] | Bribe your plumber to hook their septic tank directly into the C0-2 system, after installing several strategically placed "Guinness" signs.
+[108] | Do nothing, fearing that calling the police would only lead them to do God-knows-what to your property.
+[109] | Driving to work in your new sports car, you pull up behind a young man in a minivan going, approximately, negative five miles per hour. You are unable to pass him and in your frustration begin to fantasize:
+[110] | That you press "R" for Rocket Launcher.
+[111] | That you could hold a class wherein you would teach people proper autobahn driving techniques.
+[112] | That a ramming device springs out from the front of your car and baps his car FASSSSSSTEEERRR!!!
+[113] | That every curse you're uttering could be broadcast loudly and in stereo inside his vehicle.
+[114] | The Psychic Ray of Death spins them off the road where they would be slapped by Mario Andretti who says, "Give me your license!"
+[115] | Typically, you do not endorse violence. However, you would easily pay $1,000 to see the following fight:
+[116] | Jackie Chan vs. Jean-Claude Van Damme
+[117] | Crocodile Dundee vs. Tarzan
+[118] | Barbie vs. Godzilla
+[119] | The NRA vs. Congress
+[120] | Mike Tyson vs. The Incredible Hulk
+[121] | Bill Gates vs. Robocop
+[122] | Your mate vs. the defensive line of the Washington Redskins
+[123] | No, really, I do endorse violence.
+[124] | During the summer, you generally think:
+[125] | And that's more than you can say for yourself in the other seasons.
+[126] | That your children will, any day now, drive you completely insane, and you're close already.
+[127] | That this fashion trend toward "less is more" is a very good thing.
+[128] | It's too damn hot.
+[129] | There is very little you would not do willingly. Except:
+[130] | Sit in a window seat of a small airplane as you circle in a holding pattern for two hours, even if the captain assures you that the plane has plenty of fuel and the weather is good.
+[131] | Ever admit that once, just once, you were turned on by a comic book character.
+[132] | Spend a week walking through the desert, even if you knew that the woman of your dreams would be on the other side.
+[133] | Software development.
+[134] | If you were a major league baseball player, you would be best known for your:
+[135] | Accurate pitching.
+[136] | Switch hitting.
+[137] | Enormous bat.
+[138] | Outlandish requests for a bigger salary. I mean, who can really scrape by on a million a year these days?
+[139] | You are on a commercial jet liner which crashes in a remote mountain range. Half the passengers survive the impact; fortunately you are one of them. Being the leader that you are, you:
+[140] | Gather the survivors and announce that you will lead a team down the mountain side to seek help.
+[141] | Concerned with starvation, declare yourself chef, and send a team to see if the heavy-set woman you spotted earlier in First Class survived.
+[142] | Gather the survivors around the wreckage and light what remains of the fuel tanks. As the fire grows in intensity, you yell repeatedly, "Why prolong it!"
+[143] | Hunt down the bar cart. Finding it intact, you organize one last drunken blowout before everyone freezes to death.
+[144] | I.M.P. Personality
+[145] | Have you answered all these questions to the best of your ability and as honestly as you could?
+[146] | No
+[147] | Yes
+[148] | You're very sure of yourself. Impressive.
+[149] | Oh, sure you have. Your confidence could use some work. We'll make note of that.
+[150] | Cancel
+[151] | Institute for Mercenary Profiling
+[152] | I.M.P. Attributes & Skills
+[153] | BEGIN
+[154] | Cancel
+[155] | Institute for Mercenary Profiling
+[156] | 
+[157] | An average merc ranks in at '55' in all attributes and skills, while '100' is top-of-the-line. The absolute minimum for attributes is '35.' Below that, you sort of fail to do basic things well, like log on to this web site, for instance.
+[158] | Skills, on the other hand have a "proficient or not" minimum. You either have some talent, a minimum of 35, or you have none at all, 0. You cannot be "slightly" skilled in this biz. ("No, I just take the engines apart. I don't actually know how to put them back together.")
+[159] | Tell us where do your physical strengths and weaknesses lie. What are your skills?
+[160] | I.M.P. Attributes & Skills
+[161] | Bonus Pts:
+[162] | FINISHED
+[163] | Cancel
+[164] | Institute for Mercenary Profiling
+[165] | Health
+[166] | Agility
+[167] | Dexterity
+[168] | Strength
+[169] | Leadership
+[170] | Wisdom
+[171] | Marksmanship
+[172] | Mechanical
+[173] | Explosive
+[174] | Medical
+[175] | Please adjust your physical attributes as compared to that of an average merc. Scores above 85 are not allowed (c'mon there Hercules, get honest with yourself).
+[176] | You sure? Less than 35 in a skill means that you have no proficiency.
+[177] | *NOTE* This is only a skill review. Further adjustment is not possible  at this point.
+[178] | I.M.P. Attributes & Skills
+[179] | Do your skill and attribute settings reflect how you see yourself?
+[180] | No
+[181] | Yes
+[182] | Institute for Mercenary Profiling
+[183] | Cancel
+[184] | I.M.P. Portrait
+[185] | The portrait that you most identify with will tell us much about how you perceive yourself and is important for a complete scientific analysis. Please choose one:
+[186] | Done
+[187] | Prev
+[188] | Next
+[189] | Cancel
+[190] | Institute for Mercenary Profiling
+[191] | I.M.P. Voice
+[192] | Listen carefully to the different scientifically analyzed voices and determine which one you identify with the most.
+[193] | Done
+[194] | Prev
+[195] | Next
+[196] | Cancel
+[197] | Institute for Mercenary Profiling
+[198] | Thank you,
+[199] | Are you satisfied with all your selections? To review them select the appropriate button below.
+[200] | YES, I AM.
+[201] | NO, I WANT TO START OVER.
+[202] | Personality
+[203] | Attributes & Skills
+[204] | Portrait
+[205] | Voice
+[206] | Cancel
+[207] | Institute for Mercenary Profiling
+[208] | Even as you read this, your profile answers are being compiled and analyzed by our team of mercenary profiling professionals. You should receive an email containing the results within the next 48 to 72 hours.
+[209] | Do you authorize the $3,000 payment?
+[210] | 
+[211] |  8 Characters Max
+[212] | When you were a kid, you most wanted to be:
+[213] | Lara Croft
+[214] | Madonna
+[215] | Michelle Yeoh
+[216] | Catwoman
+[217] | Joan of Arc
+[218] | The President
+[219] | Suppose you owned a pick-up truck and lived in Tennessee. What is the most likely item to be displayed in the rear window?
+[220] | Your rack of semiautomatic hunting rifles for those really aggressive deer.
+[221] | A peace sign.
+[222] | The Rebel flag.
+[223] | A sticker reading "Keep honking... I'm reloading."
+[224] | A comical character with two big ol' guns and the words "Back Off!" in blood red letters.
+[225] | Your husband is three hours late coming home and hasn't called. You:
+[226] | Didn't really notice.
+[227] | Go to bed and get a GOOD night's sleep.
+[228] | Assume he is with someone else, no doubt a slender, 18-year-old nymphette.
+[229] | Pace back and forth in the living room until you wear a path in the carpet.
+[230] | You live next door to a college sorority house. Following weekend after weekend of loud and crazy parties, you:
+[231] | Decide that, yes, you really are too old for this.
+[232] | Really begin to wonder just what your husband meant when he said he was only "tutoring the poor girls".
+[233] | Bribe your plumber to hook their septic tank directly into the C0-2 system, after installing several strategically placed "Guinness" signs.
+[234] | Do nothing, fearing that calling the police would only lead them to do God-knows-what to your property.
+[235] | There is very little you would not do willingly. Except:
+[236] | Sit in a window seat of a small airplane as you circle in a holding pattern for two hours, even if the captain assures you that the plane has plenty of fuel and the weather is good.
+[237] | Ever admit that once, just once, you were turned on by a comic book character.
+[238] | Spend a week walking through the desert, even if you knew that the man of your dreams would be on the other side.
+[239] | Software development.

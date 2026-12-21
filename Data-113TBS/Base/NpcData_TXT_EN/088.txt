@@ -1,0 +1,31 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 088.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 23   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | I'll do what you want, just don't hurt me.
+[2]  | We meet again...
+[3]  | I've been at the Shady Lady for over a year now.
+[4]  | I hate it here.
+[5]  | I cannot take that. I'm sorry.
+[6]  | This is not something I do by choice.
+[7]  | Okay! I'm not hiding anything from you.
+[8]  | I would do just about anything to get out of here. But guns and killing... it's just not for me.
+[9]  | Help me. I need... to get to a hospital.
+[10] | I cannot talk for too long.
+[11] | No, Madame Layla is the only one permitted to handle money.
+[12] | Angel sent you? We must be careful. If Madame Layla knows why you are here, Mr. Klaus' men will descend upon this place quickly. He is the real owner, and he thinks nothing of human life.
+[13] | This town is also full of off-duty soldiers. The Queen sends them here on leave. Mr. Klaus and Deidranna have an arrangement. He operates this town to entertain her Army, and she leaves him alone.
+[14] | In exchange, he sometimes assassinates the soldiers she wishes not to return. We must be careful of everyone, or we will not leave this place alive. Shall I follow you?
+[15] | It is hard to believe I am here with you, Angel. You mustn't worry... everything went fine. The people you sent to get me were extremely clever and discreet. It is great to see you, Angel.
+[16] | It is hard to believe I am here with you, Angel... But we must hurry! There were problems getting out. Kingpin's men will not be far behind. They will kill me if they see me, Angel. Other girls have met the same fate.
+[17] | Why? Why?
+[18] | We have to be going. We have already spent far too much time in San Mona.
+[19] | I cannot wait to see my brother.
+[20] | What are you doing? Where is Angel?
+[21] | Don't... Nooooo! Leave me alone!
+[22] | No, not now! The bullets... Do something about the shooting.
+[23] | I've never been so scared. Please take me to my brother now.

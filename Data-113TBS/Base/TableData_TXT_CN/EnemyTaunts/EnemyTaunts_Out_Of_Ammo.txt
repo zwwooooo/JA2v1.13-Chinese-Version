@@ -1,0 +1,10 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts_Out_Of_Ammo.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText,szTextCensored
+# ID	字段	译文
+0	szText	我现在该怎么办？
+1	szText	子弹打完了！
+2	szText	我这边快没子弹了！
+3	szText	需要弹药！
+4	szText	我没子弹了！
+5	szText	需要补充弹药！

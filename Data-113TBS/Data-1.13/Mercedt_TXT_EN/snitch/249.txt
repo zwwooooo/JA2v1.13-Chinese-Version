@@ -1,9 +1,17 @@
-Want a scoop? Here it is.
-$MERCNICK$ is worried about amount of death.
-$MERCNICK$ wants out. Says you better get your act together.
-$MERCNICK$ says there are better outfits to work for.
-$MERCNICK$ is worried about $MERCNICK2$.
-$MERCNICK$ wants out. Says you better get your act together tomorrow.
-$MERCNICK$ says you better get your act together.
-$MERCNICK$ is really worried about getting paid.
-$MERCNICK$ says there are better outfits to work for, considering the way personnel turns over around here.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: snitch/249.edt
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 9   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1] | Want a scoop? Here it is.
+[2] | $MERCNICK$ is worried about amount of death.
+[3] | $MERCNICK$ wants out. Says you better get your act together.
+[4] | $MERCNICK$ says there are better outfits to work for.
+[5] | $MERCNICK$ is worried about $MERCNICK2$.
+[6] | $MERCNICK$ wants out. Says you better get your act together tomorrow.
+[7] | $MERCNICK$ says you better get your act together.
+[8] | $MERCNICK$ is really worried about getting paid.
+[9] | $MERCNICK$ says there are better outfits to work for, considering the way personnel turns over around here.

@@ -1,0 +1,16 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: C13.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 8   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1] | There is a man named Perko in Cambria. He can repair almost anything. I do not know if this information is useful to you.
+[2] | I give advice. Stay away from San Mona. It is a very bad town. It is full of sinners.
+[3] | There is evil in our town. It is Doreen. She forces our children to work for nothing. We would like very much for this woman to leave... forever.
+[4] | I'm really concerned about Father Walker. Deidranna has really depressed him. He spends more time in the bar than in his church.
+[5] | Do you also hideout in the swamp house northeast of here?
+[6] | Do you stay in that swamp house directly east of here?
+[7] | Do you come from that swamp house southeast of here?
+[8] | Is your hideout that house in the swamp southwest of here?

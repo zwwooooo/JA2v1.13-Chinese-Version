@@ -1,0 +1,41 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 100.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 33   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | I am Father John Walker. You may call me Father John.
+[2]  | Don't I know you? You look familiar.
+[3]  | Let there be no question of conscience, the Lord be with you.
+[4]  | Queen Deidranna would not approve of this meeting.
+[5]  | I have no need for possessions.
+[6]  | Not one for small talk, are you?
+[7]  | If I had more to tell you, I would. Please... I beg of you, I am a man of the cloth, do not harm me.
+[8]  | I will bless you, but I cannot go with you.
+[9]  | Holy Mother of Mary... I, I'm bleeding everywhere.
+[10] | Sorry, I have a sermon to prepare.
+[11] | Ah...a contribution. I... I'll have to mail you the receipt. I don't have any with me.
+[12] | Well, that's mighty thoughtful of you. A little something to pick up the spirits.
+[13] | Miguel Cordona needs my assistance? Well... I think I can put together some food and supplies. Fuel, as Miguel is probably well aware, remains next to impossible to acquire.
+[14] | The rest will take time. I do have some things hidden away, but I'll need to call upon the generosity of the faithful. Moving too quickly will only bring us all... unnecessary attention.
+[15] | I'll get word to Miguel when everything is in order.
+[16] | It's too bad that young woman, Ira, isn't with you. I haven't seen her in a while. She's quite something, you know. I really enjoy conversing with her.
+[17] | I haven't seen you around, Ira. I was worried, perhaps, something had happened to you. You are looking well, as always.
+[18] | Deidranna does not approve of organized religion. She only tolerates me and my congregation because she does not want the attention of outsiders, especially the Holy Father.
+[19] | The Pope has a knack for getting in the way of dictators. It's something of a hobby of his.
+[20] | The food supplies have made it to Omerta. I've developed a network of people to keep them fed for the next little while.
+[21] | If you're looking for Carmen, he left word that he was headed over to San Mona. Which seems like an appropriate place for him.
+[22] | A gentleman named Carmen was here not too long ago asking about you fellows. He said I should tell you that you could find him in Cambria.
+[23] | Deidranna will burn slow..ly in Hell. That, ya can put your money in the bank on...  Ever notice there's no cemeteries in Arulco? She lays claim to the dead... Takes them right, right off the grieving families.
+[24] | And don't believe her state funeral bullshit! Pardon my unholiness... She's doing something with the bodies. She's infringing upon the souls of the dead. And for that, she will burn, burn slowly like a pig on a spit.
+[25] | I've said too much... And haven't drank enough.
+[26] | I seem to have run out of sacramental wine. You wouldn't happen to have any would you? I mean...ah, any type of alcoholic beverage will do.
+[27] | God will get you for this!
+[28] | You are truly God's child.
+[29] | Holy tabernacle! Have the hostilities ceased?
+[30] | She's an evil woman, that Queen Deidranna... A surefire candidate for hell. She, you know, she kills everyone that gets sick... or was born less than perfect. There aren't no sick people in Meduna. That's a fact...
+[31] | It's the healthiest city in the world... No sir, ya don't want to be complaining about your ailments in Meduna. The doctors in Cambria can be trusted though. Nurse Jenny has been fudging the paperwork for years.
+[32] | Things were different before... The Chivaldori family were good people. They must all be turning uncomfortably in their graves. Trying to rest, troubled souls, knowing what has happened to their beloved country.
+[33] | Nah... things aren't what they used to be. Maybe one day... Must be positive. There are still plenty of good-intentioned souls in the world.

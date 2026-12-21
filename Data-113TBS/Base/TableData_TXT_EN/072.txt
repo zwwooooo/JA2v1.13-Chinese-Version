@@ -1,0 +1,88 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 072.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 80   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Hello baby!
+[2]  | Can I pull their legs off with my bare hands, please?
+[3]  | Yeah! Gimme more! More! More!
+[4]  | C'mere bug!
+[5]  | Nothing! I have fried bigger bugs in the junkyard. Let's cook it.
+[6]  | Dis reminds me of my room at home. My dad was always on me.
+[7]  | Oh oh, someone say something?
+[8]  | Now that's my kinda smell!
+[9]  | Ooh, the hair on my back rises in excitement.
+[10] | Little buggies come out come out wherever you are...
+[11] | You're all gonna die trying, bugs!
+[12] | Something!
+[13] | Lookie!
+[14] | I hate dis. More bullets.
+[15] | I've never seen my intestines! What... is that? Kinda long...
+[16] | 
+[17] | 
+[18] | Oh, no. Dis is bad. Dis is bad. Very bad. Foxy, Foxy, Foxy. Oh, Foxy. Uhh, what's the chance of puttin' her in ice?
+[19] | Whoa. I hit myself in the head. What was I doing again?
+[20] | It's jammed. Maybe I can suck the bullet out.
+[21] | Ah ha ha ha! Morons!
+[22] | Dat was almost as good as sex.
+[23] | I love the excitement.
+[24] | Personally, I'll shoot at anything. Just don't expect me to hit it.
+[25] | Hey! Blood! Now I can fingerpaint!
+[26] | Hey. I didn't get my afternoon nap. I'm starting to feel it.
+[27] | Whoa. Next time I kill someone, I take their lungs.
+[28] | Did it hurt, moron?
+[29] | Rather kill a human.
+[30] | 
+[31] | 
+[32] | 
+[33] | 
+[34] | Whoa, got brain in my mouth! Uh, say... sweet.
+[35] | Every once in a while, I need to pull my own hair out. I don't know why, but it grows back.
+[36] | That was boring. Next?
+[37] | Stick it in your ass!
+[38] | Yeah! Yeah! Yeah! Bleed, you stupid bitch! You ruined everything! I hate you! I hate you! I say we all urinate on the body.
+[39] | Ah ha ha! Scrambled eggs for everyone!
+[40] | Shut up, or I'll peel your eyelids back.
+[41] | I'm bored out my bug-balled tree...
+[42] | Sure, they look at me like I am something of a crazy man, but THEY are the crazy ones! One day, I will kill them all.
+[43] | Bombers!
+[44] | I'd be better off using an old bumper from the junkyard then dis crap! Is junk! And I know junk!
+[45] | You know, it's fun to kill everything.
+[46] | 
+[47] | It doesn't matter.
+[48] | Sounds like a plan.
+[49] | What happened?
+[50] | 
+[51] | 
+[52] | 
+[53] | 
+[54] | Foxy, you are one sexy lady. Look at you go.
+[55] | Where's my money?
+[56] | Dis is it! No money? No Maddog. I kill her myself, for myself, for free.
+[57] | Hey! All is black now!
+[58] | Why am I bothering with this?
+[59] | I don't get it. Why is he friendly? What's his problem?
+[60] | We're going to see action. As soon as they show their heads, I'll let 'em have it!
+[61] | Let's just fire wildly 'til they come out of their hiding spot.
+[62] | 
+[63] | How can people question my love for this?
+[64] | There's the runaway. I bet he think this is funny. I will pull his cheeks out a foot from his face. See if he laughs then.
+[65] | I don't care. This team crap wasn't for me anyway.
+[66] | Hahahaha! They all fell like pantyhose from a five dollar woman.
+[67] | Hey! I think someone's been in the box. I'm gonna put 'em back in it, too, just as soon as I find out who it is.
+[68] | If I had the time, I would've had some fun with her first, but...
+[69] | Carpet!
+[70] | It was fun! Where do I sign up to make career of this? Hard to believe they pay money too.
+[71] | The babies ran away!
+[72] | Okay, I get sleep. Gotta get rid of the shakes.
+[73] | I'm feeling like daisy.
+[74] | Me first.
+[75] | If it wasn't already broken, I'd break this damn thing.
+[76] | Oooh! Let somebody else do it. Someone I don't like.
+[77] | Oooh! Looks like someone left something for us!
+[78] | Hey. Look at... <glub> the pretty fish... <glub> hey...
+[79] | I'm here. I ate every bug on the way. There were many.
+[80] | 

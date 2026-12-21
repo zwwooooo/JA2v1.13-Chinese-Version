@@ -1,79 +1,87 @@
-I see bad man here.
-I try and kill the man...
-I mixed up!
-I see bad man here.
-I no know this!
-They know we come.
-Something wrong.
-Something wrong.
-I no like place. Something wrong.
-I no like place. Something wrong.
-I mixed up!
-I find something.
-I find something.
-No bullets!
-Ah... it... hurt. I... die soon...
-
-
-
-I mixed up!
-Gun no good!
-Man use gun at me!
-I take rest.
-Man use gun at me!
-No go!
-It... hurt.
-I take rest.
-I take rest.
-I kill the man!
-I kill the man!
-
-
-
-I shoot friend?
-Crazy!
-Something wrong.
-Ok!
-I shoot friend?
-Crazy!
-It be quiet again.
-I kill the man!
-Peoples be dying!
-I no know this!
-Crazy!
-This thing needs fix.
-It be quiet in Metavira again.
-I know quick way.
-I know quick way.
-Crazy!
-Crazy!
-
-
-
-
-
-I tell mister Jack what you do!
-He kill everybody!
-Something wrong.
-No open.
-She ok!
-They know we come.
-They know we come.
-
-Crazy!
-I no know this!
-Something wrong.
-I no hear nobody.
-Something wrong.
-Crazy!
-I see bad man here.
-It be quiet again.
-I no hear nobody.
-I take rest.
-I no hear nobody.
-I no know this!
-This thing needs fix.
-It no right. I no touch.
-It no right. I no touch.
-I tired! No can swim!
-I know quick way.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 196.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 79   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | I see bad man here.
+[2]  | I try and kill the man...
+[3]  | I mixed up!
+[4]  | I see bad man here.
+[5]  | I no know this!
+[6]  | They know we come.
+[7]  | Something wrong.
+[8]  | Something wrong.
+[9]  | I no like place. Something wrong.
+[10] | I no like place. Something wrong.
+[11] | I mixed up!
+[12] | I find something.
+[13] | I find something.
+[14] | No bullets!
+[15] | Ah... it... hurt. I... die soon...
+[16] | 
+[17] | 
+[18] | 
+[19] | I mixed up!
+[20] | Gun no good!
+[21] | Man use gun at me!
+[22] | I take rest.
+[23] | Man use gun at me!
+[24] | No go!
+[25] | It... hurt.
+[26] | I take rest.
+[27] | I take rest.
+[28] | I kill the man!
+[29] | I kill the man!
+[30] | 
+[31] | 
+[32] | 
+[33] | I shoot friend?
+[34] | Crazy!
+[35] | Something wrong.
+[36] | Ok!
+[37] | I shoot friend?
+[38] | Crazy!
+[39] | It be quiet again.
+[40] | I kill the man!
+[41] | Peoples be dying!
+[42] | I no know this!
+[43] | Crazy!
+[44] | This thing needs fix.
+[45] | It be quiet in Metavira again.
+[46] | I know quick way.
+[47] | I know quick way.
+[48] | Crazy!
+[49] | Crazy!
+[50] | 
+[51] | 
+[52] | 
+[53] | 
+[54] | 
+[55] | I tell mister Jack what you do!
+[56] | He kill everybody!
+[57] | Something wrong.
+[58] | No open.
+[59] | She ok!
+[60] | They know we come.
+[61] | They know we come.
+[62] | 
+[63] | Crazy!
+[64] | I no know this!
+[65] | Something wrong.
+[66] | I no hear nobody.
+[67] | Something wrong.
+[68] | Crazy!
+[69] | I see bad man here.
+[70] | It be quiet again.
+[71] | I no hear nobody.
+[72] | I take rest.
+[73] | I no hear nobody.
+[74] | I no know this!
+[75] | This thing needs fix.
+[76] | It no right. I no touch.
+[77] | It no right. I no touch.
+[78] | I tired! No can swim!
+[79] | I know quick way.

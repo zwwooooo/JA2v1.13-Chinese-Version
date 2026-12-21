@@ -1,13 +1,21 @@
-This is where your journey stops!
-How is it you're still alive?
-You're in a private facility in an independent country.
-You have no business being here. Leave now!
-Keep it! I'll take it after you're dead.
-It'll never happen.
-You are gonna die!
-I don't scare easy. And I don't change sides!
-As soon as I'm better, I'm gonna kill you.
-Take your tail, put it between your legs, and call your mother.
-Make yourself at home. This is where you die.
-I've been waiting for this!
-I'm much better. Now, I can kill you!
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 075.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 13   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | This is where your journey stops!
+[2]  | How is it you're still alive?
+[3]  | You're in a private facility in an independent country.
+[4]  | You have no business being here. Leave now!
+[5]  | Keep it! I'll take it after you're dead.
+[6]  | It'll never happen.
+[7]  | You are gonna die!
+[8]  | I don't scare easy. And I don't change sides!
+[9]  | As soon as I'm better, I'm gonna kill you.
+[10] | Take your tail, put it between your legs, and call your mother.
+[11] | Make yourself at home. This is where you die.
+[12] | I've been waiting for this!
+[13] | I'm much better. Now, I can kill you!

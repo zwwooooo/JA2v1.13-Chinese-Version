@@ -1,0 +1,44 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CREDITS_MOD.edt
+# 格式: 10 (Authors  (BINARYDATA\CREDITS.EDT, NOLAPTOP.EDT))
+# 行宽: 80   行数: 36   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | @T,C144,R144,D16,B40,S10,J1,{;JA2 1.13 & DBB汉化人员
+[2]  | @T,C144,};（按中英文字母顺序）
+[3]  | @T,C133,{;Adamsun
+[4]  | @T,C133;anzhifei
+[5]  | @T,C133;darkguitar
+[6]  | @T,C133;DemonGuo
+[7]  | @T,C133;风魔博文
+[8]  | @T,C133;HLTVrocks
+[9]  | @T,C133;jagged
+[10] | @T,C133;龙之帝国小猪
+[11] | @T,C133;mmm
+[12] | @T,C133;MojaKenzo
+[13] | @T,C133;馒头不如米饭
+[14] | @T,C133;mustang_er
+[15] | @T,C133;nemo111
+[16] | @T,C133;noword
+[17] | @T,C133;seanfx
+[18] | @T,C133;threewings
+[19] | @T,C133;退壳挺
+[20] | @T,C133;wasteboy
+[21] | @T,C133;无名亡者
+[22] | @T,C133;ziwen
+[23] | @T,C133,};zwwooooo
+[24] | @T,C144,R144,D16,B40,S10,J1;代码
+[25] | @T,C133,{;noword
+[26] | @T,C133,};zwwooooo
+[27] | @T,C144,R144,D16,B40,S10,J1,{;特别鸣谢
+[28] | @T,C144,};（对汉化提供建议&帮助）
+[29] | @T,C133,{;daboboye
+[30] | @T,C133;hugo_hu
+[31] | @T,C133;磊少
+[32] | @T,C133;lonelyman
+[33] | @T,C133;starfinder
+[34] | @T,C133;maxwinterking
+[35] | @T,C133,};mqkakui
+[36] | @T,C144,J0;JA2 1.13汉化是建立在原金版TBS汉化的基础上，感谢原金版全体汉化人员！

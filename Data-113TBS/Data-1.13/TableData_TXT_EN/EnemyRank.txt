@@ -1,10 +1,14 @@
-1:ENEMY_RANK/RANK[0]/szRank:Recruit
-2:ENEMY_RANK/RANK[1]/szRank:Private
-3:ENEMY_RANK/RANK[2]/szRank:Corporal
-4:ENEMY_RANK/RANK[3]/szRank:Specialist
-5:ENEMY_RANK/RANK[4]/szRank:Sergeant
-6:ENEMY_RANK/RANK[5]/szRank:Staff Sergeant
-7:ENEMY_RANK/RANK[6]/szRank:Lieutenant
-8:ENEMY_RANK/RANK[7]/szRank:Captain
-9:ENEMY_RANK/RANK[8]/szRank:Major
-10:ENEMY_RANK/RANK[9]/szRank:Colonel
+# JA2v113XmlTools TXT v1
+# 文件: EnemyRank.xml
+# 规则: 标识=uiIndex 条目=ENEMY_RANK/RANK 字段=szRank
+# ID	字段	译文
+1	szRank	Recruit
+2	szRank	Private
+3	szRank	Corporal
+4	szRank	Specialist
+5	szRank	Sergeant
+6	szRank	Staff Sergeant
+7	szRank	Lieutenant
+8	szRank	Captain
+9	szRank	Major
+10	szRank	Colonel

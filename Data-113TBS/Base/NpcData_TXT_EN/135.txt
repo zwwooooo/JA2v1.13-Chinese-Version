@@ -1,0 +1,84 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 135.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 76   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | You will be punished for your intrusion.
+[2]  | I am surprised to see you alive.
+[3]  | The Queen is a good woman. She is just under a tremendous amount of pressure.
+[4]  | It is too bad you do not know the Queen like I do.
+[5]  | I cannot take it.
+[6]  | I have no intention of telling you anything.
+[7]  | You are speaking with the Queen's most trusted advisor. You will show respect.
+[8]  | It is not even an option.
+[9]  | I have been wounded. As the Queen's advisor, you are compelled to offer me aid.
+[10] | That is all I have to say to you.
+[11] | Forgive the intrusion, Your Highness, but one of our North Patrols has been attacked!
+[12] | Ahem... from what we have learned, Your Majesty, the rebels seem to have some sort of foreign aid - commando types. We speculate they arrived on the helicopter that was spotted earlier.
+[13] | They may be hired mercenaries, Your Highness. There weren't many.
+[14] | As you command, Your Highness.
+[15] | Ahem... the rebel party seems to have used the element of surprise to their advantage, my Queen. They defeated us.
+[16] | Yes, Your Highness.
+[17] | Ahem... yes, Your Highness. I am. I regret the interruption, but it is important. Our reports confirm that the rebel party seems to have grown bolder, my Queen. There was an attack in Drassen.
+[18] | Well, Your Highness, I regret to inform you, but they were victorious. They control Drassen, Your Majesty.
+[19] | Ahem... and I would not have bothered you had it not been important, Your Highness.
+[20] | The rebels have...
+[21] | Not exactly, my Queen. They, how shall I say, occupy the city of Cambria.
+[22] | Ahem... my Queen, I believe I do. It seems these mercenaries, while a small group, are apparently well trained and equipped. They have recently secured Alma.
+[23] | Yes, Your Majesty.
+[24] | Yes, Your Highness. Plenty?
+[25] | No, I do have some good news, Your Highness. You are still in power. Ahem... however, it seems that the mercenaries have taken Grumm.
+[26] | You would like me to summon them, my Queen?
+[27] | Ahem... actually, Your Highness, it is rather bad.
+[28] | Your Highness, these foreigners, these mercenaries, have overrun Chitzena. So far, however, ours has been a valiant effort.
+[29] | Ahem... I regret to inform you, Your Highness, that I do indeed have a troubling report. Our north west SAM site is now in the hands of the rebels.
+[30] | Perfectly clear, Your Majesty.
+[31] | Ahem, Your Highness, I have an urgent report. The rebels attacked us at our north east SAM.
+[32] | No, my Queen, um, rather, we were. Apparently, the guards were taken quite by surprise.
+[33] | Ahem, I am sorry to hear that, Your Highness. I only wish to keep you informed on the progress of our troops.
+[34] | The Central SAM has been overrun by the mercenaries. Our troops did not anticipate...
+[35] | Ahem... Not exactly, Your Highness. From theirs.
+[36] | Ahem... Yes, your majesty, it seems the flowers are a gift to Your Highness from the mercenaries. Perhaps they have taken a fondness toward you?
+[37] | They are rather pretty, Your Highness.
+[38] | Ahem... I am an idiot, Your Highness.
+[39] | Of course, my Queen. I know that you are a very busy woman. But, I insisted that I see you right away. I bring GREAT news!
+[40] | Yes, Your Highness, I am pleased to report that we have taken back one of the cities. The report should be coming in soon.
+[41] | Yes, Your Highness! It is just as you requested, and, while I regret that your troops were not able to capture all of them, this is certainly a start.
+[42] | As you command, Your Highness. Should I release them, then? It has been a most cooperative and informative interrogation.
+[43] | he-heh, heh, heh, heh. You idiot!
+[44] | As you command, Your Highness. Should I summon the doctor to treat the injuries here?
+[45] | I am sorry, Your Highness. And I regret that I do indeed bring another troubling report.
+[46] | Ahem... well, it seems, that, how should I say, the people, are, well...
+[47] | Ahem, yes, Your Highness. It seems the people, your subjects, are turning against you.
+[48] | Ahem... well, yes, my Queen. Reports state that some are even speaking openly against you, and there are others who are quietly getting behind the rebel movement.
+[49] | Your Highness?
+[50] | Ahem... Your Highness, that is not our helicopter.
+[51] | Ahem... In fact, I was just now coming to report this to you. The rebel forces, it seems, have secured the services of one Mr. James Bullock, or Skyrider as I believe he is known.
+[52] | Hello, Your Highness. I have...
+[53] | Ahem... with all due respect, Your Highness, I feel that I can say nothing which would please my Queen, the country such as it is.
+[54] | Ahem... Dr. Kairns is missing from your research facility in Orta, Your Highness. He has not been seen for quite some time, and no one is certain of his whereabouts.
+[55] | Yes, Your Highness. It is so.
+[56] | Ahem, yes, Your Highness, very clear.
+[57] | Ahem... good day, Your Highness. I have an urgent report for you.
+[58] | Ahem... with all due respect, Your Highness, you need to hear this. The mercenary forces have been spotted on the outskirts of Meduna, and...
+[59] | Would you like me to extend them an offer, my Queen?
+[60] | Actually, Your Highness... I'll.... I'll clean it up myself. It's not a bother, really...
+[61] | Ahem... Apparently...not, Your Highness. I will try harder.
+[62] | Splendid, Your Highness. What is it?
+[63] | Your... Your Majesty...
+[64] | But, but... Ahem, Your Highness, the Crepitus will come out! They'll kill the miners, the people, even our troops! I say this of course, with all due respect.
+[65] | Very good.
+[66] | I can't be bought.
+[67] | The Queen will make you pay!
+[68] | Forgive the intrusion, Your Highness, but Administrators in Drassen have been attacked!
+[69] | Forgive the intrusion, Your Highness, but Administrators in Cambria have been attacked!
+[70] | Not yet, Your Majesty.
+[71] | There is good news, Your Majesty. Your quick thinking troops managed to disable it. It could take the rebels days to repair it so that it's usable.
+[72] | Not keeping you informed, Your Majesty?
+[73] | With all due respect, my Queen, are you certain? How do you know?
+[74] | Oh, you must be so happy, my Highness. I know how much you enjoy it when your friends from Balime visit.
+[75] | Yes, Your Majesty, I'll get them right on it. Just as soon as they're finished helping your friends with their bags.
+[76] | As you wish, my Queen.

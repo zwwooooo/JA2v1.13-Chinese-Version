@@ -1,15 +1,23 @@
-You are not welcome here.
-The army will take care of you.
-You have no right to be in Tracona.
-Why are you here?
-The people will resist.
-You are a force of invaders.
-Your intrusion will be reported.
-What gives you right to be here?
-This is independent country.
-Remember, you are being watched.
-It best you leave now.
-Go back! Go back now!
-You are hated. And unwanted.
-You are in Tracona without authorization.
-Soon! The army will come for you.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV43.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | You are not welcome here.
+[2]  | The army will take care of you.
+[3]  | You have no right to be in Tracona.
+[4]  | Why are you here?
+[5]  | The people will resist.
+[6]  | You are a force of invaders.
+[7]  | Your intrusion will be reported.
+[8]  | What gives you right to be here?
+[9]  | This is independent country.
+[10] | Remember, you are being watched.
+[11] | It best you leave now.
+[12] | Go back! Go back now!
+[13] | You are hated. And unwanted.
+[14] | You are in Tracona without authorization.
+[15] | Soon! The army will come for you.

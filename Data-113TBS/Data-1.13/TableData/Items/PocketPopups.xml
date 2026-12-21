@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <POCKETPOPUPS>
 	<POCKET>
 		<pIndex>1</pIndex>
@@ -114,7 +114,7 @@
 		
 	<POCKET>
 		<pIndex>19</pIndex>
-		<pName>快装器弹袋</pName>
+		<pName>装弹器弹袋</pName>
 		<popup>
 			<generator>
 				<id>addAmmo</id>

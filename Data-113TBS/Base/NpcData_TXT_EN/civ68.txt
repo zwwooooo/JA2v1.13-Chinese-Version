@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: civ68.edt
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Hey. Who are you?
+[2]  | Stay away from the engines.
+[3]  | We need spare parts.
+[4]  | The old bird is barely holding together.
+[5]  | The next delivery is timed for tomorrow morning, I think.
+[6]  | Ah. Didn't see you there for a moment.
+[7]  | If things go south, I'm taking the next flight out of here.
+[8]  | Man, that Pablo guy is such an ass.
+[9]  | You know Waldo? The guy is a total weirdo.
+[10] | You remind me of someone. Are you related to Sal?
+[11] | Watch your step, this is a restricted area.
+[12] | Can't wait until my shift is over.
+[13] | Is this another one of those surprise inspections?
+[14] | Can I help you?
+[15] | I'm not here to hold your hand, kid.

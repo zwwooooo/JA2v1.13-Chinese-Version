@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV11.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | I don't talk to strangers.
+[2]  | I'm gonna be in army, too, someday.
+[3]  | Daddy said to pretend you're not there.
+[4]  | I'm not allowed to talk to you.
+[5]  | Are you gonna save us?
+[6]  | I can't find my friend anywhere.
+[7]  | I want my mommy.
+[8]  | I don't like the fighting.
+[9]  | I bet you've killed people.
+[10] | I hate Arulco.
+[11] | Don't hurt me. I just want to play.
+[12] | This place sucks.
+[13] | I want a candy.
+[14] | Daddy says everything is gonna be okay.
+[15] | You look mean.

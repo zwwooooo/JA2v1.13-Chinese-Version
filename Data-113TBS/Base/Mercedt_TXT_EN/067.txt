@@ -1,0 +1,88 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 067.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 80   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Looking at trouble.
+[2]  | I knew it couldn't stay quiet forever.
+[3]  | Oh, boy...
+[4]  | Bug beast.
+[5]  | That's one heck of a scary looking thing.
+[6]  | Those bugs are going to devour this whole country.
+[7]  | What did I hear?
+[8]  | <sniff> Place smells like a neglected barn.
+[9]  | I wish they'd just show themselves. I hate this feeling.
+[10] | It's sort of spooky around here.
+[11] | These bugs are driving me crazy.
+[12] | Might need that.
+[13] | Here's stuff.
+[14] | I need to find ammo fast.
+[15] | With a little bit of luck... I might just pull through this. But god, it hurts.
+[16] | Dynamo's dead? That man was like a father to me. Saved my butt in Tixa. Literally.
+[17] | 
+[18] | They got Ivan? That guy was unbelievable. Trust me, they can get anyone of us.
+[19] | I'm a little confused.
+[20] | I think there's a bullet stuck in my gun.
+[21] | I need cover fire!
+[22] | I didn't deserve that.
+[23] | That was all too real.
+[24] | I'm no expert, but can I really be expected to make that shot?
+[25] | I could use some first aid.
+[26] | I'm beat. I need to catch some winks.
+[27] | Pace is brutal, can't catch my breath.
+[28] | Discharged.
+[29] | Feels good.
+[30] | 
+[31] | 
+[32] | 
+[33] | 
+[34] | I don't think I ever want to see that again. Actually, I know I don't!
+[35] | Water gives me nightmares. I saw a couple of my cousins go under when I was young. I haven't been comfortable since.
+[36] | I'm done.
+[37] | Can't you find someone else?
+[38] | Too much! My name shall be etched in the history of this country forever. Breeham Druz, savior of Arulco.
+[39] | I killed the beast. Be kinda sharp to have one of those antennas, wouldn't it?
+[40] | Dipshit!
+[41] | I'm not a professional, I know that. But this isn't half as exciting as I thought it would be.
+[42] | Okay... so Arulco has its share of idiots. Just like any other country.
+[43] | Airborne!
+[44] | I know I'm not a great mercenary, but do I always have to get the leftovers?
+[45] | The worst is behind us. It's smooth sailing from here on in.
+[46] | 
+[47] | I'll be a pro in no time.
+[48] | There has to be a better way.
+[49] | Pretty much the only result possible.
+[50] | 
+[51] | 
+[52] | Dynamo hums!
+[53] | 
+[54] | Is this Ivan unbelievable or what?
+[55] | I'm wondering when I am going to see the money you promised me.
+[56] | You're laughing at me. I'm never going to see any money, am I? I'm going to work with the rebels.
+[57] | Ahhh! The bug beast blinded me...
+[58] | I'll be an old man before I ever get that.
+[59] | It's nice to get some cooperation for a change.
+[60] | I'm detecting an army presence.
+[61] | The army is still close by.
+[62] | Wow! I can't believe my luck.
+[63] | 
+[64] | It's Joey Graham. Let's not go too hard on the kid. I know where he's coming from.
+[65] | I can't believe you aren't keeping me. Twenty measly bucks. You can't find twenty measly bucks?
+[66] | Right on! Army lost another battle. None of them left alive.
+[67] | I don't think it's all here. This is just like in prison, except there, I knew who took it.
+[68] | She woulda made a good warden. And a good warden is a dead warden.
+[69] | AHHHH! Bloody Bloodcat.
+[70] | Hey! I did it, er, we did it! That make me a hero in your book? You know, I can't wait to see the look on my parents' faces when I tell them, ah, not that I really care.
+[71] | The army musta retreated. There's no one here anymore.
+[72] | I'm going to crash for a bit. I'll work again when I get up.
+[73] | Okay, I'm on the job.
+[74] | Read my mind. I was just thinking that.
+[75] | This thing just isn't working right at all.
+[76] | Hey! This could kill me!
+[77] | Careful. I have a bad feeling about this area.
+[78] | The... current.. gotta get out! Hey!.. someone... anyone... I can't... swim.
+[79] | Okay, I'm here. Now what?
+[80] | 

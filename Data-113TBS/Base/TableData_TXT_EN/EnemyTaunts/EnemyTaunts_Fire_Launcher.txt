@@ -1,0 +1,34 @@
+# JA2v113XmlTools TXT v1
+# 文件: EnemyTaunts/EnemyTaunts_Fire_Launcher.xml
+# 规则: 标识=uiIndex 条目=TAUNTS/TAUNT 字段=szText,szTextCensored
+# ID	字段	译文
+0	szText	Say hello to my lil' friend!
+1	szText	Barbecue time!
+2	szText	Suck it down!
+3	szText	Bam!
+4	szText	Kaboom!
+5	szText	Dodge this!
+6	szText	I like it!
+7	szText	Hahaha!
+8	szText	Die in fire, bitch!
+9	szText	Die in fire, son of a bitch!
+10	szText	Say your prayers!
+11	szText	Hell yeah!
+12	szText	There's no kill like overkill!
+13	szText	My gun's bigger than yours!
+14	szText	I got a present for ya!
+15	szText	Watch and learn.
+16	szText	Special delivery!
+17	szText	You should see your face now!
+18	szText	Didn't see THAT coming, huh?
+19	szText	Checkmate!
+20	szText	I always wanted to do this.
+21	szText	Peace through power!
+22	szText	This job ain't that bad.
+23	szText	Now I remember why I joined the army!
+24	szText	Ooh, somebody stop me!
+25	szText	You're welcome!
+26	szText	There goes the neighborhood!
+27	szText	Denied!
+28	szText	Hold my beer and watch this!
+29	szText	If I had a dick, this is when I would tell you to suck it!

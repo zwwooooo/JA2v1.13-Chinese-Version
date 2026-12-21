@@ -1,0 +1,18 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV39.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 10   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | You da best!
+[2]  | I hope she screamed. I hope she screamed very loud.
+[3]  | You gonna kill the ant bugs now?
+[4]  | You are sure Deidranna is dead?
+[5]  | It is very good day for my country.
+[6]  | I wish I could have seen her die.
+[7]  | Now, you must do something about those bugs.
+[8]  | I beg you, kill those beasts like you killed Deidranna.
+[9]  | Thank you, thank you!
+[10] | You will be remembered always. Good luck with the insects that cause terror.

@@ -1,79 +1,87 @@
-There's one!
-I've located one! Haven't been noticed.
-I might need help here!
-There's one!
-There's one!
-I've located one! Haven't been noticed.
-Humm... Smells of porfume!
-I've located one! Haven't been noticed.
-The soil seems awfully fresh around here!
-I wish that hadn't have happened!
-I might need help here!
-I found something over here.
-I found something over here.
-Urgent! Urgent... I need ammo!
-Losin' lots of blood... I can't get up!
-
-
-
-
-I'm in trouble... My gun's not working properly!
-I've been fired at!
-I seem to be bleeding!
-Must be my lucky day.
-I don't have much of a view.
-I seem to be bleeding!
-I feel faint...
-I feel faint...
-Don't take it personal...
-I did my best!
-Since Pops's been here, he hasn't left me alone. If that pervert isn't gone by morning - I will be.
-
-
-
-This is the scariest time. The anticipation can be overwhelming.
-Can't find my way!
-I'm proud to be working for you.
-That makes no sense.
-I did my best!
-I did my best!
-What planet are you from?
-Was it something I did? Something I said? I thought everything was going fine!
-Maybe you should just surrender?
-I've gotta get out of here!
-It must be broken... Because I can't get it to work.
-I hear things aren't looking too good for you.
-
-Sort of reminds me of high school!
-
-
-I left because Pops can't keep his hands to himself. And as long he's there, I won't be going back!
-
-
-
-
-Why me? Are you doing this because I'm a women?
-
-
-I try to help any way I can.
-I expect to be shown some respect!
-Looks like we lucked out and pulled an easy one!
-I can't believe...
-
-Hope you're paying your mercs well!
-
-While I consider my last assignment with you an experience, it's not one I particularly want to repeat.
-That should be one less group to worry about!
-
-I did my best!
-Running into problems!
-It was hairy, but we did it.
-I've had tougher vacations!
-I feel faint...
-I hope I was of some help.
-This one can be ours! Let's keep our heads.
-It must be broken... Because I can't get it to work.
-There's something about it that makes me leery.
-There's something about it that makes me leery.
-I won't be able to tread water for much... Need help right away!
-We came through!
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 225.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 79   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | There's one!
+[2]  | I've located one! Haven't been noticed.
+[3]  | I might need help here!
+[4]  | There's one!
+[5]  | There's one!
+[6]  | I've located one! Haven't been noticed.
+[7]  | Humm... Smells of porfume!
+[8]  | I've located one! Haven't been noticed.
+[9]  | The soil seems awfully fresh around here!
+[10] | I wish that hadn't have happened!
+[11] | I might need help here!
+[12] | I found something over here.
+[13] | I found something over here.
+[14] | Urgent! Urgent... I need ammo!
+[15] | Losin' lots of blood... I can't get up!
+[16] | 
+[17] | 
+[18] | 
+[19] | 
+[20] | I'm in trouble... My gun's not working properly!
+[21] | I've been fired at!
+[22] | I seem to be bleeding!
+[23] | Must be my lucky day.
+[24] | I don't have much of a view.
+[25] | I seem to be bleeding!
+[26] | I feel faint...
+[27] | I feel faint...
+[28] | Don't take it personal...
+[29] | I did my best!
+[30] | Since Pops's been here, he hasn't left me alone. If that pervert isn't gone by morning - I will be.
+[31] | 
+[32] | 
+[33] | 
+[34] | This is the scariest time. The anticipation can be overwhelming.
+[35] | Can't find my way!
+[36] | I'm proud to be working for you.
+[37] | That makes no sense.
+[38] | I did my best!
+[39] | I did my best!
+[40] | What planet are you from?
+[41] | Was it something I did? Something I said? I thought everything was going fine!
+[42] | Maybe you should just surrender?
+[43] | I've gotta get out of here!
+[44] | It must be broken... Because I can't get it to work.
+[45] | I hear things aren't looking too good for you.
+[46] | 
+[47] | Sort of reminds me of high school!
+[48] | 
+[49] | 
+[50] | I left because Pops can't keep his hands to himself. And as long he's there, I won't be going back!
+[51] | 
+[52] | 
+[53] | 
+[54] | 
+[55] | Why me? Are you doing this because I'm a women?
+[56] | 
+[57] | 
+[58] | I try to help any way I can.
+[59] | I expect to be shown some respect!
+[60] | Looks like we lucked out and pulled an easy one!
+[61] | I can't believe...
+[62] | 
+[63] | Hope you're paying your mercs well!
+[64] | 
+[65] | While I consider my last assignment with you an experience, it's not one I particularly want to repeat.
+[66] | That should be one less group to worry about!
+[67] | 
+[68] | I did my best!
+[69] | Running into problems!
+[70] | It was hairy, but we did it.
+[71] | I've had tougher vacations!
+[72] | I feel faint...
+[73] | I hope I was of some help.
+[74] | This one can be ours! Let's keep our heads.
+[75] | It must be broken... Because I can't get it to work.
+[76] | There's something about it that makes me leery.
+[77] | There's something about it that makes me leery.
+[78] | I won't be able to tread water for much... Need help right away!
+[79] | We came through!

@@ -1,0 +1,123 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 045.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 115   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | More bad news.
+[2]   | They're heee-eere.
+[3]   | My ass is grass!
+[4]   | Doo doo doo doo, doo doo doo doo...
+[5]   | God, that's awesome. Spielberg himself couldn't have come up with something like that. Wonder what he'd pay for some of its DNA.
+[6]   | I've seen enough movies to recognize the telltale signs of a mutant creature attack when I see one.
+[7]   | Uh-oh, I didn't like the sound of that.
+[8]   | <sniff> Ahh, I love the smell of mutant flatulence...
+[9]   | I'm getting a bad feeling about this.
+[10]  | I've got that same sense of impending doom I got from the first two Alien movies. But not the third one. It sucked.
+[11]  | I'll never get out of this alive!
+[12]  | Any chance that thing's usable?
+[13]  | What do we have here?
+[14]  | Gun's empty.
+[15]  | I think I'm dying... I see a bright light... oh, God, tell me this is just special effects...
+[16]  | 
+[17]  | 
+[18]  | 
+[19]  | Whoa! Vertigo! Where was I?
+[20]  | What the... my gun's screwy!
+[21]  | I'll blow you all to kingdom-come!
+[22]  | Just like elementary school all over again.
+[23]  | Wow, your whole life really DOES flash before your eyes!
+[24]  | I don't feel confident about this one.
+[25]  | There's red stuff here... hey, it's blood... REAL blood... MY blood!
+[26]  | I can't go on without sleep. I'm not a robot, y'know.
+[27]  | I gotta stop and breathe for a minute. I tried smoking, you know.
+[28]  | Better you than me!
+[29]  | Hah! Back to the bottom of the food chain!
+[30]  | 
+[31]  | 
+[32]  | 
+[33]  | 
+[34]  | Wow... just like in "Scanners." That was too cool.
+[35]  | How does anyone concentrate in this heat? It's like working in a blast furnace!
+[36]  | Anything else?
+[37]  | No, man, no, no way, not me.
+[38]  | Holy cow, she's dead!
+[39]  | I did it. I DID IT! I'm gonna sell the movie rights and make a goddamn FORTUNE!
+[40]  | What a loser! Even I'm not THAT bad.
+[41]  | This is miserable. I can't wait to get outta here.
+[42]  | Buncha disgruntled Post Office rejects, that's what this team is.
+[43]  | Enemy planes approaching! We've had it!
+[44]  | Hey, let's sell these lousy supplies for scrap and split the take.
+[45]  | We're gonna die here. At least if we surrender, they might let us live.
+[46]  | 
+[47]  | It's a start, anyway.
+[48]  | Can you say "stupid"?
+[49]  | Just too clever to work.
+[50]  | 
+[51]  | 
+[52]  | 
+[53]  | 
+[54]  | 
+[55]  | I'm not even getting paid for this! So why am I laying my life on the line? Forget you. I'm taking a powder.
+[56]  | 
+[57]  | This is scary! I can't see anything!
+[58]  | How's about giving me something I CAN do.
+[59]  | He reminds me of somebody. Not really sure who...
+[60]  | There are enemy forces present in this sector.
+[61]  | I hate it when you know they're out there, yet all's quiet.
+[62]  | 
+[63]  | Just call me Harry. Dirty Harry!
+[64]  | That kid matches the description Mrs. Graham gave us. I bet any money that he's Joey.
+[65]  | Well, it's your decision. Should have gotten an autograph though. Someday, it'll be worth money. I'm telling you.
+[66]  | Last one down! That was better than Reservoir Dogs, man!
+[67]  | It's not all herrreeeee...
+[68]  | Trust me, in the script of life, she needed to be written out. We didn't have a choice.
+[69]  | Warning! Warning! Will Robinson!
+[70]  | And as the credits roll, our budding star sits sweating in the tropical heat imagining the air-conditioned day when his friends will say, "Yes, I knew that great man." I promise, I'll get you all backstage.
+[71]  | Ah, they took off. Extras. You can't count on them.
+[72]  | I need to sleep. I perform much better with my eyelids open.
+[73]  | Exactly what I needed. I'm picking up where I left off.
+[74]  | Yeah, me too!
+[75]  | The props here are useless. Gotta fix this.
+[76]  | Stand back. If there's one thing I know, this is a trap.
+[77]  | Whoa, careful pilgrim. Looks mighty suspicious 'round these parts.
+[78]  | Too... much... water... Bones...
+[79]  | I'm on location. Ready for the next scene.
+[80]  | 
+[81]  | 
+[82]  | 
+[83]  | 
+[84]  | 
+[85]  | 
+[86]  | 
+[87]  | 
+[88]  | 
+[89]  | 
+[90]  | 
+[91]  | 
+[92]  | 
+[93]  | 
+[94]  | 
+[95]  | 
+[96]  | 
+[97]  | 
+[98]  | 
+[99]  | 
+[100] | 
+[101] | 
+[102] | 
+[103] | 
+[104] | 
+[105] | 
+[106] | 
+[107] | 
+[108] | 
+[109] | 
+[110] | 
+[111] | 
+[112] | 
+[113] | 
+[114] | 
+[115] | 

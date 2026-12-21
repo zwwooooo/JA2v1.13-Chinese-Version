@@ -1,0 +1,88 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 066.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 80   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Soldiers.
+[2]  | I knew they weren't too far.
+[3]  | I need help. Fast!
+[4]  | Hellbug!
+[5]  | Holy Toledo! I heard of 'em, but I ain't never seen one...'til now.
+[6]  | There was a rumor that Deidranna had a way of disposing bodies so they'd never be found. I got a feeling those Hellbugs are involved.
+[7]  | What made that noise?
+[8]  | That's the same odor I smelled in the prison.
+[9]  | I'm feeling uncomfortable. Need to keep my head...
+[10] | Those Hellbugs better be sleeping.
+[11] | Hellbugs! All over the place.
+[12] | Something there.
+[13] | Might be useful...
+[14] | I ain't got any bullets left.
+[15] | Don't look good... Don't think I'll get my chance at revenge. Tell my wife I'm sorry about our son. I pray she forgives me.
+[16] | I liked Shank. He'd come a long way from that spoiled rich kid who showed up that night in Tixa. Even gave him his nickname. Breeham would have got him killed in there.
+[17] | 
+[18] | Gonna miss Blood. Can't say I knew him a long time, but I liked what I knew.
+[19] | Mind was in Tixa for a minute. Give me it again.
+[20] | Something's wrong! Gun won't fire.
+[21] | It's rainin' bullets.
+[22] | I've had worse done to me while I slept.
+[23] | You don't hit me, you don't scare me.
+[24] | I can barely see it!
+[25] | They took a chunk outta me. Probably need bandaging.
+[26] | I'm spent. Looking to sack out a bit.
+[27] | Lung capacity ain't what it was...
+[28] | See ya.
+[29] | Buzz off!
+[30] | 
+[31] | 
+[32] | That animal Bubba is an ignorant S.O.B. Wish someone would just shoot him.
+[33] | 
+[34] | Make your stomach turn.
+[35] | Gonna get that broad Deidranna. Ain't nothin' gonna stand in my way but death.
+[36] | I'm finished. I'm ready.
+[37] | I'm not into it right now.
+[38] | That was for my son, you Nazi bitch! May the devil reject your soul.
+[39] | Got the momma!
+[40] | Dunghead.
+[41] | Things ain't goin' right. Maybe I should go at this myself.
+[42] | Don't trust nobody. I know, I was born in this country.
+[43] | Those planes are headed right for us.
+[44] | I guess it's part of the pecking order. The local guy gets the crap supplies.
+[45] | Wish we'd pick up the pace. I got a date with Deidranna.
+[46] | I hate to put a whole group of people in one despicable bunch. But every Hungarian who ever stepped into Arulco has caused nothing but trouble.
+[47] | I'm gettin' better.
+[48] | Haven't got a clue what that's gonna accomplish.
+[49] | Stuff like that scares me.
+[50] | 
+[51] | 
+[52] | You've done good, Shank!
+[53] | 
+[54] | Liking you more every day, Blood.
+[55] | Hey! Where's my money?
+[56] | I wasn't asking for much. Just a couple of bucks worth of respect. See ya. I'd rather take a go at her myself.
+[57] | Burnt my eyes! Can't see nothing!
+[58] | I just can't do it.
+[59] | A sympathizer.
+[60] | There's soldiers buzzin' around.
+[61] | Deidranna's soldiers are still around. I won't rest 'til we get 'em all.
+[62] | 
+[63] | Packs a punch!
+[64] | That's Mrs. Graham's boy. I'd give anything to have mine back.
+[65] | That wasn't part of the plan. I got business with Deidranna.
+[66] | They're all out of their misery. Though I wouldn't mind killing another one.
+[67] | Didn't figure on this. Someone's looting our supplies. I'd put my money on Pablo. I've heard he's got connections to the black market.
+[68] | I can't stand to see someone abuse children. She wasn't Deidranna, but she was too close for comfort.
+[69] | Prison rat!
+[70] | This isn't about me, you understand. This is about my son. You might not ever know the peace I feel right now, but let me tell you, you're a major part of it.
+[71] | Damn it! They got away. Left us to do as we please.
+[72] | I'm hitting the sack. Be up in a few.
+[73] | I'm punched in.
+[74] | Yeah, I'm in the same way.
+[75] | Can't afford to have this happen. It needs to be fixed.
+[76] | This is just waiting to blow someone up.
+[77] | Look closely... It's got "trouble" written all over it.
+[78] | No... no... tell my wife.. I... I... died... trying...
+[79] | I'm waiting on new orders here.
+[80] | 

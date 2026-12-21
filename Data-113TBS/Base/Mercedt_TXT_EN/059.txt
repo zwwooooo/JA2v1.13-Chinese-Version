@@ -1,0 +1,88 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 059.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 80   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | There's the enemy.
+[2]  | The army! I knew we'd see them sooner or later.
+[3]  | I've got my hands full.
+[4]  | Another of Deidranna's pets.
+[5]  | Deidranna's got to be behind those things. Mother nature isn't that diabolical.
+[6]  | We have to put an end to those things.
+[7]  | What was that?
+[8]  | Their odor is as sweet as their intentions.
+[9]  | Trouble's coming. I can feel it.
+[10] | This place, it-it looks like a hangout for those things.
+[11] | Those things are flippin' pains in the ass!
+[12] | There's stuff.
+[13] | Look here!
+[14] | Gun's out of bullets.
+[15] | I'm in serious pain... send a letter to my family in Brooklyn. Tell them I died bravely - died fighting for the oppressed.
+[16] | Poor Dimitri - he fought for his family. He fought selflessly for his country.
+[17] | Miguel's dead! This is terrible! Terrible news! Who will rule Arulco when it is finally free?
+[18] | 
+[19] | I'm not sure I understood.
+[20] | Flippin' gun doesn't want to work!
+[21] | Need a distraction!
+[22] | Maybe I should just go home.
+[23] | Whew... too close for comfort.
+[24] | I'd be really pleased with myself if I could hit it.
+[25] | I've been hit.
+[26] | Ahh... falling asleep on my feet.
+[27] | The pace is too much! I have to slow down.
+[28] | Take that!
+[29] | One thing less!
+[30] | 
+[31] | 
+[32] | That Malice person makes my skin crawl.
+[33] | 
+[34] | Oh my God! That's so revolting!
+[35] | I'll go in, but I was never what you'd call a fish in water. I like dry land.
+[36] | I'm all done.
+[37] | I have other plans.
+[38] | I've dreamt of this moment for years. It feels wonderful!
+[39] | God! I hope that was the mother of all those things.
+[40] | Some people just haven't got a clue.
+[41] | I thought this would be exciting. I thought I'd be working with professionals. How naive.
+[42] | Don't be fooled. Not everyone in Arulco is like that.
+[43] | Flippin' air attack! When will the harrassment cease?
+[44] | I can't believe this! I got better supplies working with the rebel force.
+[45] | 
+[46] | I know I am American, but I dislike them. You don't see American forces down here liberating these people, do you? Who do you think armed Deidranna?
+[47] | I'm learning.
+[48] | That doesn't make any sense.
+[49] | I'm not surprised.
+[50] | 
+[51] | 
+[52] | Good show, Dimitri!
+[53] | That's why Miguel is the leader.
+[54] | 
+[55] | 
+[56] | 
+[57] | I can't see a flippin' thing.
+[58] | I'm useless. Maybe someone else can help.
+[59] | People like that are why I stayed in Arulco.
+[60] | We have company. Deidranna's men are around.
+[61] | I'm sure we didn't find all of Deidranna's men.
+[62] | 
+[63] | Now - that was special!
+[64] | It's Joey, the runaway kid. Let's get him.
+[65] | Fine by me. But I don't think you're making the wisest decision.
+[66] | We've eliminated all of Deidranna's men in this area.
+[67] | Someone's thieving the stuff. And that's something... Pablo has a reputation for.
+[68] | That's a step forward for Arulco. Trust me when I say that the people will appreciate this little act.
+[69] | Oh God... It's one of those bloodcats.
+[70] | You know, much as I had my doubts, Miguel believed in you. And now I know why. Nice work.
+[71] | We're clear. They must've pulled out.
+[72] | Grab some sleep, and I'll get back to work.
+[73] | Still a little fuzzy, but I'm back working.
+[74] | I was just thinking that.
+[75] | Oh, this figures. Piece of junk is broken.
+[76] | Whoa! I got something wired here.
+[77] | Careful. That's a nasty little how-do-you-do.
+[78] | God! Get me outta here! Help! No... I... don't...
+[79] | I made it. Let's do something already.
+[80] | 

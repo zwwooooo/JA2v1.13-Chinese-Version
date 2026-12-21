@@ -1,0 +1,31 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 105.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 23   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Well, jolly good! We've got company! How I'm supposed to get any bloody work done is beyond me.
+[2]  | Again. What a pleasure.
+[3]  | Look, I have lots of work to complete, and it doesn't pay to lose my concentration at your every whim.
+[4]  | I don't presume to understand it at all, this war. But, I've got a job to do, and these interruptions aren't helping matters any.
+[5]  | Goodness, no.
+[6]  | These intrusions are unacceptable.
+[7]  | Be bloody careful now! There are compounds here that are, how shall I say, sensitive. It wouldn't bode well for ANY of us to be excitable in their presence. I hope I make myself clear.
+[8]  | No thanks. I am already doing my part.
+[9]  | Oh, bloody hell...
+[10] | I can't waste more bloody time yapping it up with you.
+[11] | Kind of you.
+[12] | You bloody wanker!
+[13] | What the bloody hell is going on here?
+[14] | Uh, very well then, thank you.
+[15] | Listen here. I don't have time for this.
+[16] | Good Lord man! Look, I became the head scientist by diligent work, not by talking to people. Now, if you'll let me get back to my research. Thank you.
+[17] | Oh, shut the bloody hell up! Good Lord man, I could kill you with any number of compounds. Now let me be.
+[18] | Bloody hell! Do tell me, when I relate the story of this conversation to friends back home, would you prefer I call you "annoying" or "crazy"? Now, get away from me.
+[19] | Bloody hell! That's it. I can't work under these conditions! She promised security, secrecy, and a workplace free of interruption. Right! Well, I am NOT giving my life for her promises.
+[20] | You want her bloody weapons? Go ahead and take them, then! Just leave me out of it. I'm no less a hired gun than you! Follow me, I'll show you where they are. Then, leave me be!
+[21] | You'll find what you want in those crates.
+[22] | Have it your way. I don't have anything more for Christ's sakes.
+[23] | How can I put this lightly. I'm not a part of this any more than you feel you are. We're just on different sides, but it's all about money, isn't it. Now, I've given you what you've come for. Leave me this small dignity.

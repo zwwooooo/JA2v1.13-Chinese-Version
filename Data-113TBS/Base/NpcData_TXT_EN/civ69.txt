@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: civ69.edt
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Alert! Rebels!
+[2]  | The rebels are here for the plane!
+[3]  | Now where did you come from?
+[4]  | Help!
+[5]  | One of them is over here!
+[6]  | Please let me go.
+[7]  | What do you want from me? I move crates, dammit!
+[8]  | I've got no business with you!
+[9]  | This just isn't my day.
+[10] | I give up!
+[11] | Am I in trouble?
+[12] | I'm confused.
+[13] | What is happening?
+[14] | Uh-oh.
+[15] | quote 15

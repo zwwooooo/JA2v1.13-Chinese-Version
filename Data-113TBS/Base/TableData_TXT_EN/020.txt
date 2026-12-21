@@ -1,0 +1,125 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 020.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 117   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Hostiles!
+[2]   | There you are. I've been waiting for you.
+[3]   | Knee-deep in bloody hell!
+[4]   | Dung beetle!
+[5]   | Bloody insane! I swear I was holding a magnifying glass to a dung beetle that had the legs of a rabbit.
+[6]   | Bloody nasty, those things.
+[7]   | Sshhh! There's something or someone nearby.
+[8]   | Ugghh, they have the smell of the dung beetle too.
+[9]   | Careful here. I have a troubling hunch.
+[10]  | An ideal habitat for those dung beetles.
+[11]  | Hell! They're bloody everywhere!
+[12]  | Over here.
+[13]  | What's there?
+[14]  | I have to load more ammo.
+[15]  | Bloody, hemorrhaging.
+[16]  | Doctor Eli Summers is dead? Oh, bloody hell! Wasn't long ago that we were discussing the possibility of opening a practice together.
+[17]  | 
+[18]  | 
+[19]  | I'm a little foggy! Hope I didn't suffer a minor stroke.
+[20]  | Bloody cheap firearms.
+[21]  | My position is under fire!
+[22]  | Ahhh... Gets the kinks out.
+[23]  | Afraid they didn't miss by much.
+[24]  | Not likely.
+[25]  | A stitch or two might control the bleeding.
+[26]  | I demand my sleep. It is necessary, you know.
+[27]  | I lost my breath.
+[28]  | Return to sender.
+[29]  | Dung beetle hell for you, bug!
+[30]  | I'd be thrilled to sacrifice that wiry fraud, Raffitto. I'm sure the Jamaicans and the Scots would also be pleased.
+[31]  | 
+[32]  | 
+[33]  | Mike deserved that! As far as I'm concerned, that bloody American braggart should have been terminated a long time ago.
+[34]  | Now, I can retire.
+[35]  | 
+[36]  | Task completed.
+[37]  | No! Find another boy.
+[38]  | I'm always disturbed about killing a lady. Fortunately, that was not the case.
+[39]  | The bloody carcass couldn't rot away fast enough for me.
+[40]  | Bloody jackanapes!
+[41]  | This place is a waste of bloody time and my talent!
+[42]  | A lot of the mercenaries I am being forced to work with shouldn't be in possession of firearms.
+[43]  | Watch the sky! They're going to make a run at us.
+[44]  | This equipment should be donated to some sort of paramilitary charity.
+[45]  | How does one end up amongst such a classless group of people?
+[46]  | It's nothing personal, but every race has its place. Something the bloody Americans don't seem to comprehend.
+[47]  | I knew I could improve.
+[48]  | Appears highly impractical and stupid!
+[49]  | No surprise.
+[50]  | Imagine my luck! I've run into that crackpot, Raffi.
+[51]  | 
+[52]  | I bet Summers mentioned his hole in one and that I'd confirm it. Well, it's true. But if he keeps telling everyone - I'll start denying it!
+[53]  | 
+[54]  | 
+[55]  | I'm not prepared to rush into anything for the moment.
+[56]  | Mike? I knew that overconfident ass would find himself in this situation.
+[57]  | I'm bloody blind.
+[58]  | This isn't going to work.
+[59]  | Comes across as a decent chap.
+[60]  | Hostiles have been detected in this sector.
+[61]  | Don't let your guard down. The jackanapes could be regrouping.
+[62]  | 
+[63]  | It is my weapon of choice.
+[64]  | That looks like the kid that's driving his mother crazy. Should probably tan his backside before I bring him home.
+[65]  | Well, she's only a woman, Miguel. We'll all be golfing by the weekend.
+[66]  | Body bags are the outfit of choice for all enemies in this sector.
+[67]  | This is completely unacceptable. I demand to know where the rest of the goods are.
+[68]  | Sure, it disturbs me, but in good conscience, I could not allow this abuse to continue.
+[69]  | Bloody wildcat!
+[70]  | Obviously, a handsome dividend for the investment in my time. Perhaps when you think of freedom, you will also think of, "Dr. Clifford Highball."
+[71]  | They left! We rule the roost.
+[72]  | I require sleep. I am taking it, and I shall resume work when I wake.
+[73]  | Back to work.
+[74]  | Precisely my thoughts.
+[75]  | Bloody foreign stuff. Can't depend on it for nothing!
+[76]  | Caution. I have the work of an incompetent here.
+[77]  | Step careful. We could be stepping on trouble.
+[78]  | Bloody... hell... Never drink... and swim...
+[79]  | That little jaunt's over. What now?
+[80]  | 
+[81]  | Not bloody likely. Not with a history like yours.
+[82]  | No, you jackanapes! If I was suicidal, I'd just bloody well hang myself.
+[83]  | As much as I'd like to, I cannot. My mother-in-law is spending a couple of days with us. I'm afraid I'm destined to spend my time listening to what an ass her last husband was.
+[84]  | That's too short of a notice. I am afraid I cannot stay.
+[85]  | Thank you for calling Doctor Clifford Highball. I cannot speak with you at this time. Leave your first name and message, and I will return your call at a more opportune moment.
+[86]  | Glad I could be of service. You know where to find me if the need arises.
+[87]  | Raffi's a quack! Some sort of a bush butcher. I bet you didn't even ask to see his qualifications. Unlight him, and you can have me.
+[88]  | 
+[89]  | 
+[90]  | My contract's nearly complete. Should I assume that your lack of interest is an indication that you will not be renewing?
+[91]  | Good! This place is beginning to grow on me.
+[92]  | Done! The next conversation we have will be in Arulco.
+[93]  | I'll join! I always look forward to practicing medicine with doctor Summers.
+[94]  | 
+[95]  | 
+[96]  | Not in my plans. I'd rather perform an appendectomy on myself!
+[97]  | Pay attention. I said...
+[98]  | We are unable to complete this transaction. You need to have the money, jackanapes!
+[99]  | 
+[100] | No, you jackanapes! If I was suicidal, I'd just bloody well hang myself.
+[101] | Raffi Leevon is a fake. A quack. I can't practice medicine alongside him. Unlight him, and I'll stick to the end. Otherwise - I'm gone.
+[102] | 
+[103] | 
+[104] | I always look forward to practicing medicine with doctor Summers.
+[105] | 
+[106] | 
+[107] | Pay attention. I said...
+[108] | We are unable to complete this transaction. You need to have the money, jackanapes!
+[109] | Doctor Clifford Highball...
+[110] | Few mercenaries have the ability to inflict or relieve pain like I do.
+[111] | It really isn't that complicated.
+[112] | And you'll be requiring me for how long, precisely?
+[113] | There's no need for me to be here if you aren't ready to negotiate.  Have a nice day!
+[114] | 
+[115] | 
+[116] | My contract is almost complete.
+[117] | My constant improvement has made me more valuable, hence the rise in my fees.

@@ -1,0 +1,84 @@
+# JA2v113XmlTools TXT v1
+# 文件: History.xml
+# 规则: 标识=uiIndex 条目=STRINGS/TEXT 字段=sHistory
+# ID	字段	译文
+0	sHistory	
+1	sHistory	%s was hired from A.I.M.
+2	sHistory	%s was hired from M.E.R.C.
+3	sHistory	%s died.
+4	sHistory	Settled Accounts at M.E.R.C.
+5	sHistory	Accepted Assignment From Enrico Chivaldori
+6	sHistory	IMP Profile Generated
+7	sHistory	Purchased Insurance Contract for %s.
+8	sHistory	Canceled Insurance Contract for %s.
+9	sHistory	Insurance Claim Payout for %s.
+10	sHistory	Extended %s's contract by a day.
+11	sHistory	Extended %s's contract by 1 week.
+12	sHistory	Extended %s's contract by 2 weeks.
+13	sHistory	%s was dismissed.
+14	sHistory	%s quit.
+15	sHistory	quest started.
+16	sHistory	quest completed.
+17	sHistory	Talked to head miner of %s
+18	sHistory	Liberated %s
+19	sHistory	Cheat Used
+20	sHistory	Food should be in Omerta by tomorrow
+21	sHistory	%s left team to become Daryl Hick's wife
+22	sHistory	%s's contract expired.
+23	sHistory	%s was recruited.
+24	sHistory	Enrico complained about lack of progress
+25	sHistory	Battle won
+26	sHistory	%s mine started running out of ore
+27	sHistory	%s mine ran out of ore
+28	sHistory	%s mine was shut down
+29	sHistory	%s mine was reopened
+30	sHistory	Found out about a prison called Tixa.
+31	sHistory	Heard about a secret weapons plant called Orta.
+32	sHistory	Scientist in Orta donated a slew of rocket rifles.
+33	sHistory	Queen Deidranna has a use for dead bodies.
+34	sHistory	Frank talked about fighting matches in San Mona.
+35	sHistory	A patient thinks he saw something in the mines.
+36	sHistory	Met someone named Devin - he sells explosives.
+37	sHistory	Ran into the famous ex-AIM merc Mike!
+38	sHistory	Met Tony - he deals in arms.
+39	sHistory	Got a rocket rifle from Sergeant Krott.
+40	sHistory	Gave Kyle the deed to Angel's leather shop.
+41	sHistory	Madlab offered to build a robot.
+42	sHistory	Gabby can make stealth concoction for bugs.
+43	sHistory	Keith is out of business.
+44	sHistory	Howard provided cyanide to Queen Deidranna.
+45	sHistory	Met Keith - all purpose dealer in Cambria.
+46	sHistory	Met Howard - deals pharmaceuticals in Balime
+47	sHistory	Met Perko - runs a small repair business.
+48	sHistory	Met Sam of Balime - runs a hardware shop.
+49	sHistory	Franz deals in electronics and other goods.
+50	sHistory	Arnold runs a repair shop in Grumm.
+51	sHistory	Fredo repairs electronics in Grumm.
+52	sHistory	Received donation from rich guy in Balime.
+53	sHistory	Met a junkyard dealer named Jake.
+54	sHistory	Some bum gave us an electronic keycard.
+55	sHistory	Bribed Walter to unlock the door to the basement.
+56	sHistory	If Dave has gas, he'll provide free fillups.
+57	sHistory	Greased Pablo's palms.
+58	sHistory	Kingpin keeps money in San Mona mine.
+59	sHistory	%s won Extreme Fighting match
+60	sHistory	%s lost Extreme Fighting match
+61	sHistory	%s was disqualified in Extreme Fighting
+62	sHistory	Found a lot of money stashed in the abandoned mine.
+63	sHistory	Encountered assassin sent by Kingpin.
+64	sHistory	Lost control of sector
+65	sHistory	Defended sector
+66	sHistory	Lost battle
+67	sHistory	Fatal ambush
+68	sHistory	Wiped out enemy ambush
+69	sHistory	Unsuccessful attack
+70	sHistory	Successful attack!
+71	sHistory	Creatures attacked
+72	sHistory	Killed by bloodcats
+73	sHistory	Slaughtered bloodcats
+74	sHistory	%s was killed
+75	sHistory	Gave Carmen a terrorist's head
+76	sHistory	Slay left
+77	sHistory	Killed %s
+78	sHistory	Met Waldo - aircraft mechanic.
+79	sHistory	Helicopter repairs started. Estimated time: %d hour(s).

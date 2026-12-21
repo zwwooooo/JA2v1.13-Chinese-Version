@@ -1,9 +1,17 @@
-Since you're paying me a good buck, I'll tell you a few tales.
-$MERCNICK$ is talking about bugging out because of the casualty situation.
-$MERCNICK$ is complaining about your work.
-$MERCNICK$ is complaining.
-$MERCNICK$ is complaining about $MERCNICK2$.
-$MERCNICK$ is harping about looking for a new kind of work.
-$MERCNICK$ is complaining about your lack of initiative.
-$MERCNICK$ is talking about bugging out because of the paying situation.
-$MERCNICK$ is harping about the rotation of personnel.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: snitch/222.edt
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 9   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1] | Since you're paying me a good buck, I'll tell you a few tales.
+[2] | $MERCNICK$ is talking about bugging out because of the casualty situation.
+[3] | $MERCNICK$ is complaining about your work.
+[4] | $MERCNICK$ is complaining.
+[5] | $MERCNICK$ is complaining about $MERCNICK2$.
+[6] | $MERCNICK$ is harping about looking for a new kind of work.
+[7] | $MERCNICK$ is complaining about your lack of initiative.
+[8] | $MERCNICK$ is talking about bugging out because of the paying situation.
+[9] | $MERCNICK$ is harping about the rotation of personnel.

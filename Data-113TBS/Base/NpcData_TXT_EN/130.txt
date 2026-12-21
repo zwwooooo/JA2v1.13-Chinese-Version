@@ -1,0 +1,42 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 130.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 34   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Heyyy. Well, come on in. Found the place, did ya? Been meaning to hang out a new sign. "Fredo's Electronics Repair." It's real nice. And uh, yeah, I'm Fredo.
+[2]  | Heyyy.
+[3]  | Been lotsa outsiders coming through lately. Some kind of festival or something in Arulco? Ah, guess I missed it.
+[4]  | Hey, just between you and me, remember my name. I'm going to be taking this country wireless in a year or two. Already ordered four routers.
+[5]  | No, man. I don't get no charge out of it. Heh. Get it?
+[6]  | Well, we don't have to make small talk. If there's something you need me to do, just say so.
+[7]  | Yeah, sometimes when the atmosphere is filled with negatively charged particles, you're really at its mercy. It's a common manifestation, but it'll pass, man.
+[8]  | You kidding? Bullets and broads, the two things that'll shorten a man's life.
+[9]  | Damn... uh, this stings!
+[10] | Well, I got about ten different things to do, so I'll leave you to look around.
+[11] | It's my policy to take money once I know what I'm suppossed to be fixing. You know what I mean?
+[12] | Something you need me to fix? Let's see it, man.
+[13] | You know, I was thinking, why don't they make a microwave with a blender? Saves time! Your food's cooked AND pre-chewed. You know what I mean?
+[14] | I got quick turnaround here. I can pretty much guarantee most work by the next day. Even the big guys can't do that.
+[15] | 
+[16] | This the stuff that needs fixing?
+[17] | All right. Let me get a good look at it, man.
+[18] | Sorry, man... I only work on electronics.
+[19] | Whaddya mean? Looks fine to me.
+[20] | Man, this is gonna need some serious work. I'll have to charge you extra for my time.
+[21] | Oh, yeah. This is kid stuff! I'll get it back in shape.
+[22] | Almost, but you still owe me, man.
+[23] | Precision is an artform. Thanks, man.
+[24] | All right, and let me give you your change here...
+[25] | Thanks man, and spread the word, will ya? Your stuff'll be ready as soon as I can get to it. Should be no later than late tomorrow.
+[26] | Well, you know where to come if you got problems.
+[27] | Heyyy, don't be leaving your stuff behind. I got enough junk as it is.
+[28] | Oh, got lots of stuff to do here already. How about I take care of this first?
+[29] | You butthole!
+[30] | Sorry, man. It's not ready yet. I got kinda bogged down with some work for Hans. The guy owns an adult shop in San Mona. Has some annoying client that burns through her toys like there's no tomorrow. Try me later.
+[31] | You nuts? I'm not talking to you while you're a target!
+[32] | Hmmm, interesting. A gun that works by fingerprint. I could probably erase the existing setting. Take some tinkering. Best I can do is reset it though. Means the first person to use it will be the only person to use it.
+[33] | Hey, man. It's Miller Time for me, and time to go for you. I have to close up.
+[34] | Thanks, man. It was looking touch and go there for a while.

@@ -1,0 +1,7 @@
+# JA2v113XmlTools TXT v1
+# 文件: Disease.xml
+# 规则: 标识=uiIndex 条目=DISEASESLIST/DISEASE 字段=szName,szFatName,szDescription
+# ID	字段	译文
+0	szName	Disease
+0	szFatName	|D|i|s|e|a|s|e
+0	szDescription	Disease wasn't a feature in vanilla, so nothing to see here.

@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV14.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | I wondered if you'd be back.
+[2]  | The town paid dearly. Hope you're going to protect us this time.
+[3]  | Well... At least you didn't forget about us.
+[4]  | You have returned.
+[5]  | The army was not happy with us. You must not let them in here again.
+[6]  | The army took its revenge. Please do not desert us.
+[7]  | Finally, you have come back to save us.
+[8]  | You must defend the town better.
+[9]  | We can not go through that again. The army was extremely harsh during your absence.
+[10] | Please... I beg you. Don't let the Arulcan army return.
+[11] | It was Hell. I do not wish to live through that again.
+[12] | We prayed you would not forget us.
+[13] | We were at their mercy.
+[14] | People will be more cautious of you now. The Queen has made sure of this.
+[15] | We trusted you. It will take time to trust you again.

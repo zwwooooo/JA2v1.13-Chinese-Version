@@ -1,0 +1,9 @@
+# JA2v113XmlTools TXT v1
+# 文件: Items/StructureDeconstruct.xml
+# 规则: 标识=usDeconstructItem 条目=STRUCTURESLIST/STRUCTURE 字段=szTileSetDisplayName
+# ID	字段	译文
+1543	szTileSetDisplayName	Sandbags
+243	szTileSetDisplayName	Concertina wire
+1543#1	szTileSetDisplayName	medium debris
+1543#2	szTileSetDisplayName	large debris
+1543#3	szTileSetDisplayName	wooden wall

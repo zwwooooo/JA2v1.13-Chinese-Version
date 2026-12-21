@@ -1,79 +1,87 @@
-I've come across an enemy.
-I've come across an enemy. I don't think I've been noticed.
-I'm risking my life for this! There better be something in it for me.
-Holy cow!
-Holy cow!
-I feel nauseous...
-And remember - if I hear anything, you'll know about it.
-I'm getting a queasy feeling in my stomach. 
-There's something about this area that doesn't seem right.
-Do you think I should get any special health insurance? And what about vaccinations? What about those tropical malaria beetles?
-I could get really hurt!
-There's something useful here.
-Finding this thing should keep people off my case for a bit.
-I'm in danger! I need ammunition!
-I'm dying. I'm... really... dying. Help!
-Doctor Gloveless is dead? But... he's been taking care of me since I was nine!
-
-
-My head is pounding away.
-Now my gun won't work!
-Oh God. I'm starting to feel sick. There's bullets flying everywhere!
-My head is pounding away.
-That was too close for comfort.
-My view's obstructed.
-Oh no - I'm bleeding! I'm gonna die!
-I could use the rest of the day off.
-I'm seeing double!
-Prognosis... Poor.
-Prognosis... Poor.
-
-
-
-Looks like you could've use a couple of more doctors!
-This is gonna make me sick.
-I'm not feeling right.
-It's looking really good!
-I won't even consider it.
-I'm shaking lika a leaf. But we did it! We should think about heading home.
-I won't sleep tonight. I don't know if I'll ever sleep again! All I know is I got to get out of here!
-I wanna hurt him real bad.
-You don't show enough loyalty!
-Won't put up with you stiffing people much longer.
-Holy cow! I could get really hurt!
-This is one sad piece of machinery. It ain't never gonna work!
-Well... since you asked... I've just had a bad bout of something worse than I ever had before and they gave me wrong meds, which caused me to suffer further complications-
-It's a scar! A fifteen three-quarter inch scar from the time I nearly died. Took a hundred and eighty three stitches. It brought me back twice.
-You can't buy more loyalty for your dollar! Hurl E. Cutter - where the "E" stands for "exceptional value"!
-That'd be insane!
-This is disappointing. I thought we have a chance.
-
-
-Doctor Gloveless has my full medical history. You get on the bad side of my doctor - you get on the bad side of me.
-
-
-Hey! You still owe me money! If you think I'll work for you, you're crazy.
-Please! Don't hurt me! I'll tell you where everyone is!
-I... have something in my eye!
-You're crazy!
-I'll need to see your test results.
-There's an enemy present!
-Anyone still alive over there?
-Finding this thing should keep people off my case for a bit.
-I always wanted one of these!
-Alright!
-Why me? When you wanted to know something about the team - wasn't I willing to tell you?
-Chalk one up for us!
-That arms dealer pulled a fast one! We got third degree burned!
-It's a shame... Oh well.
-Holy cow!
-I picked up an unfamiliar rash, but other than that, it wasn't too bad.
-That's one less gang that can hurt me!
-I haven't slept since I left. Not a wink!
-I feel good. I'm ready!
-I've already told you.
-This is one sad piece of machinery. It ain't never gonna work!
-I could lose a body part messing with this!
-The earth looks pretty dug up around here.
-Oh my God... I'm drowning... I'm gonna die...
-We're going to have to make some decisions.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 227.edt
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 79   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | I've come across an enemy.
+[2]  | I've come across an enemy. I don't think I've been noticed.
+[3]  | I'm risking my life for this! There better be something in it for me.
+[4]  | Holy cow!
+[5]  | Holy cow!
+[6]  | I feel nauseous...
+[7]  | And remember - if I hear anything, you'll know about it.
+[8]  | I'm getting a queasy feeling in my stomach. 
+[9]  | There's something about this area that doesn't seem right.
+[10] | Do you think I should get any special health insurance? And what about vaccinations? What about those tropical malaria beetles?
+[11] | I could get really hurt!
+[12] | There's something useful here.
+[13] | Finding this thing should keep people off my case for a bit.
+[14] | I'm in danger! I need ammunition!
+[15] | I'm dying. I'm... really... dying. Help!
+[16] | Doctor Gloveless is dead? But... he's been taking care of me since I was nine!
+[17] | 
+[18] | 
+[19] | My head is pounding away.
+[20] | Now my gun won't work!
+[21] | Oh God. I'm starting to feel sick. There's bullets flying everywhere!
+[22] | My head is pounding away.
+[23] | That was too close for comfort.
+[24] | My view's obstructed.
+[25] | Oh no - I'm bleeding! I'm gonna die!
+[26] | I could use the rest of the day off.
+[27] | I'm seeing double!
+[28] | Prognosis... Poor.
+[29] | Prognosis... Poor.
+[30] | 
+[31] | 
+[32] | 
+[33] | Looks like you could've use a couple of more doctors!
+[34] | This is gonna make me sick.
+[35] | I'm not feeling right.
+[36] | It's looking really good!
+[37] | I won't even consider it.
+[38] | I'm shaking lika a leaf. But we did it! We should think about heading home.
+[39] | I won't sleep tonight. I don't know if I'll ever sleep again! All I know is I got to get out of here!
+[40] | I wanna hurt him real bad.
+[41] | You don't show enough loyalty!
+[42] | Won't put up with you stiffing people much longer.
+[43] | Holy cow! I could get really hurt!
+[44] | This is one sad piece of machinery. It ain't never gonna work!
+[45] | Well... since you asked... I've just had a bad bout of something worse than I ever had before and they gave me wrong meds, which caused me to suffer further complications-
+[46] | It's a scar! A fifteen three-quarter inch scar from the time I nearly died. Took a hundred and eighty three stitches. It brought me back twice.
+[47] | You can't buy more loyalty for your dollar! Hurl E. Cutter - where the "E" stands for "exceptional value"!
+[48] | That'd be insane!
+[49] | This is disappointing. I thought we have a chance.
+[50] | 
+[51] | 
+[52] | Doctor Gloveless has my full medical history. You get on the bad side of my doctor - you get on the bad side of me.
+[53] | 
+[54] | 
+[55] | Hey! You still owe me money! If you think I'll work for you, you're crazy.
+[56] | Please! Don't hurt me! I'll tell you where everyone is!
+[57] | I... have something in my eye!
+[58] | You're crazy!
+[59] | I'll need to see your test results.
+[60] | There's an enemy present!
+[61] | Anyone still alive over there?
+[62] | Finding this thing should keep people off my case for a bit.
+[63] | I always wanted one of these!
+[64] | Alright!
+[65] | Why me? When you wanted to know something about the team - wasn't I willing to tell you?
+[66] | Chalk one up for us!
+[67] | That arms dealer pulled a fast one! We got third degree burned!
+[68] | It's a shame... Oh well.
+[69] | Holy cow!
+[70] | I picked up an unfamiliar rash, but other than that, it wasn't too bad.
+[71] | That's one less gang that can hurt me!
+[72] | I haven't slept since I left. Not a wink!
+[73] | I feel good. I'm ready!
+[74] | I've already told you.
+[75] | This is one sad piece of machinery. It ain't never gonna work!
+[76] | I could lose a body part messing with this!
+[77] | The earth looks pretty dug up around here.
+[78] | Oh my God... I'm drowning... I'm gonna die...
+[79] | We're going to have to make some decisions.

@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: civ77.edt
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | You... you're one of THEM!
+[2]  | Help! Rebels!
+[3]  | The rebels are here!
+[4]  | If I had a gun, you'd be dead.
+[5]  | How DARE you?
+[6]  | I hope the army kills you slow and painfully.
+[7]  | Once the army gets here, you're in for a world of pain.
+[8]  | Go to hell.
+[9]  | This is my home. Go away.
+[10] | Nobody wants you here.
+[11] | You're nothing bug  a bunch of thugs.
+[12] | One day, you'll pay for what you did here.
+[13] | Arulco will prevail!
+[14] | Long live Queen Deidranna!
+[15] | quote 15

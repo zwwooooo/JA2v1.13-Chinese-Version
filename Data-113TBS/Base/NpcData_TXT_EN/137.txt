@@ -1,0 +1,25 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 137.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 17   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | You've saved us! The country! Its people! Arulco is free at last!
+[2]  | The pleasure is mine...
+[3]  | We believed the rebels when they said you were coming. We hoped. We prayed, and those prayers have been answered.
+[4]  | May she rot in hell. You have given us our freedom back, and for that, we can never repay your bravery.
+[5]  | Oh, no. You may need it.
+[6]  | You will be remembered in the history of Arulco.
+[7]  | The time for anger has passed, friend! We shall celebrate in your name!
+[8]  | I am honored, but you don't need me.
+[9]  | I... I need a doctor.
+[10] | I don't want to take up all of your time.
+[11] | Your kindness is amazing.
+[12] | I... I don't understand? Me? Why? Was it... accident? Maybe?
+[13] | Wait until the fighting stops...
+[14] | Then she is dead! It's really true! Arulco is free from Deidranna!
+[15] | Everyone, remember this moment! The day of our freedom! And these, these are the heroes we will speak of for years to come. Thank you!
+[16] | No... If I had any money, I would gladly pay you!
+[17] | Slay the creatures! Kill them! Then Arulco will be truly free.

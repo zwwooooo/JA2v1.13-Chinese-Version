@@ -1,0 +1,44 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 078.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 36   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Carmen Dancio. International bounty hunter.
+[2]  | You have news?
+[3]  | Ya. This place is really special.
+[4]  | A word of advice. The country is crawling with people that cannot be trusted.
+[5]  | I am only interested... in heads.
+[6]  | It is a living.
+[7]  | Take it down a bit...
+[8]  | No. I enjoy what I'm doing.
+[9]  | Oooh, I've been wounded. Someone is going to pay...
+[10] | Things are hot right now... Have to keep moving. Another time.
+[11] | I am not sure what you're up to, but I'll take the cash.
+[12] | Ya, that's really nice. But just whose freakin' head is it?
+[13] | I have a little sideline for you, if you're interested. This country is crawlin' with wanted terrorists. Terrorists with a price on their heads. Arulco is known as a safe haven for crazies.
+[14] | That's what I'm doing here. I have reliable information that there could be as many as three or four of 'em hiding out in this country at this very moment. You get any of them for me, and I'm willing to split the reward with you.
+[15] | I have everything you need to know right here. Study it carefully. You need to find me, I'm usually in the northern part of the country. I feel more comfortable near the border or the airport.
+[16] | Oh... One other thing, they're not wanted alive. I'll need their heads as proof that the deed's been done. Shouldn't be too distasteful for you. You are a mercenary.
+[17] | Good! This little souvenir is going to put money in both of our pockets.
+[18] | I need some time to get the cash together. Nobody thinking right would walk around this country with that kind of money. Give me 24 hours, and meet me at the bar in Drassen.
+[19] | I'll need to keep the head. You will just have to trust me.
+[20] | Jackpot! Looks like we've got even more money coming to us.
+[21] | I believe this is yours...
+[22] | I knew you'd show up sooner or later.
+[23] | Here's your money... It has been a pleasure doing business, and my offer is valid if you run into anybody else with a price on their head.
+[24] | Slay Ruttwen, your head is mine...
+[25] | Next time... I just want the head, you understand? I thought we were clear on this.
+[26] | I hear rumors... You have twenty-four hours to bring me the head of Slay Ruttwen. If I do not see it on the table in the bar in Drassen, you and I have no business left to do.
+[27] | You know what I want.
+[28] | I knew you'd think things through. God... Ruttwen's even uglier in person.
+[29] | This is not Slay's head.
+[30] | For the last time, I want Slay's head, and I want it now!
+[31] | You and I are through. All arrangements are off!
+[32] | You made a big mistake, you fool!
+[33] | I don't have that kind of cash on me right now. Give me twenty-four hours, and meet me back here. I'll have it for you then.
+[34] | It's not my war. You clean up your mess, and then we'll talk.
+[35] | You might want to consider a career as a bounty hunter. You get to travel all over the world like an international garbage collector taking the trash out.
+[36] | I was blind-sided. A stupidity. Never saw it coming.

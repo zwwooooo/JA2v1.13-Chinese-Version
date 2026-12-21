@@ -1,0 +1,50 @@
+# JA2v113XmlTools TXT v1
+# 文件: Items/StructureMove.xml
+# 规则: 标识=szTileSetName 条目=STRUCTURESLIST/STRUCTURE 字段=szTileSetDisplayName
+# ID	字段	译文
+ASTUFF1.sti	szTileSetDisplayName	Gas cylinder
+BASEFRN1.sti	szTileSetDisplayName	Furniture
+sandbag.sti	szTileSetDisplayName	Sandbags
+SNOW_BAG.sti	szTileSetDisplayName	Sandbags
+2CRATE.sti	szTileSetDisplayName	Crate
+2DRUMS.sti	szTileSetDisplayName	Barrel
+DRUM_01.sti	szTileSetDisplayName	Barrel
+drum_02.sti	szTileSetDisplayName	Barrel
+dump.sti	szTileSetDisplayName	Tire
+FLAT_R3.sti	szTileSetDisplayName	Furniture
+FURN_4.sti	szTileSetDisplayName	Furniture
+FURN_5.sti	szTileSetDisplayName	Furniture
+FURN_6.sti	szTileSetDisplayName	Furniture
+FURN_7.sti	szTileSetDisplayName	Furniture
+FURN_8.sti	szTileSetDisplayName	Furniture
+FURN_MIX.sti	szTileSetDisplayName	Barrel
+GASTUF1.sti	szTileSetDisplayName	Debris
+G-FURN.sti	szTileSetDisplayName	Chair
+G-FURNX.sti	szTileSetDisplayName	Chair
+H-FURN1.sti	szTileSetDisplayName	Locker
+H-FURN2.sti	szTileSetDisplayName	Furniture
+HILFURN1.sti	szTileSetDisplayName	Shabby Furniture
+JAILSTUF.sti	szTileSetDisplayName	Locker
+JAILSTF2.sti	szTileSetDisplayName	Chair
+JAILSTF3.sti	szTileSetDisplayName	Locker
+LAWLESS.sti	szTileSetDisplayName	Furniture
+LAWLESS2.sti	szTileSetDisplayName	Furniture
+LAWLESS4.sti	szTileSetDisplayName	Furniture
+I_CRATES.sti	szTileSetDisplayName	Barrel
+M-FURN1.sti	szTileSetDisplayName	Furniture
+M-FURN3.sti	szTileSetDisplayName	Furniture
+M-FURN4.sti	szTileSetDisplayName	Chair
+M-OUT2.sti	szTileSetDisplayName	Gas Cylinder
+O_FURN.sti	szTileSetDisplayName	Furniture
+OLD_FURN.sti	szTileSetDisplayName	Old Furniture
+P-FURN1.sti	szTileSetDisplayName	Fancy decoration
+P-FURN2.sti	szTileSetDisplayName	Fancy furniture
+P-FURN3.sti	szTileSetDisplayName	Velvet chair
+P-FURN4.sti	szTileSetDisplayName	Furniture
+SCHOOL.sti	szTileSetDisplayName	Furniture
+SEWFURN.sti	szTileSetDisplayName	Chair
+SHOP.sti	szTileSetDisplayName	Container
+TR_FURN1.sti	szTileSetDisplayName	Furniture
+WORKSHOP.sti	szTileSetDisplayName	Package
+WORKSHP2.sti	szTileSetDisplayName	Package
+WP_STUF1.sti	szTileSetDisplayName	Crate

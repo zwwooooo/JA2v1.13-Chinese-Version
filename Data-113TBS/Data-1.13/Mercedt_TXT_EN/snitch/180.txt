@@ -1,9 +1,17 @@
-This is totally out of character for me- but I'll tell you what's happening.
-$MERCNICK$ thinks that this many mercenaries shouldn't be dying.
-$MERCNICK$ says you're not serious.
-$MERCNICK$ is considering leaving.
-$MERCNICK$ says you should never have hired $MERCNICK2$.
-$MERCNICK$ says tomorrow is your last chance to get things back on track.
-$MERCNICK$ says you've got one last chance to win a mission.
-$MERCNICK$ doubts whether any of us will see a paycheck.
-$MERCNICK$ is considering leaving. Says nobody sticks around very long.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: snitch/180.edt
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 9   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1] | This is totally out of character for me- but I'll tell you what's happening.
+[2] | $MERCNICK$ thinks that this many mercenaries shouldn't be dying.
+[3] | $MERCNICK$ says you're not serious.
+[4] | $MERCNICK$ is considering leaving.
+[5] | $MERCNICK$ says you should never have hired $MERCNICK2$.
+[6] | $MERCNICK$ says tomorrow is your last chance to get things back on track.
+[7] | $MERCNICK$ says you've got one last chance to win a mission.
+[8] | $MERCNICK$ doubts whether any of us will see a paycheck.
+[9] | $MERCNICK$ is considering leaving. Says nobody sticks around very long.

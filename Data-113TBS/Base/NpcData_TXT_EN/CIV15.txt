@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV15.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | I don't like you. You left us here with them.
+[2]  | Why did you go? Don't you care about us...
+[3]  | I hope you killed the man who hurt my mommy.
+[4]  | Please don't leave this time.
+[5]  | I knew you'd come back.
+[6]  | Are ya gonna stay this time?
+[7]  | I happy to see you again.
+[8]  | I was really scared when the army was here.
+[9]  | The army is mean. Please don't let them come back.
+[10] | Where did ya go?
+[11] | Don't leave us again. Please...
+[12] | I prayed you come back and save us.
+[13] | It was terrible. Don't ever go away again.
+[14] | My parents are very happy to see you back.
+[15] | I know you no forget us.

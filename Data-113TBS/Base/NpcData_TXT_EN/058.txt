@@ -1,0 +1,30 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 058.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 22   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | What can I do for you?
+[2]  | It is hopeful, yes?
+[3]  | We are grateful for your presence.
+[4]  | I hope we'll be all right.
+[5]  | No, I do not want this.
+[6]  | There is no one more evil than Deidranna.
+[7]  | There is no need for anger. We fight for the same cause.
+[8]  | The time is not right. I am needed in Omerta.
+[9]  | Wounded. I will die for sure.
+[10] | I have to go now.
+[11] | Do not move and no one will die.
+[12] | Enrico? Chivaldori? Most suspicious. I question his reasons.
+[13] | I am impressed with your leadership. I will join because it is best for Arulco.
+[14] | An act of aggression against one of us is an act of aggression against all of us. Your fate is decided!
+[15] | We are short of food, too, Miguel. We need safe passage to Drassen or more people will die.
+[16] | It will aid our efforts. Thank you.
+[17] | Are you sure this is wise, Miguel?
+[18] | This situation has grown desperate. Omerta remains without supplies for its people. When will this change?
+[19] | Our people are suffering in hunger. You must do something. It cannot continue without the loss of more life.
+[20] | You have made progress, but we must exercise caution. We have not heard the last from Deidranna.
+[21] | I see hope in the eyes of the people, a hope I have not seen in a long time. But I shall deny myself this feeling until victory is within our hands.
+[22] | Almost half the country is ours, but we still have much work to do.

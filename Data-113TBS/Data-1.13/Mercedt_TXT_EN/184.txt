@@ -1,79 +1,87 @@
-I think I see someone.
-I think I see an enemy. I might be able to shoot him from here.
-I'm in hot water here!
-If I stay quiet, I could surprise him.
-My eyes are playing tricks on me!
-I got to do something about this. It's been happening way too often lately.
-I hope it doesn't mean what I think it means.
-This area smells of trouble.
-I get nervous when there's no action.
-This area is a little unnerving.
-I'm in hot water here!
-I think I see something.
-I better take good care of this.
-Out of bullets. I need all the ammo I can get!
-I didn't see it coming. They blindsided me. I can't hang on for ver long... Send help.
-Carp has passed away. It would've been nice if someone could've played pipes in his honour.
-
-
-Must have overlooked something.
-As if my aim wasn't enough of a problem, now my gun's not firing!
-I hear shots! They're coming awful close!
-I can't go much further... without taking... a break.
-Take my heart miss a couple of beats!
-A chance is extremely slim.
-I think I'm bleeding.
-I could use a rest.
-I can't go much further...
-Farewell!
-We got one!
-The Fox is nothing but trouble. Either you ship her out of here, or I'm shipping myself out.
-
-
-I was hoping for more.
-Your mother was a cheap date!
-
-We've done it.
-It is not possible!
-This mission's over!
-I have a feeling that was the last of them.
-You've been warned.
-There's far too many mercenaries dying down there.
-I don't think you're capable of pulling off a succesful mission.
-We have run into major snag!
-Zis thing seems to be broken.
-Women have no business being in combat!
-I'm sure I can help you out - but I hope you realize my aim has been a little off lately.
-I want to make sure you haven't overlooked my inconceivably strong mechanical skills.
-We have run into major snag!
-You have established a reputation for failure.
-Women have no place in the military. Especially Fox. She's causing nothing but problems. I am leaving!
-
-It will be great! My old chess buddy Carp signed on with you.
-
-
-I've listened to your pity attempts at working things out far more times than I care to remember.
-This guy could only stand still, I could finish him off.
-I've been having some difficulties with my eyes.
-I can't pry it.
-You sure smell nice.
-Are you scared?
-Where did everybody go?
-
-I'm half blind, and we're still creaming you!
-I'm sure I can help you out.
-This is a treatment I get for having a minor handicap?
-I don't believe there's anyone left in that group!
-Saying we paid too much would be an understatement.
-It'll do.
-Yikes!
-We put in a good mission!
-Just where did you do your training?
-Things have been pretty slow lately.
-I shall be working for you.
-I believe I've mentioned that.
-Zis thing seems to be broken.
-There's something suspicious about it.
-There's something suspicious about it.
-Help me! I'm going underwater!
-We should get going.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 184.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 79   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | I think I see someone.
+[2]  | I think I see an enemy. I might be able to shoot him from here.
+[3]  | I'm in hot water here!
+[4]  | If I stay quiet, I could surprise him.
+[5]  | My eyes are playing tricks on me!
+[6]  | I got to do something about this. It's been happening way too often lately.
+[7]  | I hope it doesn't mean what I think it means.
+[8]  | This area smells of trouble.
+[9]  | I get nervous when there's no action.
+[10] | This area is a little unnerving.
+[11] | I'm in hot water here!
+[12] | I think I see something.
+[13] | I better take good care of this.
+[14] | Out of bullets. I need all the ammo I can get!
+[15] | I didn't see it coming. They blindsided me. I can't hang on for ver long... Send help.
+[16] | Carp has passed away. It would've been nice if someone could've played pipes in his honour.
+[17] | 
+[18] | 
+[19] | Must have overlooked something.
+[20] | As if my aim wasn't enough of a problem, now my gun's not firing!
+[21] | I hear shots! They're coming awful close!
+[22] | I can't go much further... without taking... a break.
+[23] | Take my heart miss a couple of beats!
+[24] | A chance is extremely slim.
+[25] | I think I'm bleeding.
+[26] | I could use a rest.
+[27] | I can't go much further...
+[28] | Farewell!
+[29] | We got one!
+[30] | The Fox is nothing but trouble. Either you ship her out of here, or I'm shipping myself out.
+[31] | 
+[32] | 
+[33] | I was hoping for more.
+[34] | Your mother was a cheap date!
+[35] | 
+[36] | We've done it.
+[37] | It is not possible!
+[38] | This mission's over!
+[39] | I have a feeling that was the last of them.
+[40] | You've been warned.
+[41] | There's far too many mercenaries dying down there.
+[42] | I don't think you're capable of pulling off a succesful mission.
+[43] | We have run into major snag!
+[44] | Zis thing seems to be broken.
+[45] | Women have no business being in combat!
+[46] | I'm sure I can help you out - but I hope you realize my aim has been a little off lately.
+[47] | I want to make sure you haven't overlooked my inconceivably strong mechanical skills.
+[48] | We have run into major snag!
+[49] | You have established a reputation for failure.
+[50] | Women have no place in the military. Especially Fox. She's causing nothing but problems. I am leaving!
+[51] | 
+[52] | It will be great! My old chess buddy Carp signed on with you.
+[53] | 
+[54] | 
+[55] | I've listened to your pity attempts at working things out far more times than I care to remember.
+[56] | This guy could only stand still, I could finish him off.
+[57] | I've been having some difficulties with my eyes.
+[58] | I can't pry it.
+[59] | You sure smell nice.
+[60] | Are you scared?
+[61] | Where did everybody go?
+[62] | 
+[63] | I'm half blind, and we're still creaming you!
+[64] | I'm sure I can help you out.
+[65] | This is a treatment I get for having a minor handicap?
+[66] | I don't believe there's anyone left in that group!
+[67] | Saying we paid too much would be an understatement.
+[68] | It'll do.
+[69] | Yikes!
+[70] | We put in a good mission!
+[71] | Just where did you do your training?
+[72] | Things have been pretty slow lately.
+[73] | I shall be working for you.
+[74] | I believe I've mentioned that.
+[75] | Zis thing seems to be broken.
+[76] | There's something suspicious about it.
+[77] | There's something suspicious about it.
+[78] | Help me! I'm going underwater!
+[79] | We should get going.

@@ -1,79 +1,87 @@
-Oh no! They sees me!
-Hello... Hello... Me sees da bad guy here. He no sees me!
-Hello... Hello... Mes got big trouble here!
-Dis no be right!
-You be cursed, man!
-Hello... Hello. Oh, dis is very bad, man.
-Who do dat?
-Dat be strange.
-This area very VERY dangerous, man!
-Me got to gets out of here!
-Hello... Hello... Mes got big trouble here!
-Hello, me sees something!
-Me be taking it, man.
-Hello. Hello! Why me no get no bullets?
-Help me! Me needs a doctor, a REAL doctor!
-Oh man. They killed reverend Porter. God will makes them pay!
-
-
-Mes got lost, man, lost!
-Mes stucks here with da bad gun!
-Hello, you dere?! Me very VERY good doctor, you know, me shouldn't be out here, in shootout!
-Me be real tired.
-Dat was close, man!
-It no be use, man.
-Me bleeding, man.
-Me be real tired.
-Oh man! Mes have very big headache.
-We da best!
-We da best!
-Dat Koolhan. No good doctor! I no likes him, man. He makes bad jokes 'bout me. Me leaves, if he no goes.
-
-
-Me da best!
-It was accident, man!
-Oh man! Mes have very big headache.
-Wes got it, man!
-Me must be sayin' no!
-It's makes me a hero, maybe.
-Me sees terrible TERRIBLE things!
-You no funny, man.
-The way things be going with youse, me thinks youse just pretending to be mercenary guy!
-Me a VERY good doctor! At a VERY good price!
-This area very VERY dangerous, man!
-Can't use this, it broken!
-You just like them others! Me brings you papers. Harvard Medical School!
-What you think man, you funny? You think everything a big joke? Me a doctor, very VERY good doctor!
-Me be doctor of the month this month!
-You just be pretendin' you know what you doin', man! Maybe me come back when you win one.
-Me sees terrible TERRIBLE things!
-Doc be no laughing at me no mores! When that doctor Koolhan dies, you tries mes again.
-
-Reverend Porter be a great holy man! Raffi wish very VERY much to work with him.
-
-
-Oh no! Mes a very VERY good doctor! Me not refuse of, like them others. Me just be looking to get paid, and with youse, it no sure.
-Oh man! Youse very VERY dangerous!
-Hello... Hello... Theys be shooting at mes, man!
-You can forget it, man!
-No worries! Me got a doll with your face on it.
-You sures they be around here, man?
-They hiding!
-Dis very VERY nice. Me needs one of these.
-
-No worries, man! Maybes... Batman will save youse!
-Okays. Me be waitin' for your call.
-Good, man. All those guys be dead!
-You makes very VERY bad deal.
-Maybe she's sleeping?
-Dis no be right!
-Nothing be better than workin' fou youse, man!
-Is it you crying like dat, man?!
-Hello! Me's taking me breaks now, okay?
-Me just be gettin' ready!
-We tells you, no?
-Can't use this, it broken!
-Maybe... it go boom.
-This place over here very VERY dangerous, man!
-Help me, man! Me can't swim no more!..
-Hello! Did youse forget me?
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 189.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 79   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Oh no! They sees me!
+[2]  | Hello... Hello... Me sees da bad guy here. He no sees me!
+[3]  | Hello... Hello... Mes got big trouble here!
+[4]  | Dis no be right!
+[5]  | You be cursed, man!
+[6]  | Hello... Hello. Oh, dis is very bad, man.
+[7]  | Who do dat?
+[8]  | Dat be strange.
+[9]  | This area very VERY dangerous, man!
+[10] | Me got to gets out of here!
+[11] | Hello... Hello... Mes got big trouble here!
+[12] | Hello, me sees something!
+[13] | Me be taking it, man.
+[14] | Hello. Hello! Why me no get no bullets?
+[15] | Help me! Me needs a doctor, a REAL doctor!
+[16] | Oh man. They killed reverend Porter. God will makes them pay!
+[17] | 
+[18] | 
+[19] | Mes got lost, man, lost!
+[20] | Mes stucks here with da bad gun!
+[21] | Hello, you dere?! Me very VERY good doctor, you know, me shouldn't be out here, in shootout!
+[22] | Me be real tired.
+[23] | Dat was close, man!
+[24] | It no be use, man.
+[25] | Me bleeding, man.
+[26] | Me be real tired.
+[27] | Oh man! Mes have very big headache.
+[28] | We da best!
+[29] | We da best!
+[30] | Dat Koolhan. No good doctor! I no likes him, man. He makes bad jokes 'bout me. Me leaves, if he no goes.
+[31] | 
+[32] | 
+[33] | Me da best!
+[34] | It was accident, man!
+[35] | Oh man! Mes have very big headache.
+[36] | Wes got it, man!
+[37] | Me must be sayin' no!
+[38] | It's makes me a hero, maybe.
+[39] | Me sees terrible TERRIBLE things!
+[40] | You no funny, man.
+[41] | The way things be going with youse, me thinks youse just pretending to be mercenary guy!
+[42] | Me a VERY good doctor! At a VERY good price!
+[43] | This area very VERY dangerous, man!
+[44] | Can't use this, it broken!
+[45] | You just like them others! Me brings you papers. Harvard Medical School!
+[46] | What you think man, you funny? You think everything a big joke? Me a doctor, very VERY good doctor!
+[47] | Me be doctor of the month this month!
+[48] | You just be pretendin' you know what you doin', man! Maybe me come back when you win one.
+[49] | Me sees terrible TERRIBLE things!
+[50] | Doc be no laughing at me no mores! When that doctor Koolhan dies, you tries mes again.
+[51] | 
+[52] | Reverend Porter be a great holy man! Raffi wish very VERY much to work with him.
+[53] | 
+[54] | 
+[55] | Oh no! Mes a very VERY good doctor! Me not refuse of, like them others. Me just be looking to get paid, and with youse, it no sure.
+[56] | Oh man! Youse very VERY dangerous!
+[57] | Hello... Hello... Theys be shooting at mes, man!
+[58] | You can forget it, man!
+[59] | No worries! Me got a doll with your face on it.
+[60] | You sures they be around here, man?
+[61] | They hiding!
+[62] | Dis very VERY nice. Me needs one of these.
+[63] | 
+[64] | No worries, man! Maybes... Batman will save youse!
+[65] | Okays. Me be waitin' for your call.
+[66] | Good, man. All those guys be dead!
+[67] | You makes very VERY bad deal.
+[68] | Maybe she's sleeping?
+[69] | Dis no be right!
+[70] | Nothing be better than workin' fou youse, man!
+[71] | Is it you crying like dat, man?!
+[72] | Hello! Me's taking me breaks now, okay?
+[73] | Me just be gettin' ready!
+[74] | We tells you, no?
+[75] | Can't use this, it broken!
+[76] | Maybe... it go boom.
+[77] | This place over here very VERY dangerous, man!
+[78] | Help me, man! Me can't swim no more!..
+[79] | Hello! Did youse forget me?

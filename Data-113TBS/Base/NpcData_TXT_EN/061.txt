@@ -1,0 +1,45 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 061.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 37   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Top of the day to ya. Haven't made yer acquaintance.
+[2]  | Enjoy me company, ya do.
+[3]  | Aye, sometimes I wonder why I ever left me homeland.
+[4]  | Aye, the market for explosives is boomin'. They be hard to get a hold of, don't ya know.
+[5]  | No thank ya. What would I be needin' with that?
+[6]  | Not really one for company, not that there's much here. You got Brits, ugly broads and bugs. What kind of place be that?
+[7]  | Do ya know who yer talking ta here? Devin Connell! You might want to show a wee bit of respect.
+[8]  | Aye, no. You ain't tappin' me confidence.
+[9]  | Need a bandaging now!
+[10] | I suppose me presence has delighted you long enough now.
+[11] | Maybe ya'd fancy a look at me wares before you be shelling out the dough.
+[12] | Aye, everything is first-hand from the top experts in the field.
+[13] | Guaranteed best prices ya get from me.
+[14] | I've never done a dishonest deal in me life. Ya can trust me!
+[15] | I wasn't looking to buy anything, ya know.
+[16] | 
+[17] | 
+[18] | Aye, I'm only interested in things which go "boom" me friend.
+[19] | 
+[20] | 
+[21] | 
+[22] | You'll be needing to top this off with a few more dollars.
+[23] | Great. The deal's done, then.
+[24] | Let me see. Aye... aye, it's all here. Perfect!
+[25] | Yer a fine customer. Give ya an ever better deal next time.
+[26] | Window shoppin' won't get ya far.
+[27] | Ya leaving this behind, then.
+[28] | Blimey bastard!
+[29] | Many thanks. May the devil forget you exist.
+[30] | The name's Devin Connell. You be lucky ya bumped into me. I have a fine selection of goods that ya might be interested in. Things that go bang be me specialty.
+[31] | And I only be handlin' the ones that go bang when they're supposed to. Got a few things to show ya, ya never know if ya be interested.
+[32] | Aye. I could put some of me explosive knowledge to practice. Knowledge like that don't come on the cheap, ya know. And ya be asking me to turn me back on a highly profitable business.
+[33] | It be settled then. I be workin' with ya.
+[34] | Aye. No hard feelings. I can still be takin' care of your explosive needs.
+[35] | You can count on me for nothin' 'til your debt be paid.
+[36] | That be encouraging.
+[37] | You best be takin' care of your business before we can do any.

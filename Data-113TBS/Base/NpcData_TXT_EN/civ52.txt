@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: civ52.edt
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | I will tell you nothing.
+[2]  | You got lucky this time.
+[3]  | It wasn't me, officer! This is a mix-up!
+[4]  | You'll see, soon the tables will be turned.
+[5]  | I have nothing to say to you.
+[6]  | What will you do to us?
+[7]  | Have mercy!
+[8]  | I was just following orders.
+[9]  | I'll reward you if you release me. But don't tell the others.
+[10] | Psst, I have secret information to trade.
+[11] | I did my job, as do you.
+[12] | You know... I'd be a real asset to your movement.
+[13] | I will never yield, rebel scum!
+[14] | How did I end up here.
+[15] | There are human rights, you know that?

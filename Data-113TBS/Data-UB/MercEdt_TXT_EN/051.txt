@@ -1,117 +1,128 @@
-Bad guys.
-Time for the enemy to say its prayers!
-They got me up against the wall!
-We gotta purple people eater here!
-Geez Louise! It's an honest-to-God...ugly something or other.
-This leads me to think we just missed a nasty scrape with a purple people eater.
-Yo, I heard something.
-Geez, that stinks. Those purple people eaters must be eating too many raw vegetarians.
-Something funny's going on here. I don't like it.
-Wish I'd brought my Saint Ian medal...the patron saint of protection from the purple people eaters.
-Okay, these assholes aren't funny anymore!
-Hmm, what's this?
-Something's lying there.
-Need to reload!
-I've been hit...feels like a sucking chest wound, a concussion and a vasectomy all at the same time.
-
-
-
-Sorry, my mind is somewhere else. What was that again?
-Got a gun jam here.
-They're trying to pound me to a pulp!
-Well...this trip isn't anything like it sounded in the brochure.
-Wonder how many lives I've got left after that.
-Don't think I can make that one.
-Geez, sorry. I'm getting blood all over the place.
-I'm going to drop unless I get some sleep immediately.
-Gimme a minute.
-Nighty-night!
-Cleanup in aisle 2!
-
-
-
-
-Geez...talk about losing face...
-
-I'm finished here.
-I respectfully refuse, sir.
-Hey-hey, all right! Nothing like seeing a job from beginning to end.
-All right! Tell me what I've won! Sports car? Gift certificate? Or do I just get to make a really huge omelets.
-I dunno if I've ever met a bigger jackass.
-This whole deal is really starting to get on my nerves.
-Most of these guys'll never make it to MENSA, but they're good enough in a fight.
-We got some unwanted aerial attention!
-This stuff we've got is useless. We'd be better off throwing snowballs.
-
-
-I'm not your average mercenary.
-Sounds like something an armchair general would come up with, not a seasoned field commander.
-Anyone who didn't see that coming, raise your hand.
-
-
-
-
-
-
-Countryside looks a little too damn quiet for my liking. I say we find this Miguel dude and hunker down.
-My eyeballs are waterin'! All I can make out are painful shadows.
-This is futile.
-My kind of guy.
-Enemies have been detected in this area.
-Keep in mind, we didn't get them all.
-
-The puff of smoke, the thud of the body... Man, there's nothing like it.
-Isn't that the kid we're supposed to be keeping an eye out for?
-Well, she better say her prayers, Miguel, cause she's got another thing coming. Like a bullet to the head. Good to be on board with ya.
-Yeah! We're good! Once someone notifies their next of kin, we can move on to the next sector.
-Whoever stole our stuff outta here, I'll be using this box as their coffin, if ya get my drift.
-Stand up and let me do it again! Man, she had that coming... I hate being jerked around like that!
-Puddy-cat! I'm sure I see a puddy-cat!
-You're the best damn commander this side of the tracks. I know it. I was here from day one right until ground zero. Fine job.
-They musta realized the writing was on the wall. They left us the place.
-Resting my eyes for a bit. I'll get on it shortly.
-Back on the clock.
-I second that.
-This dollar-store thing is whacked. It's useless.
-Hold tight! This thing's rigged to blow.
-Keep your feet in the dotted lines, man. Straying could be dangerous.
-Need to... find something that floats... Or I'm... gonna die...
-Got where I needed to be. What's on the agenda?
-It's about time we get the computer back on-line. I felt a little stranded there for a bit.
-Ugh! My aching back... That was a heck of a drop.
-I betcha if Skyrider was our pilot, we wouldn't be in this situation.
-If anybody saw the crash, they'll be looking to check it out. Better not hang around too long.
-There doesn't seem to be a way out. Looks like we gotta find a way to open that door in the basement.
-What do ya figure, I'm gonna tunnel a new tunnel out? There's no turning back now.
-Oooch! It's colder than a witch's mammary gland!
-So that's where the border guards are coming from. What do you say we smoke 'em out?
-This place ain't floating in dough that's for sure.
-Whuh! Things are warming up. Wasn't sure if we'd run into polar bears there for a second.
-Numbers don't add up. Looks like we left part of the team behind.
-We got a way to get there, but I also got a ringing in my ears. Like I'm sure everyone within miles of here does.
-Hard to believe, but the team is intact.
-Is it just me or does anyone else want to spend the day in there hanging out and reading every magazine on the shelf?
-I'm gonna have to do everything in my power to keep myself from seriously hurting that guy.
-This is gonna be a pleasure.
-That fellow is a long way from home. I got a good feeling about him...as long as I'm first through the fan, that is.
-Good to have an Omerta rebel along for the ride, Manuel.
-You've seen a few things, Colonel, that's obvious, but I wasn't counting on recruiting anyone from the other side.
-Stay close, Mister Kulba. That reserve training was probably eons ago.
-You could turn out to be a real treat, Tex.
-I've always wanted to get my hands on one of these.
-This fan thing smells like a stunt for Houdini.
-It looks like your journey has came to an end.
-Gimme that piece of paper for a second.
-Nice blast! Always enjoy the really big ones. Don't imagine they'll be sending any missiles anywhere from there.
-Looks like we got more than just the border patrol to contend with.
-It might be some kind of medieval weapon. Not really sure.
-Those puddy-cats got serious attitude. Actually, I should say HAD serious attitude.
-Oh! That hurt, Raul. Stop it already, you're killing me.
-Ah shoot! The dumbass blew all his stock up, too...
-I could probably push this thing off. Though cutting through it would have made a hell of a lot less noise.
-Whoever built this door obviously built it to keep people out.
-Let's hope that was the door downstairs I heard opening.
-Geez Louise! That's loud!
-We're on deck! They shutdown the fan.
-Yup! They were planning on raining missiles down over Arulco all right. Paper's got all the math to do exactly that. Gives the coordinates for this facility, too...
-Here's an idea... I'll pop the coordinates of this place into the control panel, and create my own little rainstorm. Just have to haul ass into the elevator when I'm done.
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 051.EDT
+# 格式: 3 (Mercs quotes (MERCEDT\nnn.EDT)
+# 行宽: 240   行数: 120   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]   | Bad guys.
+[2]   | Time for the enemy to say its prayers!
+[3]   | They got me up against the wall!
+[4]   | We gotta purple people eater here!
+[5]   | Geez Louise! It's an honest-to-God...ugly something or other.
+[6]   | This leads me to think we just missed a nasty scrape with a purple people eater.
+[7]   | Yo, I heard something.
+[8]   | Geez, that stinks. Those purple people eaters must be eating too many raw vegetarians.
+[9]   | Something funny's going on here. I don't like it.
+[10]  | Wish I'd brought my Saint Ian medal...the patron saint of protection from the purple people eaters.
+[11]  | Okay, these assholes aren't funny anymore!
+[12]  | Hmm, what's this?
+[13]  | Something's lying there.
+[14]  | Need to reload!
+[15]  | I've been hit...feels like a sucking chest wound, a concussion and a vasectomy all at the same time.
+[16]  | 
+[17]  | 
+[18]  | 
+[19]  | Sorry, my mind is somewhere else. What was that again?
+[20]  | Got a gun jam here.
+[21]  | They're trying to pound me to a pulp!
+[22]  | Well...this trip isn't anything like it sounded in the brochure.
+[23]  | Wonder how many lives I've got left after that.
+[24]  | Don't think I can make that one.
+[25]  | Geez, sorry. I'm getting blood all over the place.
+[26]  | I'm going to drop unless I get some sleep immediately.
+[27]  | Gimme a minute.
+[28]  | Nighty-night!
+[29]  | Cleanup in aisle 2!
+[30]  | 
+[31]  | 
+[32]  | 
+[33]  | 
+[34]  | Geez...talk about losing face...
+[35]  | 
+[36]  | I'm finished here.
+[37]  | I respectfully refuse, sir.
+[38]  | Hey-hey, all right! Nothing like seeing a job from beginning to end.
+[39]  | All right! Tell me what I've won! Sports car? Gift certificate? Or do I just get to make a really huge omelets.
+[40]  | I dunno if I've ever met a bigger jackass.
+[41]  | This whole deal is really starting to get on my nerves.
+[42]  | Most of these guys'll never make it to MENSA, but they're good enough in a fight.
+[43]  | We got some unwanted aerial attention!
+[44]  | This stuff we've got is useless. We'd be better off throwing snowballs.
+[45]  | 
+[46]  | 
+[47]  | I'm not your average mercenary.
+[48]  | Sounds like something an armchair general would come up with, not a seasoned field commander.
+[49]  | Anyone who didn't see that coming, raise your hand.
+[50]  | 
+[51]  | 
+[52]  | 
+[53]  | 
+[54]  | 
+[55]  | 
+[56]  | Countryside looks a little too damn quiet for my liking. I say we find this Miguel dude and hunker down.
+[57]  | My eyeballs are waterin'! All I can make out are painful shadows.
+[58]  | This is futile.
+[59]  | My kind of guy.
+[60]  | Enemies have been detected in this area.
+[61]  | Keep in mind, we didn't get them all.
+[62]  | 
+[63]  | The puff of smoke, the thud of the body... Man, there's nothing like it.
+[64]  | Isn't that the kid we're supposed to be keeping an eye out for?
+[65]  | Well, she better say her prayers, Miguel, cause she's got another thing coming. Like a bullet to the head. Good to be on board with ya.
+[66]  | Yeah! We're good! Once someone notifies their next of kin, we can move on to the next sector.
+[67]  | Whoever stole our stuff outta here, I'll be using this box as their coffin, if ya get my drift.
+[68]  | Stand up and let me do it again! Man, she had that coming... I hate being jerked around like that!
+[69]  | Puddy-cat! I'm sure I see a puddy-cat!
+[70]  | You're the best damn commander this side of the tracks. I know it. I was here from day one right until ground zero. Fine job.
+[71]  | They musta realized the writing was on the wall. They left us the place.
+[72]  | Resting my eyes for a bit. I'll get on it shortly.
+[73]  | Back on the clock.
+[74]  | I second that.
+[75]  | This dollar-store thing is whacked. It's useless.
+[76]  | Hold tight! This thing's rigged to blow.
+[77]  | Keep your feet in the dotted lines, man. Straying could be dangerous.
+[78]  | Need to... find something that floats... Or I'm... gonna die...
+[79]  | Got where I needed to be. What's on the agenda?
+[80]  | It's about time we get the computer back on-line. I felt a little stranded there for a bit.
+[81]  | Ugh! My aching back... That was a heck of a drop.
+[82]  | I betcha if Skyrider was our pilot, we wouldn't be in this situation.
+[83]  | If anybody saw the crash, they'll be looking to check it out. Better not hang around too long.
+[84]  | There doesn't seem to be a way out. Looks like we gotta find a way to open that door in the basement.
+[85]  | What do ya figure, I'm gonna tunnel a new tunnel out? There's no turning back now.
+[86]  | Oooch! It's colder than a witch's mammary gland!
+[87]  | So that's where the border guards are coming from. What do you say we smoke 'em out?
+[88]  | This place ain't floating in dough that's for sure.
+[89]  | Whuh! Things are warming up. Wasn't sure if we'd run into polar bears there for a second.
+[90]  | Numbers don't add up. Looks like we left part of the team behind.
+[91]  | We got a way to get there, but I also got a ringing in my ears. Like I'm sure everyone within miles of here does.
+[92]  | Hard to believe, but the team is intact.
+[93]  | Is it just me or does anyone else want to spend the day in there hanging out and reading every magazine on the shelf?
+[94]  | I'm gonna have to do everything in my power to keep myself from seriously hurting that guy.
+[95]  | This is gonna be a pleasure.
+[96]  | That fellow is a long way from home. I got a good feeling about him...as long as I'm first through the fan, that is.
+[97]  | Good to have an Omerta rebel along for the ride, Manuel.
+[98]  | You've seen a few things, Colonel, that's obvious, but I wasn't counting on recruiting anyone from the other side.
+[99]  | Stay close, Mister Kulba. That reserve training was probably eons ago.
+[100] | You could turn out to be a real treat, Tex.
+[101] | I've always wanted to get my hands on one of these.
+[102] | This fan thing smells like a stunt for Houdini.
+[103] | It looks like your journey has came to an end.
+[104] | Gimme that piece of paper for a second.
+[105] | Nice blast! Always enjoy the really big ones. Don't imagine they'll be sending any missiles anywhere from there.
+[106] | Looks like we got more than just the border patrol to contend with.
+[107] | It might be some kind of medieval weapon. Not really sure.
+[108] | Those puddy-cats got serious attitude. Actually, I should say HAD serious attitude.
+[109] | Oh! That hurt, Raul. Stop it already, you're killing me.
+[110] | Ah shoot! The dumbass blew all his stock up, too...
+[111] | I could probably push this thing off. Though cutting through it would have made a hell of a lot less noise.
+[112] | Whoever built this door obviously built it to keep people out.
+[113] | Let's hope that was the door downstairs I heard opening.
+[114] | Geez Louise! That's loud!
+[115] | We're on deck! They shutdown the fan.
+[116] | Yup! They were planning on raining missiles down over Arulco all right. Paper's got all the math to do exactly that. Gives the coordinates for this facility, too...
+[117] | Here's an idea... I'll pop the coordinates of this place into the control panel, and create my own little rainstorm. Just have to haul ass into the elevator when I'm done.
+[118] | 
+[119] | 
+[120] | 

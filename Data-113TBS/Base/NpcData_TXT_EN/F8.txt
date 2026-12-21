@@ -1,0 +1,13 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: F8.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 5   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1] | It is good you are here. If you did not come, I think Dr. Beaumont would have tried to kill the Queen himself.
+[2] | Many of the people who come here to the hospital are victims of the Bloodcats. It was not hard to find a name for this beast.
+[3] | Have you met nurse Jenny? Please do nothing to taint this woman.
+[4] | 
+[5] | 

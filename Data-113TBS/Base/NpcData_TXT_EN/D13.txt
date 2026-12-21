@@ -1,0 +1,18 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: D13.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 10   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | If you think Drassen has problems, you have not been to San Mona. It is a lawless town run by a man called Kingpin.
+[2]  | Psssst. There is a man, Tony, he deals in guns. You will find him in San Mona. He operates out of the back of one of the shops. I hope this helps.
+[3]  | I hope you will not need to know this, but if ever your soldiers need medicine, there is a hospital in Cambria. You can trust the doctors there.
+[4]  | You will want to avoid Alma. It is a military town with many soldiers.
+[5]  | I think all of us should be standing up to the Queen's army. Maybe you show us how to use guns?
+[6]  | Did you happen to notice if Father Walker was in the bar north of here?
+[7]  | Do you also hideout in the swamp house northeast of here?
+[8]  | Do you stay in that swamp house northeast of here?
+[9]  | Do you come from that swamp house southeast of here?
+[10] | Is your hideout that house in the swamp just west of here?

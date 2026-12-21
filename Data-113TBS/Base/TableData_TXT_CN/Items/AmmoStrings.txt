@@ -1,0 +1,100 @@
+# JA2v113XmlTools TXT v1
+# 文件: Items/AmmoStrings.xml
+# 规则: 标识=uiIndex 条目=AMMOLIST/AMMO 字段=AmmoCaliber,BRCaliber
+# ID	字段	译文
+0	AmmoCaliber	0
+0	BRCaliber	0
+1	AmmoCaliber	.38 Spc
+1	BRCaliber	.38 Spc
+2	AmmoCaliber	9x19mm
+2	BRCaliber	9x19mm
+3	AmmoCaliber	.45 ACP
+3	BRCaliber	.45 ACP
+4	AmmoCaliber	.357 Mag
+4	BRCaliber	.357 Mag
+5	AmmoCaliber	12 gauge
+5	BRCaliber	12 gauge
+6	AmmoCaliber	CAWS
+6	BRCaliber	CAWS
+7	AmmoCaliber	5.45x39mm
+7	BRCaliber	5.45x39mm
+8	AmmoCaliber	5.56x45mm
+8	BRCaliber	5.56x45mm
+9	AmmoCaliber	7.62x51mm
+9	BRCaliber	7.62x51mm
+10	AmmoCaliber	7.62x39mm
+10	BRCaliber	7.62x39mm
+11	AmmoCaliber	4.7x33mm
+11	BRCaliber	4.7x33mm
+12	AmmoCaliber	5.7x28mm
+12	BRCaliber	5.7x28mm
+13	AmmoCaliber	Monster
+13	BRCaliber	Monster
+14	AmmoCaliber	Rocket
+14	BRCaliber	Rocket
+15	AmmoCaliber	Dart
+15	BRCaliber	Dart
+16	AmmoCaliber	flame
+16	BRCaliber	flame
+17	AmmoCaliber	.50 BMG
+17	BRCaliber	.50 BMG
+18	AmmoCaliber	9x39mm
+18	BRCaliber	9x39mm
+19	AmmoCaliber	4.6x30mm
+19	BRCaliber	4.6x30mm
+20	AmmoCaliber	7.62x25mm
+20	BRCaliber	7.62x25mm
+21	AmmoCaliber	12.7x108mm
+21	BRCaliber	12.7x108mm
+22	AmmoCaliber	9x18mm
+22	BRCaliber	9x18mm
+23	AmmoCaliber	.40 S&W
+23	BRCaliber	.40 S&W
+24	AmmoCaliber	7.62x54mmR
+24	BRCaliber	7.62x54mmR
+25	AmmoCaliber	.338 Lapua
+25	BRCaliber	.338 LM
+26	AmmoCaliber	.44 Mag
+26	BRCaliber	.44 Mag
+27	AmmoCaliber	10x25mm
+27	BRCaliber	10x25mm
+28	AmmoCaliber	12.3x50mm
+28	BRCaliber	12.3x50mm
+29	AmmoCaliber	9x21mm
+29	BRCaliber	9x21mm
+30	AmmoCaliber	7.62x37mm
+30	BRCaliber	7.62x37mm
+31	AmmoCaliber	9mm SP-5
+31	BRCaliber	9mm SP-5
+32	AmmoCaliber	9mm SP-6
+32	BRCaliber	9mm SP-6
+33	AmmoCaliber	5.45x18mm
+33	BRCaliber	5.45x18mm
+34	AmmoCaliber	9mm MS
+34	BRCaliber	9mm MS
+35	AmmoCaliber	.50 AE
+35	BRCaliber	.50 AE
+36	AmmoCaliber	.454 Casull
+36	BRCaliber	.454 Casull
+37	AmmoCaliber	.45 WinMag
+37	BRCaliber	.45 WinMag
+38	AmmoCaliber	.50 Beowulf
+38	BRCaliber	.50 Beowulf
+39	AmmoCaliber	.300 WinMag
+39	BRCaliber	.300 WinMag
+40	AmmoCaliber	7.92x57mm
+40	BRCaliber	7.92x57mm
+41	AmmoCaliber	12.7x97mm Subsonic
+41	BRCaliber	12.7x97mm
+42	AmmoCaliber	6.8x43mm SPC
+42	BRCaliber	6.8x43mm
+43	AmmoCaliber	5.56x45mm SCF
+43	BRCaliber	5.56mm SCF
+44	AmmoCaliber	.41 AE
+44	BRCaliber	.41 AE
+45	AmmoCaliber	.30 car
+45	BRCaliber	.30 car
+46	AmmoCaliber	.30-06
+46	BRCaliber	.30-06
+47	AmmoCaliber	Cannon Ball
+47	BRCaliber	Cannon Ball

@@ -1,0 +1,27 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: 121.EDT
+# 格式: 1 (NPC's quotes (NPCDATA\nnn.EDT))
+# 行宽: 240   行数: 19   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Hold your fire. I will not harm you.
+[2]  | It be good to see you again.
+[3]  | I have family, son, daughter and beautiful wife. I want to go home to them. Not to die here.
+[4]  | This is not the future I had in mind. The Arulcan army drafted me, and left me no choice.
+[5]  | No, it is better with you.
+[6]  | You have long road ahead, and I will not stand in your way. Please, just let me go.
+[7]  | I beg you to reconsider. Is not what you think! I am here by force.
+[8]  | No, I can't. They would catch me, and it would be much, much worse.
+[9]  | Medicine... doctor.
+[10] | Perhaps, I go now. I remember to say good word for you amongst the people of the town.
+[11] | Ah, that is better.
+[12] | You leave no choice.
+[13] | I have proposition for you if you spare my life. I know where you can get a weapon. A very special weapon developed by the Queen's researchers in Orta. They are only given to her elite guards.
+[14] | It is a powerful rifle that fires laser-guided, miniature rockets. This weapon is so destructive that its use is limited to the person whose fingerprints are encoded in the firing mechanism.
+[15] | The fingerprint can be reset, but it would require someone with a good knowledge of electronics and a great deal of time if they are unfamiliar with it... Spare my life, and it is yours.
+[16] | It is a deal. I will trust you to keep your end of the bargain. I promise to speak highly of you amongst my friends and family, many of whom are in a position of influence.
+[17] | Here. It is brand new. The fingerprint of the user has not yet been set, so you must choose the first person to use it carefully. Only they will be able to fire it. I will not forget what you have done.
+[18] | Very well...
+[19] | Sh. Thanks. I keep it between us.

@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: CIV17.EDT
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | You's gonna get a blastin'!
+[2]  | Ya shouldn't mess with a cousin.
+[3]  | You's gonna be kinda fun to kill!
+[4]  | So long, stranger!
+[5]  | You's messin' with the wrong family.
+[6]  | Never liked ya. Never will...
+[7]  | Gonna feed your body to the cows.
+[8]  | Kin sticks up for kin!
+[9]  | Ya done messin' with a Hick.
+[10] | You's wasn't thinkin' right, was you's.
+[11] | You's ain't a friend to the family anymore.
+[12] | Must be my lucky day!
+[13] | Gonna teach ya some manners, stranger.
+[14] | Why kissin' cousins! Sumthin' to shoot.
+[15] | HeeHaw!

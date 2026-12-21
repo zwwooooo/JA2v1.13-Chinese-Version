@@ -1,0 +1,23 @@
+﻿# JA2v113EdtTools 翻译文本 v1
+# 文件: civ58.edt
+# 格式: 0 (Civilians' quotes (NPCDATA\CIVnn.EDT, NPCDATA\xnn.EDT))
+# 行宽: 160   行数: 15   文本列: 1
+# 列: 1=Text
+# 分隔符: |（写成 [键] | 文本；TAB 与单个空格也能识别）
+# 说明: 只改 | 后面的文本，不要动 [键] 和 |；# 开头为注释，导入时忽略
+# ---
+[1]  | Ready for training, sir!
+[2]  | So... how do we start?
+[3]  | For the revolution!
+[4]  | If you think I can be a soldier, then I'll give my very best.
+[5]  | I am excited. Excited... and a bit scared.
+[6]  | But you will fight alongside us, right?
+[7]  | Where is the training camp?
+[8]  | Give me a rifle and point me to Meduna!
+[9]  | Is there a salary bonus for nighttime missions?
+[10] | When I meet the army, it's going to be payback time!
+[11] | When do I get my blue shirt?
+[12] | What are your orders?
+[13] | Reporting for duty, commander!
+[14] | I hope I won't regret this...
+[15] | I can't wait to finally shoot back!
